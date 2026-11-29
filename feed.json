@@ -1,7 +1,114 @@
 {
-  "generatedAt": "2026-11-29T10:20:37+09:00",
+  "generatedAt": "2026-11-29T12:17:59+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-dole-task-force-airasia-90-pilots-strike-notice-nov-2026",
+      "language": "ja",
+      "title": "フィリピン労働省、エアアジア操縦士90人のスト通告で作業部会 運航は予定どおりと同社",
+      "country": "フィリピン",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "フィリピン労働雇用省は11月26日、エアアジア・フィリピンの操縦士約90人をめぐるストライキ通告を受け、作業部会を設けたと明らかにした。同社は27日、全便を予定どおり運航すると発表した。年末の航空需要期を前に、労使協議の行方が注目される。",
+      "summaryHtml": "<ul><li>エアアジア・フィリピン操縦士組合（AirAsia Philippines Pilots Union、APPU）は11月26日、労働省にストライキの通告を出した。対象は約90人の機長と副操縦士である。</li><li>フランシス・トレンティーノ（Francis Tolentino）労働長官は同日、作業部会を設けたと述べ、労使が27日に会うよう促すとした。</li><li>組合のオスカー・ジョセフ・ラモス・ジュニア（Oscar Joseph Ramos Jr.）委員長は、対象が同社の操縦士200人超のほぼ半数にあたると述べた。解雇は12月31日付と主張している。</li><li>同社は27日、国内線・国際線とも予定どおり運航し、予約や搭乗手続きにも影響はないと発表した。人員調整の理由は費用の増加と説明している。</li></ul>",
+      "bodyHtml": "<h3>ストライキ通告と政府の対応</h3><p>フィリピン通信社（PNA）とベルナマ（Bernama）によると、APPUは11月26日にマニラの労働雇用省本部でストライキの通告を出した。トレンティーノ長官は同日、「作業部会を設けた」と述べ、この問題を最優先で扱うと説明した。国家調停・仲裁委員会（NCMB）を招集して担当者を割り当て、27日に労使が会うよう働きかけるという。長官は経営側が操縦士を「解雇した」と表現した。会社側の発表は「人員の調整」で、呼び方が異なる。27日の協議の結果は、確認した出典には出ていない。</p><p>デイリー・トリビューン（Daily Tribune）によると、ラモス委員長は、会社が影響を受ける操縦士に24日に通知し、雇用は12月31日に終わると主張している。対象は約90人で、200人超の操縦士のほぼ半数にあたり、多くが組合員だという。委員長は手続きが性急で、協議や時間が足りなかったと述べた。この日付と人数は主に組合側の説明であり、会社は確認していない。通告の提出が、直ちに作業の停止を意味するわけではない。</p><h3>会社の説明と労働団体の主張</h3><p>GMAニュースによると、エアアジア・フィリピンは27日の告知で、国内線・国際線のすべての便を予定どおり運航し、予約、搭乗手続き、顧客対応への影響はないと説明した。アンナ・ビクトリア・ル（Anna Victoria Lu）社長兼ゼネラルマネジャーは、人員調整を「難しい判断」としたうえで、燃料費の高止まり、運営費の上昇、為替の不利な動きを理由に挙げた。路線と運航頻度も見直す必要があるという。本稿の出典に、削減の金額や機材数を示す数字はない。</p><p>フィリピン労働組合会議（TUCP）のカルロ・オナテ（Carlo Onate）報道官は、解雇の時期が、組合が独占的な交渉代表になれるかを決める選挙の認可と重なったと指摘し、組合つぶしになってはならないと訴えた。解雇された従業員の復職と選挙の実施も求めている。これは労働団体の主張であり、トリビューンは、労組側の指摘に対する会社の回答は得られなかったと書いている。</p><h3>日系企業への影響と今後</h3><p>エアアジア・フィリピンを出張や貨物で使う日系企業にとって、当面の焦点は予定どおり飛ぶかどうかである。会社は通常運航を明言しており、確認した出典には欠航の報告はない。一方で、同社は路線と頻度を見直す考えを示しており、スト通告の法的な手続きが進めば、年末の需要期に向けた座席供給に影響が出る可能性は否定できない。出典には、ストライキを実行できる最も早い日や、冷却期間の長さは書かれていない。</p><p>同じ週には、エアアジア・グループがマレーシア従業員の給与を月末払いにすると明らかにした。今回の人員調整がグループの現金温存策とどう結び付くかは、確認した出典では示されていない。労働省の作業部会が労使の対話をどこまで進められるか、27日以降の協議の結果が注目される。</p>",
+      "dataFigure": "約90人",
+      "dataLabel": "ストライキ通告の対象となった操縦士（組合発表）",
+      "dataSource": "フィリピン通信社、2026年11月27日",
+      "sources": [
+        {
+          "name": "Philippine News Agency",
+          "title": "DOLE creates task force for planned AirAsia strike",
+          "url": "https://www.pna.gov.ph/article/dole-creates-task-force-for-planned-airasia-strike",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "GMA News Online",
+          "title": "AirAsia PH says it is 'fully operational' amid union strike",
+          "url": "https://www.gmanetwork.com/news/money/economy/1010960/airasia-ph-says-it-is-fully-operational-amid-union-strike/story/",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "AirAsia pilots union files strike notice over retrenchment of 90 pilots",
+          "url": "https://tribune.net.ph/2026/11/26/airasia-pilots-union-files-strike-notice-over-retrenchment-of-90-pilots",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Bernama",
+          "title": "Philippines Forms Task Force To Address Airasia Pilots' Impending Strike",
+          "url": "https://www.bernama.com/en/world/news.php?id=2640240",
+          "date": "2026-11-27"
+        }
+      ],
+      "seoTitle": "労働省、エアアジア操縦士スト通告で作業部会",
+      "seoDescription": "フィリピン労働雇用省は、エアアジア・フィリピンの操縦士約90人をめぐるストライキ通告を受けて作業部会を設けた。会社は全便を予定どおり運航すると発表。出張や貨物への影響を整理する。",
+      "tags": [
+        "エアアジア・フィリピン",
+        "AirAsia Philippines",
+        "APPU",
+        "フランシス・トレンティーノ",
+        "労働雇用省",
+        "操縦士",
+        "ストライキ"
+      ],
+      "publishAt": "2026-11-29T13:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dole-task-force-airasia-90-pilots-strike-notice-nov-2026.png"
+    },
+    {
+      "slug": "malaysia-js-sez-master-plan-launch-deferred-early-2027-leaders-retreat-nov-2026",
+      "language": "ja",
+      "title": "マレーシア、JS-SEZ基本計画の発表を2027年初めに延期 12月の首脳会議で詰める",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "マレーシアのアクマル経済相は11月27日、ジョホール・シンガポール経済特区（JS-SEZ）の基本計画の発表を2027年初めにずらすと述べた。シンガポールの意見を反映するためで、12月の首脳会議で内容を詰める。ジョホール州政府は投資家心理への影響を懸念している。",
+      "summaryHtml": "<ul><li>アクマル・ナスルッラー・モハメド・ナシル（Akmal Nasrullah Mohd Nasir）経済相は11月27日、JS-SEZの基本計画の発表が2027年初めになるとの見通しを示した。両国は最終段階の調整中という。</li><li>計画と投資ブループリントは完成し、閣議の承認も済んでいる。マレーシアは草案をシンガポールに共有し、同国の意見を反映する。</li><li>マレーシア・シンガポール年次首脳会議は12月4〜5日にペラ州イポーで開かれる。計画はここで詰める予定である。</li><li>2025年1月〜2026年6月の承認投資は888.3億リンギット（約3.4兆円）、雇用創出の見込みは2万8,755人。うち45％の403億リンギット（約1.6兆円）は実現済みである。</li><li>ジョホール州首相は延期が投資家の信頼を損なうと警告した。経済省は遅れではなく、すでに実施中と説明している。</li></ul>",
+      "bodyHtml": "<h3>延期の中身：シンガポールの意見を取り込む</h3><p>ザ・エッジ・マレーシア（The Edge Malaysia）とストレーツ・タイムズ（The Straits Times）によると、アクマル経済相は11月27日、JS-SEZの基本計画と投資ブループリントの発表が2027年初めになるとの見通しを示した。ストレーツ・タイムズの取材には、計画は「準備ができている」としたうえで、草案をシンガポールに共有し、同国の意見を踏まえて最終化すると語った。両国首相がそろって発表する形で、2国の日程を合わせるため来年の初めごろになる見込みだという。</p><p>発表時期は何度か動いている。ストレーツ・タイムズは、当初は3月に予定され、その後12月の首脳会議に合わせる案に変わったと伝える。ザ・エッジは、政府が2026年10〜12月期を目標にしていたと書く。今回の発表で、12月4〜5日にイポーで開かれる年次首脳会議は、発表の場ではなく、内容を詰める場という位置づけになった。アクマル氏は、発表をジョホールバルかクアラルンプールで行うほうがよいとも述べたが、会場は決まっていない。</p><h3>投資実績と州政府の懸念</h3><p>2025年1月に枠組みが正式に決まったJS-SEZは、ジョホールバル、イスカンダル・プテリ、パシルグダン、スデナク、デサルを対象とする。アクマル氏が11月に示した数字では、2025年1月〜2026年6月の承認投資は888.3億リンギット（1リンギット＝約38.8円で換算、約3.4兆円）で、28,755人の雇用が見込まれる。このうち45％の403億リンギットが実現した。ストレーツ・タイムズは、同期間の投資の61.7％がシンガポール由来だと伝えている。</p><p>一方、ジョホール州のオン・ハフィズ・ガジ（Onn Hafiz Ghazi）州首相は、発表の繰り返しの延期を批判してきた。投資家には優遇策や投資機会、開発計画の明確さが必要で、遅れは信頼を損なうと訴えている。経済省は、投資の誘致、インフラ整備、人材育成、越境連結の各事業はすでに動いており、遅れてはいないと反論する。ザ・エッジの記事には、この延期が不動産価格や取引に与えた影響を示す数字はない。</p><h3>日系企業への影響と今後</h3><p>ジョホールに拠点を置く、または進出を検討する日系企業にとって、気になるのは優遇策や人の往来の細目である。アクマル氏は、国境をまたいで働く人向けの特別パスがブループリントの一部として最終化される可能性に触れ、特区内の初任給の目標を月3,500〜4,000リンギット（約13.6万〜15.5万円）としつつ、これは固定の最低額ではないと説明した。これらが正式に示されるのは2027年になるため、用地取得や人員計画の判断材料は、しばらく既存の制度と公表済みの投資実績が中心になるとみられる。</p><p>12月の首脳会議でシンガポール側がどの点を求め、どこまで計画に反映されるかが、今後の焦点である。現時点でシンガポール側の見解は報じられておらず、発表日も確定していない。</p>",
+      "dataFigure": "888.3億RM",
+      "dataLabel": "JS-SEZの承認投資（2025年1月〜2026年6月、約3.4兆円）",
+      "dataSource": "ザ・エッジ・マレーシア、2026年11月27日",
+      "chart": {
+        "bars": [
+          {
+            "label": "承認投資",
+            "value": 88.83,
+            "display": "888億RM"
+          },
+          {
+            "label": "実現済み",
+            "value": 40.3,
+            "display": "403億RM"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Edge Malaysia（EdgeProp掲載）",
+          "title": "JS-SEZ master plan launch pushed to early 2027 as Malaysia, Singapore finalise details",
+          "url": "https://www.edgeprop.my/content/1918539/js-sez-master-plan-launch-pushed-early-2027-malaysia-singapore-finalise-details",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "The Straits Times（Yahoo News Singapore掲載）",
+          "title": "Johor-Singapore SEZ blueprint launch deferred to early 2027 for feedback integration",
+          "url": "https://sg.news.yahoo.com/johor-singapore-sez-blueprint-launch-033500977.html",
+          "date": "2026-11-27"
+        }
+      ],
+      "seoTitle": "JS-SEZ基本計画の発表、2027年初めに延期",
+      "seoDescription": "マレーシア経済相は、ジョホール・シンガポール経済特区の基本計画の発表を2027年初めにずらすと表明。シンガポールの意見を反映し、12月の首脳会議で詰める。承認投資は約3.4兆円。",
+      "tags": [
+        "JS-SEZ",
+        "ジョホール・シンガポール経済特区",
+        "アクマル・ナスルッラー",
+        "オン・ハフィズ・ガジ",
+        "ジョホール",
+        "マレーシア・シンガポール首脳会議"
+      ],
+      "publishAt": "2026-11-29T13:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-js-sez-master-plan-launch-deferred-early-2027-leaders-retreat-nov-2026.png"
+    },
     {
       "slug": "philippines-sm-nuvali-mall-opens-p7-7-billion-91st-mall-nov-27-2026",
       "language": "ja",
