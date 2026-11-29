@@ -1,0 +1,62 @@
+{
+  "slug": "indonesia-subsidized-fuel-price-2027-den-simulation-rp415-8-trillion",
+  "language": "ja",
+  "title": "インドネシア、補助金付き燃料の2027年値上げを検討 エネルギー評議会が削減額を試算",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "インドネシアの国家エネルギー評議会（DEN）は、補助金付き燃料の2027年の価格調整を財政改革の選択肢に挙げた。ペルタライト1リットル当たり500ルピア上げれば年14.5兆ルピア（約1,260億円）の補償が減る。今年の補助金・補償は415.8兆ルピア（約3.6兆円）に膨らんでいる。",
+  "summaryHtml": "<ul><li>DEN委員のムハンマド・コリド・シェイラジ氏は、2027年の補助金付き燃料の価格調整を、予算の圧力を和らげる選択肢の一つとして挙げた。Kontanが11月29日に伝えた。</li><li>同氏の試算では、ガソリン（ペルタライト）の年間消費を約2,900万キロリットルと置くと、1リットル500ルピアの値上げで補償が最大14.5兆ルピア、1,000ルピアで最大29兆ルピア減る。</li><li>ジャカルタ・ポスト（11月13日付）によると、政府は今年、国営エネルギー企業に補助金と補償として415.8兆ルピア（約229億ドル）を支払った。</li><li>Kontanによれば、ロイターは11月27日、政府が2027年初めの値上げを検討していると報じた。決定はなく、大統領の指示もまだないという。</li><li>10月下旬には、政府が年末まで価格を据え置く方針を示していた。</li></ul>",
+  "bodyHtml": "<h3>価格調整は「選択肢の一つ」</h3><p>DEN委員のムハンマド・コリド・シェイラジ氏（Muhammad Kholid Syeirazi）は、財政の持続性、エネルギーの手頃さ、供給の安定という三つを同時に満たす難しさを指摘した。Kontanによると、同氏は世界の原油高とルピア安で補助金・補償の必要額が膨らむ恐れがあるとし、購買力を守りながら段階的に価格を調整する案を挙げた。主張の中心は、国際価格をそのまま小売価格に反映させるのではなく、たとえば3カ月ごとに見直し、1回の上げ幅に上限を設ける方式である。補助金の対象を品目全体から受益者へ絞る方向も示した。ペルタライトは自家用車の利用を、軽油（ソラール）は物流や農漁業などの生産活動を踏まえて、別々に扱うべきだとしている。</p><h3>膨らむ補助金と財政の制約</h3><p>ジャカルタ・ポストによると、スアハシル・ナザラ財務相は11月13日の記者会見で、国営エネルギー企業への補助金と補償の支払いが415.8兆ルピアに達したと述べた。当初の2026年予算の配分額は、同紙が338兆ルピア、Kontanが381.3兆ルピアと書いており、出典で数字が分かれる。政府は7月に上限を500兆ルピア（約4.4兆円）へ引き上げており、年末までの残りは約84兆ルピアとされる。予算が前提とするインドネシア原油価格は当初の1バレル70ドルから7月に83ドルへ改められたが、同紙によれば10月までの平均は94.40ドルだった。同紙はイランを巡る戦争による供給制約を背景に挙げている。</p><p>Kontanが引いたロイターの報道では、今年のエネルギー補助金支出は約500兆ルピアと、当初の配分を約3割上回る見通しである。政府は財政赤字を国内総生産（GDP）比3%未満に保つ必要があり、国営石油ペルタミナ（Pertamina）には補助対象燃料の配送費が全額は払われていないという。経済協力開発機構（OECD）は11月26日の対インドネシア経済審査で、税収の増加と補助金の段階的な削減、現金給付への置き換えを勧めたとKontanは伝えている。</p><h3>これまでの方針と日系企業への見方</h3><p>10月26日にバリル・ラハダリア氏（Bahlil Lahadalia）は、エネルギー・鉱物資源省での会見で、大統領が年末まで補助金付き燃料の値上げを認めないよう指示したと述べた。同氏は、補助金・補償予算の積み増しは確実だとも話した。今回のDENの試算は、その後の財政の制約を踏まえた議論と位置づけられる。ただし政府の決定ではなく、値上げの有無も幅も示されていない。</p><p>値上げが実現した場合、自家用車向けのペルタライトの小売価格は家計の支出に直結するため、二輪・四輪の販売や小売の需要に影響するとみられる。物流や製造の現場では軽油の扱いが焦点となり、進出済みの日系メーカーや物流会社は、燃料費の改定時期と幅を注視することになる。政府が段階的な見直しと対象の絞り込みのどちらを選ぶかが、今後の注目点である。</p>",
+  "dataFigure": "415.8兆Rp",
+  "dataLabel": "2026年に支払った補助金・補償（約3.6兆円、予算上限は500兆Rp）",
+  "dataSource": "ジャカルタ・ポスト、2026年11月13日",
+  "chart": {
+    "bars": [
+      {
+        "label": "支払額",
+        "value": 415.8,
+        "display": "415.8兆"
+      },
+      {
+        "label": "上限",
+        "value": 500,
+        "display": "500兆"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Harga BBM Subsidi 2027 Berpotensi Disesuaikan, DEN Ungkap Simulasi Penghematannya",
+      "url": "https://nasional.kontan.co.id/news/harga-bbm-subsidi-2027-berpotensi-disesuaikan-den-ungkap-simulasi-penghematannya",
+      "date": "2026-11-29"
+    },
+    {
+      "name": "The Jakarta Post",
+      "title": "Government to maintain fuel subsidies despite rising expenditure",
+      "url": "https://thejakartapost.com/business/2026/11/13/government-to-maintain-fuel-subsidies-despite-rising-expenditure",
+      "date": "2026-11-13"
+    },
+    {
+      "name": "InvestorTrust",
+      "title": "Indonesia Freezes Subsidized Fuel Prices Through Year-End as Surging Oil Tests State Budget",
+      "url": "https://investortrust.id/market/120640/indonesia-freezes-subsidized-fuel-prices-through-year-end-as-surging-oil-tests-state-budget?page=english-edition",
+      "date": "2026-10-27"
+    }
+  ],
+  "seoTitle": "インドネシア、補助金付き燃料の2027年値上げを検討",
+  "seoDescription": "インドネシアの国家エネルギー評議会が補助金付き燃料の2027年の価格調整を選択肢に。500ルピアの値上げで年14.5兆ルピアの補償が減る試算。今年の補助金・補償は415.8兆ルピア。",
+  "tags": [
+    "インドネシア",
+    "補助金付き燃料",
+    "ペルタライト",
+    "国家エネルギー評議会",
+    "ペルタミナ",
+    "Pertamina",
+    "スアハシル・ナザラ",
+    "OECD"
+  ],
+  "publishAt": "2026-11-30T09:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-subsidized-fuel-price-2027-den-simulation-rp415-8-trillion.png"
+}
