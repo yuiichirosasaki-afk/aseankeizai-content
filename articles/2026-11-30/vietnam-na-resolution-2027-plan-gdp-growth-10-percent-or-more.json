@@ -1,0 +1,73 @@
+{
+  "slug": "vietnam-na-resolution-2027-plan-gdp-growth-10-percent-or-more",
+  "language": "ja",
+  "title": "ベトナム、2027年は成長率10%以上を目標 国会決議に1人当たりGDP約6,100ドルも",
+  "country": "ベトナム",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "ベトナム国会は11月7日、2027年の社会経済開発計画に関する決議を可決し、国会議長が11月30日までに署名した。成長率10%以上を掲げ、輸出15%増や1人当たりGDP約6,100ドル（約98万円）などの指標を定めた。",
+  "summaryHtml": "<ul><li>国会は11月7日、2027年の社会経済開発計画決議（第47/2026/QH16号）を、出席議員469人のうち467人の賛成で可決した。11月30日にチャン・タイン・マン国会議長が署名したと報じられた。</li><li>2027年のGDP成長率は「10%以上」で、あわせてマクロ経済の安定とインフレ抑制を掲げる。</li><li>主な指標は、1人当たりGDPが約6,100ドル、平均消費者物価（CPI）上昇率が約4.5%、商品輸出が15%増、社会投資がGDPの36〜38%、デジタル経済がGDPの約23.5%である。</li><li>省・市別の目標では30の省・市が成長率10%以上で、最高はハイフォン市の13%。ソンラなど4省は10%を下回る。</li><li>外資の出資比率の上限の緩和や、効果の乏しい空港・港湾・データセンター計画の抑制も盛り込んだ。</li></ul>",
+  "bodyHtml": "<h3>決議の骨子：成長率10%以上と45の主要指標</h3><p>ベトナム国会（第16期）は11月7日の本会議で、2027年の社会経済開発計画に関する決議を可決した。国会の機関紙「ダイビエウニャンザン（Đại biểu Nhân dân）」によれば、賛成は出席議員469人のうち467人である。財務相のゴ・ヴァン・トゥアン（Ngô Văn Tuấn）氏が首相の委任を受けて説明し、決議は45の主要指標と11の重点課題群で構成される。ベトナム通信社（VNA）系のVietnamPlusは11月30日、国会議長が決議（第47/2026/QH16号）に署名したと伝えた。2027年は「加速と突破の年」と位置づけられ、GDP成長率は10%以上、あわせてマクロ経済の安定、インフレ抑制、主要な需給バランスの維持を図る。</p><p>VietnamPlusによると、主な数値目標は、1人当たりGDPが約6,100ドル（1ドル＝160円換算で約98万円）、平均CPI上昇率が約4.5%、商品輸出額が15%増、社会投資総額がGDPの36〜38%、デジタル経済がGDPの約23.5%、医療保険の加入率が96.7%である。ベトナムの主要紙VietNamNetによると、決議は目標を産業別・地域別に細分化し、定期的に更新するよう求めている。</p><h3>省・市別の目標と、インフラ・投資の方針</h3><p>VietNamNetの報道では、30の省・市が2027年に域内総生産（GRDP）で10%以上の成長を目標とする。最高はハイフォン市の13%で、クアンニン省が12%、ハノイ市が11.1%、ホーチミン市が10.4%と続く。一方、ソンラ、クアンチ、クアンガイ、ドンタップの4省は10%を下回る目標である。決議は、南北高速道路や東西の回廊、ラオカイ―ハノイ―ハイフォン間の鉄道、南北高速鉄道への投資を進めるほか、ロンタイン空港とザービン空港を加速するとしている。同時に、実効性が十分でないまま空港、港湾、データセンター、自由貿易区を進める地方の動きは改めるとの方針も示した。</p><p>ダイビエウニャンザンは、資金面では債券、政府開発援助（ODA）、与信、国有企業の投資などを組み合わせ、民間と外資の投資環境を改善し、国家安全保障に関わらない分野で外資の出資比率の上限を緩めるとしている。金利と為替は柔軟に運営し、貸出金利の低下を促す。VOVによると、燃料税や手数料の柔軟な調整、課税ベースの拡大、与信の伸びの管理、リスクの高い分野の管理強化も盛り込まれた。</p><h3>日系企業への影響と見通し</h3><p>日系企業にとって、決議が示す輸出15%増とデジタル経済の拡大は、製造業や情報通信分野の需要を示す材料である。外資の出資規制を緩める方針は、出資比率の上限がある分野での合弁や増資の選択肢に関わる可能性があるが、対象分野や時期は今後の政令などで明らかになる。成長目標の達成には曲折もありうる。VietnamPlusの関連記事によると、2026年1〜9月のGDP成長率は推計9.01%で、UOB（シンガポールの銀行）は2027年の成長率を8.8%と予測しており、民間の見通しは政府目標を下回る。政府は決議の実行に向けて、2027年の重点課題と解決策に関する政府決議を急いで作成するよう求められている。この政府決議の内容が、次の注目点である。</p>",
+  "dataFigure": "10%以上",
+  "dataLabel": "2027年のGDP成長率の政府目標（国会決議）",
+  "dataSource": "ベトナム国会決議、VietnamPlus、2026年11月30日",
+  "chart": {
+    "bars": [
+      {
+        "label": "27年目標",
+        "value": 10,
+        "display": "10%以上"
+      },
+      {
+        "label": "26年9カ月",
+        "value": 9.01,
+        "display": "9.01%"
+      },
+      {
+        "label": "UOB予測",
+        "value": 8.8,
+        "display": "8.8%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VietnamPlus",
+      "title": "NA resolution sets target of at least 10% GDP growth for 2027",
+      "url": "https://en.vietnamplus.vn/na-resolution-sets-target-of-at-least-10-gdp-growth-for-2027-post356269.vnp",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "Đại biểu Nhân dân",
+      "title": "Quốc hội thông qua Nghị quyết về Kế hoạch phát triển kinh tế - xã hội năm 2027",
+      "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-10442293.html",
+      "date": "2026-11-07"
+    },
+    {
+      "name": "VOV",
+      "title": "NA targets 10% growth for 2027 amid push for macroeconomic stability",
+      "url": "https://english.vov.vn/en/politics/na-targets-10-growth-for-2027-amid-push-for-macroeconomic-stability-post1348099.vov",
+      "date": "2026-11-07"
+    },
+    {
+      "name": "VietNamNet",
+      "title": "Vietnam sets double-digit growth targets for 30 localities in 2027",
+      "url": "https://vietnamnet.vn/en/vietnam-sets-double-digit-growth-targets-for-30-localities-in-2027-2572726.html",
+      "date": "2026-11-08"
+    }
+  ],
+  "seoTitle": "ベトナム、2027年の成長率は10%以上を目標",
+  "seoDescription": "ベトナム国会が2027年計画決議を可決。成長率10%以上、輸出15%増、1人当たりGDP約6,100ドルを掲げ、省・市別の目標も定めた。日系企業への影響を整理する。",
+  "tags": [
+    "ベトナム",
+    "国会",
+    "2027年計画",
+    "GDP成長率",
+    "ゴ・ヴァン・トゥアン",
+    "ハイフォン",
+    "外資規制",
+    "VietnamPlus"
+  ],
+  "publishAt": "2026-11-30T21:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-na-resolution-2027-plan-gdp-growth-10-percent-or-more.png"
+}
