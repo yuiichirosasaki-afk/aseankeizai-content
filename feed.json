@@ -1,7 +1,72 @@
 {
-  "generatedAt": "2026-12-01T08:23:39+09:00",
+  "generatedAt": "2026-12-01T10:16:01+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-manufacturing-pmi-november-2026-54-8-five-year-high",
+      "language": "ja",
+      "title": "インドネシアの製造業PMI、11月は54.8に上昇 5年ぶり高水準 輸出受注も大幅増",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "米調査会社が12月1日に発表したインドネシアの11月の製造業購買担当者景気指数（PMI）は54.8となり、10月の54.0から上昇した。2021年10月以来の高水準である。新規受注が堅調で、輸出向け受注の伸びは2011年4月以降で最大と伝えられた。",
+      "summaryHtml": "<ul><li>S&P Globalが12月1日に公表したインドネシアの11月の製造業PMIは54.8で、10月の54.0から0.8ポイント上昇した。</li><li>Bloomberg Technozは、この水準を2021年10月以来、約5年ぶりの高さと伝えた。</li><li>S&P Globalは、新規受注の強さが拡大の持続を支えていると説明したと報じられている。</li><li>輸出向け受注も増え、増加幅は2011年4月以降で最大とされる。</li><li>10月は新規受注が3か月連続で増え、投入コストと販売価格の上昇ペースも速まっていた。</li></ul>",
+      "bodyHtml": "<h3>11月は54.8、拡大の勢いが一段と強まる</h3><p>購買担当者景気指数（PMI）は、企業の購買担当者への調査から景況を測る指標で、50を上回れば拡大、下回れば縮小を示す。インドネシアの製造業PMIは10月に54.0へ上昇しており、11月はさらに0.8ポイント上がって54.8となった。インドネシア語の経済メディアBloomberg Technozは、2021年10月以来の高水準で、見出しで5年ぶりの高さと伝えている。同紙によると、S&P Globalは年末に向けて製造業の状況が改善し、新規受注の強さが持続的な拡大を支えているとの趣旨の説明をしている。ただし、同紙の記事には、出力や雇用、投入コストなどの個別の指数は載っておらず、詳細はS&P Globalの原文で確認する必要がある。</p><h3>10月の内訳が示す背景</h3><p>Trading Economicsが掲載したS&P Globalの10月分の説明によれば、9月は52.4で、10月の54.0は2024年3月以来の高さだった。新規受注は3か月連続で増え、増加ペースは2021年10月以来の速さとなった。輸出向け受注は、2011年4月に調査が始まって以降で最も大きく増えたという。生産は2か月連続で増加し、雇用の伸びは「わずか」にとどまった。一方、原材料や燃料の価格の上昇、為替の不利な動きを背景に、投入コストの上昇は加速し、企業は販売価格の引き上げ幅も広げた。11月分でも、Bloomberg Technozは輸出向け受注の増加幅が2011年4月以降で最大と伝えており、外需の強さが続いている可能性がある。</p><h3>日系企業への影響と注目点</h3><p>インドネシアで生産や調達を手がける日系企業にとっては、受注の増加が稼働率の改善につながる一方、投入コストの上昇が収益を圧迫する可能性がある。10月の調査では、コストの上昇と販売価格の引き上げが同時に速まっており、11月に価格転嫁がどこまで進んだかは、個別の指数の公表を待って判断する必要がある。また、PMIは調査に基づく景況感の指標であり、実際の生産額や輸出額とは別に確認すべきものである。今後は、12月の指標で拡大が年末まで続くか、雇用の伸びが受注の強さに追いつくかが注目される。部品や原材料を輸入に頼る企業は、為替の動きとコスト上昇の影響を見極める局面が続くとみられる。</p>",
+      "dataFigure": "54.8",
+      "dataLabel": "インドネシアの11月の製造業PMI（50超は拡大、10月は54.0）",
+      "dataSource": "S&P Global、2026年12月1日（Bloomberg Technoz報道）",
+      "chart": {
+        "bars": [
+          {
+            "label": "9月",
+            "value": 52.4,
+            "display": "52.4"
+          },
+          {
+            "label": "10月",
+            "value": 54,
+            "display": "54.0"
+          },
+          {
+            "label": "11月",
+            "value": 54.8,
+            "display": "54.8"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bloomberg Technoz",
+          "title": "Aktivitas Manufaktur RI Meroket, Tertinggi dalam 5 Tahun",
+          "url": "https://www.bloombergtechnoz.com/detail-news/129347/aktivitas-manufaktur-ri-meroket-tertinggi-dalam-5-tahun",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "FX.co",
+          "title": "Indonesia's Manufacturing Momentum Strengthens as PMI Rises to 54.8 in November",
+          "url": "https://www.fx.co/en/forex-news/3315540",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Trading Economics",
+          "title": "Indonesia Manufacturing PMI",
+          "url": "https://tradingeconomics.com/indonesia/manufacturing-pmi",
+          "date": "2026-11-02"
+        }
+      ],
+      "seoTitle": "インドネシア製造業PMI、11月は54.8 5年ぶり高水準",
+      "seoDescription": "S&P Globalが12月1日に発表したインドネシアの11月の製造業PMIは54.8で、10月の54.0から上昇。2021年10月以来の高水準で、輸出受注の伸びも大きい。日系企業への影響を整理する。",
+      "tags": [
+        "インドネシア",
+        "製造業PMI",
+        "S&P Global",
+        "新規受注",
+        "輸出受注",
+        "Bloomberg Technoz"
+      ],
+      "publishAt": "2026-12-01T11:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-manufacturing-pmi-november-2026-54-8-five-year-high.png"
+    },
     {
       "slug": "thailand-finance-ministry-2027-investment-first-thais-help-thais-plus-ends",
       "language": "ja",
