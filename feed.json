@@ -1,7 +1,75 @@
 {
-  "generatedAt": "2026-12-02T06:18:03+09:00",
+  "generatedAt": "2026-12-02T08:22:37+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-inpex-north-madura-ii-40-percent-petronas-hidayah-oil",
+      "language": "ja",
+      "title": "INPEX、インドネシア北マドゥラII鉱区の40%を取得 ペトロナスが操業を継続",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "国際石油開発帝石（INPEX）は12月1日、インドネシア東ジャワ沖の北マドゥラII鉱区の権益40%を、マレーシアのペトロナス（Petronas）傘下から取得したと発表した。開発が進む油田を抱える鉱区で、価格は公表されていない。",
+      "summaryHtml": "<ul><li>INPEXは子会社のINPEXノースマドゥラ社（INPEX North Madura Ltd.）を通じ、北マドゥラII鉱区の参加権益40%を取得した。</li><li>売り手はペトロナス傘下のPCノースマドゥラII社（PC North Madura II Ltd.）で、同社が引き続き権益60%を持ち、操業者を務める。</li><li>鉱区は東ジャワ沖の水深23〜25メートルの浅海にあり、面積は約254平方キロメートル。</li><li>鉱区内のヒダヤ（Hidayah）油田は2021年に発見され、2025年に最終投資決定を終えて開発が進んでいる。</li><li>取引条件は公表されていないと、石油専門誌のワールド・オイルは伝えた。</li></ul>",
+      "bodyHtml": "<h3>何が決まったか</h3><p>INPEXは12月1日付の発表で、北マドゥラII鉱区（North Madura II Block）の参加権益40%を取得したと明らかにした。買い手は子会社のINPEXノースマドゥラ社、売り手はペトロナス傘下のPCノースマドゥラII社である。取引後も同社が権益60%を保ち、操業者を続ける。アゼルバイジャンの通信社トレンドは、INPEXが日本最大の石油・天然ガス開発会社だと紹介している。取得価格や、当局の承認の有無は、本紙が確認した各報道では示されていない。</p><h3>ヒダヤ油田は開発段階に入っている</h3><p>鉱区は東ジャワ沖にあり、水深は約23〜25メートルと浅い。面積は約254平方キロメートルである。鉱区内のヒダヤ油田は2021年に発見され、2025年の最終投資決定（FID）を経て開発が進んでいる。石油・ガス専門誌のオイル・アンド・ガス・ジャーナルによると、開発の計画は生産井、無人の井戸元・処理プラットフォーム、浮体式の貯蔵・積み出し設備（FSO）で構成する。同誌は、インドネシアの企業PTチャクラ・ブアナ・リソーシズ・エネルギー（CBRE）の説明として、海底パイプライン敷設船が2026年6月29日にチレゴンのターミナルに着いたと伝えた。第1期のパイプライン工事に使う船である。生産開始の時期や生産能力、埋蔵量は、確認できた報道には出ていない。</p><h3>INPEXにとっての意味</h3><p>INPEXは東ジャワ沖で、すでに複数の探鉱鉱区に権益を持つ。オフショア・エンジニアは、今回の取得が同地域での事業の拡大につながるとのINPEXの見方を伝えている。INPEXは東南アジアを中核事業地域の一つと位置づけ、インドネシアでの事業拡大と域内のエネルギーの安定供給に貢献していく考えを示した。東ジャワ沖の既存の探鉱鉱区に加え、投資決定を終えて開発が進む油田に参画する形となり、事業の幅が広がるとみられる。</p><p>日本のエネルギー会社にとっては、東南アジアの上流権益の確保を意味する。ただし、産出量や日本への供給の有無は公表されておらず、収益への影響を見通せる材料はまだない。取引条件の開示や、開発の進み具合が今後の注目点である。</p>",
+      "dataFigure": "40%",
+      "dataLabel": "INPEXが取得した北マドゥラII鉱区の権益",
+      "dataSource": "INPEXの発表を伝えたトレンド、ワールド・オイル、2026年12月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "INPEX",
+            "value": 40,
+            "display": "40%"
+          },
+          {
+            "label": "ペトロナス系",
+            "value": 60,
+            "display": "60%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Trend.Az",
+          "title": "INPEX acquires 40% stake in Indonesia's North Madura II offshore block",
+          "url": "https://www.trend.az/world/other/4252476.html",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "World Oil",
+          "title": "INPEX buys into Hidayah oil development offshore East Java",
+          "url": "https://www.worldoil.com/news/2026/12/1/inpex-buys-into-hidayah-oil-development-offshore-east-java/",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Offshore Engineer",
+          "title": "Inpex Buys Into Petronas-Operated Oil Project Offshore Indonesia",
+          "url": "https://www.oedigital.com/news/544625-inpex-buys-into-petronas-operated-oil-project-offshore-indonesia",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Oil & Gas Journal",
+          "title": "Petronas farms out partial interest in East Java block to INPEX",
+          "url": "https://www.ogj.com/general-interest/companies/news/55422103/petronas-farms-out-partial-interest-in-east-java-block-to-inpex",
+          "date": "2026-12-01"
+        }
+      ],
+      "seoTitle": "INPEX、北マドゥラII鉱区の40%取得",
+      "seoDescription": "INPEXは12月1日、インドネシア東ジャワ沖の北マドゥラII鉱区の権益40%をペトロナス傘下から取得。ヒダヤ油田は2025年に最終投資決定、開発が進む。",
+      "tags": [
+        "INPEX",
+        "国際石油開発帝石",
+        "ペトロナス",
+        "Petronas",
+        "北マドゥラII鉱区",
+        "ヒダヤ油田",
+        "東ジャワ",
+        "インドネシア"
+      ],
+      "publishAt": "2026-12-02T09:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-inpex-north-madura-ii-40-percent-petronas-hidayah-oil.png"
+    },
     {
       "slug": "thailand-bangchak-hydrocracker-relocation-si-racha-insurance-40-billion-baht",
       "language": "ja",
