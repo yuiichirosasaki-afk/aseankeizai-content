@@ -1,60 +1,60 @@
 {
- "slug": "malaysia-manufacturing-pmi-november-2026-50-0-stagnation-confidence-15-month-low",
- "language": "ja",
- "title": "マレーシアの製造業PMI、11月は50.0に低下 受注と生産は小幅減 景況感は15か月ぶり低水準",
- "country": "マレーシア",
- "category": "企業・産業",
- "articleType": "news",
- "lead": "米調査会社が12月1日に発表したマレーシアの11月の製造業PMIは50.0となり、10月の51.0から1.0ポイント下がった。拡大と縮小の境目で、生産と新規受注は小幅に減った。先行きの景況感は15か月ぶりの低さとなった。",
- "summaryHtml": "<ul><li>マレーシアの11月の製造業PMIは50.0で、10月の51.0から低下し、拡大と縮小の分かれ目である50にとどまった。</li><li>生産と新規受注は、10月の増加から一転して小幅に減った。販売の軟化や新規顧客の減少が理由に挙がった。</li><li>輸出向け新規受注は3か月ぶりに減った。海外の顧客が購入を先送りしたという。</li><li>雇用は4か月連続で増えたが、伸びは4か月で最も小さかった。</li><li>先行きの景況感は3か月連続で悪化し、15か月ぶりの低水準となった。中東情勢が見通しの重荷とされる。</li></ul>",
- "bodyHtml": "<h3>10月の拡大から一転、50.0で足踏み</h3><p>購買担当者景気指数（PMI）は、製造業の購買担当者への調査をもとに景況を測る指標で、50を上回れば拡大、下回れば縮小を示す。S&Pグローバル・マーケット・インテリジェンス（S&P Global Market Intelligence）が12月1日に公表したマレーシアの11月分は50.0で、10月の51.0から1.0ポイント下がった。現地紙Malay Mailは、拡大から停滞に移ったと伝えた。調査期間は11月12〜24日である。内訳をみると、生産は10月の小幅な増加から一転してわずかに減り、新規受注もわずかに減った。販売の軟化と新規顧客の減少が背景にあるとされる。The Starは、調査結果が示す事業環境を、第4四半期の半ばにあたる11月に「安定していた」と表現した。</p><h3>輸出受注は3か月ぶりに減少、景況感は15か月ぶりの低さ</h3><p>輸出向けの新規受注は3か月ぶりに減った。海外の顧客が購入を先送りしたためと報じられている。企業の購買活動は、受注の減少に合わせて縮小した。雇用は4か月連続で増えたものの、増加幅は4か月間で最も小さく、自発的な退職が伸びを抑えた。仕入れ価格の上昇は10月から和らぎ、歴史的にみて低い水準にとどまった。企業が付ける販売価格の引き上げ幅も小さくなった。供給業者の納期は12か月連続で長くなったが、遅れの度合いは8月以来で最も軽かった。港湾の混雑や通関の遅れが、地政学的な不安定さとともに要因に挙がった。一方、1年先の生産見通しを示す景況感は3か月連続で悪化し、15か月ぶりの低水準となった。それでも、生産者は引き続き今後12か月の生産増を見込んでいる。</p><h3>中東情勢と関税、日系企業が見ておく点</h3><p>S&Pグローバルのエコノミスト、マリアム・バルーチ（Maryam Baluch）氏は、戦争が先行きに影を落とし、中期の拡大目標の重荷になっていると述べた。一方で、投入コストの圧力が弱いため、今後数か月は企業の利益率を支えるとの見方も示した。Malay Mailによると、中東での敵対行為の激化が11月の企業心理を冷やし、景況感は戦闘が始まる前の水準を大きく下回ったままである。同紙は、調査期間の後に米国が過剰な生産能力を理由にマレーシアを含む14の国・地域への最大20%の関税を提案したとも伝えており、調査にはこの動きは反映されていない。マレーシアで電気電子や部品の生産、調達を手がける日系企業にとっては、輸出向けの受注の動きと、納期や通関の遅れが当面の確認点になるとみられる。次回の12月分で、50を回復するか、景況感の悪化に歯止めがかかるかが注目される。なお、PMIは調査に基づく景況感の指標で、生産額や輸出額などの公式統計とは別に確認する必要がある。</p>",
- "dataFigure": "50.0",
- "dataLabel": "マレーシアの11月の製造業PMI（50超は拡大、10月は51.0）",
- "dataSource": "S&P Global、2026年12月1日（Malay Mail報道）",
- "chart": {
-  "bars": [
-   {
-    "label": "10月",
-    "value": 51,
-    "display": "51.0"
-   },
-   {
-    "label": "11月",
-    "value": 50,
-    "display": "50.0"
-   }
-  ]
- },
- "sources": [
-  {
-   "name": "Malay Mail",
-   "title": "Middle East conflict weighs on factory orders as Malaysian manufacturing growth grinds to a halt",
-   "url": "https://www.malaymail.com/news/money/2026/12/01/middle-east-conflict-weighs-on-factory-orders-as-malaysian-manufacturing-growth-grinds-to-a-halt/245450",
-   "date": "2026-12-01"
+  "slug": "malaysia-manufacturing-pmi-november-2026-50-0-stagnation-confidence-15-month-low",
+  "language": "ja",
+  "title": "マレーシアの製造業PMI、11月は50.0に低下 受注と生産は小幅減 景況感は15か月ぶり低水準",
+  "country": "マレーシア",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "米調査会社が12月1日に発表したマレーシアの11月の製造業PMIは50.0となり、10月の51.0から1.0ポイント下がった。拡大と縮小の境目で、生産と新規受注は小幅に減った。先行きの景況感は15か月ぶりの低さとなった。",
+  "summaryHtml": "<ul><li>マレーシアの11月の製造業PMIは50.0で、10月の51.0から低下し、拡大と縮小の分かれ目である50にとどまった。</li><li>生産と新規受注は、10月の増加から一転して小幅に減った。販売の軟化や新規顧客の減少が理由に挙がった。</li><li>輸出向け新規受注は3か月ぶりに減った。海外の顧客が購入を先送りしたという。</li><li>雇用は4か月連続で増えたが、伸びは4か月で最も小さかった。</li><li>先行きの景況感は3か月連続で悪化し、15か月ぶりの低水準となった。中東情勢が見通しの重荷とされる。</li></ul>",
+  "bodyHtml": "<h3>10月の拡大から一転、50.0で足踏み</h3><p>購買担当者景気指数（PMI）は、製造業の購買担当者への調査をもとに景況を測る指標で、50を上回れば拡大、下回れば縮小を示す。S&Pグローバル・マーケット・インテリジェンス（S&P Global Market Intelligence）が12月1日に公表したマレーシアの11月分は50.0で、10月の51.0から1.0ポイント下がった。現地紙Malay Mailは、拡大から停滞に移ったと伝えた。調査期間は11月12〜24日である。内訳をみると、生産は10月の小幅な増加から一転してわずかに減り、新規受注もわずかに減った。販売の軟化と新規顧客の減少が背景にあるとされる。The Starは、調査結果が示す事業環境を、第4四半期の半ばにあたる11月に「安定していた」と表現した。</p><h3>輸出受注は3か月ぶりに減少、景況感は15か月ぶりの低さ</h3><p>輸出向けの新規受注は3か月ぶりに減った。海外の顧客が購入を先送りしたためと報じられている。企業の購買活動は、受注の減少に合わせて縮小した。雇用は4か月連続で増えたものの、増加幅は4か月間で最も小さく、自発的な退職が伸びを抑えた。仕入れ価格の上昇は10月から和らぎ、歴史的にみて低い水準にとどまった。企業が付ける販売価格の引き上げ幅も小さくなった。供給業者の納期は12か月連続で長くなったが、遅れの度合いは8月以来で最も軽かった。港湾の混雑や通関の遅れが、地政学的な不安定さとともに要因に挙がった。一方、1年先の生産見通しを示す景況感は3か月連続で悪化し、15か月ぶりの低水準となった。それでも、生産者は引き続き今後12か月の生産増を見込んでいる。</p><h3>中東情勢と関税、日系企業が見ておく点</h3><p>S&Pグローバルのエコノミスト、マリアム・バルーチ（Maryam Baluch）氏は、戦争が先行きに影を落とし、中期の拡大目標の重荷になっていると述べた。一方で、投入コストの圧力が弱いため、今後数か月は企業の利益率を支えるとの見方も示した。Malay Mailによると、中東での敵対行為の激化が11月の企業心理を冷やし、景況感は戦闘が始まる前の水準を大きく下回ったままである。同紙は、調査期間の後に米国が過剰な生産能力を理由にマレーシアを含む14の国・地域への最大20%の関税を提案したとも伝えており、調査にはこの動きは反映されていない。マレーシアで電気電子や部品の生産、調達を手がける日系企業にとっては、輸出向けの受注の動きと、納期や通関の遅れが当面の確認点になるとみられる。次回の12月分で、50を回復するか、景況感の悪化に歯止めがかかるかが注目される。なお、PMIは調査に基づく景況感の指標で、生産額や輸出額などの公式統計とは別に確認する必要がある。</p>",
+  "dataFigure": "50.0",
+  "dataLabel": "マレーシアの11月の製造業PMI（50超は拡大、10月は51.0）",
+  "dataSource": "S&P Global、2026年12月1日（Malay Mail報道）",
+  "chart": {
+    "bars": [
+      {
+        "label": "10月",
+        "value": 51,
+        "display": "51.0"
+      },
+      {
+        "label": "11月",
+        "value": 50,
+        "display": "50.0"
+      }
+    ]
   },
-  {
-   "name": "The Star",
-   "title": "Malaysia's manufacturing PMI slips to 50.0 in November",
-   "url": "https://www.thestar.com.my/business/business-news/2026/12/01/malaysias-manufacturing-pmi-slips-to-500-in-november",
-   "date": "2026-12-01"
-  },
-  {
-   "name": "FX.co",
-   "title": "Malaysia Manufacturing Sector Stagnates in November",
-   "url": "https://www.fx.co/en/forex-news/3315589",
-   "date": "2026-12-01"
-  }
- ],
- "seoTitle": "マレーシア製造業PMI、11月は50.0 景況感は15か月低水準",
- "seoDescription": "S&Pグローバルが12月1日に発表したマレーシアの11月の製造業PMIは50.0で、10月の51.0から低下。生産と受注は小幅減、輸出受注は3か月ぶりに減少した。日系企業への影響を整理する。",
- "tags": [
-  "マレーシア",
-  "製造業PMI",
-  "S&P Global",
-  "輸出受注",
-  "中東情勢",
-  "マリアム・バルーチ"
- ],
- "publishAt": "2026-12-01T13:30:00+09:00",
- "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-manufacturing-pmi-november-2026-50-0-stagnation-confidence-15-month-low.png"
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "Middle East conflict weighs on factory orders as Malaysian manufacturing growth grinds to a halt",
+      "url": "https://www.malaymail.com/news/money/2026/12/01/middle-east-conflict-weighs-on-factory-orders-as-malaysian-manufacturing-growth-grinds-to-a-halt/245450",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "The Star",
+      "title": "Malaysia's manufacturing PMI slips to 50.0 in November",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/01/malaysias-manufacturing-pmi-slips-to-500-in-november",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "FX.co",
+      "title": "Malaysia Manufacturing Sector Stagnates in November",
+      "url": "https://www.fx.co/en/forex-news/3315589",
+      "date": "2026-12-01"
+    }
+  ],
+  "seoTitle": "マレーシア製造業PMI、11月は50.0 景況感は15か月低水準",
+  "seoDescription": "S&Pグローバルが12月1日に発表したマレーシアの11月の製造業PMIは50.0で、10月の51.0から低下。生産と受注は小幅減、輸出受注は3か月ぶりに減少した。日系企業への影響を整理する。",
+  "tags": [
+    "マレーシア",
+    "製造業PMI",
+    "S&P Global",
+    "輸出受注",
+    "中東情勢",
+    "マリアム・バルーチ"
+  ],
+  "publishAt": "2026-12-01T13:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-manufacturing-pmi-november-2026-50-0-stagnation-confidence-15-month-low.png"
 }
