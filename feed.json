@@ -1,7 +1,103 @@
 {
-  "generatedAt": "2026-12-02T16:23:30+09:00",
+  "generatedAt": "2026-12-02T18:23:08+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-bursa-next30-roadmap-2027-2030-market-cap-rm2-8-trillion",
+      "language": "ja",
+      "title": "マレーシア取引所、時価総額2.8兆リンギ目標の中期計画NEXT30を発表 売買以外の収益を拡大",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "analysis",
+      "lead": "マレーシア取引所運営のブルサ・マレーシアは11月30日、2027〜2030年の中期計画NEXT30を発表した。株式の時価総額を2.8兆〜2.9兆リンギ（約109兆〜113兆円）に増やす目標を掲げ、香港との上場連携や技術投資を進める。売買の落ち込みが続くなか、収益源の分散が焦点になる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）が11月30日、4年間の中期計画NEXT30（戦略ロードマップ2027〜2030）を発表した。</li><li>株式市場の時価総額を2.8兆〜2.9兆リンギに増やす目標で、4月に始めたMYバリューアップ計画と、香港との上場連携（リスティング・コリドー）などで上場企業の層を厚くする。</li><li>売買以外の収益を年率12〜13%で伸ばす（2023〜2025年は8%）。技術には3.5億〜4.5億リンギを投じる。</li><li>2027〜2030年の累計株主総利回りを60〜65%とし、自己資本利益率（ROE）は2025年の30%超を上回る目標を掲げた。</li><li>7月の決算説明では、トークン化やデジタル通貨ETFの検討を示していた。10月の報道では、2026年1〜9月の外国勢の売り越しは61億リンギだった。</li></ul>",
+      "bodyHtml": "<h3>NEXT30の骨格：時価総額2.8兆〜2.9兆リンギ</h3><p>マレーシアのザ・スター（The Star）によると、取引所運営会社ブルサ・マレーシアは11月30日、クアラルンプールでNEXT30と名付けた4年間の戦略ロードマップ2027〜2030を明らかにした。目標は、株式市場全体の時価総額を2.8兆〜2.9兆リンギ（約109兆〜113兆円、1リンギ＝約38.8円で換算）に引き上げることである。手段として、上場企業の数と業種の幅を広げることと、上場企業を投資家が評価しやすい状態にすることを挙げた。4月に始めたMYバリューアップ計画が土台になる。海外企業を呼び込むため、香港との上場連携を含む施策も進める。ファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、層の厚い市場、投資家の参加、地域との接続を狙いとして挙げた。記事には、現在の時価総額や年ごとの目標は書かれていない。</p><h3>収益の分散と技術投資</h3><p>同紙によると、売買手数料への依存を減らすため、取引インフラやデータ、デジタルサービスの商用化を進め、売買以外の収益を年平均12〜13%で伸ばす。2023〜2025年は8%だった。技術には3.5億〜4.5億リンギ（約136億〜175億円）を充てる。売買・清算・決済のシステムを増強して処理能力を高め、遅延を減らし、AIに対応した柔軟な基盤も整える。財務面では、2027〜2030年の累計株主総利回りを60〜65%とし、ROEは2025年の30%超を上回る目標である。7月30日付のマレー・メール（Malay Mail、ベルナマ配信）は、ファドCEOが半期決算の説明で、新計画を前年末から練ってきたと述べたと伝え、トークン化や取引後サービスの拡充、デジタル通貨ETFを含むETFの拡大を検討するとしていた。今回のザ・スターの記事には、これらの具体策は書かれていない。</p><h3>背景：売買の落ち込みと今後の見通し</h3><p>計画の背景には、売買の勢いの弱さがある。ザ・スターの10月30日付の記事によると、シーアイエムビー・リサーチ（CIMB Research）は、2026年10〜12月期の株式の1日平均売買代金を26億〜27億リンギと予想し、1〜9月の34億リンギを下回る見通しとした。ティーエー・リサーチ（TA Research）の数字では、1〜9月の外国勢の売り越しは61億リンギだった。同じ記事では、FBM KLCIの構成銘柄を30から50に広げることや、大型の新規上場、香港との重複上場などが、売買を活性化する材料として挙げられている。ブルサ側は、新規上場の厚みと収益の分散を同時に進めることで、売買の波に左右されにくい構造を目指しているとみられる。</p><h3>日系企業・投資家にとっての意味</h3><p>日系企業にとっては、マレーシアで資金を調達したり、現地子会社を上場させたりする選択肢の使いやすさに関わる。香港との連携が実際にどう運用されるかや、上場手続きがどの程度簡素になるかは、現時点の報道では分からない。計画の達成には、市場の売買の回復と、大型上場の実現が欠かせない。ブルサが今後公表する具体策と、2027年の売買動向が注目される。</p>",
+      "dataFigure": "2.8兆リンギ",
+      "dataLabel": "NEXT30が掲げる株式時価総額の目標の下限（上限は2.9兆リンギ、2027〜2030年）",
+      "dataSource": "ザ・スター紙（ブルサ・マレーシアの発表）、2026年11月30日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Bursa Malaysia rolls out four-year roadmap to grow market cap, diversify earnings",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/30/bursa-malaysia-rolls-out-four-year-roadmap-to-grow-market-cap-diversify-earnings",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Bursa Malaysia charts new roadmap with tokenisation, ETFs and stronger IPO pipeline",
+          "url": "https://www.malaymail.com/news/money/2026/07/30/bursa-malaysia-charts-new-roadmap-with-tokenisation-etfs-and-stronger-ipo-pipeline/229601",
+          "date": "2026-07-30"
+        },
+        {
+          "name": "The Star（ベルナマ配信）",
+          "title": "Increased trading vibrancy forecast for Bursa",
+          "url": "https://www.thestar.com.my/business/business-news/2026/10/30/increased-trading-vibrancy-forecast-for-bursa",
+          "date": "2026-10-30"
+        }
+      ],
+      "seoTitle": "ブルサ・マレーシア、中期計画NEXT30を発表",
+      "seoDescription": "ブルサ・マレーシアが11月30日、2027〜2030年の中期計画NEXT30を発表。時価総額2.8兆〜2.9兆リンギを目標に、香港との上場連携や技術投資3.5億〜4.5億リンギを進める。",
+      "tags": [
+        "マレーシア",
+        "ブルサ・マレーシア",
+        "Bursa Malaysia",
+        "NEXT30",
+        "ファド・モハメド",
+        "MYバリューアップ",
+        "香港",
+        "取引所"
+      ],
+      "publishAt": "2026-12-02T19:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-bursa-next30-roadmap-2027-2030-market-cap-rm2-8-trillion.png"
+    },
+    {
+      "slug": "indonesia-airlangga-asks-review-bali-west-java-ump-2027-42-percent-29-percent",
+      "language": "ja",
+      "title": "バリ42%・西ジャワ29%の最低賃金上げ、経済調整相が再検討を要請 製造業への影響を懸念",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "インドネシアのアイルランガ経済担当調整相は12月1日、バリ州と西ジャワ州が決めた2027年の州最低賃金（UMP）の引き上げ幅について、労働省に評価を求めた。バリは42.15%増、西ジャワは29.44%増で、製造業や中小零細企業への影響を懸念した。現時点で引き下げは決まっていない。",
+      "summaryHtml": "<ul><li>アイルランガ・ハルタルト（Airlangga Hartarto）経済担当調整相が12月1日、ジャカルタでの中央・地方の調整会議で、バリ州と西ジャワ州の2027年UMPの引き上げ幅を労働省に評価するよう求めた。</li><li>バリ州は3,207,459ルピアから4,559,287ルピアへの42.15%増、西ジャワ州は2,317,601ルピアから300万ルピアへの29.44%増である。</li><li>同相は、製造業への影響が大きいことに加え、バリは観光の回復途上にあり、ホテルや中小零細企業が事業を続けにくくなる点を懸念した。</li><li>労働副大臣のアフリアンシャ・ヌール（Afriansyah Noor）氏はまず検討すると述べ、引き下げの決定はまだないと答えた。</li><li>ANTARA系の記事は、同相が変えるのではなく評価するのだと述べ、業種別・県市別に見る考えを示したと伝えている。</li></ul>",
+      "bodyHtml": "<h3>何が起きたか：調整会議で再検討を要請</h3><p>インドネシア紙のエコノミックス（Economix）、オーライト（OWRITE）、ANTARA系のインフォデンパサール（InfoDenpasar）によると、経済担当調整相のアイルランガ・ハルタルト氏は12月1日（火）、ジャカルタで開かれた中央と地方の調整会議の場で、バリ州と西ジャワ州の2027年UMPについて、労働省に引き上げ幅の見直しを検討するよう求めた。同相は製造業を中心に経済への影響が非常に大きいと発言した。エコノミックスは、同相がヤッシエルリ（Yassierli）労働相と協議したと書いている。</p><h3>数字：バリ42.15%増、西ジャワ29.44%増</h3><p>エコノミックスによると、バリ州の2027年UMPは4,559,287ルピア（約4.0万円）で、2026年の3,207,459ルピア（約2.8万円）から1,351,828ルピア（約1.2万円）、42.15%の増加である。西ジャワ州は300万ルピア（約2.6万円）で、2026年の2,317,601ルピア（約2.0万円）から682,399ルピア（約5,900円）、29.44%増える。円換算は1ルピア＝約0.0087円で計算した。本紙が11月22日に伝えたとおり、バリのUMPは11月21日前後に決まった水準である。同相はバリの上げ幅について、中部ジャワ州の工業地帯であるクンダル県やバタン県を大きく上回ると指摘した。金額の水準だけでなく、地域間の上げ幅の差が議論になっている。</p><h3>懸念の中身と今後の手続き</h3><p>同相が挙げた理由は主に3点である。第1に、製造業の人件費への影響。第2に、バリは観光がなお回復の途上にあること。第3に、ホテルや中小零細企業（UMKM）が生産や営業を続けられなくなるおそれである。一方、アフリアンシャ・ヌール労働副大臣は記者団に、まず検討するとしたうえで、すぐに引き下げるのかとの問いにはまだ決まっていないと答えた。ANTARA系のインフォデンパサールによると、副大臣は、いま決まったのは州のUMPだけで、すべての地域が高いわけではないとも述べた。同相は変えるのではなく評価するのだとし、業種別、県・市別に見る必要があると語ったという。記事には、検討の期限や、州知事、労働組合、経営者団体の反応は書かれていない。</p><h3>日系企業への見方</h3><p>最低賃金は、製造業の工場労働者や小売・サービスの現場の人件費に直結する。西ジャワ州やバリ州に工場や店舗、ホテルを持つ企業にとって、29.44%や42.15%という上げ幅が見直されるのか、そのまま適用されるのかは、2027年の人件費の見積もりを左右する。ただ、現時点では評価の段階にとどまり、実際に州知事の決定が変わるかどうかは分からない。州の決定が見直されない場合、県・市別の最低賃金や業種別の最低賃金の水準が次の論点になるとみられる。2027年の予算を組む企業は、拠点のある県・市の最終的な水準を、各自治体の発表で確かめる必要がある。</p>",
+      "dataFigure": "42.15%",
+      "dataLabel": "バリ州の2027年最低賃金の引き上げ率（西ジャワ州は29.44%）",
+      "dataSource": "Economix、2026年12月2日（アイルランガ経済担当調整相の12月1日の発言）",
+      "sources": [
+        {
+          "name": "Economix",
+          "title": "Airlangga Minta Kenaikan UMP Bali dan Jabar Dievaluasi",
+          "url": "https://www.economix.id/airlangga-minta-kenaikan-ump-bali-dan-jabar-dievaluasi/",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "OWRITE",
+          "title": "Khawatir Bebani Industri dan UMKM, Airlangga Soroti Meroketnya UMP Bali dan Jawa Barat",
+          "url": "https://www.owrite.id/ekbis/2026/12/02/khawatir-bebani-industri-dan-umkm-airlangga-soroti-meroketnya-ump-bali-dan-jawa-barat/",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "InfoDenpasar（ANTARA配信）",
+          "title": "Airlangga Minta Kenaikan UMP Bali dan Jabar Dikaji dengan Pertimbangan Kondisi Ekonomi",
+          "url": "https://www.infodenpasar.id/news/airlangga-minta-kemenaker-evaluasi-kenaikan-ump-bali-dan-jabar/",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "バリ・西ジャワの最低賃金上げ 調整相が再検討要請",
+      "seoDescription": "インドネシアのアイルランガ経済担当調整相が12月1日、バリ州42.15%増・西ジャワ州29.44%増の2027年最低賃金を労働省に評価するよう要請。引き下げは未決定。",
+      "tags": [
+        "インドネシア",
+        "最低賃金",
+        "UMP",
+        "アイルランガ・ハルタルト",
+        "バリ州",
+        "西ジャワ州",
+        "労働省",
+        "製造業"
+      ],
+      "publishAt": "2026-12-02T19:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-airlangga-asks-review-bali-west-java-ump-2027-42-percent-29-percent.png"
+    },
     {
       "slug": "vietnam-grand-sale-2026-second-edition-dec-1-jan-31-discount-up-to-100-percent",
       "language": "ja",
