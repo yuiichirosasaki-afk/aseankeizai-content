@@ -1,0 +1,47 @@
+{
+  "slug": "malaysia-data-centre-stricter-approvals-energy-supply-two-years-dec-2026",
+  "language": "ja",
+  "title": "マレーシア、新設データセンターの審査を厳格化へ 首相は電力は今後2年足りると説明",
+  "country": "マレーシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "マレーシアのアクマル・ナスルラ経済相は12月1日、新設データセンターへの審査を厳しくする方針を示した。アンワル首相は11月30日、国家エネルギー評議会の後に電力供給は今後2年間足りると説明している。データセンターの拡大で電力と水の需要が高まるなか、政府は供給の確保と投資の受け入れの両立を図る。",
+  "summaryHtml": "<ul><li>アクマル・ナスルラ・モハメド・ナシル（Akmal Nasrullah Mohd Nasir）経済相は12月1日、新設データセンターの審査を厳しくすると述べた（マレー・メール）。</li><li>審査では、電力と水の効率が高い案件を優先し、国の電力供給を損なわないことと、地元経済への波及効果を重く見る。</li><li>アンワル・イブラヒム（Anwar Ibrahim）首相は11月30日、国家エネルギー評議会の会合後に、今後2年間の電力は問題ないと述べた。</li><li>ベトナムからの電力輸入について初期合意があり、サラワク州の電力をシンガポールへ送る海底ケーブルも構想されている。</li><li>ガソリン（RON95）は1リットル1.99リンギ（約77円）に据え置かれ、政府の燃料補助は年約400億リンギ（約1.55兆円）に上る。</li></ul>",
+  "bodyHtml": "<h3>審査は電力・水の効率と供給の維持を重視</h3><p>マレー・メールによると、アクマル・ナスルラ経済相は12月1日、投資の誘致イベント（ENHANCE Investment Pitching 2026）の開会で、新設データセンターの審査を厳しくすると述べた。優先するのは、電力と水の効率が高い案件である。投資が国の電力供給を損なわないこと、地元経済への波及効果が実際に生まれることも条件として示した。審査の基準値や、電力容量（メガワット）の上限といった数字は、同紙の記事には出ていない。</p><p>運用の体制として、同紙は2つの組織を挙げた。1つは、ファディラ・ユソフ副首相が議長を務める発電に関する委員会である。もう1つは、デジタル相と投資・貿易・産業省（MITI）が共同議長を務めるデータセンター作業部会である。同紙は、国家エネルギー評議会が作業文書を検討し、供給は十分だと確認したとも伝えている。再生可能エネルギーでは、大規模太陽光、蓄電池、2050年のネットゼロ目標に触れた。</p><h3>首相は「2年分」と説明、域内の送電網も構想</h3><p>マレー・メールとザ・スター（The Star）によると、アンワル首相は11月30日、国家エネルギー評議会の会合を主催した後の対話イベントで、今後2年間の電力供給は問題ないと述べた。データセンターの急速な拡大で、電力と水の需要が高まっているとも認めた。供給の拡充策として、ASEAN電力網（ASEAN Power Grid）の構想を挙げ、ベトナムからの電力輸入について初期合意があること、サラワク州の電力をジョホール州のセディリからシンガポールへ送る海底ケーブルを提案していること、サラワク州とサバ州の連系を進め、将来はフィリピン南部やカリマンタンにも伸ばす計画があることを説明した。</p><p>首相はあわせて、ガソリンRON95の価格を1リットル1.99リンギ（約77円）に据え置いていると述べた。政府の負担は年約400億リンギ（約1.55兆円）で、原油は昨年の予算の想定の約70ドルから約100ドルに上がり、一時は120〜140ドルをつけたという。国営石油会社ペトロナス（Petronas）がカナダでガスの供給を広げ、中国、韓国、日本へ輸出していることにも触れた。</p><h3>日系企業への影響と今後の焦点</h3><p>今回確認できた記事には、新しい審査の施行時期や、すでに出ている申請への適用の有無は書かれていない。進出や増設を計画する日系の事業者や、データセンターへ機器や建設サービスを納める企業は、審査の基準が文書で公表されるのを待つ必要があるとみられる。</p><p>電力の安定供給と家計の負担軽減を掲げる政府が、投資の受け入れとどう折り合いをつけるのか。審査の具体的な基準と、データセンター作業部会の運用が当面の焦点になるとみられる。</p>",
+  "dataFigure": "2年",
+  "dataLabel": "首相が示した電力供給の見通し（今後2年は問題なし）",
+  "dataSource": "マレー・メール、ザ・スター、2026年11月30日・12月1日",
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "Malaysia to be more selective about new data centres to keep electricity affordable for households, says economy minister",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/01/malaysia-to-be-more-selective-about-new-data-centres-to-keep-electricity-affordable-for-households-says-economy-minister/245502",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Anwar assures Malaysia has sufficient energy supply for next two years despite data centre demand",
+      "url": "https://www.malaymail.com/news/malaysia/2026/11/30/anwar-assures-malaysia-has-sufficient-energy-supply-for-next-two-years-despite-data-centre-demand/245419",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "The Star",
+      "title": "Malaysia's energy supply enough for next two years despite rising demand, says Anwar",
+      "url": "https://www.thestar.com.my/news/nation/2026/11/30/malaysia039s-energy-supply-enough-for-next-two-years-despite-rising-demand-says-anwar",
+      "date": "2026-11-30"
+    }
+  ],
+  "seoTitle": "マレーシア、データセンター審査を厳格化",
+  "seoDescription": "マレーシアのアクマル経済相は12月1日、新設データセンターの審査を厳しくすると表明。アンワル首相は電力供給は今後2年間足りると説明。審査の重点と日系企業への影響を整理する。",
+  "publishAt": "2026-12-02T12:30:00+09:00",
+  "tags": [
+    "マレーシア",
+    "データセンター",
+    "アンワル・イブラヒム",
+    "アクマル・ナスルラ",
+    "国家エネルギー評議会",
+    "ASEAN電力網",
+    "ペトロナス"
+  ],
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-data-centre-stricter-approvals-energy-supply-two-years-dec-2026.png"
+}
