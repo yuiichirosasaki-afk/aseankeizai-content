@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-12-03T06:25:23+09:00",
+  "generatedAt": "2026-12-03T08:23:29+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-manufacturing-pmi-november-2026-51-5-electronics-52-7-16th-month",
+      "language": "ja",
+      "title": "シンガポールの11月製造業PMIは51.5に小幅上昇 電子は52.7、16か月連続で拡大",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "シンガポールの11月の製造業購買担当者景気指数（PMI）は51.5となり、10月の51.4から小幅に上昇した。電子部門は52.7で、拡大は16か月連続である。新規受注が9月に付けた2026年の高水準に戻った一方、納期の遅れと投入コストの上昇も続いた。",
+      "summaryHtml": "<ul><li>シンガポールの11月の製造業PMIは51.5で、10月の51.4から0.1ポイント上がった。50を超えており、製造業の拡大が16か月続いたことになる（ストレーツ・タイムズ紙の報道を転載したヘッドトピックス）。</li><li>電子部門のPMIは52.7で、10月の52.5を上回った。電子の新規受注も、2026年の最高水準だった9月に並んだ。</li><li>11月の調査では、部品の到着が遅れ、投入コストも小幅ながら前月より速く上がったと伝えられた。</li><li>10月は全体が51.4（9月は51.7）、電子が52.5（9月は52.9）に下がっていた。電子の新規輸出受注は53.2で、2018年5月以来の高さだった（トレーディング・エコノミクス）。</li></ul>",
+      "bodyHtml": "<h3>10月の落ち込みから持ち直し</h3><p>ストレーツ・タイムズ（The Straits Times）紙の記事を要約したヘッドトピックス（Head Topics）によると、シンガポール購買・資材管理協会（Singapore Institute of Purchasing and Materials Management、SIPMM）がまとめた11月の製造業PMIは51.5だった。10月は51.4で、PMIは50を超えると製造業が拡大していることを示す。10月は9月の51.7から下がっており、11月はその後の小幅な持ち直しにあたる。電子部門は52.7で、10月の52.5から上がった。拡大は16か月続いている。10月分を伝えたトレーディング・エコノミクス（Trading Economics）は、15か月連続の拡大としており、数字のつながりは合っている。</p><p>内訳をみると、全体の新規受注と電子の新規受注は、いずれも2026年の最高水準だった9月に並んだと伝えられた。需要の戻りが11月の数字を支えたかたちである。一方、納期は長くなり、部品の到着に時間がかかっている。投入コストも、小幅ながら前月より速いペースで上がった。注文が増える中で供給の側に制約が残っているという構図で、生産が受注に追いつくまでには時間がかかるとみられる。</p><h3>電子とAI需要が下支え</h3><p>電子部門は製造業の生産の大きな部分を占める。トレーディング・エコノミクスは「3分の1超」とし、ヘッドトピックスは約4割と伝えており、出典によって見方が分かれる。いずれにしても、製造業全体のPMIは電子の動きに左右されやすい。10月の電子の新規輸出受注は53.2で、2018年5月以来の高さだった。トレーディング・エコノミクスは、電子がAI関連の需要に支えられていると説明している。本紙が11月28日に伝えたとおり、10月の製造業生産は前年同月比6.1%増で、半導体製造装置を含む精密工学が54.1%増と伸びた。PMIの強さは、生産統計の方向とも合致する。</p><h3>他国との比較と注意点</h3><p>本紙が12月1日に伝えた各国の11月PMIは、インドネシアが54.8、ベトナムが52.1、マレーシアが50.0、フィリピンが48.4だった。シンガポールの51.5は、このうちインドネシアとベトナムの間に位置する。ただし、シンガポールの数字はSIPMMの調査で、他国はS&Pグローバル（S&amp;P Global）の調査とみられるため、水準を単純には比べられない。なお、FX.coは今回の数字を「S&amp;Pグローバルの製造業PMI」と書いているが、元の出典に基づく記載かどうかは確認できていない。</p><p>日系企業への影響を考えると、シンガポールで電子部品や半導体関連の拠点を持つ企業は、受注が戻る一方で、部材の納期とコストの管理が課題になる可能性がある。トレーディング・エコノミクスは、中東での海運の混乱が再び起きれば生産が制約を受けかねないとも指摘した。また、米通商代表部が11月25日に示したシンガポール向けの関税案（最大20%）は、意見募集が2027年1月5日まで続く。今後は、12月28日に発表が予定される11月の製造業生産統計と、12月分のPMIが注目される。なお、ストレーツ・タイムズ紙の原文とSIPMMの発表文は本紙では開けておらず、数字はヘッドトピックスの要約とFX.coに基づく。</p>",
+      "dataFigure": "51.5",
+      "dataLabel": "シンガポールの11月製造業PMI（50超は拡大）",
+      "dataSource": "SIPMM、ストレーツ・タイムズ紙の報道、2026年12月2日",
+      "chart": {
+        "bars": [
+          {
+            "label": "9月",
+            "value": 51.7,
+            "display": "51.7"
+          },
+          {
+            "label": "10月",
+            "value": 51.4,
+            "display": "51.4"
+          },
+          {
+            "label": "11月",
+            "value": 51.5,
+            "display": "51.5"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Head Topics（The Straits Times の記事を要約）",
+          "title": "Singapore factory activity rises in November as manufacturers push to fulfil higher orders",
+          "url": "https://sg.headtopics.com/news/singapore-factory-activity-rises-in-november-as-90382482",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "FX.co",
+          "title": "Singapore's Manufacturing Momentum Edges Higher as PMI Ticks Up in November",
+          "url": "https://www.fx.co/en/forex-news/3321013",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "Trading Economics",
+          "title": "Singapore Manufacturing Growth Slows in October",
+          "url": "https://tradingeconomics.com/singapore/manufacturing-pmi/news/597314",
+          "date": "2026-11-02"
+        }
+      ],
+      "seoTitle": "シンガポールの11月製造業PMI51.5、電子は52.7",
+      "seoDescription": "シンガポールの11月の製造業PMIは51.5で10月の51.4から上昇した。電子部門は52.7で16か月連続の拡大。新規受注は9月の高水準に並び、納期の遅れも続いた。",
+      "publishAt": "2026-12-03T09:00:00+09:00",
+      "tags": [
+        "シンガポール",
+        "製造業PMI",
+        "SIPMM",
+        "電子産業",
+        "AI需要",
+        "新規受注",
+        "半導体"
+      ],
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-manufacturing-pmi-november-2026-51-5-electronics-52-7-16th-month.png"
+    },
     {
       "slug": "vietnam-ecommerce-tax-revenue-10-months-2026-241-trillion-dong-up-42-percent",
       "language": "ja",
