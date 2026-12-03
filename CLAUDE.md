@@ -29,8 +29,11 @@ The Nation、Prachachat）、フィリピン（BusinessWorld、Philippine Daily 
 PhilStar）、マレーシア（The Edge、The Star、New Straits Times）、シンガポール（The
 Business Times、The Straits Times、CNA）、地域全体（Reuters、Nikkei Asia、
 DealStreetAsia）。
-3. 1回の実行で最大 **5本**書く。同じ回で同じ国×分野を重ねない。ルールを満たすニュースがな
-ければ、書ける本数だけでよい。枠を埋めるためにニュースを作らない。
+3. 1回の実行で**最低5本**書く。目標は**1国あたり10本前後**（6か国で最大60本。同じ国で分野を
+重ねなければ、最大10本）。直近7日で本数の少ない国から順に厚くする。同じ回で同じ国×分野を重ねない。
+ニュースの質が先で、出典を開いて確かめられた記事だけを書く。ルールを満たすニュースが足りなければ、
+書ける本数だけでよい（最低5本に届かなくても、枠を埋めるためにニュースを作らない）。調べ物は、
+国ごとに並行して進めてよい。
 4. 各記事を `articles/YYYY-MM-DD/<slug>.json`（日付は公開日、JST）に
 `schema/article.schema.json` のとおり保存する。
 5. `python3 scripts/make_images.py articles/YYYY-MM-DD` — 図版
@@ -65,7 +68,7 @@ DealStreetAsia）。
 - `seoTitle` 32字以内、`seoDescription` 120字以内。
 - `slug`：英小文字のキーワードをハイフンでつなぐ、80字以内、重複不可（例：indonesia-
 gdp-q3-2026-5-1-percent）。
-- `publishAt`：JST（+09:00）。実行時刻から30分以降、同じ回の記事は30分間隔でずらす。強い
+- `publishAt`：JST（+09:00）。実行時刻から30分以降、同じ回の記事は10分間隔でずらす（本数が多いときは夜間に回ってよい）。強い
 記事を先に。
 - `tags`：3〜8個（企業名、人名、制度名など）。
 - HTML は `p, ul, ol, li, h3, strong, em, a` だけ。インラインの `style`、画像、
@@ -98,4 +101,5 @@ gdp-q3-2026-5-1-percent）。
 
 ## コスト
 
-1本あたりの検索は3〜6回。引用する記事だけを開く。1回の実行は5本まで。
+1本あたりの検索は3〜6回。引用する記事だけを開く。1回の実行は最低5本、目標は1国あたり10本前後
+（上のとおり）。
