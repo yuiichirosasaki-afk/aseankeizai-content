@@ -1,7 +1,49 @@
 {
-  "generatedAt": "2026-12-03T12:18:41+09:00",
+  "generatedAt": "2026-12-03T14:22:02+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-luzon-economic-corridor-adb-joins-financing-talks-dec-2026",
+      "language": "ja",
+      "title": "ADB、フィリピンのルソン経済回廊の資金協議に参加 日米と財源不足を洗い出す",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "フィリピン財務省は12月2日、アジア開発銀行（ADB）が、日米比3か国のルソン経済回廊の資金協議に加わったと発表した。ADBは資金の不足額と、自らが支援できる事業を探る。金額は公表されておらず、今後は具体的な融資案件が出るかが焦点になる。",
+      "summaryHtml": "<ul><li>フィリピン財務省（Department of Finance）は12月2日、ADBがフィリピン、米国、日本との協議に参加し、ルソン経済回廊（Luzon Economic Corridor）の資金の不足と支援できる事業を探ると発表した。</li><li>フレデリック・ゴー（Frederick Go）財務相は、追加の資金で実施機関が交通・エネルギー・デジタルのインフラを整えられると述べた。</li><li>作業部会に入る実施機関は、運輸省、スービック湾首都圏庁、エネルギー省、情報通信技術省、貿易産業省投資委員会、基地転換開発公社、農業省傘下の食品ターミナル社の7つである。</li><li>財務省は、カナダ政府が冷蔵・保管と食料システム向けに資金を出したとも説明した。ADBの資金額は示されていない。</li></ul>",
+      "bodyHtml": "<h3>協議に加わったADB、金額は未公表</h3><p>フィリピン財務省の発表と、GMAニュース（GMA News）の同日の報道によると、ADBは日米比の3か国が進めるルソン経済回廊の資金協議に参加した。目的は、回廊の事業で資金が足りていない部分を見つけ、ADBが支援できる案件を絞り込むことにある。両方の記事に、ADBが出す資金の額や融資の時期は書かれていない。現時点では、協議の枠組みにADBが加わった段階とみるのが妥当である。</p><p>ゴー財務相は声明で、回廊の追加の資金が確保できれば、実施機関が回廊の設計どおりに交通、エネルギー、デジタルのインフラを整えられると説明した。ADBについては「信頼できるパートナー」と述べ、地場産業の強化と雇用の創出に役立つ事業が進むと期待を示した。回廊の成否は、フィリピンが工業化した裾野の広い経済に近づけるかどうかに関わるという。</p><h3>7つの機関が作業部会に入る</h3><p>財務省によると、回廊の作業部会に入るのは運輸省（DOTr）、スービック湾首都圏庁（SBMA）、エネルギー省（DOE）、情報通信技術省（DICT）、貿易産業省投資委員会（DTI-BOI）、基地転換開発公社（BCDA）、農業省傘下の食品ターミナル社（DA-FTI）である。交通、電力、通信、投資誘致、農産物の流通までを同じ枠組みで扱う構成で、資金の要望も機関ごとに異なる事業に分かれるとみられる。</p><p>財務省は、カナダ政府が冷蔵・保管と食料システムに資金を出し、食料安全保障の強化を支えているとも説明した。金額は財務省の発表にあるが、円換算に使える公表レートを今回確認できていないため、本稿では省く。</p><h3>枠組みの広がりと日系企業への見方</h3><p>GMAニュースによると、この枠組みは2024年4月にワシントンで開かれた日米比の首脳会談で発表された。出席したのはフェルディナンド・マルコス・ジュニア（Ferdinand Marcos Jr.）大統領、当時のバイデン米大統領、当時の岸田文雄首相である。その後、オーストラリア、カナダ、デンマーク、フランス、イタリア、韓国、スウェーデン、スペイン、欧州連合（EU）、英国も加わった。</p><p>日本は協議の当事国であり、港湾、鉄道、送配電、通信などの分野で日系の建設会社、商社、機器メーカーが事業に関わる余地があるとみられる。ただし、ADBの資金額も個別の案件も示されていないため、現時点で日系企業の受注や参画に直結するとは言えない。今後は、ADBが支援する事業の名前、資金の規模、調達の方式が示されるかが注目される。</p>",
+      "dataFigure": "7機関",
+      "dataLabel": "ルソン経済回廊の作業部会に入るフィリピン側の実施機関",
+      "dataSource": "フィリピン財務省、GMAニュース、2026年12月2日",
+      "sources": [
+        {
+          "name": "Department of Finance (Philippines)",
+          "title": "ADB joins talks on Luzon Economic Corridor financing",
+          "url": "https://www.dof.gov.ph/adb-joins-talks-on-luzon-economic-corridor-financing/",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "GMA News Online",
+          "title": "ADB joins Luzon Economic Corridor financing talks —DOF",
+          "url": "https://www.gmanetwork.com/news/money/companies/1011429/adb-joins-luzon-economic-corridor-financing-talks-dof/story/",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "ADB、ルソン経済回廊の資金協議に参加",
+      "seoDescription": "フィリピン財務省は、ADBがルソン経済回廊の日米比の資金協議に加わったと発表した。資金額は未公表。作業部会の7機関、枠組みの広がり、日系企業への見方を整理する。",
+      "publishAt": "2026-12-03T15:00:00+09:00",
+      "tags": [
+        "フィリピン",
+        "ルソン経済回廊",
+        "アジア開発銀行",
+        "ADB",
+        "フレデリック・ゴー",
+        "財務省",
+        "インフラ投資",
+        "日米比"
+      ],
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-luzon-economic-corridor-adb-joins-financing-talks-dec-2026.png"
+    },
     {
       "slug": "malaysia-igb-reit-plunges-23-percent-short-selling-suspended-dec-2026",
       "language": "ja",
