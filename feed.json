@@ -1,7 +1,429 @@
 {
-  "generatedAt": "2026-12-04T06:27:42+09:00",
+  "generatedAt": "2026-12-04T08:28:34+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-us-5-year-economic-agreement-126-million-luzon-corridor",
+      "title": "米比、5年間の経済協力協定に署名 米の初期拠出は1.26億ドル超、ルソン経済回廊など対象",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "米国とフィリピンは、5年間の「経済繁栄・強靱性の戦略目標協定」に署名した。米大使館が12月3日に発表した。米側の初期拠出は1億2,600万ドル（約202億円）超で、フィリピン側も米側の拠出額の3分の1を共同投資する。ルソン経済回廊など優先地域のインフラや人材、重要鉱物の分野を対象とする。",
+      "summaryHtml": "<ul><li>米大使館は12月3日、米国とフィリピンが5年間の経済協力協定「経済繁栄・強靱性の戦略目標協定」に署名したと発表した（フィリピン・スター）。</li><li>署名者は、リー・リプトン駐フィリピン米大使（Lee Lipton）と、経済計画開発省（DEPDev）のアルセニオ・バリサカン長官。</li><li>米側の初期拠出は1億2,600万ドル（約202億円）超。フィリピン側は米側の拠出の3分の1を、指定する実施機関を通じて共同投資する。</li><li>ルソン経済回廊などの優先地域で、運輸・物流・エネルギーのインフラ整備、貿易・投資の促進、人材育成、デジタル技術、重要鉱物を支援する。</li><li>協定の期間は2031年まで（フィリピン・スターは9月までと報じた）。</li></ul>",
+      "bodyHtml": "<h3>協定の内容：5年間、米の初期拠出は1.26億ドル超</h3><p>フィリピン・スター（The Philippine Star）とデイリー・トリビューン（Daily Tribune）によると、米国のフィリピン大使館は12月3日、5年間の「経済繁栄・強靱性の戦略目標協定」（Economic Prosperity and Resilience Strategic Objective Agreement）を結んだと発表した。署名者は、リー・リプトン米大使と、経済計画開発省（DEPDev）のアルセニオ・バリサカン長官（Arsenio Balisacan）である。米側が当初に拠出するのは1億2,600万ドル（1ドル＝約160円で約202億円）超。フィリピン側は、米国の拠出額の3分の1に当たる額を、指定する実施機関を通じて共同投資する。単純に計算すると、初期の拠出額に対しては約4,200万ドル（約67億円）規模になるが、これは報道にある金額ではなく本紙の試算である。</p><p>期間について、フィリピン・スターは2031年9月までと伝えている。トリビューンは2031年まで、ザ・クロニクル（The Chronicle）は5年間と書き、月までは確認できない。</p><h3>対象分野：インフラ、人材、重要鉱物など</h3><p>資金は、ルソン経済回廊（Luzon Economic Corridor）などの優先地域で、インフラなどへの投資に使う。優先分野は、貿易と投資の促進、運輸・物流・エネルギーのインフラ整備、人材育成、デジタル技術、重要鉱物である。フィリピンの生産とアメリカなどの提携国を結ぶ供給網を確かなものにすることも掲げ、違法・無報告・無規制（IUU）漁業、サイバー攻撃、自然災害への共同の対応も含む。DEPDevは、協定が両国の連携を深めると述べた（フィリピン・スター）。</p><h3>日系企業への見方：回廊の開発に追い風となるか</h3><p>今回の協定は、米国がルソン経済回廊などの開発に資金を出す枠組みである。運輸、物流、エネルギーのインフラが対象に含まれるため、同じ地域で事業をする日系企業にとっては、整備が進む材料になるとみられる。ただし、報道には個別の事業名や、米側の拠出の内訳、実施の時期は示されていない。</p><p>フィリピンでは、IMFが2026年の成長率見通しを下げ、公共投資の急減を指摘している。外部資金を使ったインフラ整備が実際に動くかどうかは、今後の実施機関の指定や案件の選定にかかっている。今後は、DEPDevや米大使館が公表する事業の一覧と、フィリピン側の3分の1の共同投資をどう確保するかが注目される。</p>",
+      "dataFigure": "1.26億ドル超",
+      "dataLabel": "米国が初期に拠出する額（約202億円）。5年間の経済協力協定",
+      "dataSource": "米大使館の発表を伝えるフィリピン・スター、2026年12月4日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Philippines, US ink 5-year economic cooperation agreement",
+          "url": "https://www.philstar.com/business/2026/12/04/2574410/philippines-us-ink-5-year-economic-cooperation-agreement",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "US pledges $126M in five-year Philippine economic pact",
+          "url": "https://tribune.net.ph/2026/12/03/us-pledges-126m-in-five-year-philippine-economic-pact",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Chronicle",
+          "title": "US pledges $126 million, signs five-year economic cooperation pact with Philippines",
+          "url": "https://thechronicle.com.ph/us-pledges-126-million-signs-five-year-economic-cooperation-pact-with-philippines/",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "米比、5年間の経済協力協定に署名",
+      "seoDescription": "米国とフィリピンは5年間の経済協力協定に署名した。米側の初期拠出は1億2,600万ドル超。ルソン経済回廊のインフラ、人材、重要鉱物などが対象。2031年まで。",
+      "publishAt": "2026-12-04T10:20:00+09:00",
+      "tags": [
+        "フィリピン",
+        "米国",
+        "経済協力協定",
+        "ルソン経済回廊",
+        "アルセニオ・バリサカン",
+        "DEPDev",
+        "重要鉱物"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-us-5-year-economic-agreement-126-million-luzon-corridor.png"
+    },
+    {
+      "slug": "thailand-tat-100-baht-weekday-travel-vouchers-from-dec-15",
+      "title": "タイ観光庁、平日旅行の100バーツ券を12月15日から販売 外国人居住者も対象、火曜日に8回",
+      "country": "タイ",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "タイ政府観光庁（TAT）は12月3日、平日の旅行需要を促す「100バーツで巡るタイ」の登録を始めた。目玉は12月15日から2027年2月9日までの火曜日に計8回売り出す100バーツ（約470円）の割引券で、タイ在住の外国人も対象になる。利用は月〜木曜日に限られる。",
+      "summaryHtml": "<ul><li>TATは12月3日に利用者の登録を開始した。170社超の事業者が参加し、ホテル、飲食、観光施設、スパ、交通などが含まれる（ザ・スター、ネーション通信配信）。</li><li>割引・特典は12月3日〜2027年2月25日に登録して受け取り、2026年12月〜2027年6月の月〜木曜日に使える。</li><li>100バーツのショック・ディール券は、12月15日、22日、1月5日、12日、19日、26日、2月2日、9日の各火曜午前10時に売り出す。売り切れ次第終了で、1人1回1枚まで。</li><li>券の利用は月〜木曜日で、2027年1月18日から6月までとされる。注文から30分以内の支払いが必要。</li><li>TATは、現金の給付ではなく、100バーツの価格は券にのみ適用されると説明している。</li></ul>",
+      "bodyHtml": "<h3>制度の概要：平日の需要を平準化</h3><p>ザ・スター（The Star）がネーション（The Nation）とANNの配信として伝えたところでは、タイ政府観光庁（TAT）は12月3日、「100バーツで巡るタイ」（100 Baht, Travel Across Thailand!）の登録を開始した。対象はタイの旅行者とタイ在住の外国人で、月曜から木曜に旅行を分散させ、地方の事業者に収入を行き渡らせるのが狙いである。パタヤ・メール（Pattaya Mail）の11月2日の記事も、170社超の民間事業者が参加し、現金の給付ではない点を伝えていた。ネーションの10月31日の記事は、実施期間を12月15日〜2027年2月9日の火曜日と報じていた。TATは、2027年の観光戦略「量より質」（Value Over Volume）に沿った施策と位置づけている。</p><h3>2つの仕組み：特典・割引と100バーツ券</h3><p>仕組みは2つある。1つは事業者ごとの特典と平日割引で、12月3日から2027年2月25日までに登録して受け取り、2026年12月から2027年6月の月〜木曜日に使う。利用条件は事業者によって異なる。</p><p>もう1つが、100バーツ（1バーツ＝約4.7円で約470円）で売り出すショック・ディール券である。販売は8回で、日付は12月15日、22日、2027年1月5日、12日、19日、26日、2月2日、9日の各火曜日、午前10時から売り切れまで。12月29日はこの日程に含まれていない。1回の販売につき1人1枚までで、注文後30分以内に支払う。券は申込みから14営業日以内に送られ、月〜木曜日に1月18日から6月まで使える。100バーツの価格はこの券だけに適用され、そのほかの商品は割引にとどまる。登録は公式サイトweekday100.comで、LINE公式アカウント（@weekday100）でも案内する。</p><h3>駐在員・出張者にとっての見方</h3><p>タイ在住の外国人が対象に含まれる点は、駐在員やその家族にとって使いやすい。ただし、券の枚数や対象施設の一覧、券でどのくらいの価値の宿泊や食事が受けられるのかは、今回の記事からは分からない。販売は各回とも早い者勝ちで、人気の商品は短時間で売り切れる可能性があるとみられる。</p><p>観光業の事業者側には、平日の稼働率を上げる効果が見込まれる。TATは、この施策を2027年の戦略に沿ったものと位置づけており、国内の旅行者と在住外国人の需要を平日に回す狙いである。1回目の販売日である12月15日の売れ行きと、2月25日まで続く登録の状況が、施策の効果を測る最初の材料になる。</p>",
+      "dataFigure": "100バーツ",
+      "dataLabel": "ショック・ディール券の販売価格（約470円）。火曜日に計8回販売",
+      "dataSource": "タイ政府観光庁（TAT）の案内を伝えるザ・スター、2026年12月3日",
+      "sources": [
+        {
+          "name": "The Star（The Nation/ANN）",
+          "title": "Thailand opens registration for 100-baht tourism campaign to boost weekday travel",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/03/thailand-opens-registration-for-100-baht-tourism-campaign-to-boost-weekday-travel",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Nation",
+          "title": "100-baht weekday travel campaign (TAT announcement)",
+          "url": "https://www.nationthailand.com/news/general/40072969",
+          "date": "2026-10-31"
+        },
+        {
+          "name": "Pattaya Mail",
+          "title": "Thailand launches 100 baht travel deals to attract weekday tourists from December 15",
+          "url": "https://www.pattayamail.com/news/thailand-launches-100-baht-travel-deals-to-attract-weekday-tourists-from-december-15-570559",
+          "date": "2026-11-02"
+        }
+      ],
+      "seoTitle": "タイ観光庁、平日旅行の100バーツ券を販売へ",
+      "seoDescription": "タイ政府観光庁は12月3日、平日旅行の「100バーツで巡るタイ」の登録を開始。12月15日から火曜日に計8回、100バーツ券を販売する。在住外国人も対象。",
+      "publishAt": "2026-12-04T10:10:00+09:00",
+      "tags": [
+        "タイ",
+        "タイ政府観光庁",
+        "100バーツ",
+        "平日旅行",
+        "ショック・ディール",
+        "観光",
+        "weekday100"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-tat-100-baht-weekday-travel-vouchers-from-dec-15.png"
+    },
+    {
+      "slug": "philippines-ayala-p7-billion-private-placement-mitsubishi-p44-5-billion",
+      "title": "フィリピンのアヤラ、最大70億ペソの変動金利私募を承認 三菱商事の445億ペソ出資が進行中",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "フィリピンの財閥アヤラ・コーポレーション（Ayala Corp.）は12月3日、取締役会が最大70億ペソ（約175億円）の変動金利の私募を承認したと取引所に届け出た。適格投資家向けで、資金の使途は明らかにしていない。三菱商事（Mitsubishi Corp.）による445億ペソ（約1,110億円）の出資が完了していない時期での資金調達になる。",
+      "summaryHtml": "<ul><li>アヤラは、基準額で最大70億ペソ（約175億円）の変動金利の私募を、適格投資家を対象に実施する。取締役会が承認し、取引所に届け出た（フィリピン・スター）。</li><li>資金の使途は届け出では示されていない。</li><li>三菱商事は445億ペソ（約1,110億円）をアヤラに投じる。完了すれば、経済的な持ち分は4.7％から15％、議決権は20％になる。</li><li>この出資でアヤラは約200億ペソ（約500億円）を得る見込みで、半分を債務の返済に、残りを自社株買い（主にアヤラ・ランド株）に充てると、セザー・コンシング最高経営責任者は説明している。</li><li>アヤラの1〜9月の中核利益は6％減の345億ペソ（約860億円）だった。</li></ul>",
+      "bodyHtml": "<h3>私募の内容：基準額70億ペソ、使途は未開示</h3><p>フィリピン・スター（The Philippine Star）によると、アヤラ・コーポレーションの取締役会は、基準額で最大70億ペソの変動金利の私募（private placement）を承認した。同社が取引所に出した届け出で明らかになった。買い手は、証券取引委員会（SEC）の適用除外の規則にもとづく適格な買い手である。金利の決め方や期間、資金の使い道は、届け出では示されていない。</p><h3>背景：三菱商事の445億ペソ出資</h3><p>この調達は、日本の三菱商事とのディールが進む中で出た。デイリー・トリビューン（Daily Tribune）によると、三菱商事とアヤラは9月21日に契約を結んだ。三菱商事は総額445億ペソ（約7億ドル）を投じ、経済的な持ち分を4.7％から15％、議決権を20％に引き上げる。新株の引き受けと既存株の取得に加え、1株650ペソ（約1,630円）で最大約3,000万株を対象とする任意の公開買付けも含まれる。取締役会は7人から9人に増える予定で、株主と当局の承認が条件になる。10月12日付の同紙は、完了の目標を三菱商事の2027年3月期中としている。</p><p>フィリピン・スターによれば、この出資でアヤラは約200億ペソを得る見込みである。コンシング最高経営責任者（Cezar Consing）は、約半分を債務の返済に、残りを自社株買いに回し、その大半はアヤラ・ランド（Ayala Land）の株になると説明している。アヤラは子会社のアヤラ・ランドを支えるために50億ペソ（約125億円）を確保し、同社株の買い増しを進めてきた。ディールの完了時期は、スターの記事には書かれていない。</p><h3>業績と今後：中核利益は6％減</h3><p>1〜9月の中核利益は6％減の345億ペソ（約860億円）、報告ベースの純利益は22％減の363億ペソ（約910億円）だった。前年に特別な評価益があったことが響いた。アヤラは先月、上場50周年を迎え、投資を続ける姿勢を改めて示している（フィリピン・スター）。</p><p>日系企業の視点では、三菱商事が持ち分を15％に高めるアヤラの資金繰りは、出資の成否と並んで注目される。今回の私募の条件や使途が明らかになれば、財務の改善に向けた道筋が見えやすくなるとみられる。一方で、IMFがフィリピンの2026年の成長率見通しを下げ、国内の金利も引き締め気味にあるため、調達の条件と資金の使い道は市場の関心を集めそうだ。</p>",
+      "dataFigure": "70億ペソ",
+      "dataLabel": "アヤラが取締役会で承認した変動金利私募の上限（約175億円）",
+      "dataSource": "フィリピン・スター、2026年12月4日（取引所への届け出）",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Ayala raising up to P7 billion from private placement",
+          "url": "https://www.philstar.com/business/2026/12/04/2574408/ayala-raising-p7-billion-private-placement",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Mitsubishi raises Ayala stake in P44.5-B deal",
+          "url": "https://tribune.net.ph/2026/09/21/mitsubishi-raises-ayala-stake-in-p445-b-deal",
+          "date": "2026-09-21"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Mitsubishi commits $700M to Ayala, raises stake to 15%",
+          "url": "https://tribune.net.ph/2026/10/12/mitsubishi-commits-700m-to-ayala-raises-stake-to-15",
+          "date": "2026-10-12"
+        }
+      ],
+      "seoTitle": "アヤラ、最大70億ペソの私募を承認",
+      "seoDescription": "フィリピンのアヤラ・コーポレーションは、最大70億ペソの変動金利私募を取締役会で承認した。三菱商事の445億ペソ出資が進む中の資金調達。使途は未開示。",
+      "publishAt": "2026-12-04T10:00:00+09:00",
+      "tags": [
+        "フィリピン",
+        "アヤラ・コーポレーション",
+        "三菱商事",
+        "私募",
+        "アヤラ・ランド",
+        "セザー・コンシング",
+        "フィリピン証券取引所"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ayala-p7-billion-private-placement-mitsubishi-p44-5-billion.png"
+    },
+    {
+      "slug": "thailand-doe-migrant-work-permit-renewal-deadline-dec-11",
+      "title": "タイ労働局、近隣3か国の労働者の就労許可更新を12月11日に締め切り 手数料は1,000バーツ",
+      "country": "タイ",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "タイ労働局（DOE）は12月2日、ラオス、ミャンマー、ベトナムの外国人労働者の就労許可を更新していない雇用主に、12月11日までの手続きを促した。手数料は1人1,000バーツ（約4,700円）で、更新が認められれば2027年12月11日まで働ける。パスポートとビザの手続きは2027年6月末までに終える必要がある。",
+      "summaryHtml": "<ul><li>労働局（DOE）は12月2日、2025年11月11日の閣議決定に基づく労働者のうち、まだ更新を申請していない人の雇用主に対し、12月11日までに手続きをするよう呼びかけた（ザ・スター、ネーション通信配信）。</li><li>申請は12月11日の午後4時30分まで、手数料の支払いは同日午後8時まで。</li><li>手数料は申請料100バーツと就労許可料900バーツの計1,000バーツ（約4,700円）。</li><li>更新が認められた労働者は、2027年12月11日まで働ける見込みである。</li><li>旅券などの渡航書類とビザの手続きは、書類の受領から90日以内、すべて2027年6月30日までに終える。2026年7月14日の閣議が1年間の延長を承認していた。</li></ul>",
+      "bodyHtml": "<h3>更新の期限と手続き：12月11日の夕方までにオンラインで</h3><p>ザ・スター（The Star）がネーション（The Nation）の配信記事として伝えたところでは、タイ労働局（DOE）は12月2日、ラオス、ミャンマー、ベトナムの外国人労働者を雇う事業者と労働者本人に、就労許可の更新を早めに済ませるよう呼びかけた。対象は、2025年11月11日の閣議決定に基づく労働者のうち、まだ更新を申請していない人である。申請の締め切りは12月11日午後4時30分、手数料の支払いは同日午後8時とされる。申請はオンラインで、労働者本人か代理人が行える。許可証のカードがなく、許可が12月11日に切れる労働者は、RAで始まる17桁の参照コードを使う。</p><p>手数料は申請料100バーツと就労許可料900バーツで、合計1,000バーツ（1バーツ＝約4.7円で約4,700円）である。更新が認められた労働者は、2027年12月11日まで働くことが許される見込みで、ザ・スターは「認められる場合がある」という条件付きの書き方をしている。</p><h3>その後の義務：旅券・ビザは2027年6月末まで</h3><p>更新後も手続きが残る。労働者は、パスポートなどの渡航書類を取得し、書類を受け取ってから90日以内にビザの手続きを終える必要があり、すべての手続きを2027年6月30日までに完了させたうえで、個人登録の記録を更新する。ネーションが8月13日に報じた内容では、この措置は7月14日の閣議が承認した1年間の延長に基づく。8月の記事は、2026年8月1日以降に発行された旅券は発行から90日以内にビザ手続きを終えるが、遅くとも2027年6月30日までとしていた。90日の起算点については、今回の記事と8月の記事で書き方が少し異なる。</p><h3>日系企業にとっての見方</h3><p>この措置は、タイの製造業や農業、建設、サービス業で外国人労働者を雇う事業者に関わる。日系企業が直接または請負会社を通じて隣国出身の労働者を使っている場合は、期限の12月11日までに、自社と取引先の労働者の許可の状況を確かめておく必要があるとみられる。期限に間に合わない場合の扱いは、今回の記事には書かれていない。</p><p>労働局は、早く申請すれば処理が速くなり、労働力不足のリスクも減ると説明している。更新の遅れは、人員の確保に響くおそれがある。今後は、労働局が定める最終的な更新の手順や、ビザ手続きの運用が実際にどう進むかが注目される。</p>",
+      "dataFigure": "12月11日",
+      "dataLabel": "ラオス・ミャンマー・ベトナム人労働者の就労許可更新の申請期限（2026年）",
+      "dataSource": "タイ労働局（DOE）の発表を伝えるザ・スター、2026年12月3日",
+      "sources": [
+        {
+          "name": "The Star（The Nation/ANN）",
+          "title": "Thai employers urged to renew migrant workers' permits by Dec 11",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/03/thai-employers-urged-to-renew-migrant-workers-permits-by-dec-11",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Nation",
+          "title": "Work permit extension for Lao, Myanmar and Vietnamese workers (cabinet approval)",
+          "url": "https://www.nationthailand.com/news/policy/40069723",
+          "date": "2026-08-13"
+        }
+      ],
+      "seoTitle": "タイ、外国人労働者の就労許可更新は12月11日まで",
+      "seoDescription": "タイ労働局は、ラオス・ミャンマー・ベトナム人労働者の就労許可更新を12月11日までに済ませるよう促した。手数料は1人1,000バーツ。旅券・ビザは2027年6月末まで。",
+      "publishAt": "2026-12-04T09:50:00+09:00",
+      "tags": [
+        "タイ",
+        "労働局",
+        "外国人労働者",
+        "就労許可",
+        "ラオス",
+        "ミャンマー",
+        "ベトナム",
+        "閣議決定"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-doe-migrant-work-permit-renewal-deadline-dec-11.png"
+    },
+    {
+      "slug": "vietnam-nuclear-power-infrastructure-plan-2035-decision-2360",
+      "title": "ベトナム、原発インフラの総合計画を承認 2035年までにニントゥアン1・2の体制整備",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "ベトナム政府は12月2日、2035年までの原子力発電インフラ整備の総合計画（決定2360号）を承認した。ニントゥアン省の原発1・2号機の入札、交渉、契約、建設、安全な運転に必要な体制を整える内容で、規制当局の審査能力を2035年に70％自前でまかなう目標などを掲げた。",
+      "summaryHtml": "<ul><li>ホー・クオック・ズン副首相が12月2日付の決定2360号に署名し、2035年までの原子力発電インフラ整備の総合計画を承認した（ビーニュース、VTV）。</li><li>ニントゥアン1号機・2号機の入札、交渉、契約、建設、安全な運転に必要な能力を整えることを目的とする。</li><li>規制当局の人材は2030年までに最低50％を養成し、2035年には審査・評価・検査の能力の70％を自前でまかなう。研究炉事業は100％とする。</li><li>同事業の付帯設備などの建設・据付では、国内企業の参加を投資額の30％にすることを目指す。</li><li>報道には予算額、着工時期、相手国や供給企業の名前は出ていない。国際原子力機関（IAEA）と、原子力産業が進んだ国との協力が盛り込まれた。</li></ul>",
+      "bodyHtml": "<h3>決定の内容：10の課題群で体制を整える</h3><p>ベトナム通信社（VNA）を引くビーニュース（Bnews）とVTV、ベトナムプラス（VietnamPlus）によると、ホー・クオック・ズン副首相（Ho Quoc Dung）は12月2日付の決定2360号（Quyet dinh 2360/QD-TTg）に署名し、2035年までの原子力発電インフラ整備の総合計画を承認した。目的は、ニントゥアン1号機・2号機（Ninh Thuan 1、2）の準備、入札、交渉、契約、建設、安全な運転に必要な国の能力を築くことにある。VTVによれば、計画は法制度、省庁間の調整、規制当局の能力、財源、技術移転と国産化、人材養成、国民への説明、IAEAを軸とする国際協力など10の課題群で構成される。</p><h3>数値目標：規制能力の自前化と国内企業の参加</h3><p>具体的な目標も示された。国の放射線・原子力安全の規制機関では、2030年までに職員の最低50％が規制、審査、検査、監督の訓練を受ける。2035年には、審査、評価、検査の能力の70％を自前でまかない、研究炉の事業では100％とする。国内企業の参加は、同事業の付帯設備などの建設・据付で投資額の30％を目指す（ビーニュース）。財政面では、原発事業の資金を確保するとの記述にとどまり、金額は報じられていない。</p><p>ベトナムプラスは、同じ時期に出た決定1012号を関連記事として挙げているが、これは原子力人材の養成に関する別の決定で、今回の計画とは異なる。</p><h3>日系企業への見方：建設の承認ではなく、準備の枠組み</h3><p>今回の決定は、原発そのものの建設を承認したものではない。ビーニュースやVTVの記述は、規制機関の能力、法制度、人材といった事前の枠組みを整えるものである。提携先となる国や供給企業は、報道では名指しされていない。国際原子力機関（IAEA）と、原子力産業が進んだ国との協力という一般的な記述にとどまる。</p><p>原発の建設契約や着工の時期は、今回の報道からは分からない。日系企業にとっては、国内企業の参加比率30％という目標が、将来の資機材調達や建設の下請けに影響する可能性があるとみられる。今後は、計画に基づく実施要領や、入札・交渉の具体的な日程が出るかが注目される。</p>",
+      "dataFigure": "30%",
+      "dataLabel": "原発事業の付帯設備などの建設・据付で目標とする国内企業の参加比率",
+      "dataSource": "ビーニュース（VNA）、VTV、ベトナムプラス、2026年12月2〜3日",
+      "sources": [
+        {
+          "name": "Bnews（VNA）",
+          "title": "Phe duyet Ke hoach tong the phat trien co so ha tang dien hat nhan giai doan den nam 2035",
+          "url": "https://bnews.vn/phe-duyet-ke-hoach-tong-the-phat-trien-co-so-ha-tang-dien-hat-nhan-giai-doan-den-nam-2035/446565.html",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "VTV",
+          "title": "Viet Nam dat muc tieu lam chu cong nghe, phat trien ha tang dien hat nhan den nam 2035",
+          "url": "https://vtv.vn/viet-nam-dat-muc-tieu-lam-chu-cong-nghe-phat-trien-ha-tang-dien-hat-nhan-den-nam-2035-100261202195919134.htm",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Nuclear infrastructure blueprint through 2035 signed, targeting Ninh Thuan readiness",
+          "url": "https://en.vietnamplus.vn/nuclear-infrastructure-blueprint-through-2035-signed-targeting-ninh-thuan-readiness-post356467.vnp",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "ベトナム、原発インフラ計画を承認",
+      "seoDescription": "ベトナム政府は12月2日、2035年までの原子力発電インフラ整備の総合計画（決定2360号）を承認した。ニントゥアン1・2号機に向け、規制能力70%の自前化、国内企業参加30%を目標にする。",
+      "publishAt": "2026-12-04T09:40:00+09:00",
+      "tags": [
+        "ベトナム",
+        "原子力発電",
+        "ニントゥアン",
+        "決定2360号",
+        "ホー・クオック・ズン",
+        "IAEA",
+        "規制当局"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-nuclear-power-infrastructure-plan-2035-decision-2360.png"
+    },
+    {
+      "slug": "malaysia-first-home-stamp-duty-exemption-up-to-rm750000-from-jan-1-2027",
+      "title": "マレーシア、初の住宅購入の印紙税を免除へ 75万リンギまで、2027年1月から適用の見通し",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "マレーシア内国歳入庁（LHDN）の幹部は、初めて住宅を買う国民の印紙税を免除する命令が12月末までに官報に載る見通しだと述べた。50万リンギ（約1,940万円）までは全額、75万リンギ（約2,910万円）までは一部を免除する。対象はマレーシア国民に限られ、2027年1月1日から2030年末までの売買契約が適用される。",
+      "summaryHtml": "<ul><li>免除命令は12月末までに官報に載る見通しである。LHDNのロスニタ・アフマド副長官（政策担当）がベルナマ通信に述べた（マレー・メール経由）。</li><li>初めて買う住宅が50万リンギまでなら印紙税は全額免除。50万〜75万リンギの物件は、最初の50万リンギ分が全額免除、超えた分は半額免除になる。</li><li>譲渡証書と融資契約の両方が対象で、2027年1月1日〜2030年12月31日に結ぶ売買契約に適用される。</li><li>対象はマレーシア国民で、契約時に住宅を所有していない人。相続や贈与で住宅を持つ人は対象外になる。</li><li>免除に伴う税収の減少は年約9.2億リンギ（約357億円）と見積もられている。</li></ul>",
+      "bodyHtml": "<h3>免除の仕組み：50万リンギまで全額、75万リンギまで一部</h3><p>マレー・メール（Malay Mail）が配信したベルナマ通信（Bernama）の記事によると、LHDNのロスニタ・アフマド（Rosnita Ahmad）副長官は12月3日、首都圏プトラジャヤで、初めての住宅取得に対する印紙税免除命令を12月31日までに官報に載せる見通しだと述べた。命令は財務省の手元にあり、法務長官室が審査している。官報掲載後に、LHDNがガイドラインや想定問答を出す予定である。</p><p>免除の中身は次のとおり。価格が50万リンギ以下の初めての居住用住宅は、印紙税が全額免除される。50万1リンギから75万リンギの物件は、最初の50万リンギ分が全額免除、残りは半額免除になる。譲渡証書と融資契約の両方が対象である。LHDNの試算では、75万リンギの物件で本来1万6,500リンギ（約64万円）かかる譲渡の印紙税が3,750リンギ（約14.6万円）になり、免除額は1万2,750リンギ（約49.5万円）。融資契約の印紙税は本来3,750リンギで、625リンギ（約2.4万円）の負担で済む。</p><h3>対象者の条件：国民のみ、住宅の所有歴なし</h3><p>対象は、売買契約を結ぶ時点でマレーシア国民であり、居住用の不動産を持っていない人である。単独でも共同名義でもよい。相続や贈与で住宅を持つ人は、すでに家を持つ人として扱われ、対象にならない。融資の貸し手は、認可銀行、登録済みの協同組合、雇用主の住宅ローン制度、サバ・サラワク州の住宅金融機関、認可保険会社とタカフル（イスラム保険）事業者などに及ぶ。国民に限られるため、駐在員など外国人が購入する物件には適用されない点に注意が必要である。</p><p>適用期間は、売買契約が2027年1月1日から2030年12月31日までのものである。LHDNは、年間の税収減を約9億2,000万リンギと見積もっている。なお、命令はまだ官報に載っておらず、最終的な条件は変わる可能性がある（マレー・メール）。</p><h3>同じ1月1日に始まる別の購入者保護策</h3><p>住宅地方自治省のンガー・コー・ミン大臣（Nga Kor Ming）は12月2日、2027年1月1日から始める購入者保護策を説明した。ベルナマ通信によると、住宅開発業法の対象となる取引では電子売買契約（eSPA）が義務になり、オプション購入の手付金は物件価格の5％までとして、監査を受けた住宅開発口座（HDA）に預ける。事業が中止になった場合は、全額に年4％の利息を付けて返す。記録は35年間保存する。エッジプロップ（EdgeProp）は、strata title（区分所有権）が出るまで物件価格の2.5％をHDAに留保する仕組みも伝えている。</p><p>印紙税の免除と購入者保護策は別の措置だが、同じ時期に始まる。開発業者や不動産仲介業者にとっては、50万リンギ以下の物件の需要が支えられる一方、手付金と代金の管理が厳しくなるとみられる。ただし、免除命令の官報掲載が遅れた場合の扱いは、現時点では示されていない。</p>",
+      "dataFigure": "RM75万",
+      "dataLabel": "初の住宅購入で印紙税が一部免除される価格の上限（約2,910万円）",
+      "dataSource": "マレーシア内国歳入庁（LHDN）、マレー・メール、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "通常",
+            "value": 16500,
+            "display": "RM16,500"
+          },
+          {
+            "label": "免除後",
+            "value": 3750,
+            "display": "RM3,750"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（Bernama）",
+          "title": "LHDN: First-home stamp duty exemption for properties up to RM750,000 to take effect Jan 1",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/03/lhdn-first-home-stamp-duty-exemption-for-properties-up-to-rm750000-to-take-effect-jan-1/245747",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Bernama",
+          "title": "Homebuyer protection measures from Jan 1, 2027 (Nga Kor Ming)",
+          "url": "https://www.bernama.com/en/general/news.php?id=2642836",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "EdgeProp Malaysia",
+          "title": "KPKT mandates digital SPAs, caps home option deposits at 5% from Jan 1",
+          "url": "https://www.edgeprop.my/content/1918606/kpkt-mandates-digital-spas-caps-home-option-deposits-5-jan-1",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "マレーシア、初の住宅購入の印紙税を免除へ",
+      "seoDescription": "マレーシアは初めての住宅購入の印紙税を、50万リンギまで全額、75万リンギまで一部免除する方針。2027年1月から。国民限定。免除命令は12月末に官報掲載の見通し。",
+      "publishAt": "2026-12-04T09:30:00+09:00",
+      "tags": [
+        "マレーシア",
+        "印紙税",
+        "初の住宅購入",
+        "内国歳入庁",
+        "ンガー・コー・ミン",
+        "eSPA",
+        "住宅開発口座"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-first-home-stamp-duty-exemption-up-to-rm750000-from-jan-1-2027.png"
+    },
+    {
+      "slug": "philippines-imf-cuts-2026-growth-forecast-to-2-7-percent-q3-2-1-percent",
+      "title": "IMF、フィリピンの2026年成長率を2.7%に下方修正 7〜9月期2.1%増が予想を下回る",
+      "country": "フィリピン",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "国際通貨基金（IMF）はフィリピンの2026年の実質GDP成長率見通しを3.4％から2.7％に引き下げた。7〜9月期が2.1％増にとどまり、IMFの予想（3.8％）を大きく下回ったためである。2027年は5.3％へ小幅に引き上げ、2027年4〜6月期にかけて徐々に持ち直すと見込む。",
+      "summaryHtml": "<ul><li>IMFはフィリピンの2026年の成長率見通しを3.4％から2.7％に下げ、2027年は5.3％に小幅に上げた。現地紙が12月3〜4日に報じた。</li><li>7〜9月期は2.1％増で、IMFの予想は3.8％、市場の予想は3.1〜3.3％だった（フィリピン・スター）。</li><li>純輸出が7〜9月期の成長率を約0.5ポイント押し下げた。家計消費はエネルギーと食料の値上がりで重しがかかったとみられる。</li><li>公共投資は、洪水対策事業をめぐる汚職疑惑を受けた案件審査の厳格化で大きく減った。IMFは2027年4〜6月期にかけて混乱が徐々に和らぐと想定する。</li><li>金融政策について、IMFは追加の引き締めはインフレが高止まりするか、二次的な価格上昇が強まる場合に限るべきだとの考えを示した。</li></ul>",
+      "bodyHtml": "<h3>見通しの中身：2026年は2.7％、2027年は5.3％</h3><p>フィリピン・スター（The Philippine Star）とデイリー・トリビューン（Daily Tribune）によると、IMFのスタッフは2026年の実質GDP成長率の見通しを3.4％から2.7％へ下げた。2027年は5.3％へ小幅に上げた。トリビューンは、2.7％となれば2020年を除き2009年の1.4％以来の低さで、政府の成長目標を4年連続で下回ることになると伝えている。</p><p>引き下げの引き金は7〜9月期である。国内総生産（GDP）は前年同期比2.1％増で、IMFは3.8％と予想していた。コンテクスト（Context.ph）は、市場の予想も3.1〜3.3％だったと書いている。フィリピン・スターによると、輸入は半導体関連の部材、食料品、鉱物性燃料で増え、純輸出が成長率を約0.5ポイント押し下げた。</p><h3>背景：公共投資の急減とエネルギー・食料高</h3><p>IMFは、2026年は中東の紛争が始まる前から勢いが弱まっていたと見る。フィリピン・スターによれば、洪水対策事業をめぐる汚職の疑いで、インフラ案件への審査が厳しくなり、公共の建設が大きく減って信頼感も下がった。そこへエネルギー価格の急騰が重なった。民間消費はエネルギーと食料の値上がりと悪天候による農業の混乱で抑えられたとみられる。トリビューンは、不動産部門の弱さも要因に挙げている。</p><p>IMFの前提は、こうした一時的な混乱が2027年4〜6月期にかけて徐々に薄れ、家計の購買力が一部戻るというものである。ただしフィリピン・スターは、消費の低迷が長引く可能性にも言及している。9月25日のIMF年次協議（4条協議）の終了声明では、2026年の成長率は3.4％、物価上昇率は平均5.6％と見込まれていた。今回の見通しはその時点から約0.7ポイントの引き下げになる。</p><h3>金融・財政への助言と、日系企業への見方</h3><p>金融政策では、IMFは現在の姿勢を「やや引き締め的」と評価し、追加の引き締めはインフレが高止まりするか二次的な価格上昇が強まる場合に限るとした（フィリピン・スター）。過去の利上げの遅れた効果が想定以上に重くなるおそれにも触れた。為替は柔軟性を保ち、介入は市場が無秩序になった場合に限るよう求めた。財政については、コンテクストによると、付加価値税の課税ベースの拡大や投資優遇の管理強化を促し、歳出の一段の削減は潜在成長率を損なうと指摘した。</p><p>日系企業にとっては、内需向けの販売や不動産関連の投資では、2027年前半まで需要が弱い前提で計画を立てる必要があるとみられる。一方で2027年に5％台へ戻るという見通しは、公共投資の再開と、エネルギー価格の落ち着きという2つの条件に支えられている。中央銀行の12月の政策判断も注目される。</p>",
+      "dataFigure": "2.7%",
+      "dataLabel": "IMFによるフィリピンの2026年実質GDP成長率見通し（従来3.4％）",
+      "dataSource": "フィリピン・スター、デイリー・トリビューン、2026年12月3〜4日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年従来",
+            "value": 3.4,
+            "display": "3.4%"
+          },
+          {
+            "label": "26年新",
+            "value": 2.7,
+            "display": "2.7%"
+          },
+          {
+            "label": "27年新",
+            "value": 5.3,
+            "display": "5.3%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "IMF slashes Philippines growth forecast to 2.7%",
+          "url": "https://www.philstar.com/business/2026/12/04/2574413/imf-slashes-philippines-growth-forecast-27",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Phl growth seen at 17-year low as IMF cuts forecast",
+          "url": "https://tribune.net.ph/2026/12/03/phl-growth-seen-at-17-year-low-as-imf-cuts-forecast",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Context.ph",
+          "title": "IMF surprised by Q3 slump, slashes 2026 growth forecast",
+          "url": "https://context.ph/2026/12/03/imf-surprised-by-q3-slump-slashes-2026-growth-forecast/",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "IMF",
+          "title": "IMF Staff Completes 2026 Article IV Mission to the Philippines",
+          "url": "https://www.imf.org/en/news/articles/2026/09/25/pr26304-imf-staff-completes-2026-article-iv-mission-to-the-philippines",
+          "date": "2026-09-25"
+        }
+      ],
+      "seoTitle": "IMF、比の2026年成長率を2.7%に下方修正",
+      "seoDescription": "IMFはフィリピンの2026年成長率見通しを3.4%から2.7%に下げた。7〜9月期の2.1%増が想定を下回った。2027年は5.3%に上方修正。要因と金融政策への助言を整理する。",
+      "publishAt": "2026-12-04T09:20:00+09:00",
+      "tags": [
+        "フィリピン",
+        "IMF",
+        "GDP成長率",
+        "下方修正",
+        "公共投資",
+        "洪水対策事業",
+        "フィリピン中央銀行"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-imf-cuts-2026-growth-forecast-to-2-7-percent-q3-2-1-percent.png"
+    },
+    {
+      "slug": "indonesia-prabowo-rare-earth-new-reserves-over-200-billion-dollars",
+      "title": "プラボウォ大統領、レアアース新規埋蔵は2,000億ドル超と発言 産地と算定根拠は未公表",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "インドネシアのプラボウォ大統領（Prabowo Subianto）は12月3日、バリ島のフォーラムで、この1か月に見つかったレアアースの新規埋蔵が実証埋蔵量で2,000億ドル（約32兆円）超に上ると述べた。産地や量、評価の方法は示されておらず、関係省庁による確認も報じられていない。",
+      "summaryHtml": "<ul><li>プラボウォ大統領は12月3日、バリ島ヌサドゥアで開かれたニュー・アジア・フォーラム2026で、直近1か月に新たに見つけたレアアースの実証埋蔵量が2,000億ドル超だと述べた。</li><li>ブルームバーグ・テクノズは、この額を約3,686兆ルピア（約32兆円）と換算した。同社が現在のレートを仮定した数字である。</li><li>同じ演説で、1つの鉱区で銅と金が3,000億ドル（約48兆円）相当見つかったとも述べた。ジャカルタ・グローブによると、これは10月に発表された5鉱区（評価額5,400兆ルピア）を指す。</li><li>ジャカルタ・グローブは、レアアースの新規分について産地、推定量、地質評価を政府が公表していないと伝えた。エネルギー・鉱物資源省による確認は報じられていない。</li><li>2月に政府は、レアアースの有望な8つの鉱区を特定したと発表している（ザ・スター、ロイター電）。</li></ul>",
+      "bodyHtml": "<h3>大統領の発言：直近1か月で2,000億ドル超</h3><p>ロイター電を配信したザ・スター（The Star）とブルームバーグ・テクノズ（Bloomberg Technoz）によると、プラボウォ大統領は12月3日、バリ島ヌサドゥアの投資フォーラム「ニュー・アジア・フォーラム2026」で演説し、この1か月ほどの間にレアアース（希土類）の新たな埋蔵が見つかり、実証埋蔵量は2,000億ドルを超えると述べた。ブルームバーグ・テクノズは、為替レートの仮定を置いて約3,686兆ルピアと換算している。1ルピア＝約0.0087円で計算すると約32兆円で、1ドル＝約160円でも同じ水準になる。</p><p>大統領は同じ場で、銅と金が1つの鉱区だけで3,000億ドル相当あるとも述べた。ジャカルタ・グローブ（Jakarta Globe）は、この数字は10月に発表された5つの鉱区、評価額5,400兆ルピア（約47兆円）の話を指すとしている。アンタラ（Antara）は、大統領が重要鉱物の新しい埋蔵を日々見つけていると話し、成長率を5.2〜5.4％と見込んだことも伝えた。</p><h3>数字の読み方：産地・量・評価方法は不明</h3><p>ジャカルタ・グローブによれば、政府は今回のレアアースについて、産地、推定量、地質学的な評価を公表していない。独立した評価を受けたものか、経済的に採掘できるかも明らかでない。同紙は、大統領が以前の埋蔵量を国際基準のJORC（鉱物資源の報告基準）に沿って評価したものだと説明したことにも触れつつ、評価額はそのまま収入になるものではないと指摘している。エネルギー・鉱物資源省のバリル・ラハダリア大臣（Bahlil Lahadalia）は10月の鉱区に銅と金が含まれると確認したが、レアアースの新規分については確認が報じられていない。</p><p>過去の公表との関係も整理しておく。ジャカルタ・グローブは、国家研究革新庁（BRIN）が5月に、レアアースの潜在量がスマトラ、西スラウェシ、西パプアの計約120万ヘクタールに広がると発表したと書いている。2月に特定された8つの鉱区は、カリマンタン、スラウェシ、バンカ・ブリトゥン諸島にあるという。今回の新規分がこれらとどう重なるのかは、報道からは分からない。</p><h3>下流化と日系企業への見方</h3><p>ザ・スターによると、インドネシアの規則ではレアアースは国内での利用を優先することになっており、大統領は専門の機関を設けた。ジャカルタ・グローブは、政府が西スラウェシ州マムジュで加工技術を開発し、国営のペルミナス（Perminas）が探査を進めていると書く。インドネシアキニ（Indonesiakini）の報道では、鉱物の下流加工（hilirisasi）が収益につながるまでに3〜5年かかるとされた。</p><p>日本企業にとっては、レアアースの調達先の多様化という観点で注目される話題とみられる。ただし、実際に供給が増えるかどうかは、産地の確定、採掘コスト、加工設備の整備、輸出に関する規制の運用に左右される。当面は、エネルギー・鉱物資源省などによる数量や品位の公表と、国内優先の規則が輸出にどう影響するかを確かめる段階といえる。</p>",
+      "dataFigure": "2,000億ドル超",
+      "dataLabel": "プラボウォ大統領が示したレアアース新規埋蔵の実証埋蔵量（約32兆円）",
+      "dataSource": "ザ・スター（ロイター電）、ブルームバーグ・テクノズ、2026年12月3日",
+      "sources": [
+        {
+          "name": "The Star（Reuters）",
+          "title": "Indonesia discovers rare earth reserves worth over US$200bil, president says",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/03/indonesia-discovers-rare-earth-reserves-worth-over-us200bil-president-says",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Bloomberg Technoz",
+          "title": "Prabowo: Temuan Cadangan Terbukti Tanah Jarang RI Capai US$200 M",
+          "url": "https://www.bloombergtechnoz.com/detail-news/129634/prabowo-temuan-cadangan-terbukti-tanah-jarang-ri-capai-us-200-m",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Jakarta Globe",
+          "title": "Prabowo claims new rare earth discoveries worth $200 billion",
+          "url": "https://jakartaglobe.id/business/prabowo-claims-new-rare-earth-discoveries-worth-200-billion",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Antara",
+          "title": "President outlines economic outlook, highlights mineral finds",
+          "url": "https://jatim.antaranews.com/berita/1126819/president-outlines-economic-outlook-highlights-mineral-finds",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Indonesiakini",
+          "title": "Prabowo sebut cadangan mineral baru RI bernilai ratusan miliar dolar",
+          "url": "https://indonesiakini.id/2026/12/04/prabowo-sebut-cadangan-mineral-baru-ri-bernilai-ratusan-miliar-dolar/",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "インドネシア、レアアース新規埋蔵2,000億ドル超",
+      "seoDescription": "プラボウォ大統領は12月3日、直近1か月で見つかったレアアースの実証埋蔵量が2,000億ドル超と発言した。産地や評価方法は未公表。数字の読み方と下流化の課題を整理する。",
+      "publishAt": "2026-12-04T09:10:00+09:00",
+      "tags": [
+        "インドネシア",
+        "プラボウォ大統領",
+        "レアアース",
+        "ニュー・アジア・フォーラム",
+        "バリル・ラハダリア",
+        "下流化",
+        "ペルミナス"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-prabowo-rare-earth-new-reserves-over-200-billion-dollars.png"
+    },
     {
       "slug": "singapore-pm-wong-vsip-30th-anniversary-advanced-manufacturing-centre",
       "title": "シンガポール首相がベトナム訪問 VSIP30周年式典で先端製造センターの設置を表明",
