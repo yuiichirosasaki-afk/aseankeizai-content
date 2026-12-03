@@ -1,0 +1,42 @@
+{
+  "slug": "vietnam-first-private-submarine-cable-licence-mvista-stavian-asiahub-one-2029",
+  "title": "ベトナム、民間初の海底ケーブル免許 星・タイ・マレーシアと結ぶMViSTA、2029年稼働へ",
+  "country": "ベトナム",
+  "category": "IT・スタートアップ",
+  "lead": "ベトナムは12月1日、民間企業による海底通信ケーブルへの投資を初めて認める免許を交付した。対象はシンガポール、タイ、マレーシアと結ぶ総延長約2,500キロのMViSTAで、設計容量は最大576Tbps、稼働は2029年の予定である。データセンターやAIの需要を取り込む狙いだ。",
+  "summaryHtml": "<ul><li>ベトナムは12月1日、民間企業が海底通信ケーブルに投資することを認める初の免許を交付した（ザ・スター、新華社）。</li><li>MViSTAは、シンガポールのアジアハブ・ワン（AsiaHub One）とベトナムのスタビアン・ハイテク・インフラストラクチャー（Stavian Hightech Infrastructure）が共同で開発する。スタビアンの出資比率は10％とザ・スターは伝えた。</li><li>光ファイバーは16対、総延長は約2,500キロ、設計容量は最大576Tbpsで、稼働は2029年（ロイター）。</li><li>スタビアンは軍隊商業株式銀行（Military Commercial Joint Stock Bank）と7,000万ドル（約112億円）の融資に関する覚書を結んだ。事業費は約4億ドル（約640億円）と、同社幹部が10月に述べた。</li><li>ベトナムでは国際海底ケーブル6本が稼働中で、2030年までに10本を加え、総設計容量を350Tbps以上にする目標がある。</li></ul>",
+  "bodyHtml": "<h3>民間に開かれた海底ケーブル投資</h3><p>ザ・スター（The Star）が配信した新華社電によると、ベトナムは12月1日、民間企業が海底通信ケーブルに投資することを認める初の免許を交付した。式典で科学技術省のブー・ハイ・クアン（Vu Hai Quan）大臣は、民間投資によって資金源が多様になり、国の資金への依存が減り、インターネットの速度と接続性が改善すると述べた。ロイター（Reuters）によれば、スタビアンが同日、シンガポール、ベトナム、タイ、マレーシアを結ぶ海底データケーブルの敷設に向けた政府の免許を得たと発表した。ベトナムでは国際海底ケーブル6本が稼働しており、2030年までに10本を加えて総設計容量を350Tbps以上にする目標がある。</p><h3>MViSTAの規模と資金</h3><p>ロイターによると、MViSTAは光ファイバー16対、総延長約2,500キロ、設計容量は最大576Tbpsで、スタビアンはデータセンター、クラウド、AIの需要を見込む。稼働は2029年の予定である。ザ・スターは、スタビアンがベトナム海域の区間を整備し、そのなかには上陸地点がロンジエン（Long Dien）社となる約815.6キロの支線が含まれると伝えた。名称はザ・スターがMViSTA、ロイターがMVISTAと書いており、表記が分かれる。なお、350Tbpsは国全体の目標、576Tbpsはこのケーブル単体の設計容量で、別の数字である。</p><p>資金面では、スタビアンが軍隊商業株式銀行と7,000万ドルの融資に関する覚書を結んだ（ロイター）。事業費は、同社の幹部が10月にロイターへ約4億ドルと語っている。円換算は1ドル＝約160円による。このとき幹部は、敷設の供給元を日本のNECとフランスのアルカテル・サブマリン・ネットワークス（Alcatel Submarine Networks）から選ぶ計画だと述べていた。12月1日の報道に決定の記載はなく、最終的な供給元は確認できていない。</p><h3>日系企業にとっての見方</h3><p>ベトナムでは、ベトテル（Viettel）が主導する別の海底ケーブルVTSも、本紙11月27日付の記事で伝えたとおり着工している。海底ケーブルの新設が相次ぐことで、ベトナム国内のデータセンターやクラウドの事業者にとって、国際回線の選択肢と冗長性は高まるとみられる。NECが供給元に選ばれれば、日本の通信機器メーカーが地域の通信インフラに関わる案件になる。日系のデータセンター事業者や、ベトナムにクラウド拠点を置く企業にとっては、通信コストや遅延の改善につながるかが注目される。</p><p>今後は、供給元の決定、ベトナム側の陸揚げ局の整備、2029年の稼働に向けた工程が焦点になる。民間投資を認めた今回の免許が、他の海底ケーブル計画にも広がるかどうかも見ておく必要がある。</p>",
+  "dataFigure": "576Tbps",
+  "dataLabel": "MViSTAの設計容量（最大）。2029年稼働の予定",
+  "dataSource": "ロイター（ベアード・マリタイム掲載）、2026年12月1日",
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Vietnam issues first private submarine cable investment licence",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/01/vietnam-issues-first-private-submarine-cable-investment-licence",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Baird Maritime (Reuters)",
+      "title": "Vietnam grants licence for four-nation undersea data cable",
+      "url": "https://www.bairdmaritime.com/marine-projects/marine-infrastructure/vietnam-grants-licence-for-four-nation-undersea-data-cable",
+      "date": "2026-12-01"
+    }
+  ],
+  "seoTitle": "ベトナム、民間初の海底ケーブル免許",
+  "seoDescription": "ベトナムが12月1日、民間企業による海底ケーブル投資を初めて認める免許を交付。星・タイ・マレーシアと結ぶMViSTAは総延長約2,500キロ、最大576Tbpsで2029年稼働。資金と供給元を整理する。",
+  "publishAt": "2026-12-04T07:20:00+09:00",
+  "tags": [
+    "ベトナム",
+    "MViSTA",
+    "スタビアン",
+    "アジアハブ・ワン",
+    "海底ケーブル",
+    "NEC",
+    "データセンター",
+    "科学技術省"
+  ],
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-first-private-submarine-cable-licence-mvista-stavian-asiahub-one-2029.png"
+}

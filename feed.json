@@ -1,7 +1,218 @@
 {
-  "generatedAt": "2026-12-03T22:17:37+09:00",
+  "generatedAt": "2026-12-04T06:27:42+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-pm-wong-vsip-30th-anniversary-advanced-manufacturing-centre",
+      "title": "シンガポール首相がベトナム訪問 VSIP30周年式典で先端製造センターの設置を表明",
+      "country": "シンガポール",
+      "category": "経済",
+      "lead": "シンガポールのローレンス・ウォン首相は12月3日、ホーチミン市で開かれたベトナム・シンガポール工業団地（VSIP）の30周年式典に出席した。ウォン氏は「VSIPベトナム先進製造センター」の設置を表明し、次の段階ではより付加価値の高い投資を呼び込むと述べた。",
+      "summaryHtml": "<ul><li>ウォン首相は12月3日、レ・ミン・フン（Le Minh Hung）首相の招待でホーチミン市を訪れ、VSIPの30周年式典に出席した（ベトナム通信社）。</li><li>フン首相によると、VSIPは31プロジェクト、19の省・市に広がり、入居企業は1,000社超、投資総額は320億ドル（約5.1兆円）、雇用は約100万人である。</li><li>フン首相は、シンガポールのベトナム向け累計投資は約1,020億ドル（約16.3兆円）で、154の国・地域のなかで2位だと述べた。</li><li>ウォン首相は「VSIPベトナム先進製造センター」を発表し、VSIP2.0が今後5年の2桁成長の目標を支えると語った。</li><li>訪問中に調印された協定や新規の投資額は、確認した報道には出ていない。</li></ul>",
+      "bodyHtml": "<h3>30周年式典で示された数字</h3><p>ベトナム通信社（VNA）の英語サイト、ベトナム・プラス（VietnamPlus）によると、VSIPは1996年に、現在はホーチミン市に編入された旧ビンズオン省で始まった。12月3日の式典でフン首相は、VSIPが31プロジェクト、19の省・市に広がり、1,000社超の企業が入居して、投資総額が320億ドル、雇用が約100万人に達したと述べた。円換算は1ドル＝約160円による。駐ベトナムのシンガポール大使ラジパル・シン（Rajpal Singh）氏は訪問前の12月2日に、28の工業団地、17の省・市、1万5,000ヘクタール超と説明しており、数え方が異なるとみられるが、記事では食い違いの理由は示されていない。</p><p>フン首相は、シンガポールのベトナム向けの累計投資が約1,020億ドルで、154の国・地域のなかで2位だとも述べた。VNAの12月2日付の別の記事は、2026年10月時点で有効なプロジェクトが4,727件、累計の登録資本が1,027億ドル（約16.4兆円）、2026年の新規投資の登録額では首位だったと伝えている。また、フン首相は2026年1〜9月の国内総生産（GDP）成長率が9.01％で、通年の見通しは10％超だと述べた。</p><h3>VSIP2.0と先進製造センター</h3><p>ウォン首相は、VSIPの次の段階として品質の向上、より付加価値の高い投資の誘致、技術力の蓄積、質の高い雇用の創出を挙げた。VSIP2.0は、スマートインフラ、データ接続、新技術、持続可能な都市開発を含むと説明し、ベトナムが掲げる5年間の2桁成長を支えるとの考えを示した。そのうえで「VSIPベトナム先進製造センター」を発表した。企業と技術パートナーを結びつける拠点で、場所や開設時期、投資額は確認した記事に出ていない。シン大使は事前に、シンガポール科学技術研究庁（A*STAR）がベトナムと先進製造技術センターを進めていると話しており、同じ取り組みかどうかは記事からは分からない。</p><p>フン首相は、VSIPに環境に配慮したスマートで持続可能な団地、技術移転、ベトナム企業との連携を求めた。ウォン首相は、今回の訪問で第3回の年次首脳会談を共同議長として開く予定だった（シン大使の説明）。</p><h3>今後の見通しと日系企業への見方</h3><p>シン大使は、2027年にシンガポールがASEAN議長国、ベトナムがAPEC議長国になることにも触れ、経済、技術、グリーン転換、デジタル化での協力を深める考えを示した。ベトナムでは工業団地の不足や賃料の上昇が語られることが多く、VSIP2.0が高付加価値の製造業を集めれば、部材の供給や設備、物流を手がける日系企業にも商機が生まれるとみられる。ただし現時点では、先進製造センターの具体的な内容や入居の条件は示されていない。</p><p>今後は、センターの設置場所と時期、VSIP2.0の新規団地の計画、ベトナム側の政策がどう組み合わされるかが焦点になる。</p>",
+      "dataFigure": "約1,020億ドル",
+      "dataLabel": "シンガポールのベトナム向け累計投資（2位、約16.3兆円）",
+      "dataSource": "ベトナム・プラス、2026年12月3日",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "VSIP a vivid testament to strong Vietnam-Singapore ties: PM Le Minh Hung",
+          "url": "https://en.vietnamplus.vn/vsip-a-vivid-testament-to-strong-vietnam-singapore-ties-pm-le-minh-hung-post356514.vnp",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Singapore PM's visit to Vietnam highlights stronger Comprehensive Strategic Partnership",
+          "url": "https://en.vietnamplus.vn/singapore-pms-visit-to-vietnam-highlights-stronger-comprehensive-strategic-partnership-post356443.vnp",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Afternoon briefing on December 3",
+          "url": "https://en.vietnamplus.vn/afternoon-briefing-on-december-3-post356505.vnp",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "シンガポール首相がVSIP30周年式典に出席",
+      "seoDescription": "シンガポールのウォン首相は12月3日、ホーチミン市でVSIP30周年式典に出席し、先進製造センターの設置を表明した。VSIPの規模、累計投資、VSIP2.0の方向性と日系企業への影響を整理する。",
+      "publishAt": "2026-12-04T07:30:00+09:00",
+      "tags": [
+        "シンガポール",
+        "ベトナム",
+        "ローレンス・ウォン",
+        "VSIP",
+        "工業団地",
+        "レ・ミン・フン",
+        "VSIP2.0",
+        "先進製造"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-pm-wong-vsip-30th-anniversary-advanced-manufacturing-centre.png"
+    },
+    {
+      "slug": "vietnam-first-private-submarine-cable-licence-mvista-stavian-asiahub-one-2029",
+      "title": "ベトナム、民間初の海底ケーブル免許 星・タイ・マレーシアと結ぶMViSTA、2029年稼働へ",
+      "country": "ベトナム",
+      "category": "IT・スタートアップ",
+      "lead": "ベトナムは12月1日、民間企業による海底通信ケーブルへの投資を初めて認める免許を交付した。対象はシンガポール、タイ、マレーシアと結ぶ総延長約2,500キロのMViSTAで、設計容量は最大576Tbps、稼働は2029年の予定である。データセンターやAIの需要を取り込む狙いだ。",
+      "summaryHtml": "<ul><li>ベトナムは12月1日、民間企業が海底通信ケーブルに投資することを認める初の免許を交付した（ザ・スター、新華社）。</li><li>MViSTAは、シンガポールのアジアハブ・ワン（AsiaHub One）とベトナムのスタビアン・ハイテク・インフラストラクチャー（Stavian Hightech Infrastructure）が共同で開発する。スタビアンの出資比率は10％とザ・スターは伝えた。</li><li>光ファイバーは16対、総延長は約2,500キロ、設計容量は最大576Tbpsで、稼働は2029年（ロイター）。</li><li>スタビアンは軍隊商業株式銀行（Military Commercial Joint Stock Bank）と7,000万ドル（約112億円）の融資に関する覚書を結んだ。事業費は約4億ドル（約640億円）と、同社幹部が10月に述べた。</li><li>ベトナムでは国際海底ケーブル6本が稼働中で、2030年までに10本を加え、総設計容量を350Tbps以上にする目標がある。</li></ul>",
+      "bodyHtml": "<h3>民間に開かれた海底ケーブル投資</h3><p>ザ・スター（The Star）が配信した新華社電によると、ベトナムは12月1日、民間企業が海底通信ケーブルに投資することを認める初の免許を交付した。式典で科学技術省のブー・ハイ・クアン（Vu Hai Quan）大臣は、民間投資によって資金源が多様になり、国の資金への依存が減り、インターネットの速度と接続性が改善すると述べた。ロイター（Reuters）によれば、スタビアンが同日、シンガポール、ベトナム、タイ、マレーシアを結ぶ海底データケーブルの敷設に向けた政府の免許を得たと発表した。ベトナムでは国際海底ケーブル6本が稼働しており、2030年までに10本を加えて総設計容量を350Tbps以上にする目標がある。</p><h3>MViSTAの規模と資金</h3><p>ロイターによると、MViSTAは光ファイバー16対、総延長約2,500キロ、設計容量は最大576Tbpsで、スタビアンはデータセンター、クラウド、AIの需要を見込む。稼働は2029年の予定である。ザ・スターは、スタビアンがベトナム海域の区間を整備し、そのなかには上陸地点がロンジエン（Long Dien）社となる約815.6キロの支線が含まれると伝えた。名称はザ・スターがMViSTA、ロイターがMVISTAと書いており、表記が分かれる。なお、350Tbpsは国全体の目標、576Tbpsはこのケーブル単体の設計容量で、別の数字である。</p><p>資金面では、スタビアンが軍隊商業株式銀行と7,000万ドルの融資に関する覚書を結んだ（ロイター）。事業費は、同社の幹部が10月にロイターへ約4億ドルと語っている。円換算は1ドル＝約160円による。このとき幹部は、敷設の供給元を日本のNECとフランスのアルカテル・サブマリン・ネットワークス（Alcatel Submarine Networks）から選ぶ計画だと述べていた。12月1日の報道に決定の記載はなく、最終的な供給元は確認できていない。</p><h3>日系企業にとっての見方</h3><p>ベトナムでは、ベトテル（Viettel）が主導する別の海底ケーブルVTSも、本紙11月27日付の記事で伝えたとおり着工している。海底ケーブルの新設が相次ぐことで、ベトナム国内のデータセンターやクラウドの事業者にとって、国際回線の選択肢と冗長性は高まるとみられる。NECが供給元に選ばれれば、日本の通信機器メーカーが地域の通信インフラに関わる案件になる。日系のデータセンター事業者や、ベトナムにクラウド拠点を置く企業にとっては、通信コストや遅延の改善につながるかが注目される。</p><p>今後は、供給元の決定、ベトナム側の陸揚げ局の整備、2029年の稼働に向けた工程が焦点になる。民間投資を認めた今回の免許が、他の海底ケーブル計画にも広がるかどうかも見ておく必要がある。</p>",
+      "dataFigure": "576Tbps",
+      "dataLabel": "MViSTAの設計容量（最大）。2029年稼働の予定",
+      "dataSource": "ロイター（ベアード・マリタイム掲載）、2026年12月1日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Vietnam issues first private submarine cable investment licence",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/01/vietnam-issues-first-private-submarine-cable-investment-licence",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Baird Maritime (Reuters)",
+          "title": "Vietnam grants licence for four-nation undersea data cable",
+          "url": "https://www.bairdmaritime.com/marine-projects/marine-infrastructure/vietnam-grants-licence-for-four-nation-undersea-data-cable",
+          "date": "2026-12-01"
+        }
+      ],
+      "seoTitle": "ベトナム、民間初の海底ケーブル免許",
+      "seoDescription": "ベトナムが12月1日、民間企業による海底ケーブル投資を初めて認める免許を交付。星・タイ・マレーシアと結ぶMViSTAは総延長約2,500キロ、最大576Tbpsで2029年稼働。資金と供給元を整理する。",
+      "publishAt": "2026-12-04T07:20:00+09:00",
+      "tags": [
+        "ベトナム",
+        "MViSTA",
+        "スタビアン",
+        "アジアハブ・ワン",
+        "海底ケーブル",
+        "NEC",
+        "データセンター",
+        "科学技術省"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-first-private-submarine-cable-licence-mvista-stavian-asiahub-one-2029.png"
+    },
+    {
+      "slug": "indonesia-smbc-indonesia-btpn-tender-offer-rp4500-delisting-may-27-2027",
+      "title": "SMBCインドネシア、公開買付を1株4,500ルピアに 直近株価の約1.9倍、上場廃止は27年5月",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "lead": "インドネシア証券取引所で上場廃止と非公開化を計画するSMBCインドネシア（BTPN）が、公開買付の価格を1株4,500ルピア（約39円）とした。売買停止前の直近株価2,340ルピアの約1.9倍で、臨時株主総会は2027年1月6日の予定である。上場廃止は5月27日が目標だ。",
+      "summaryHtml": "<ul><li>臨時株主総会（RUPSLB）は2027年1月6日の予定で、独立株主の承認が得られれば、支配株主が公開買付を行う（カタダタ、12月1日）。</li><li>買付価格は1株4,500ルピア（約39円）。金融サービス庁（OJK）規則45/2024に基づく下限は2,429ルピア（約21円）で、総会計画の公表前90暦日の日次最高値の平均である。</li><li>買付期間は2027年2月10日〜3月11日と見込まれ、上場廃止の目標は5月27日。</li><li>株式は11月23日から売買停止で、直近株価は2,340ルピア（約20円）、時価総額は約24.9兆ルピア（約2,170億円）。</li><li>三井住友銀行（SMBC Japan）が91.05％を保有する。取引所は株式保有の集中度が99.779％と認定した。</li></ul>",
+      "bodyHtml": "<h3>公開買付の価格と日程</h3><p>カタダタ（Katadata）は12月1日、PT Bank SMBC Indonesia Tbk（BTPN）の公開買付の概要を報じた。2027年1月6日の臨時株主総会で、非公開会社への変更、全株式の上場廃止、定款の変更、取締役への委任の議案を諮り、独立株主の承認を得られれば、支配株主が公開株主から1株4,500ルピアで買い付ける。OJK規則45/2024が定める下限価格は2,429ルピアで、4,500ルピアはその約1.85倍にあたる。会社は、この価格が規制上の下限や過去の取引価格より魅力的だと説明している。買付期間は2027年2月10日〜3月11日、上場廃止の目標日は5月27日である。円換算は1ルピア＝約0.0087円（1ドル＝約160円、1ドル＝約18,400ルピア）による。</p><p>売買停止前の直近株価は2,340ルピアで、4,500ルピアは約1.9倍（本紙の計算）になる。カバルブルサ（KabarBursa）によると、時価総額は約24.9兆ルピアで、発行済み株式は約106.5億株である。</p><h3>非公開化の背景：浮動株の薄さ</h3><p>インドネシア・ビジネス・ポスト（Indonesia Business Post）によると、取引所は同行を「株式保有の集中度が高い」区分に入れ、集中度を99.779％と認定して、11月23日に売買を停止した。KSEI（インドネシア中央証券保管機関）の記録では、三井住友銀行（Sumitomo Mitsui Banking Corporation）が91.05％を持つ。カバルブルサは、浮動株比率が7.87％と、取引所の最低基準15％を下回ると指摘した。同じ記事の株主構成の表では7.81％とあり、数字が食い違う。さらに、2026年9月時点で浮動株15％未満の銀行は27行あったとする取引所のデータも紹介している。</p><p>会社側は、これまで自己株式の売却や株主割当増資を行っても、一般投資家の参加と流動性が低いままだったと説明している。浮動株の要件が引き上げられたことへの対応が主な理由ではないとも述べた。カバルブルサによると、株価純資産倍率は2026年6月時点で約0.51倍と、同業の中央値0.70倍を下回っていた。一方、2026年上期の親会社株主に帰属する純利益は1.4兆ルピア（約122億円）で、前年同期比40.3％増、総資産は245.5兆ルピア（約2.1兆円）、貸出金は185.3兆ルピア（約1.6兆円）、自己資本比率は30.7％である。</p><h3>日系企業と少数株主への見方</h3><p>ヘノック・ムナンダル（Henoch Munandar）社長は、非公開化は長期的な事業の方向性を支える戦略的な一歩で、インドネシアでの長期のコミットメントは変わらないと述べた。会社は預金・貸出の仲介機能を続けるとしており、取引先の日系企業にとって、日々の銀行取引への影響は当面小さいとみられる。アナリストはコンソリデーション（事業の整理統合）やグループの運営効率の面から説明している（コンタン、11月24日）。</p><p>今後は、1月6日の総会で独立株主の承認が得られるか、OJKと取引所の手続きが日程どおりに進むかが焦点になる。買付期間や上場廃止日はいずれも見込みで、総会の結果次第で変わりうる。なお、買付に応じるかどうかは各株主の判断であり、本記事は特定の対応を勧めるものではない。</p>",
+      "dataFigure": "4,500Rp",
+      "dataLabel": "SMBCインドネシアの公開買付価格（1株、約39円）",
+      "dataSource": "カタダタ、2026年12月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "直近株価",
+            "value": 2340,
+            "display": "2,340"
+          },
+          {
+            "label": "下限価格",
+            "value": 2429,
+            "display": "2,429"
+          },
+          {
+            "label": "買付価格",
+            "value": 4500,
+            "display": "4,500"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Bank SMBC (BTPN) Tawarkan Tender Offer Rp 4.500 per Saham, Delisting Kian Dekat?",
+          "url": "https://katadata.co.id/finansial/bursa/6b0e5e347ee86/bank-smbc-btpn-siap-siap-delisting-tawarkan-tender-offer-rp-4500-per-saham",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "KabarBursa",
+          "title": "SMBC Indonesia Mau Go Private, Apa yang Dicari di Balik Pintu Tertutup?",
+          "url": "https://www.kabarbursa.com/makro/smbc-indonesia-mau-go-private-apa-yang-dicari-di-balik-pintu-tertutup",
+          "date": "2026-11-29"
+        },
+        {
+          "name": "Indonesia Business Post",
+          "title": "SMBC Indonesia seeks IDX delisting and move to private ownership",
+          "url": "https://indonesiabusinesspost.com/7888/markets-and-finance/smbc-indonesia-seeks-idx-delisting-and-move-to-private-ownership",
+          "date": "2026-11-23"
+        },
+        {
+          "name": "Kontan",
+          "title": "SMBC Indonesia (BTPN) Pilih Go Private, Ini Alasan dan Dampaknya Bagi Investor",
+          "url": "https://insight.kontan.co.id/news/smbc-indonesia-btpn-pilih-go-private-ini-alasan-dan-dampaknya-bagi-investor",
+          "date": "2026-11-24"
+        }
+      ],
+      "seoTitle": "SMBCインドネシア、買付価格4,500ルピア",
+      "seoDescription": "SMBCインドネシア（BTPN）は非公開化に向け、公開買付を1株4,500ルピアとした。総会は2027年1月6日、上場廃止は5月27日が目標。下限価格、浮動株、日程を整理する。",
+      "publishAt": "2026-12-04T07:10:00+09:00",
+      "tags": [
+        "インドネシア",
+        "SMBCインドネシア",
+        "BTPN",
+        "三井住友銀行",
+        "公開買付",
+        "上場廃止",
+        "インドネシア証券取引所",
+        "OJK"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-smbc-indonesia-btpn-tender-offer-rp4500-delisting-may-27-2027.png"
+    },
+    {
+      "slug": "malaysia-ecrl-ticket-sales-dec-5-service-dec-12-fares-from-rm125",
+      "title": "マレーシアのECRL、12月5日に乗車券を発売 12日開業、全線の運賃はRM125から",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "lead": "マレーシア東海岸鉄道（ECRL）は12月5日の正午過ぎに公式サイトで乗車券を発売し、12日に旅客営業を始める。ゴンバック〜コタバル（523キロ）のエコノミー片道は各駅停車がRM125（約4,850円）から、特急がRM147（約5,700円）からで、開業から1か月は3割引になる。",
+      "summaryHtml": "<ul><li>乗車券は12月5日12時01分から公式サイト（www.ecrl.com.my）で発売される。駅の窓口販売は開業初日の12日から。</li><li>運営会社ECRLオペレーション（ECRL Operation Sdn Bhd）が陸上公共交通庁（APAD）の運行免許を得て、ゴンバック〜コタバル間の旅客営業を12日に始める。</li><li>全線（523キロ）のエコノミー片道は、各駅停車がRM125（約4,850円）から、特急がRM147（約5,700円）から。需要に応じて変わる変動運賃である。</li><li>12月12日〜2027年1月12日はエコノミー運賃が30％引き。各駅停車の全線は最安でRM88（約3,400円）になる。</li><li>2〜12歳、60歳以上、障害者、公務員年金受給者は半額、13〜24歳の学生は4割引。</li></ul>",
+      "bodyHtml": "<h3>乗車券は公式サイトで先行発売、開業は12月12日</h3><p>マレー・メール（Malay Mail）によると、事業主体のマレーシア・レール・リンク（Malaysia Rail Link、MRL）は12月3日、乗車券を12月5日（土）から売り出し、12日に商業運転を始めると発表した。販売は5日の12時01分から公式サイトのみで、駅の窓口は開業初日の12日に開く。MRLは、運賃や時刻の誤った情報や詐欺を避けるため、公式の販売経路で買うよう呼びかけている。運営会社のECRLオペレーションは、陸上公共交通庁（APAD）からゴンバック〜コタバル間の旅客運行免許を受けた。</p><p>ロウヤット（Lowyat.NET）は、乗車券の発売は当初11月中旬と見込まれていたが、その時期は過ぎ、12月5日に改めて決まったと伝えている。開業日の12日は従来の発表どおりである。</p><h3>運賃と割引：全線RM125から、開業1か月は3割引</h3><p>路線はゴンバックからコタバルまで全長523キロで、各駅に停まる「トランジット」と、停車駅を絞る「エクスプレス」の2種類がある。マレー・メールによれば、エクスプレスの停車駅はゴンバック、クアンタンのコタサス（KotaSAS）、クアラトレンガヌ、コタバルの4駅で、トランジットは沿線16駅すべてに停まる。全線のエコノミー片道は、トランジットがRM125から、エクスプレスがRM147からである。運賃は乗車時間帯、需要、座席の空き具合で変わる。円換算は1リンギ＝約38.8円（本紙の従来記事と同じレート）による。</p><p>ロウヤットによると、区間運賃はゴンバック〜コタサス（209キロ）のトランジットがRM60（約2,300円）から、ゴンバック〜クアラトレンガヌ（378キロ）のトランジットがRM95（約3,700円）からである。席のクラスは、マレー・メールがエコノミーとビジネスの2つ、ロウヤットがエコノミー、プレミアムエコノミー、ビジネスの3つと書いており、両者で食い違う。</p><p>開業記念の割引は、12月12日から2027年1月12日までのエコノミー運賃30％引きである（マレー・メール）。トランジットの全線は最安でRM88（約3,400円）になる。ロウヤットは、この割引は既存の割引の対象者には適用されないと書いている。既存の割引は、2〜12歳の子供、60歳以上のマレーシア人、障害者、公務員年金受給者が50％、13〜24歳の学生が40％である。運行は午前6時から深夜0時までで、月〜木曜は1日12本、金〜日曜は16本とされる。</p><h3>貨物と延伸、日系企業にとっての見方</h3><p>10月20日の発言を伝えたマレー・メールによると、ロク運輸相（Anthony Loke）は、貨物列車もゴンバック〜コタバル間で旅客と並行して走らせる考えを示した。ポート・クランまでの区間は工事が続いており、貨物の開通はさらに約1年かかるという。内閣は、コタバルからタイ国境のランタウ・パンジャンまで32キロの延伸も承認した。完成まで約4.5年かかり、最初の2年は用地取得と技術検討に充てるが、費用や日程の詳細は示されていない。</p><p>東海岸のクアンタンやクアラトレンガヌに拠点を持つ企業や、同地域に出張や視察で入る日系企業にとって、鉄道という移動手段が加わるとみられる。ロク運輸相は10月、ECRLの運賃は航空券と比べて大幅に安く、所要時間や快適さは空の旅に近いと述べている。一方で、変動運賃のため繁忙期の水準は開業後に見極める必要がある。貨物輸送と国境への延伸が実際にいつ使えるようになるかが、製造業や物流企業にとっては今後の焦点になる。</p>",
+      "dataFigure": "RM125〜",
+      "dataLabel": "ECRL全線（ゴンバック〜コタバル）のエコノミー片道運賃・各駅停車（約4,850円）",
+      "dataSource": "マレー・メール、ロウヤット、2026年12月3日",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "title": "Ready to ride? ECRL opens ticket sales on Dec 5, fares from RM125 one way",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/03/ready-to-ride-ecrl-opens-ticket-sales-on-dec-5-fares-from-rm125-one-way/245711",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Lowyat.NET",
+          "title": "ECRL Tickets Go On Sale Starting 5 December",
+          "url": "https://www.lowyat.net/2026/410825/ecrl-tickets-sale-starting-5-december/",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "ECRL targets Dec 12 launch with 30pc fare discount, freight services to run concurrently, says Anthony Loke",
+          "url": "https://malaymail.com/news/malaysia/2026/10/20/ecrl-targets-dec-12-launch-with-30pc-fare-discount-freight-services-to-run-concurrently-says-anthony-loke/239838",
+          "date": "2026-10-20"
+        }
+      ],
+      "seoTitle": "ECRL、12月5日に乗車券発売 12日開業",
+      "seoDescription": "マレーシア東海岸鉄道（ECRL）は12月5日に乗車券を発売し、12日に開業する。全線523キロの運賃はRM125から。開業1か月の3割引、割引対象、運行本数、貨物と延伸の計画を整理する。",
+      "publishAt": "2026-12-04T07:00:00+09:00",
+      "tags": [
+        "マレーシア",
+        "ECRL",
+        "東海岸鉄道",
+        "マレーシア・レール・リンク",
+        "ゴンバック",
+        "コタバル",
+        "ロク運輸相",
+        "鉄道"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-ecrl-ticket-sales-dec-5-service-dec-12-fares-from-rm125.png"
+    },
     {
       "slug": "indonesia-danantara-new-asia-forum-bumn-closures-650-by-year-end-dec-2026",
       "language": "ja",

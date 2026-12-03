@@ -1,0 +1,73 @@
+{
+  "slug": "indonesia-smbc-indonesia-btpn-tender-offer-rp4500-delisting-may-27-2027",
+  "title": "SMBCインドネシア、公開買付を1株4,500ルピアに 直近株価の約1.9倍、上場廃止は27年5月",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "lead": "インドネシア証券取引所で上場廃止と非公開化を計画するSMBCインドネシア（BTPN）が、公開買付の価格を1株4,500ルピア（約39円）とした。売買停止前の直近株価2,340ルピアの約1.9倍で、臨時株主総会は2027年1月6日の予定である。上場廃止は5月27日が目標だ。",
+  "summaryHtml": "<ul><li>臨時株主総会（RUPSLB）は2027年1月6日の予定で、独立株主の承認が得られれば、支配株主が公開買付を行う（カタダタ、12月1日）。</li><li>買付価格は1株4,500ルピア（約39円）。金融サービス庁（OJK）規則45/2024に基づく下限は2,429ルピア（約21円）で、総会計画の公表前90暦日の日次最高値の平均である。</li><li>買付期間は2027年2月10日〜3月11日と見込まれ、上場廃止の目標は5月27日。</li><li>株式は11月23日から売買停止で、直近株価は2,340ルピア（約20円）、時価総額は約24.9兆ルピア（約2,170億円）。</li><li>三井住友銀行（SMBC Japan）が91.05％を保有する。取引所は株式保有の集中度が99.779％と認定した。</li></ul>",
+  "bodyHtml": "<h3>公開買付の価格と日程</h3><p>カタダタ（Katadata）は12月1日、PT Bank SMBC Indonesia Tbk（BTPN）の公開買付の概要を報じた。2027年1月6日の臨時株主総会で、非公開会社への変更、全株式の上場廃止、定款の変更、取締役への委任の議案を諮り、独立株主の承認を得られれば、支配株主が公開株主から1株4,500ルピアで買い付ける。OJK規則45/2024が定める下限価格は2,429ルピアで、4,500ルピアはその約1.85倍にあたる。会社は、この価格が規制上の下限や過去の取引価格より魅力的だと説明している。買付期間は2027年2月10日〜3月11日、上場廃止の目標日は5月27日である。円換算は1ルピア＝約0.0087円（1ドル＝約160円、1ドル＝約18,400ルピア）による。</p><p>売買停止前の直近株価は2,340ルピアで、4,500ルピアは約1.9倍（本紙の計算）になる。カバルブルサ（KabarBursa）によると、時価総額は約24.9兆ルピアで、発行済み株式は約106.5億株である。</p><h3>非公開化の背景：浮動株の薄さ</h3><p>インドネシア・ビジネス・ポスト（Indonesia Business Post）によると、取引所は同行を「株式保有の集中度が高い」区分に入れ、集中度を99.779％と認定して、11月23日に売買を停止した。KSEI（インドネシア中央証券保管機関）の記録では、三井住友銀行（Sumitomo Mitsui Banking Corporation）が91.05％を持つ。カバルブルサは、浮動株比率が7.87％と、取引所の最低基準15％を下回ると指摘した。同じ記事の株主構成の表では7.81％とあり、数字が食い違う。さらに、2026年9月時点で浮動株15％未満の銀行は27行あったとする取引所のデータも紹介している。</p><p>会社側は、これまで自己株式の売却や株主割当増資を行っても、一般投資家の参加と流動性が低いままだったと説明している。浮動株の要件が引き上げられたことへの対応が主な理由ではないとも述べた。カバルブルサによると、株価純資産倍率は2026年6月時点で約0.51倍と、同業の中央値0.70倍を下回っていた。一方、2026年上期の親会社株主に帰属する純利益は1.4兆ルピア（約122億円）で、前年同期比40.3％増、総資産は245.5兆ルピア（約2.1兆円）、貸出金は185.3兆ルピア（約1.6兆円）、自己資本比率は30.7％である。</p><h3>日系企業と少数株主への見方</h3><p>ヘノック・ムナンダル（Henoch Munandar）社長は、非公開化は長期的な事業の方向性を支える戦略的な一歩で、インドネシアでの長期のコミットメントは変わらないと述べた。会社は預金・貸出の仲介機能を続けるとしており、取引先の日系企業にとって、日々の銀行取引への影響は当面小さいとみられる。アナリストはコンソリデーション（事業の整理統合）やグループの運営効率の面から説明している（コンタン、11月24日）。</p><p>今後は、1月6日の総会で独立株主の承認が得られるか、OJKと取引所の手続きが日程どおりに進むかが焦点になる。買付期間や上場廃止日はいずれも見込みで、総会の結果次第で変わりうる。なお、買付に応じるかどうかは各株主の判断であり、本記事は特定の対応を勧めるものではない。</p>",
+  "dataFigure": "4,500Rp",
+  "dataLabel": "SMBCインドネシアの公開買付価格（1株、約39円）",
+  "dataSource": "カタダタ、2026年12月1日",
+  "chart": {
+    "bars": [
+      {
+        "label": "直近株価",
+        "value": 2340,
+        "display": "2,340"
+      },
+      {
+        "label": "下限価格",
+        "value": 2429,
+        "display": "2,429"
+      },
+      {
+        "label": "買付価格",
+        "value": 4500,
+        "display": "4,500"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Katadata",
+      "title": "Bank SMBC (BTPN) Tawarkan Tender Offer Rp 4.500 per Saham, Delisting Kian Dekat?",
+      "url": "https://katadata.co.id/finansial/bursa/6b0e5e347ee86/bank-smbc-btpn-siap-siap-delisting-tawarkan-tender-offer-rp-4500-per-saham",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "KabarBursa",
+      "title": "SMBC Indonesia Mau Go Private, Apa yang Dicari di Balik Pintu Tertutup?",
+      "url": "https://www.kabarbursa.com/makro/smbc-indonesia-mau-go-private-apa-yang-dicari-di-balik-pintu-tertutup",
+      "date": "2026-11-29"
+    },
+    {
+      "name": "Indonesia Business Post",
+      "title": "SMBC Indonesia seeks IDX delisting and move to private ownership",
+      "url": "https://indonesiabusinesspost.com/7888/markets-and-finance/smbc-indonesia-seeks-idx-delisting-and-move-to-private-ownership",
+      "date": "2026-11-23"
+    },
+    {
+      "name": "Kontan",
+      "title": "SMBC Indonesia (BTPN) Pilih Go Private, Ini Alasan dan Dampaknya Bagi Investor",
+      "url": "https://insight.kontan.co.id/news/smbc-indonesia-btpn-pilih-go-private-ini-alasan-dan-dampaknya-bagi-investor",
+      "date": "2026-11-24"
+    }
+  ],
+  "seoTitle": "SMBCインドネシア、買付価格4,500ルピア",
+  "seoDescription": "SMBCインドネシア（BTPN）は非公開化に向け、公開買付を1株4,500ルピアとした。総会は2027年1月6日、上場廃止は5月27日が目標。下限価格、浮動株、日程を整理する。",
+  "publishAt": "2026-12-04T07:10:00+09:00",
+  "tags": [
+    "インドネシア",
+    "SMBCインドネシア",
+    "BTPN",
+    "三井住友銀行",
+    "公開買付",
+    "上場廃止",
+    "インドネシア証券取引所",
+    "OJK"
+  ],
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-smbc-indonesia-btpn-tender-offer-rp4500-delisting-may-27-2027.png"
+}
