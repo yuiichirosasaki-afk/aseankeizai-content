@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-12-04T10:21:11+09:00",
+  "generatedAt": "2026-12-04T12:22:57+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-starhub-sells-remaining-ensign-stake-temasek-unit-s330-million",
+      "title": "スターハブ、サイバー会社エンサインの残り38.92%を売却 買い手はテマセク子会社、3.3億Sドル",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "シンガポールの通信大手スターハブ（StarHub）は12月4日、サイバーセキュリティー会社エンサイン・インフォセキュリティ（Ensign InfoSecurity）の残る38.92%を、テマセク傘下の会社に3.3億Sドルで売ると発表した。同社はエンサインから完全に撤退する。",
+      "summaryHtml": "<ul><li>スターハブは12月4日、エンサイン・インフォセキュリティの残り持ち分38.92%を、テマセク・ホールディングス（Temasek Holdings）の間接の完全子会社に売ると発表した。</li><li>売却額は現金で3億3,000万Sドル（約406億円）。ロイターは米ドルで約2億5,500万ドルと換算している。</li><li>条件付きの売買契約は12月3日に結ばれた。完了の時期や具体的な条件は、確認できた記事には書かれていない。</li><li>スターハブは4月にも持ち分の一部を売り、1億2,100万Sドルを得ていた。今回で完全撤退となる。</li><li>スターハブは売却代金を流動性の強化と純債務の圧縮、通信本業への投資余力の確保に充てるとしている。</li></ul>",
+      "bodyHtml": "<h3>売却の概要</h3><p>エンサイン・インフォセキュリティは、スターハブとテマセク・ホールディングスが2018年に共同で立ち上げたサイバーセキュリティー事業である。ロイター配信の記事によると、スターハブは12月4日（金曜日）、保有する残りの38.92%をテマセクの子会社に売ると明らかにした。ストレーツ・タイムズの記事を転載したレッドホット・シンガポール（Red Hot Singapore）は、買い手を「テマセクの間接の完全子会社」と書き、条件付きの売買契約の相手方はエンサイン・テクノロジーズ（Ensign Technologies）だとしている。契約の締結は12月3日である。</p><p>売却額は3億3,000万Sドルで、全額が現金だという。1Sドル＝約123円で換算すると約406億円になる。マーケットスクリーナー（MarketScreener）に載ったロイター配信の見出しは、同じ取引を約2億5,500万米ドルと伝えている。通貨の表記が媒体によって異なるため、数字を比べるときは注意が要る。売却益の額や会計処理、取引の完了予定は、今回確認できた記事には出ていない。</p><h3>資金の使い道と戦略上の位置づけ</h3><p>レッドホットによると、スターハブは今回の売却を、事業ポートフォリオの見直しの結果と説明している。目的は資本配分、経営の集中、長期的な戦略上の立ち位置を最適にすることだという。代金は流動性の強化と純債務の圧縮に使い、通信の本業への投資余力を確保する。新たな戦略投資や提携も可能になるとしている。</p><p>スターハブは4月にもエンサイン株の一部を売り、1億2,100万Sドルを得ている。今回の売却で、2段階にわたる持ち分の整理が終わる形になる。</p><h3>M1との統合との関係</h3><p>スターハブは11月、携帯電話事業者M1と全株式交換で統合することで合意した。レッドホットは、これによりシンガポールの携帯電話事業者が4社から3社に減ると伝えている。今回の売却をM1との統合と直接結びつける説明は、確認できた記事にはない。ただ、統合後の事業を通信の本業に絞り、資金面の余力を高める動きが続いているとみることはできる。これは編集部の見方であり、スターハブが示した理由ではない。</p><h3>日系企業にとっての見方</h3><p>エンサインはシンガポールのサイバーセキュリティー会社である。株主がテマセク側に一本化されることで、すでに契約しているサービスの内容や窓口が変わるかどうかは、確認できた記事には書かれていない。取引の完了時期や条件も示されていないため、完了までは従来の体制が続くとみられる。シンガポールでサイバー対策を同社などに委託している日系企業は、経営体制やサービス方針に関する今後の発表を確かめておきたい。</p>",
+      "dataFigure": "38.92%",
+      "dataLabel": "スターハブがエンサインから売却する残りの持ち分",
+      "dataSource": "ロイター配信、2026年12月4日",
+      "sources": [
+        {
+          "name": "ロイター配信（アジアワン）",
+          "title": "StarHub to sell remaining Ensign stake to Temasek unit for $330 million",
+          "url": "https://www.asiaone.com/money/starhub-sell-remaining-ensign-stake-temasek-unit-330-million",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "ロイター配信（マーケットスクリーナー）",
+          "title": "Singapore's StarHub to sell remaining Ensign stake to Temasek unit for $255 million",
+          "url": "https://www.marketscreener.com/news/singapore-s-starhub-to-sell-remaining-ensign-stake-to-temasek-unit-for-255-million-ce7851ddd08df320",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "レッドホット・シンガポール（ストレーツ・タイムズ記事の転載）",
+          "title": "StarHub to sell remaining 38.9% stake in Ensign to Temasek subsidiary for $330 million",
+          "url": "https://www.redhot.sg/starhub-to-sell-remaining-38-9-stake-in-ensign-to-temasek-subsidiary-for-330-million-746708.html",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "スターハブ、エンサイン残り38.92%を3.3億Sドルで売却",
+      "seoDescription": "スターハブは12月4日、サイバー会社エンサイン・インフォセキュリティの残り38.92%をテマセク傘下に3.3億Sドルで売ると発表した。完全撤退となる。",
+      "publishAt": "2026-12-04T13:30:00+09:00",
+      "language": "ja",
+      "tags": [
+        "スターハブ",
+        "StarHub",
+        "エンサイン",
+        "Ensign InfoSecurity",
+        "テマセク",
+        "Temasek",
+        "サイバーセキュリティー",
+        "M1"
+      ],
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-starhub-sells-remaining-ensign-stake-temasek-unit-s330-million.png"
+    },
     {
       "slug": "thailand-suphajee-section-301-response-jan-5-16-exemption-categories",
       "title": "タイ商務相、米の18%関税案に異議 16品目の免除を求め1月5日に正式回答へ",
