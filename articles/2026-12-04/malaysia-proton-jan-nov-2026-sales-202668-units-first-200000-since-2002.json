@@ -1,0 +1,72 @@
+{
+  "slug": "malaysia-proton-jan-nov-2026-sales-202668-units-first-200000-since-2002",
+  "title": "マレーシアのProton、1〜11月販売は20.3万台 41.4%増 20万台超は2002年以来",
+  "country": "マレーシア",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "マレーシアの国民車メーカー、プロトン（Proton）は12月3日、1〜11月の販売が202,668台と前年同期比41.4%増になったと発表した。年間で20万台を超えるのは2002年以来で、年間目標を11か月で達成した。輸出も13,661台と2010年以来の高水準である。",
+  "summaryHtml": "<ul><li>1〜11月のグループ販売は202,668台で、前年同期より41.4%増えた。20万台超えは2002年以来、年間目標は11か月で達成した。</li><li>11月単月は20,157台。国内市場でのシェアは11月が29.3%、1〜11月が27.3%で、2025年通年の19.2%から上がった。</li><li>主力の小型セダン「サガ（Saga）」は1〜11月に81,532台（23.5%増）、電気自動車（EV）のe.MASは38,812台だった。</li><li>輸出は11月が3,681台と月間の過去最高を更新し、1〜11月は13,661台で2010年以来の水準になった。</li><li>プロトンは2030年に輸出の比率を30%にし、ASEANの上位3社入りをめざす。</li></ul>",
+  "bodyHtml": "<h3>20万台超えは2002年以来、シェアは3割に迫る</h3><p>マレー・メール（Malay Mail）とザ・スター（The Star）によると、プロトン（Proton、Perusahaan Otomobil Nasional）は12月3日、11月の販売実績を公表した。11月は20,157台で、1〜11月の累計は202,668台となり、前年同期より41.4%増えた。年間で20万台を超えるのは2002年以来で、2026年の目標（20万台）を1か月前倒しで達成した。</p><p>市場シェアも上がった。パウルタン（paultan.org）によると、11月の国内の新車市場は推計68,835台で、プロトンのシェアは29.3%だった。1〜11月では約27.3%で、2025年通年の19.2%から8ポイント余り上がっている。ただしこのシェアは、プロトンが推計した市場規模に基づく数字で、業界団体の公式統計ではない。</p><h3>サガとEV、輸出が伸びた</h3><p>車種別では、小型セダンのサガが11月に5,945台、1〜11月に81,532台（23.5%増）だった。S70は11月が4,905台、1〜11月が30,981台である。EVのe.MASは1〜11月に38,812台で、内訳はe.MAS 5が24,848台、e.MAS 7（プラグインハイブリッド車）が7,835台、e.MAS 7（EV）が6,129台だった。SUVのX50は24,061台、X90は4,129台（75.2%増）である。プロトンは12月にサガが年間の過去最高を更新するとみている（マレー・メール）。</p><p>輸出は11月が3,681台で、10月の2,610台を上回った。パウルタンは2か月連続の月間記録とし、ザ・スターは「今年の月間最高」と書いており、記録かどうかの表現は出典で分かれる。1〜11月の輸出は13,661台で2010年以来の水準だが、総販売に占める比率は6.7%にとどまる。輸出する車種には、吉利汽車（Geely）ブランドの車種も含まれる（パウルタン）。プロトンは2030年に輸出の比率を30%に高め、ASEANの上位3社に入る目標を掲げる。副最高経営責任者のアブドゥル・ラシッド・ムサ（Abdul Rashid Musa）氏は、国内の購入者への感謝を述べた。</p><h3>日系メーカーへの影響</h3><p>プロトンのシェアが1年で約8ポイント上がったことは、マレーシアの新車市場で他のブランドの取り分が減ったことを意味する。トヨタやホンダなど日系メーカーにとっては、国産メーカーとEV勢との競争が一段と強まるとみられる。販売の中心が低価格帯のサガと新しいEV・SUVに広がっていることから、価格と電動化への対応が今後の焦点になる。12月の実績と、2027年の販売目標がどう設定されるかが注目される。</p>",
+  "dataFigure": "202,668台",
+  "dataLabel": "プロトンの1〜11月の販売台数（前年同期比41.4%増、20万台超えは2002年以来）",
+  "dataSource": "プロトン発表、マレー・メール、ザ・スター、2026年12月3日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年通年",
+        "value": 19.2,
+        "display": "19.2%"
+      },
+      {
+        "label": "26年累計",
+        "value": 27.3,
+        "display": "27.3%"
+      },
+      {
+        "label": "11月",
+        "value": 29.3,
+        "display": "29.3%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "Proton breaks 200,000 sales for the first time in over 20 years",
+      "url": "https://www.malaymail.com/news/money/2026/12/03/proton-breaks-200000-sales-for-the-first-time-in-over-20-years/245734",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "The Star",
+      "title": "Proton sales surpass 200,000 units for first time since 2002",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/03/proton-sales-surpass-200000-units-for-first-time-since-2002",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "paultan.org",
+      "title": "Proton exceeds 200k sales for first time since 2002",
+      "url": "https://paultan.org/2026/12/03/proton-exceeds-200k-sales-for-first-time-since-2002-up-41-vs-ytd-2025-29-market-share-in-nov-27-ytd/",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "paultan.org",
+      "title": "Proton export volume hits 13,661 units YTD, highest since 2010",
+      "url": "https://paultan.org/2026/12/03/proton-export-volume-hits-13661-units-ytd-highest-since-2010-targets-30-exports-by-2030-top-3-asean/",
+      "date": "2026-12-03"
+    }
+  ],
+  "seoTitle": "Proton、1〜11月販売20.3万台",
+  "seoDescription": "マレーシアのプロトンは1〜11月の販売が202,668台（41.4%増）と2002年以来の20万台超えを達成した。11月のシェアは29.3%、輸出も2010年以来の高水準で、日系メーカーへの影響を整理する。",
+  "publishAt": "2026-12-04T17:10:00+09:00",
+  "tags": [
+    "マレーシア",
+    "プロトン",
+    "Proton",
+    "自動車販売",
+    "e.MAS",
+    "サガ",
+    "輸出"
+  ],
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-proton-jan-nov-2026-sales-202668-units-first-200000-since-2002.png"
+}

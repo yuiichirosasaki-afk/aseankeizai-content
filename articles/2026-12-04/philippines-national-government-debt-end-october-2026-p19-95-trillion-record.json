@@ -1,0 +1,66 @@
+{
+  "slug": "philippines-national-government-debt-end-october-2026-p19-95-trillion-record",
+  "title": "フィリピンの国の債務、10月末は19.95兆ペソで過去最高 政府計画の19.77兆ペソを上回る",
+  "country": "フィリピン",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "フィリピン財務省国庫局（BTr）によると、中央政府の債務残高は10月末に19.95兆ペソ（約50兆円）と過去最高を更新した。9月末から1.5%増え、2026年末の計画値19.77兆ペソを上回った。ペソ安と国債の発行が押し上げた。",
+  "summaryHtml": "<ul><li>10月末の債務残高は19.95兆ペソで過去最高。9月末の19.66兆ペソから1.5%増え、前年同月（17.56兆ペソ）より13.6%増えた。</li><li>政府の計画値19.77兆ペソを約1%上回った。</li><li>内訳は国内債務が13.38兆ペソ（67%）、対外債務が6.58兆ペソ（33%）。</li><li>ペソは10月末に1ドル63.67ペソで、9月末の62.601ペソ、前年10月末の58.771ペソから下がった。</li><li>民間のエコノミストは、年末までに20兆ペソを超える可能性を指摘する。</li></ul>",
+  "bodyHtml": "<h3>10月末は19.95兆ペソ、計画値を超過</h3><p>フィリピン・スター（The Philippine Star）によると、フィリピン財務省国庫局（Bureau of the Treasury、BTr）のデータで、中央政府の債務残高は2026年10月末に19.95兆ペソとなり、過去最高を更新した。円換算は1ペソ＝約2.5円の概算で、約50兆円にあたる。9月末の19.66兆ペソから1.5%増え、前年同月の17.56兆ペソと比べると13.6%増である。GMAニュース（GMA News）は、9月末の残高が19.66兆ペソと、そのときも過去最高だったと伝えており、記録の更新が続いている。政府が2026年の計画として見込んだ19.77兆ペソを約1%上回った。</p><h3>国内債務と対外債務、ペソ安の影響</h3><p>内訳は、国内債務が13.38兆ペソ（約33.5兆円）で、9月末の13.25兆ペソから約1%増え、前年同月の12.05兆ペソより11.1%増えた。対外債務は6.58兆ペソ（約16.5兆円）で、9月末の6.41兆ペソから2.6%増え、前年同月の5.52兆ペソより19.2%増えた。国内債務が全体の67%、対外債務が33%を占める。保証債務は3,079.4億ペソ（約7,700億円）で、前年同月より10.6%減った。</p><p>為替の影響が大きい。ペソは10月末に1ドル63.67ペソで、9月末の62.601ペソ、前年10月末の58.771ペソよりペソ安になっていた。フィリピン・スターは、対外債務の増加要因として、対外借り入れの純増約5,293億ペソと、ペソ安による約4,643億ペソを挙げている。ドル建ての債務は、ペソ安になるとペソ換算の残高が膨らむ。BTrは国内債務の増加の理由として、国債の発行とペソ安をあげた。</p><h3>年末に20兆ペソを超える可能性</h3><p>レイエス・タカンドン社（Reyes Tacandong &amp; Co.）のシニアアドバイザー、ジョナサン・ラベラス（Jonathan Ravelas）氏は、年末までに債務が20兆ペソを超える可能性があると指摘した。そのうえで、債務が管理できる範囲にとどまるかは、成長の持続と財政規律の維持にかかるとの見方を示している。</p><p>同じ日には、国際通貨基金（IMF）が2026年の成長率見通しを2.7%に引き下げたことも伝えられた。成長が鈍る中で債務残高が増えれば、返済の負担は相対的に重くなる。フィリピンで事業を行う日系企業にとっては、政府の財源不足が、インフラ事業や官民連携案件の進み方に影響する可能性がある。債務残高の増え方と、為替の動き、12月の金融政策の判断が、今後の見通しを左右するとみられる。</p>",
+  "dataFigure": "19.95兆ペソ",
+  "dataLabel": "フィリピン中央政府の債務残高（2026年10月末、過去最高、約50兆円）",
+  "dataSource": "フィリピン財務省国庫局（BTr）、フィリピン・スター、2026年12月4日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年10月",
+        "value": 17.56,
+        "display": "17.56兆"
+      },
+      {
+        "label": "26年9月",
+        "value": 19.66,
+        "display": "19.66兆"
+      },
+      {
+        "label": "26年10月",
+        "value": 19.95,
+        "display": "19.95兆"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "Government debt hits new peak at P19.95 trillion",
+      "url": "https://www.philstar.com/business/2026/12/04/2574418/government-debt-hits-new-peak-p1995-trillion/amp/",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "GMA News（Head Topics転載）",
+      "title": "Philippines sovereign debt hits record P19.95 trillion",
+      "url": "https://ph.headtopics.com/news/philippines-sovereign-debt-hits-record-p19-95-trillion-in-90409562",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "GMA News",
+      "title": "Peso weakness pushes PH debt to new record high of P19.66 trillion",
+      "url": "https://www.gmanetwork.com/news/money/economy/1007814/peso-weakness-pushes-ph-debt-to-new-record-high-of-p19-66-trillion/story/",
+      "date": "2026-10-31"
+    }
+  ],
+  "seoTitle": "フィリピンの債務、10月末19.95兆ペソ",
+  "seoDescription": "フィリピン中央政府の債務残高は10月末に19.95兆ペソと過去最高を更新し、政府の計画値を約1%上回った。国内債務と対外債務の内訳、ペソ安の影響、年末の見通しを整理する。",
+  "publishAt": "2026-12-04T17:40:00+09:00",
+  "tags": [
+    "フィリピン",
+    "政府債務",
+    "財務省国庫局",
+    "BTr",
+    "ペソ安",
+    "国債",
+    "財政"
+  ],
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-national-government-debt-end-october-2026-p19-95-trillion-record.png"
+}
