@@ -1,0 +1,56 @@
+{
+  "slug": "indonesia-danantara-new-asia-forum-bali-dec-3-4-30-billion-target",
+  "title": "ダナンタラのNew Asia Forum、バリで3〜4日 アジア投資300億ドルが目標、半分を狙う",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "lead": "インドネシアの政府系ファンド、ダナンタラ（Danantara）が主催する国際投資フォーラム「New Asia Forum（NAF）」が、12月3〜4日の日程でバリ島で開かれる。アジア向け投資300億ドル（約4.8兆円）を目標に掲げ、インドネシアはその半分の150億ドルの誘致を目指す。",
+  "summaryHtml": "<ul><li>NAFはダナンタラ・インドネシア（Danantara Indonesia）が後援し、12月3〜4日にバリ島で開かれる招待制の投資フォーラム。</li><li>主催者の発表では、参加者は1,000人超、登壇者は100人超、セッションは40超（2日間）。</li><li>目標は、アジア向けの投資300億ドル（約4.8兆円、539.58兆ルピア）の誘致。</li><li>ダナンタラ幹部は、インドネシアが全体の半分にあたる150億ドルの誘致を目指すと説明した。</li><li>対象は、資源の下流化、エネルギー・電力、デジタル基盤とAIなど8分野。</li></ul>",
+  "bodyHtml": "<h3>フォーラムの概要：2日間、招待制で1,000人超</h3><p>主催者の発表をアンタラ通信が10月17日に掲載したところでは、New Asia Forum（NAF）は、ダナンタラ・インドネシアが後援し、リチャード・アティアス・アンド・アソシエイツ（Richard Attias &amp; Associates）が制作を担う招待制の会合である。12月3〜4日にバリ島で開き、2日間で1,000人超の関係者、100人超の登壇者、40超のセッションを予定している。これらは開催前に示された計画の数字であり、実際の参加者数や成約額は、本稿の出典では確認できていない。</p><p>主催者の狙いは、世界の投資家をインドネシアを含むアジアの長期案件に引き合わせることにある。</p><h3>目標：アジア向け300億ドル、インドネシアは半分を狙う</h3><p>主催者は、NAFを通じてアジアに入る投資の総額で300億ドルを目標にしている。カタダタ（Katadata）が10月22日に報じた、ダナンタラのグローバル関係・広報担当マネージングディレクター、パハラ・マンスリ氏（Pahala Mansury）の説明では、300億ドルは約539.58兆ルピアに相当する。同氏は、そのうちインドネシアが150億ドル、つまり全体の半分の誘致を目指すと述べた。ただし、同氏は別の箇所で「成長率からみて、40〜50%程度がインドネシアに向かうのではないか」とも語っており、半分という数字は確定した約束というより目標に近い。</p><p>背景として、同氏はアジアが世界の成長の約6割を担う一方、流入する世界の資本は3割に満たないと説明している。主催者の発表も、アジア太平洋が世界経済の成長の約6割を生み出すとする国際通貨基金（IMF）の2025年の数字を引いている。成長の大きさに比べて資金が集まっていないという認識が、フォーラムの出発点にある。</p><h3>対象は8分野：資源の下流化から教育まで</h3><p>ダナンタラが今後10年で資金が集まるとみる分野は8つある。戦略資源と下流化（ヒリルイサシ）、エネルギーと電力、モビリティと先端製造、デジタル基盤と人工知能（AI）、食料と農業関連事業、貿易と接続性、観光とクリエイティブ経済、教育と人材開発である。民間投資を呼び込むため、インドネシア商工会議所（Kadin Indonesia）や経営者協会（Apindo）といった経済団体も巻き込む方針だという。</p><h3>日系企業にとっての見方と今後</h3><p>今回の出典には、日本企業や日本の金融機関の名前は出ていない。ただ、資源の下流化、電力、デジタル基盤は、日系企業の関心が高い分野と重なるとみられ、ダナンタラを通じた共同投資の枠組みがどう整うかは注目される。フォーラムの成果は、署名された覚書や投資の総額が公表されるかどうかで測られる。目標の300億ドルに対して実際にどこまで積み上がるのかは、今後の発表を待つ必要がある。</p>",
+  "dataFigure": "300億ドル",
+  "dataLabel": "New Asia Forumのアジア向け投資誘致目標",
+  "dataSource": "ダナンタラ（アンタラ通信掲載の発表、2026年10月17日）",
+  "chart": {
+    "bars": [
+      {
+        "label": "アジア全体",
+        "value": 30,
+        "display": "300億ドル"
+      },
+      {
+        "label": "インドネシア",
+        "value": 15,
+        "display": "150億ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "ANTARA News",
+      "title": "New Asia Forum targets US$30 billion in investment into the New Asia at its inaugural edition in Bali",
+      "url": "https://en.antaranews.com/amp/news/436089/new-asia-forum-targets-us30-billion-in-investment-into-the-new-asia-at-its-inaugural-edition-in-bali",
+      "date": "2026-10-17"
+    },
+    {
+      "name": "Katadata",
+      "title": "Danantara Bidik Investasi Rp 539,5 Triliun di NAF 2026, Indonesia Incar 50%",
+      "url": "https://katadata.co.id/finansial/bursa/6ad9d814a1dee/danantara-bidik-investasi-rp-539-5-triliun-di-naf-2026-indonesia-incar-50",
+      "date": "2026-10-22"
+    }
+  ],
+  "seoTitle": "ダナンタラのNew Asia Forum、バリで開催",
+  "seoDescription": "ダナンタラ主催の投資フォーラム「New Asia Forum」が12月3〜4日にバリで開催。アジア向け300億ドルの誘致を目標に、インドネシアは150億ドルを狙う。8分野と日系企業の視点を整理する。",
+  "tags": [
+    "ダナンタラ",
+    "New Asia Forum",
+    "バリ",
+    "パハラ・マンスリ",
+    "政府系ファンド",
+    "下流化",
+    "Danantara",
+    "インドネシア"
+  ],
+  "publishAt": "2026-12-05T09:10:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-danantara-new-asia-forum-bali-dec-3-4-30-billion-target.png"
+}
