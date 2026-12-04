@@ -1,0 +1,42 @@
+{
+  "slug": "thailand-ing-sells-entire-10-44-percent-stake-in-ttb-dec-2026",
+  "title": "オランダのING、タイのTTB持ち分10.44%を全株売却 自社株買いと私募で約102億株",
+  "country": "タイ",
+  "category": "金融・市場",
+  "lead": "タイの銀行TMBサナチャート（ttb）は12月3日、オランダのINGバンクが保有する持ち分10.44%（約102億株）を全て売却したと証券取引所（SET）に届け出た。約半分はttb自身の自社株買い、残りは12月2日の私募と市場売却で、買い手は複数の機関投資家とされ非開示である。",
+  "summaryHtml": "<ul><li>ING Bank N.V.は、ttb（TMBThanachart Bank、SET: TTB）の持ち分10.44%、約102億株を全て売却した。</li><li>約53.8億株はttbの第5回自社株買い（11月16〜27日）で売却され、INGの持ち分は4.92%に下がった。</li><li>残る約48億株は12月2日に私募と市場売却で売られた。買い手は複数の機関投資家で、名前は開示されていない。</li><li>ttbは、義務的な公開買付けは発生せず、戦略、経営、業務、ガバナンスへの影響は見込まないと説明した。</li><li>売却価格は確認した記事に出ていない。</li></ul>",
+  "bodyHtml": "<h3>売却の内訳</h3><p>タイの業界ニュースサイト、カオフーン・インターナショナル（Kaohoon International）が12月3日に伝えたところでは、ttbはSETへの改訂版の開示で、INGが持ち分10.44%を全て売却したと明らかにした。株数は約102億株である。内訳は、ttb自身の第5回自社株買い（11月16〜27日）に応じた約53.8億株と、12月2日に私募と市場売却で処分した約48億株で、自社株買いの後にINGの持ち分は4.92%になっていた。ttbがINGから通知を受けたのは12月2日である。</p><p>私募の買い手は複数の機関投資家とされるが、名前は公表されていない。市場売却の買い手も分からない。売却価格や総額は、確認した記事には書かれていない。ttbは、私募によって一般の投資家が売買できる株式の割合（フリーフロート）が増えたと説明した。</p><h3>ttbの説明と過去の経緯</h3><p>ttbによると、今回の売却で義務的な公開買付けは発生せず、戦略、経営、業務、ガバナンスへの影響も見込んでいない。INGは取締役会に少数の席を持っていたが、役割は主に取締役会レベルにとどまっていたという。売却後の大株主の構成は、基準日の後に公表する予定だと説明している。</p><p>タイの英字紙ネーション（The Nation）は8月20日、INGが私募で持ち分を19.5%から約11.6%に引き下げると伝えていた。ttbはそのとき、事前にINGから知らされていなかったこと、新株発行はなく経営や戦略は変わらないことを説明していた。8月の約11.6%から今回の10.44%への変動の理由は、確認した出典には書かれていない。</p><h3>日系企業にとっての意味</h3><p>出典に日系企業や日系銀行への言及はなく、取引条件への直接の影響は示されていない。今回の売却は株主構成の変化で、ttbは経営への影響はないとしている。</p><p>INGが完全に撤退したことで、ttbの株主構成がどう変わるのか、売却後に公表される大株主の一覧が焦点になる。タイの銀行業界の資本の動きとして注目される。</p>",
+  "dataFigure": "10.44%",
+  "dataLabel": "INGが全株を売却したttb持ち分",
+  "dataSource": "カオフーン・インターナショナル、2026年12月3日",
+  "sources": [
+    {
+      "name": "Kaohoon International",
+      "title": "TTB Announces ING's Exit After Selling Entire 10.44% Stake",
+      "url": "https://www.kaohooninternational.com/markets/596045",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "The Nation",
+      "title": "ING cuts ttb stake to 11.6% through €475m PP share sale",
+      "url": "https://www.nationthailand.com/business/banking-finance/40070013",
+      "date": "2026-08-20"
+    }
+  ],
+  "seoTitle": "ING、タイのTTB持ち分10.44%を全株売却",
+  "seoDescription": "オランダのINGがタイのTMBサナチャート（ttb）の持ち分10.44%を全て売却した。自社株買いと私募で約102億株。買い手は機関投資家で非開示。ttbは経営への影響なしと説明。",
+  "publishAt": "2026-12-04T16:00:00+09:00",
+  "tags": [
+    "ING",
+    "TMBサナチャート",
+    "ttb",
+    "タイ",
+    "銀行",
+    "自社株買い",
+    "SET",
+    "私募"
+  ],
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-ing-sells-entire-10-44-percent-stake-in-ttb-dec-2026.png"
+}

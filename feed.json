@@ -1,7 +1,485 @@
 {
-  "generatedAt": "2026-12-04T12:22:57+09:00",
+  "generatedAt": "2026-12-04T14:34:46+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-2025-tax-expenditure-report-rp523-6-trillion-2-2-percent-of-gdp",
+      "title": "インドネシア、2025年の租税歳出は523.6兆ルピア GDP比2.2% 透明性は116か国で首位",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "lead": "インドネシア財務省は12月3日、2025年版の租税歳出報告を公表した。税制優遇による2025年の租税歳出は523.6兆ルピア（約4.5兆円）で、国内総生産（GDP）の2.2%、国家支出の15.2%に当たる。同国は租税歳出の透明性で116か国中首位とされる。",
+      "summaryHtml": "<ul><li>財務省は12月3日にジャカルタで2025年版の租税歳出報告を公表した。2025年の租税歳出は523.6兆ルピア（約283億ドル、約4.5兆円）。</li><li>GDP比は2.2%、国家支出比は15.2%だった。</li><li>租税歳出の透明性で116か国中1位（79.9点）とされる。報告を出すASEAN加盟国は、インドネシアとフィリピンのみ。</li><li>報告は150項目、157の税制上の措置を対象とし、データ範囲を7年から9年に広げた。タックスホリデーを対象にした評価研究4件を加え、2019年からの累計は25件になった。</li></ul>",
+      "bodyHtml": "<h3>報告の中身</h3><p>インドネシアの国営通信アンタラ（Antara）によると、財務省の経済・財政戦略総局の租税戦略部長、パンデ・プトゥ・オカ・クスマワルダニ（Pande Putu Oka Kusumawardani）氏が12月3日、ジャカルタで2025年版の租税歳出報告の公表に合わせて説明した。租税歳出は、税の優遇措置によって国が受け取れなくなった税収を指し、政府の見えにくい支出として透明性が問われる。2025年は523.6兆ルピアで、アンタラは283億ドルと換算している。円換算は1ドル＝約160円による。GDP比は2.2%、国家支出の15.2%である。</p><p>報告は150項目、157の税制上の措置を対象にした。データは7年分から9年分に広げ、評価研究はタックスホリデー（法人税の一定期間免除）を対象にしたものなど4件を加え、2019年からの累計は25件になった。</p><h3>透明性の評価</h3><p>アンタラによると、インドネシアは租税歳出の透明性で116か国中1位、79.9点とされた。韓国、豪州、オランダ、カナダ、ドイツを上回る。インドネシア財務省の財政戦略局は5月11日にも、同分野の世界ランキングで首位になったと公表しており、過去の順位は2023年が15位、2024年が2位だったという。租税歳出の報告を出すASEAN加盟国は、インドネシアとフィリピンの2か国のみである。</p><h3>進出企業への見方</h3><p>租税歳出には、進出企業が使う優遇措置も含まれる。評価研究がタックスホリデーを対象にしていることから、優遇の効果を検証し、制度の設計に反映する動きが続くとみられる。優遇措置の廃止や縮小の方針が示されたわけではなく、日系企業への具体的な影響は、今回の出典からは読み取れない。企業は今後の制度見直しの議論を確認しておく必要がある。</p>",
+      "dataFigure": "523.6兆Rp",
+      "dataLabel": "2025年の租税歳出（GDP比2.2%、約4.5兆円）",
+      "dataSource": "インドネシア財務省、アンタラ、2026年12月3日",
+      "sources": [
+        {
+          "name": "Antara",
+          "title": "Indonesia ranks first globally in tax expenditure transparency",
+          "url": "https://en.antaranews.com/news/447147/indonesia-ranks-first-globally-in-tax-expenditure-transparency",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "インドネシア財務省 財政戦略局",
+          "title": "Indonesia raih peringkat teratas dunia dalam publikasi laporan belanja perpajakan",
+          "url": "https://fiskal.kemenkeu.go.id/baca/2026/05/11/4603-indonesia-raih-peringkat-teratas-dunia-dalam-publikasi-laporan-belanja-perpajakan",
+          "date": "2026-05-11"
+        }
+      ],
+      "seoTitle": "インドネシア、2025年の租税歳出523.6兆ルピア",
+      "seoDescription": "インドネシア財務省は2025年版の租税歳出報告を公表。2025年は523.6兆ルピアでGDP比2.2%。透明性は116か国中首位とされる。報告の内容と進出企業への見方を整理する。",
+      "publishAt": "2026-12-04T16:40:00+09:00",
+      "tags": [
+        "インドネシア",
+        "租税歳出",
+        "財務省",
+        "税制優遇",
+        "タックスホリデー",
+        "透明性"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-2025-tax-expenditure-report-rp523-6-trillion-2-2-percent-of-gdp.png"
+    },
+    {
+      "slug": "indonesia-pupuk-indonesia-toyo-fakfak-urea-basic-design-1-15m-tonnes",
+      "title": "プパック・インドネシア、東洋エンジニアリングと西パプアの尿素プラント基本設計契約 年産115万トン",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "lead": "インドネシアの国営肥料大手プパック・インドネシア（Pupuk Indonesia）は、子会社プパック・カルティム（Pupuk Kaltim）を通じ、東洋エンジニアリング（Toyo Engineering Corporation、TOYO）と西パプア州ファクファクの尿素プラントの基本設計（BED）契約を結んだ。年産115万トンの計画で、BEDの完了は2027年5月の予定である。",
+      "summaryHtml": "<ul><li>プパック・インドネシアが子会社のプパック・カルティム経由で、TOYOとファクファクの新しい尿素プラントのBED契約を東京で結んだ。</li><li>計画の年産能力は尿素115万トン。併せてアンモニア約82.5万トンのプラントも計画されている。</li><li>TOYOの尿素プロセス「ACES21」を採用する。BEDの完了目標は2027年5月で、その後は投資の最終判断と、設計・調達・建設（EPC）入札の準備に進む。</li><li>プパック・インドネシアは別に、デンマークのトプソー（Topsoe）ともアンモニア設備のBED契約を結んでいる。</li><li>投資額と稼働時期は出典に出ていない。内容の一部は企業の配信資料による。</li></ul>",
+      "bodyHtml": "<h3>契約の内容</h3><p>マレー・メール（Malay Mail）が12月1日に配信した企業発表（メディア・アウトリーチ）によると、プパック・インドネシアは、子会社プパック・カルティムを通じて、東洋エンジニアリング（TOYO）と、西パプア州ファクファクの新しい尿素プラントのBED契約を東京で結んだ。計画の尿素の年産能力は115万トンで、アンモニアは年産約82.5万トンのプラントを計画している。TOYOの尿素プロセス「ACES21」を採用する。BEDの完了は2027年5月が目標で、その後は投資の最終判断とEPC入札の準備に進む。</p><p>インドネシアの経済メディア、インベスターラスト（investortrust.id）は11月22日付で、TOYOとの契約の署名は11月17日に東京で行われ、デンマークのトプソーとは11月13日にコペンハーゲンで、アンモニアの技術ライセンスとBED契約を結んだと伝えている。インベスターラストも、尿素115万トン、アンモニア約82.5万トンという計画規模を伝えている。配信資料は発行者の説明であり、投資額や稼働時期は、どちらの記事にも書かれていない。</p><h3>プパック・インドネシアの規模と狙い</h3><p>配信資料によると、プパック・インドネシア・グループの肥料の生産能力は年約1,480万トンで、2026年の尿素の生産目標は780万トンである。同社のラフマッド・プリバディ（Rahmad Pribadi）社長は、食料安全保障を事業の出発点に挙げている。東洋エンジニアリングのエイジ・ホソイ（Eiji Hosoi）社長兼最高経営責任者（CEO）は、TOYOが尿素技術を通じて世界の食料安全保障に貢献してきたと述べた。</p><h3>日系企業にとっての意味</h3><p>TOYOは日本の総合エンジニアリング企業で、今回はBEDの段階を担う。基本設計の後に続くEPCの入札をどの企業が受注するかは、投資の最終判断の後に決まる見通しで、現時点では分からない。日本の機器メーカーや商社にとって、設備や資材の調達で関われる余地が生まれるかどうかが、今後の注目点である。</p><p>一方で、投資額や資金の調達方法が示されていないため、プロジェクトが予定どおり進むかどうかは見通せない。</p>",
+      "dataFigure": "115万トン",
+      "dataLabel": "ファクファク尿素プラントの計画年産能力",
+      "dataSource": "プパック・インドネシア、TOYO（マレー・メール配信）、2026年12月1日",
+      "sources": [
+        {
+          "name": "Malay Mail（Media OutReach）",
+          "title": "Pupuk Indonesia and TOYO Advance 1.15 Million Tonnes of Annual Urea Capacity in Fakfak, West Papua",
+          "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/12/01/pupuk-indonesia-and-toyo-advance-115-million-tonnes-of-annual-urea-capacity-in-fakfak-west-papua/505528",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "investortrust.id",
+          "title": "Pupuk Indonesia Gandeng Topsoe dan Toyo Engineering, Kembangkan Pabrik Amurea Fakfak",
+          "url": "https://investortrust.id/business/123294/pupuk-indonesia-gandeng-topsoe-dan-toyo-engineering-kembangkan-pabrik-amurea-fakfak",
+          "date": "2026-11-22"
+        }
+      ],
+      "seoTitle": "プパック、TOYOと尿素プラント基本設計",
+      "seoDescription": "インドネシアのプパック・インドネシアは東洋エンジニアリングと、西パプアの尿素プラント（年産115万トン）の基本設計契約を結んだ。BEDは2027年5月完了が目標。",
+      "publishAt": "2026-12-04T16:30:00+09:00",
+      "tags": [
+        "プパック・インドネシア",
+        "東洋エンジニアリング",
+        "TOYO",
+        "尿素",
+        "ファクファク",
+        "西パプア",
+        "トプソー",
+        "肥料"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-pupuk-indonesia-toyo-fakfak-urea-basic-design-1-15m-tonnes.png"
+    },
+    {
+      "slug": "philippines-tanika-clark-p4-47-billion-stuffed-toy-factory-10000-jobs",
+      "title": "フィリピン、ぬいぐるみのタニカがクラークに44.7億ペソ投資 新工場で1万人を雇用へ",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "lead": "フィリピンのフレデリック・ゴー財務長官は、ぬいぐるみ製造のタニカ・フィリピン（Tanika (Philippines) Corp.）がクラーク・フリーポートに44.7億ペソ（約110億円）の新工場を建てると明らかにした。新工場で約1万人の雇用が見込まれ、同社の従業員は1万3,000人を超える見通しである。",
+      "summaryHtml": "<ul><li>タニカ・フィリピンはクラーク・フリーポート（パンパンガ州）に10ヘクタールの新工場を建設する。投資額は44.7億ペソ（約7,000万ドル、約110億円）。</li><li>新工場で約1万人の雇用が見込まれる。従業員は2026年2月時点の3,023人から1万3,000人超になる可能性がある。</li><li>同社は2014年からクラークで輸出向けのぬいぐるみを製造している。</li><li>ゴー財務長官（投資担当）が記者との会見で明らかにした。着工・稼働の時期は記事に出ていない。</li><li>フィリピン・スターは日本の玩具メーカーと見出しに書くが、本文に親会社の国の記載はない。</li></ul>",
+      "bodyHtml": "<h3>投資の中身</h3><p>デイリー・トリビューン（Daily Tribune）は12月3日、ゴー財務長官が記者との会話で明らかにした内容として、タニカ・フィリピンが約7,000万ドル（約44.7億ペソ）を投じて、クラーク・フリーポートに新しいぬいぐるみ工場を建てると伝えた。円換算は1ペソ＝約2.5円、1ドル＝約160円による。フィリピン・スター（The Philippine Star）も12月4日、44.7億ペソ（4.47 billion pesos）を投じ、クラーク国際空港の近くの10ヘクタールの敷地に新工場を建てると伝えた。見出しのP4.5 billionは丸めた数字で、本文は44.7億ペソとしている。</p><p>新工場では約1万人の雇用が見込まれる。トリビューンによると、同社の従業員は2026年2月時点で3,023人で、新工場の稼働後はクラークで1万3,000人を超える可能性がある。スターも従業員数が1万3,000人超になると書いている。ゴー氏は、投資の効果は生み出す雇用の数で測るのが最善だと述べた。クラーク開発公社（CDC）のアグネス・ヴィスト・デバナデラ（Agnes VST Devanadera）社長兼最高経営責任者（CEO）の名前も報じられた。</p><h3>確認できていない点</h3><p>トリビューンは、同社が2014年からクラーク・フリーポートで輸出向けのぬいぐるみを作り、ポケモン、スタジオジブリ、東京ディズニーリゾートなど世界的なブランド向けの製品を手がけていると書く。タニカ・グループの一員とも書くが、親会社の国や資本については触れていない。スターは見出しで日本の玩具メーカーとしているが、本文には日本資本だと分かる記述はなく、日系企業かどうかは確認できていない。着工や稼働の時期も、どちらの記事にも書かれていない。</p><h3>雇用と投資の意味</h3><p>1万人規模の雇用は、クラーク周辺の労働市場に影響を与える可能性がある。人材の確保や賃金の水準にどこまで響くかは、今後の採用の進み方次第である。投資額や雇用数がいつ実現するかは、着工や稼働の時期が示されていない現時点では見通せない。</p><p>トリビューンが挙げる取引先のブランドには日本のコンテンツが含まれるが、同社と各ブランドの契約関係は記事に書かれていない。日本企業の取引にどう関わるかは、今後の報道を待つ必要がある。</p>",
+      "dataFigure": "44.7億ペソ",
+      "dataLabel": "タニカ・フィリピンの新工場投資額（約110億円）",
+      "dataSource": "デイリー・トリビューン、フィリピン・スター、2026年12月3〜4日",
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "Tanika to build P4.47-B toy factory in Clark",
+          "url": "https://tribune.net.ph/2026/12/03/tanika-to-build-p447-b-toy-factory-in-clark",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Japanese toy maker Tanika invests P4.5 billion for Clark plant",
+          "url": "https://www.philstar.com/business/2026/12/04/2574411/japanese-toy-maker-tanika-invests-p45-billion-clark-plant",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "タニカ、クラークに44.7億ペソの新工場",
+      "seoDescription": "ぬいぐるみ製造のタニカ・フィリピンがクラーク・フリーポートに44.7億ペソの新工場を建設する。約1万人の雇用が見込まれ、従業員は1万3,000人超に。親会社の国は未確認。",
+      "publishAt": "2026-12-04T16:20:00+09:00",
+      "tags": [
+        "タニカ",
+        "クラーク",
+        "ぬいぐるみ",
+        "フィリピン",
+        "雇用",
+        "フレデリック・ゴー",
+        "クラーク開発公社"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-tanika-clark-p4-47-billion-stuffed-toy-factory-10000-jobs.png"
+    },
+    {
+      "slug": "thailand-erc-two-tier-electricity-tariff-jan-apr-2027-3-86-4-73-baht",
+      "title": "タイ、2027年1〜4月の電気料金を2段階に 家庭は3.86バーツ据え置き、企業は4.73バーツ",
+      "country": "タイ",
+      "category": "エネルギー・環境",
+      "lead": "タイのエネルギー規制委員会（ERC）は、2027年1〜4月の電気料金を2段階とすることを承認し、11月30日に発表した。家庭などは1ユニット平均3.86バーツ（約18円）で据え置き、中大規模事業者や工業向けは4.73バーツ（約22円）に上がる。",
+      "summaryHtml": "<ul><li>ERCは11月27日の会合で、2027年1〜4月の燃料調整料金（Ft）の2段階方式を承認した。</li><li>第1グループ（家庭、小規模事業者、農業用揚水）は平均3.86バーツ/ユニットで据え置き。第2グループ（中大規模事業者、工業など）は平均4.73バーツ/ユニット。いずれもVAT（付加価値税）除く。</li><li>Ftは第1グループが16.23サタン、第2グループが103.34サタン。</li><li>国家エネルギー政策委員会（NEPC）は11月13日、タイ湾産のガスを低料金層向けの発電に優先する決議を行った。</li><li>累積コスト（8月末で約364億バーツ）は今回の料金に織り込まれていない。</li></ul>",
+      "bodyHtml": "<h3>2段階方式の内容</h3><p>タイの英字紙ネーション（The Nation）と、パタヤ・メール（Pattaya Mail）によると、ERCは11月27日の会合で、2027年1〜4月の電気料金に当たる燃料調整料金（Ft）を承認した。今回は利用者を2つのグループに分ける。第1グループは家庭、小規模事業者、農業用の揚水で、平均3.86バーツ/ユニット（約18円）のまま据え置かれる。第2グループは中大規模の事業者や工業などで、平均4.73バーツ/ユニット（約22円）となる。いずれもVATを除く金額で、円換算は1バーツ＝約4.7円（編集部の概算）による。Ftは、第1グループが16.23サタン/ユニット、第2グループが103.34サタン/ユニットである。</p><p>背景には、NEPCが11月13日に決めた短期措置がある。タイ湾産のガスを、家庭や小規模事業者、農業用揚水向けの発電に優先して回す内容である。タイ発電公社（EGAT）は11月17日に2段階のFt計算案をERCに提出した。パブリックコメントは11月18〜24日に行われ、194件の意見が寄せられた。</p><h3>累積コストの扱い</h3><p>ネーションは、今回の案が累積した未回収のコストを含んでいないと伝えている。8月末時点の累積コストは約364億バーツ（約1,700億円）で、パタヤ・メールは、この累積コストを引き続き負担する形になると書く。誰がどの程度まで負担するのかは、確認した記事の範囲では詳しく説明されていない。</p><h3>日系企業への影響</h3><p>タイには日系の製造業が多く、電力は工場の操業コストの一つである。第2グループの平均4.73バーツは、第1グループの3.86バーツより約0.87バーツ高い。ただし、日系企業ごとにどのグループに入るか、受電の規模や契約によって異なり、実際の負担増は出典からは分からない。料金の水準は2027年1〜4月の期間に限った決定で、5月以降の扱いは今回の記事に書かれていない。</p><p>電気料金は家計と企業の双方に響くため、今後のFtの見直しで、2段階方式が続くのか、ガスの調達状況がどう変わるのかが注目される。</p>",
+      "dataFigure": "4.73バーツ",
+      "dataLabel": "2027年1〜4月の第2グループ（企業等）平均料金/ユニット（VAT除く）",
+      "dataSource": "タイ・エネルギー規制委員会（ERC）、ネーション、2026年11月30日",
+      "chart": {
+        "bars": [
+          {
+            "label": "家庭等",
+            "value": 3.86,
+            "display": "3.86バーツ"
+          },
+          {
+            "label": "企業等",
+            "value": 4.73,
+            "display": "4.73バーツ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thai household power rates frozen, business tariffs rise in 2027",
+          "url": "https://www.nationthailand.com/business/economy/40074088",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Pattaya Mail",
+          "title": "Thailand keeps household electricity tariff at 3.86 baht while businesses face 4.73 baht",
+          "url": "https://www.pattayamail.com/latestnews/news/thailand-keeps-household-electricity-tariff-at-3-86-baht-while-businesses-face-4-73-baht-573661",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "タイ、2027年1〜4月の電気料金を2段階に",
+      "seoDescription": "タイのERCは2027年1〜4月の電気料金を2段階とし、家庭は3.86バーツで据え置き、企業は4.73バーツとした。NEPCのガス優先配分やパブリックコメントなどの経緯を整理する。",
+      "publishAt": "2026-12-04T16:10:00+09:00",
+      "tags": [
+        "タイ",
+        "電気料金",
+        "ERC",
+        "EGAT",
+        "燃料調整料金",
+        "Ft",
+        "NEPC"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-erc-two-tier-electricity-tariff-jan-apr-2027-3-86-4-73-baht.png"
+    },
+    {
+      "slug": "thailand-ing-sells-entire-10-44-percent-stake-in-ttb-dec-2026",
+      "title": "オランダのING、タイのTTB持ち分10.44%を全株売却 自社株買いと私募で約102億株",
+      "country": "タイ",
+      "category": "金融・市場",
+      "lead": "タイの銀行TMBサナチャート（ttb）は12月3日、オランダのINGバンクが保有する持ち分10.44%（約102億株）を全て売却したと証券取引所（SET）に届け出た。約半分はttb自身の自社株買い、残りは12月2日の私募と市場売却で、買い手は複数の機関投資家とされ非開示である。",
+      "summaryHtml": "<ul><li>ING Bank N.V.は、ttb（TMBThanachart Bank、SET: TTB）の持ち分10.44%、約102億株を全て売却した。</li><li>約53.8億株はttbの第5回自社株買い（11月16〜27日）で売却され、INGの持ち分は4.92%に下がった。</li><li>残る約48億株は12月2日に私募と市場売却で売られた。買い手は複数の機関投資家で、名前は開示されていない。</li><li>ttbは、義務的な公開買付けは発生せず、戦略、経営、業務、ガバナンスへの影響は見込まないと説明した。</li><li>売却価格は確認した記事に出ていない。</li></ul>",
+      "bodyHtml": "<h3>売却の内訳</h3><p>タイの業界ニュースサイト、カオフーン・インターナショナル（Kaohoon International）が12月3日に伝えたところでは、ttbはSETへの改訂版の開示で、INGが持ち分10.44%を全て売却したと明らかにした。株数は約102億株である。内訳は、ttb自身の第5回自社株買い（11月16〜27日）に応じた約53.8億株と、12月2日に私募と市場売却で処分した約48億株で、自社株買いの後にINGの持ち分は4.92%になっていた。ttbがINGから通知を受けたのは12月2日である。</p><p>私募の買い手は複数の機関投資家とされるが、名前は公表されていない。市場売却の買い手も分からない。売却価格や総額は、確認した記事には書かれていない。ttbは、私募によって一般の投資家が売買できる株式の割合（フリーフロート）が増えたと説明した。</p><h3>ttbの説明と過去の経緯</h3><p>ttbによると、今回の売却で義務的な公開買付けは発生せず、戦略、経営、業務、ガバナンスへの影響も見込んでいない。INGは取締役会に少数の席を持っていたが、役割は主に取締役会レベルにとどまっていたという。売却後の大株主の構成は、基準日の後に公表する予定だと説明している。</p><p>タイの英字紙ネーション（The Nation）は8月20日、INGが私募で持ち分を19.5%から約11.6%に引き下げると伝えていた。ttbはそのとき、事前にINGから知らされていなかったこと、新株発行はなく経営や戦略は変わらないことを説明していた。8月の約11.6%から今回の10.44%への変動の理由は、確認した出典には書かれていない。</p><h3>日系企業にとっての意味</h3><p>出典に日系企業や日系銀行への言及はなく、取引条件への直接の影響は示されていない。今回の売却は株主構成の変化で、ttbは経営への影響はないとしている。</p><p>INGが完全に撤退したことで、ttbの株主構成がどう変わるのか、売却後に公表される大株主の一覧が焦点になる。タイの銀行業界の資本の動きとして注目される。</p>",
+      "dataFigure": "10.44%",
+      "dataLabel": "INGが全株を売却したttb持ち分",
+      "dataSource": "カオフーン・インターナショナル、2026年12月3日",
+      "sources": [
+        {
+          "name": "Kaohoon International",
+          "title": "TTB Announces ING's Exit After Selling Entire 10.44% Stake",
+          "url": "https://www.kaohooninternational.com/markets/596045",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Nation",
+          "title": "ING cuts ttb stake to 11.6% through €475m PP share sale",
+          "url": "https://www.nationthailand.com/business/banking-finance/40070013",
+          "date": "2026-08-20"
+        }
+      ],
+      "seoTitle": "ING、タイのTTB持ち分10.44%を全株売却",
+      "seoDescription": "オランダのINGがタイのTMBサナチャート（ttb）の持ち分10.44%を全て売却した。自社株買いと私募で約102億株。買い手は機関投資家で非開示。ttbは経営への影響なしと説明。",
+      "publishAt": "2026-12-04T16:00:00+09:00",
+      "tags": [
+        "ING",
+        "TMBサナチャート",
+        "ttb",
+        "タイ",
+        "銀行",
+        "自社株買い",
+        "SET",
+        "私募"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-ing-sells-entire-10-44-percent-stake-in-ttb-dec-2026.png"
+    },
+    {
+      "slug": "malaysia-bnm-irb-capital-adequacy-framework-effective-april-2028",
+      "title": "マレーシア中銀、内部格付手法の新資本規制を公表 銀行は2028年4月に適用開始",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "lead": "マレーシア中央銀行（BNM）は12月1日、信用リスクの内部格付手法（IRB）に関する資本適格性の枠組みを公表した。2028年4月1日に発効し、銀行が内部モデルで資本を計算する際の条件を改める。アウトプット・フロアは7年かけて段階的に導入される。",
+      "summaryHtml": "<ul><li>BNMは2026年12月1日付で、信用リスクの内部格付手法（IRB）に関する資本適格性の枠組み（政策文書）を発出した。</li><li>政策文書は2028年4月1日に発効する。経過措置の一部は2027年10月1日から適用される。</li><li>対象は認可商業銀行、認可イスラム銀行、認可投資銀行、銀行業を主体とする金融持株会社。</li><li>IRBを採用するには、BNMの事前の書面承認が必要で、承認がなければ標準的手法を使う。</li><li>アウトプット・フロアは7年かけて段階的に導入され、通常行・イスラム銀行向けの資本構成要素の枠組みも改訂された。</li></ul>",
+      "bodyHtml": "<h3>何が決まったか</h3><p>BNMは12月1日、政策文書（Capital Adequacy Framework, Internal Ratings-Based Approach for Credit Risk）を発出した。マレーシアのビジネス・トゥデイ（Business Today）は、バーゼルIII（国際的な銀行規制）に沿った改訂だと伝えている。政策文書は2028年4月1日に発効し、第50項の経過措置は2027年10月1日から先に適用される。BNMは、通常行とイスラム銀行向けの資本構成要素の枠組みの改訂版と、よくある質問（FAQ）も同時に公表した。</p><p>適用対象は、認可商業銀行、認可イスラム銀行、認可投資銀行と、銀行業またはイスラム銀行業を主体とする金融持株会社である。内部格付手法（IRB）は、銀行が自らの内部モデルで貸出先の信用度を評価し、必要な資本を計算する方法である。政策文書によると、銀行がIRBを採用できるのはBNMの事前の書面承認を得た後に限られ、承認を得ていない機関は標準的手法を使う。</p><h3>アウトプット・フロアと移行期間</h3><p>ビジネス・トゥデイによると、アウトプット・フロアは7年かけて段階的に導入される。アウトプット・フロアとは、内部モデルを使う銀行の資本要件が、標準的手法で計算した水準を下回りすぎないようにする下限のことで、銀行間の比較をしやすくする狙いがある。フロアの具体的な割合は、確認できた範囲の政策文書の冒頭部分では見つからなかった。資本比率やバッファーの数値、銀行全体への影響額も出典には示されていない。</p><h3>日系企業と今後の焦点</h3><p>マレーシアには日系銀行の現地法人も営業しており、IRBを採用している、あるいは採用を検討している場合は、事前承認の手続きや経過措置への対応が必要になる。ただし、今回の出典に日系銀行への言及はなく、個別の影響は分からない。</p><p>貸出先の企業にとっては、内部モデルの扱いが変わることで、貸出条件や与信枠の判断が変わる可能性がある。ただ、これは規制の一般的な効果であり、実際にどう変わるかは各行の対応次第である。2028年の発効に向け、各行がいつIRBの承認を申請するのか、フロアの水準がどのように示されるのかが注目される。</p>",
+      "dataFigure": "2028年4月1日",
+      "dataLabel": "新しい資本適格性の枠組み（IRB）の発効日",
+      "dataSource": "マレーシア中央銀行（BNM）政策文書、2026年12月1日",
+      "sources": [
+        {
+          "name": "Bank Negara Malaysia",
+          "title": "Capital Adequacy Framework (Internal Ratings-Based Approach for Credit Risk)",
+          "url": "https://www.bnm.gov.my/media/i52pkatm/pd_caf_internal-ratings-based-approach-for-credit-risk_dec2026.pdf",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Business Today",
+          "title": "BNM introduces revised Basel III capital rules, banks have till April 2028 to comply",
+          "url": "https://www.businesstoday.com.my/2026/12/01/bnm-introduces-revised-basel-iii-capital-rules-banks-have-till-april-2028-to-comply/",
+          "date": "2026-12-01"
+        }
+      ],
+      "seoTitle": "マレーシア中銀、IRBの新資本規制を公表",
+      "seoDescription": "マレーシア中銀は12月1日、内部格付手法（IRB）の資本適格性の枠組みを公表した。2028年4月1日に発効し、アウトプット・フロアは7年で段階導入される。内容を整理する。",
+      "publishAt": "2026-12-04T15:50:00+09:00",
+      "tags": [
+        "マレーシア中央銀行",
+        "BNM",
+        "バーゼルIII",
+        "内部格付手法",
+        "資本規制",
+        "銀行",
+        "アウトプット・フロア"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-bnm-irb-capital-adequacy-framework-effective-april-2028.png"
+    },
+    {
+      "slug": "vietnam-legal-document-review-43701-steering-committee-dec-3-2026",
+      "title": "ベトナム、法令4万3,701本を総点検 国会議長が重複規定の解消を指示",
+      "country": "ベトナム",
+      "category": "政治・政策",
+      "lead": "ベトナムで法令体系の総点検に関する指導委員会の第3回会合が12月3日にハノイで開かれ、共通の基準で点検した法令が4万3,701本に上ると報告された。政府の報告案では約1万本が改正・廃止などの対象で、土地、投資、不動産、信用などの分野で重複の解消が急がれる。",
+      "summaryHtml": "<ul><li>指導委員会の第3回会合が12月3日にハノイで開かれ、国会議長のチャン・タイン・マン（Tran Thanh Man）氏が議長を務めた。</li><li>共通の基準で同時に点検した法令は4万3,701本。政府の報告案では、約1万16本が改正・置き換え・廃止・新規制定の対象となる。</li><li>うち3,809本は全面廃止の対象と特定され、郡級機関が出した7,566本は効力を失う。点検の完了前に6,415本はすでに処理された。</li><li>改正が提案された法律31本が、2027年の立法計画に入っていない。</li><li>優先分野は土地管理、投資、住宅、不動産、判決執行、信用、証券。2027年1月10日と20日に報告の期限が置かれた。</li></ul>",
+      "bodyHtml": "<h3>点検の規模と結果</h3><p>ベトナム通信社（VNA）系のベトナム・プラス（VietnamPlus）によると、12月3日の会合では、国会の法律、政府の政令、省の通達、コミューン級の文書までを共通の基準で一斉に点検したと報告された。対象は4万3,701本である。ベトナム法務省の11月19日付の記事は、10月31日時点の対象を4万3,702本としており、ほぼ同じ規模を指している。法務省の記事によると、6月30日時点の予備点検から2,091本減っている。</p><p>政府の報告案では、約1万16本が改正、置き換え、廃止、新規制定のいずれかが必要になる。3,809本は全面廃止の対象と特定され、郡級の機関が出した7,566本は効力を失う。法務省の記事は、郡級の文書が2027年2月28日に失効すると説明している。点検の完了前にすでに6,415本が処理された。一方で、改正が提案された法律31本が2027年の立法計画に入っておらず、調整の遅れが課題として挙がった。</p><h3>優先分野と期限</h3><p>優先されるのは、土地管理、投資、住宅、不動産、判決執行、信用、証券の各分野にまたがる横断的な詰まりである。会合では、時代遅れの規定が残るほど費用が増えるとの認識が示され、各機関に文書の確認から実際の対応へ移るよう求める声が出た。期限として、2026年12月12日を目安とする作業のほか、2027年1月10日に指導委員会への報告、1月20日に国会常務委員会へ提出して最終決定を仰ぐ日程が示された。</p><h3>進出企業への影響</h3><p>優先分野には、土地使用、投資手続、不動産、与信、証券といった、外国企業の進出や工場・事務所の設置に関わる項目が含まれる。重複や矛盾が解消されれば、許認可の手続きが分かりやすくなる可能性がある。ただし、どの規定がどう変わるかは今後の改正内容次第で、現時点で日系企業への具体的な影響は出典からは読み取れない。</p><p>法令の整理は、示された日程から2027年にかけて続く見通しである。進出企業は、改正や廃止の対象となる政令・通達の一覧が公表された段階で、自社の許認可や契約に関わるものがないか確認するのが現実的とみられる。</p>",
+      "dataFigure": "43,701本",
+      "dataLabel": "総点検の対象となった法令の数",
+      "dataSource": "ベトナム・プラス（VNA）、2026年12月3日",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "NA President calls for removal of overlapping regulations, legal bottlenecks",
+          "url": "https://en.vietnamplus.vn/na-president-calls-for-removal-of-overlapping-regulations-legal-bottlenecks-post356507.vnp",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "ベトナム法務省",
+          "title": "Chu dong xu ly, giam hon 2 nghin van ban qua tong ra soat",
+          "url": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/chu-ong-xu-ly-giam-hon-2-nghin-van-ban-qua-tong-ra-soat-toqppm586c.html",
+          "date": "2026-11-19"
+        }
+      ],
+      "seoTitle": "ベトナム、法令4万3,701本を総点検",
+      "seoDescription": "ベトナムは12月3日、法令4万3,701本の総点検の進み具合を確認した。約1万本が改正・廃止の対象。土地、投資、不動産などで重複解消を急ぐ。進出企業への影響を整理する。",
+      "publishAt": "2026-12-04T15:40:00+09:00",
+      "tags": [
+        "ベトナム",
+        "法令総点検",
+        "国会",
+        "チャン・タイン・マン",
+        "法務省",
+        "規制改革",
+        "土地",
+        "投資"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-legal-document-review-43701-steering-committee-dec-3-2026.png"
+    },
+    {
+      "slug": "vietnam-fdi-jan-nov-2026-registered-58-11-billion-disbursed-26-8-billion",
+      "title": "ベトナムの外国投資、1〜11月の登録額は581億ドル 実行額は268億ドルで5年来の高水準",
+      "country": "ベトナム",
+      "category": "経済",
+      "lead": "ベトナム財務省傘下の統計局（NSO）によると、1〜11月の外国直接投資（FDI）の登録総額は581.1億ドル（約9.3兆円）に達した。新規認可案件の資本は前年同期比72.5%増で、実行額は268億ドル（約4.3兆円）と同じ期間として過去5年で最も多かった。",
+      "summaryHtml": "<ul><li>1〜11月のFDI登録総額は581.1億ドルで、内訳は新規認可315.9億ドル（3,815件）、既存案件の増資180.8億ドル（1,242件）、出資・株式取得84.4億ドル（2,824件）。</li><li>新規認可の登録資本は前年同期比72.5%増、件数は3.2%増だった。</li><li>実行額は13.6%増の268億ドルで、同じ期間として過去5年で最高とされる。</li><li>新規認可の国・地域別は、シンガポール96.9億ドル、韓国58.6億ドル、ルクセンブルク49.9億ドルの順で、日本は17.4億ドル（5.5%）だった。</li><li>産業別では、製造・加工が新規認可の47.8%を占めた。</li></ul>",
+      "bodyHtml": "<h3>登録額と実行額の動き</h3><p>ベトナム通信社（VNA）系のベトナム・プラス（VietnamPlus）は12月3日、統計局（NSO）の発表として、1〜11月の外国投資を伝えた。登録総額は581.1億ドルで、円換算は1ドル＝約160円による。新規認可案件が315.9億ドル（約5.1兆円）、既存案件の増資が180.8億ドル（約2.9兆円）、出資・株式取得が84.4億ドル（約1.3兆円）である。新規認可と増資の合計は496.7億ドルとされる。</p><p>実行額は268億ドルで、前年同期から13.6%増えた。登録額は将来の投資の約束を含む一方、実行額は実際に資金が動いた額であり、同紙は同じ期間として過去5年で最高と説明している。ベトナムネット（VietNamNet）は11月10日に、10月末までの登録額が約550億ドルで17年ぶりの高水準になったと伝えており、1か月で約30億ドル積み上がった計算になる。</p><h3>国・地域別と産業別</h3><p>新規認可案件に投資した83の国・地域のうち、最大はシンガポールの96.9億ドル（約1.5兆円、構成比30.7%）である。韓国が58.6億ドル（18.5%）、ルクセンブルクが49.9億ドル（15.8%）、香港が36.2億ドル（11.4%）、中国が28.9億ドル（9.2%）と続き、日本は17.4億ドル（約2,800億円、5.5%）だった。</p><p>産業別では、製造・加工が150.7億ドルで新規認可の47.8%を占め、運輸・倉庫が51.6億ドル（16.3%）で続いた。新規認可と増資を合わせた産業別でも、製造・加工が262.8億ドルで52.9%を占め、不動産は73.8億ドル（14.9%）だった。ベトナム企業による海外投資は、新規135件で18.8億ドルと前年同期の2.5倍に増えた。</p><h3>日系企業にとっての意味</h3><p>日本の新規認可額は全体の5.5%にとどまり、シンガポールや韓国との差は大きい。ただ、製造・加工への投資が集中する構図は、部材調達や工場運営で日系企業が関わる分野と重なる。投資家の層が広がるなかで、工業団地の用地や人材をめぐる競争が強まる可能性もあるとみられる。今回の数字は登録ベースで、実際の投資実行や雇用にどこまでつながるかは、実行額の推移で確認する必要がある。</p>",
+      "dataFigure": "581億ドル",
+      "dataLabel": "1〜11月のFDI登録総額（約9.3兆円）",
+      "dataSource": "ベトナム統計局（NSO）、ベトナム・プラス、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "シンガポール",
+            "value": 96.9,
+            "display": "96.9億ドル"
+          },
+          {
+            "label": "韓国",
+            "value": 58.6,
+            "display": "58.6億ドル"
+          },
+          {
+            "label": "ルクセン",
+            "value": 49.9,
+            "display": "49.9億ドル"
+          },
+          {
+            "label": "香港",
+            "value": 36.2,
+            "display": "36.2億ドル"
+          },
+          {
+            "label": "中国",
+            "value": 28.9,
+            "display": "28.9億ドル"
+          },
+          {
+            "label": "日本",
+            "value": 17.4,
+            "display": "17.4億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Over 58 bln USD in foreign investment poured into Vietnam in 11 months",
+          "url": "https://en.vietnamplus.vn/over-58-bln-usd-in-foreign-investment-poured-into-vietnam-in-11-months-post356496.vnp",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "VietNamNet",
+          "title": "Vietnam's foreign investment hits 17-year high of nearly $55 billion",
+          "url": "https://vietnamnet.vn/en/vietnam-s-foreign-investment-hits-17-year-high-of-nearly-55-billion-2573473.html",
+          "date": "2026-11-10"
+        }
+      ],
+      "seoTitle": "ベトナムFDI、1〜11月は581億ドル",
+      "seoDescription": "ベトナムの1〜11月のFDI登録額は581.1億ドル、実行額は268億ドルで5年来の高水準。新規認可は72.5%増。国別ではシンガポールが首位、日本は17.4億ドル。",
+      "publishAt": "2026-12-04T15:30:00+09:00",
+      "tags": [
+        "ベトナム",
+        "FDI",
+        "外国直接投資",
+        "統計局",
+        "シンガポール",
+        "製造業",
+        "日本"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-fdi-jan-nov-2026-registered-58-11-billion-disbursed-26-8-billion.png"
+    },
+    {
+      "slug": "singapore-sbf-business-sentiment-index-q3-2026-52-4",
+      "title": "シンガポール企業の景況感指数、7〜9月は52.4に低下 悪化予想は35%に上昇",
+      "country": "シンガポール",
+      "category": "経済",
+      "lead": "シンガポール実業連盟（SBF）が12月3日に公表した7〜9月期の企業調査で、景況感指数は52.4と前期の53.3から0.9ポイント低下した。今後12か月に景気が悪化すると見る企業は35%と前期の32%から増え、中小企業で慎重な見方が目立った。",
+      "summaryHtml": "<ul><li>SBFの四半期全国企業調査（2026年7〜9月期）で、景況感指数（BSI）は52.4となり、前期の53.3から0.9ポイント下がった。</li><li>今後12か月に経済状況が悪化すると見る企業は35%で、前期の32%から上昇した。</li><li>規模別では中小企業の37%、大企業の24%が悪化を予想した。</li><li>調査期間は2026年9月17日〜10月27日で、主要業種の511社が対象。</li><li>先行きの見方が悪化した業種は、教育、ホテル・飲食・宿泊、小売、不動産である。</li></ul>",
+      "bodyHtml": "<h3>調査の概要と結果</h3><p>SBFは企業の景況感を四半期ごとに調べている。新華社と、その配信を載せたマレー・メール（Malay Mail）によると、2026年7〜9月期の景況感指数（Business Sentiment Index）は52.4で、前期の53.3から0.9ポイント低下した。調査は9月17日から10月27日にかけて行われ、主要業種の511社が回答した。結果は12月3日に公表された。</p><p>今後12か月に経済状況が悪化すると見る企業の割合は、前期の32%から35%に上がった。規模別にみると、中小企業では37%に達した一方、大企業は24%にとどまり、10ポイント以上の差がある。景況感の水準そのものは前期から小幅に下がっただけだが、先行きの見方では中小企業の慎重さが際立つ。</p><h3>業種別の動きと読み方</h3><p>両紙は、先行きの見方が悪化した業種として、教育、ホテル・飲食・宿泊、小売、不動産の4つを挙げている。いずれも消費者や来訪者の動きに左右されやすい業種とみられるが、業種別の数字や理由は出典に示されておらず、背景は記事からは分からない。</p><p>SBF自身の発表原文は確認できておらず、ここでの数字は新華社とマレー・メールの報道による。両報道の数字は一致している。</p><h3>日系企業への見方</h3><p>シンガポールに拠点を置く日系企業は、小売や飲食、不動産サービスなど内需に近い分野で事業を展開する例が多い。悪化を予想する企業が増えた分野と重なる場合は、今後の賃料や人件費、消費動向の変化に注意が必要になる。ただし、今回の調査は日系企業に絞ったものではなく、個別の影響は出典からは読み取れない。</p><p>次回の調査で悪化予想の割合が再び上がるのか、あるいは落ち着くのかが、シンガポール企業の慎重姿勢が一時的なものかどうかを見る材料になるとみられる。</p>",
+      "dataFigure": "52.4",
+      "dataLabel": "7〜9月期の景況感指数（前期53.3）",
+      "dataSource": "シンガポール実業連盟（SBF）の調査、新華社、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "4-6月",
+            "value": 53.3,
+            "display": "53.3"
+          },
+          {
+            "label": "7-9月",
+            "value": 52.4,
+            "display": "52.4"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Xinhua",
+          "title": "Singapore business sentiment eases on cautious economic outlook: survey",
+          "url": "https://english.news.cn/20261203/f4e57fd344774b0595a3a8095e741651/c.html",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Singapore business confidence eases as more firms expect economic conditions to worsen, survey finds",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/03/singapore-business-confidence-eases-as-more-firms-expect-economic-conditions-to-worsen-survey-finds/245803",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "シンガポール景況感指数、7〜9月は52.4",
+      "seoDescription": "シンガポール実業連盟の7〜9月期調査で景況感指数は52.4に低下。悪化を予想する企業は35%に増え、中小企業は37%だった。業種別の動きと日系企業への見方を整理する。",
+      "publishAt": "2026-12-04T15:20:00+09:00",
+      "tags": [
+        "シンガポール実業連盟",
+        "SBF",
+        "景況感指数",
+        "中小企業",
+        "シンガポール経済"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sbf-business-sentiment-index-q3-2026-52-4.png"
+    },
+    {
+      "slug": "singapore-uob-kay-hian-azalea-data-breach-mas-raises-alert-dec-2026",
+      "title": "UOBケイヒアンとアザリア、顧客情報が流出 MASは金融業界の警戒水準を引き上げ",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "lead": "シンガポール金融管理局（MAS）は12月3日、証券会社UOBケイヒアン（UOB Kay Hian、UOBKH）と、アザリア・インベストメント・マネジメント（Azalea Investment Management）の2社で顧客の個人情報が持ち出されたとする声明を出し、金融業界の警戒を引き上げた。両社とも顧客資産は安全で、不正取引は確認されていないという。",
+      "summaryHtml": "<ul><li>MASは12月3日、UOBKHとアザリアの2社でシステムへの不正アクセスがあり、顧客の個人情報が持ち出されたと説明した。</li><li>MASによると、両社は顧客資産が安全であることを確認し、事案を封じ込めて影響を受けた顧客に通知し、フォレンジック（デジタル鑑識）の専門家を起用した。不正取引は今のところ確認されていない。</li><li>UOBKHは11月30日に事案を把握した。影響を受けた可能性があるのは約8万5,000人と報じられた。ログインID、パスワード、ワンタイムパスワードが漏れた証拠は見つかっていないという。</li><li>アザリアは11月26日に把握して12月1日に開示した。予備調査では約8万7,000人の投資家と債券保有者に影響の可能性がある。ファンド投資と債券の保有に影響はなく、Astrea債の分配は予定どおり行う。</li><li>MASは、AIツールを使う攻撃者がより大規模かつ高速に攻撃できると指摘し、金融セクターの警戒水準を引き上げた。</li></ul>",
+      "bodyHtml": "<h3>事案の経緯</h3><p>MASは12月3日、メディアの問い合わせに答える形で声明を出した。対象はUOBKHとアザリアの2社で、システムへの不正アクセスにより顧客の個人情報が持ち出されたとしている。MASは両社と協力して根本原因の特定と対策を進めており、顧客資産は安全で、業務は通常どおりだと説明した。声明には、影響を受けた人数やデータの種類は書かれていない。</p><p>人数や日付は両社の開示に基づく報道による。Fintech News Singaporeによると、アザリアは11月26日に侵害を把握して12月1日に開示し、予備調査では約8万7,000人の投資家と債券保有者が影響を受けた可能性がある。UOBKHは11月30日に事案を把握した。N Globeは、シンガポール取引所（SGX）への提出書類に基づくとして、UOBKHの対象者を約8万5,000人と伝え、内訳を電子取引報告書（e-statement）の顧客約8万2,600人と口座開設申込者約2,400人としている。</p><h3>流出した可能性のある情報</h3><p>報道によると、アザリアで流出した可能性があるのは、氏名、連絡先、住所、国民登録証（NRIC）または外国人識別番号（FIN）かパスポートの番号、国籍である。UOBKHについては、Fintech News Singaporeが氏名、識別番号、連絡先、生年月日、取引口座番号、保有銘柄、取引明細などを挙げる一方、N Globeはe-statementの顧客で取引口座番号、信託・証拠金残高、保有銘柄、取引明細、申込者で氏名、識別番号、連絡先と書いている。列挙の範囲が報道ごとに異なるため、詳細は各社の通知で確認する必要がある。</p><p>UOBKHは、ログインID、パスワード、ワンタイムパスワードが漏れた証拠は見つかっていないと説明した。攻撃者の素性や手口は、確認した出典のいずれにも書かれていない。MASがAIを使う攻撃者の脅威に触れたのは一般論であり、今回の2件がAIによるものだとする記述はない。</p><h3>金融業界と日系企業への影響</h3><p>MASは、データが漏れた顧客に対し、ログイン情報や送金を求めるメール、SMS、電話に注意し、詐欺の疑いがあれば金融機関と警察に知らせるよう呼びかけた。氏名や識別番号、取引口座番号といった情報は、なりすましや詐欺的な連絡に使われる恐れがあるため、通知を受けた顧客には慎重な対応が求められる。</p><p>シンガポールで証券口座や債券投資を持つ駐在員や、現地法人の財務担当者は、通知の有無を確認し、不審な連絡に注意する必要がある。今後は、両社による原因の特定と、MASが金融業界全体にどのような対策を求めるかが注目される。</p>",
+      "dataFigure": "約8.5万人",
+      "dataLabel": "UOBケイヒアンで影響を受けた可能性のある人数",
+      "dataSource": "N Globe、2026年12月4日（SGX提出書類に基づくと報道）",
+      "sources": [
+        {
+          "name": "MAS",
+          "title": "MAS Statement in Response to Media Queries Regarding Cybersecurity Incidents at Financial Institutions",
+          "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-statement-in-response-to-media-queries-regarding-cybersecurity-incidents-at-fis",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Fintech News Singapore",
+          "title": "MAS Raises Cyber Alert After Breaches at Azalea and UOB Kay Hian",
+          "url": "https://fintechnews.sg/143175/fintech/cybersecurity-azalea-uob-kay-hian-mas-alert",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "N Globe",
+          "title": "Singapore's UOB Kay Hian reports data breach affecting about 85,000 clients as MAS puts sector on heightened alert",
+          "url": "https://nglobenews.com/en/article/singapore-uob-kay-hian-data-breach-85000-clients-2026-12-03",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "UOBケイヒアンとアザリアで情報流出",
+      "seoDescription": "MASは12月3日、UOBケイヒアンとアザリアの顧客情報流出を受け金融業界の警戒を引き上げた。影響は各約8万5,000人と8万7,000人の可能性。流出情報と注意点を整理する。",
+      "publishAt": "2026-12-04T15:10:00+09:00",
+      "tags": [
+        "UOBケイヒアン",
+        "アザリア",
+        "MAS",
+        "情報流出",
+        "サイバーセキュリティ",
+        "シンガポール",
+        "Astrea債"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-uob-kay-hian-azalea-data-breach-mas-raises-alert-dec-2026.png"
+    },
     {
       "slug": "singapore-starhub-sells-remaining-ensign-stake-temasek-unit-s330-million",
       "title": "スターハブ、サイバー会社エンサインの残り38.92%を売却 買い手はテマセク子会社、3.3億Sドル",

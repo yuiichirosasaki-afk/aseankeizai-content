@@ -1,0 +1,53 @@
+{
+  "slug": "singapore-sbf-business-sentiment-index-q3-2026-52-4",
+  "title": "シンガポール企業の景況感指数、7〜9月は52.4に低下 悪化予想は35%に上昇",
+  "country": "シンガポール",
+  "category": "経済",
+  "lead": "シンガポール実業連盟（SBF）が12月3日に公表した7〜9月期の企業調査で、景況感指数は52.4と前期の53.3から0.9ポイント低下した。今後12か月に景気が悪化すると見る企業は35%と前期の32%から増え、中小企業で慎重な見方が目立った。",
+  "summaryHtml": "<ul><li>SBFの四半期全国企業調査（2026年7〜9月期）で、景況感指数（BSI）は52.4となり、前期の53.3から0.9ポイント下がった。</li><li>今後12か月に経済状況が悪化すると見る企業は35%で、前期の32%から上昇した。</li><li>規模別では中小企業の37%、大企業の24%が悪化を予想した。</li><li>調査期間は2026年9月17日〜10月27日で、主要業種の511社が対象。</li><li>先行きの見方が悪化した業種は、教育、ホテル・飲食・宿泊、小売、不動産である。</li></ul>",
+  "bodyHtml": "<h3>調査の概要と結果</h3><p>SBFは企業の景況感を四半期ごとに調べている。新華社と、その配信を載せたマレー・メール（Malay Mail）によると、2026年7〜9月期の景況感指数（Business Sentiment Index）は52.4で、前期の53.3から0.9ポイント低下した。調査は9月17日から10月27日にかけて行われ、主要業種の511社が回答した。結果は12月3日に公表された。</p><p>今後12か月に経済状況が悪化すると見る企業の割合は、前期の32%から35%に上がった。規模別にみると、中小企業では37%に達した一方、大企業は24%にとどまり、10ポイント以上の差がある。景況感の水準そのものは前期から小幅に下がっただけだが、先行きの見方では中小企業の慎重さが際立つ。</p><h3>業種別の動きと読み方</h3><p>両紙は、先行きの見方が悪化した業種として、教育、ホテル・飲食・宿泊、小売、不動産の4つを挙げている。いずれも消費者や来訪者の動きに左右されやすい業種とみられるが、業種別の数字や理由は出典に示されておらず、背景は記事からは分からない。</p><p>SBF自身の発表原文は確認できておらず、ここでの数字は新華社とマレー・メールの報道による。両報道の数字は一致している。</p><h3>日系企業への見方</h3><p>シンガポールに拠点を置く日系企業は、小売や飲食、不動産サービスなど内需に近い分野で事業を展開する例が多い。悪化を予想する企業が増えた分野と重なる場合は、今後の賃料や人件費、消費動向の変化に注意が必要になる。ただし、今回の調査は日系企業に絞ったものではなく、個別の影響は出典からは読み取れない。</p><p>次回の調査で悪化予想の割合が再び上がるのか、あるいは落ち着くのかが、シンガポール企業の慎重姿勢が一時的なものかどうかを見る材料になるとみられる。</p>",
+  "dataFigure": "52.4",
+  "dataLabel": "7〜9月期の景況感指数（前期53.3）",
+  "dataSource": "シンガポール実業連盟（SBF）の調査、新華社、2026年12月3日",
+  "chart": {
+    "bars": [
+      {
+        "label": "4-6月",
+        "value": 53.3,
+        "display": "53.3"
+      },
+      {
+        "label": "7-9月",
+        "value": 52.4,
+        "display": "52.4"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Xinhua",
+      "title": "Singapore business sentiment eases on cautious economic outlook: survey",
+      "url": "https://english.news.cn/20261203/f4e57fd344774b0595a3a8095e741651/c.html",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Singapore business confidence eases as more firms expect economic conditions to worsen, survey finds",
+      "url": "https://www.malaymail.com/news/singapore/2026/12/03/singapore-business-confidence-eases-as-more-firms-expect-economic-conditions-to-worsen-survey-finds/245803",
+      "date": "2026-12-03"
+    }
+  ],
+  "seoTitle": "シンガポール景況感指数、7〜9月は52.4",
+  "seoDescription": "シンガポール実業連盟の7〜9月期調査で景況感指数は52.4に低下。悪化を予想する企業は35%に増え、中小企業は37%だった。業種別の動きと日系企業への見方を整理する。",
+  "publishAt": "2026-12-04T15:20:00+09:00",
+  "tags": [
+    "シンガポール実業連盟",
+    "SBF",
+    "景況感指数",
+    "中小企業",
+    "シンガポール経済"
+  ],
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sbf-business-sentiment-index-q3-2026-52-4.png"
+}

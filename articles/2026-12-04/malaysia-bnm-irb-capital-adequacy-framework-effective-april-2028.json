@@ -1,0 +1,41 @@
+{
+  "slug": "malaysia-bnm-irb-capital-adequacy-framework-effective-april-2028",
+  "title": "マレーシア中銀、内部格付手法の新資本規制を公表 銀行は2028年4月に適用開始",
+  "country": "マレーシア",
+  "category": "金融・市場",
+  "lead": "マレーシア中央銀行（BNM）は12月1日、信用リスクの内部格付手法（IRB）に関する資本適格性の枠組みを公表した。2028年4月1日に発効し、銀行が内部モデルで資本を計算する際の条件を改める。アウトプット・フロアは7年かけて段階的に導入される。",
+  "summaryHtml": "<ul><li>BNMは2026年12月1日付で、信用リスクの内部格付手法（IRB）に関する資本適格性の枠組み（政策文書）を発出した。</li><li>政策文書は2028年4月1日に発効する。経過措置の一部は2027年10月1日から適用される。</li><li>対象は認可商業銀行、認可イスラム銀行、認可投資銀行、銀行業を主体とする金融持株会社。</li><li>IRBを採用するには、BNMの事前の書面承認が必要で、承認がなければ標準的手法を使う。</li><li>アウトプット・フロアは7年かけて段階的に導入され、通常行・イスラム銀行向けの資本構成要素の枠組みも改訂された。</li></ul>",
+  "bodyHtml": "<h3>何が決まったか</h3><p>BNMは12月1日、政策文書（Capital Adequacy Framework, Internal Ratings-Based Approach for Credit Risk）を発出した。マレーシアのビジネス・トゥデイ（Business Today）は、バーゼルIII（国際的な銀行規制）に沿った改訂だと伝えている。政策文書は2028年4月1日に発効し、第50項の経過措置は2027年10月1日から先に適用される。BNMは、通常行とイスラム銀行向けの資本構成要素の枠組みの改訂版と、よくある質問（FAQ）も同時に公表した。</p><p>適用対象は、認可商業銀行、認可イスラム銀行、認可投資銀行と、銀行業またはイスラム銀行業を主体とする金融持株会社である。内部格付手法（IRB）は、銀行が自らの内部モデルで貸出先の信用度を評価し、必要な資本を計算する方法である。政策文書によると、銀行がIRBを採用できるのはBNMの事前の書面承認を得た後に限られ、承認を得ていない機関は標準的手法を使う。</p><h3>アウトプット・フロアと移行期間</h3><p>ビジネス・トゥデイによると、アウトプット・フロアは7年かけて段階的に導入される。アウトプット・フロアとは、内部モデルを使う銀行の資本要件が、標準的手法で計算した水準を下回りすぎないようにする下限のことで、銀行間の比較をしやすくする狙いがある。フロアの具体的な割合は、確認できた範囲の政策文書の冒頭部分では見つからなかった。資本比率やバッファーの数値、銀行全体への影響額も出典には示されていない。</p><h3>日系企業と今後の焦点</h3><p>マレーシアには日系銀行の現地法人も営業しており、IRBを採用している、あるいは採用を検討している場合は、事前承認の手続きや経過措置への対応が必要になる。ただし、今回の出典に日系銀行への言及はなく、個別の影響は分からない。</p><p>貸出先の企業にとっては、内部モデルの扱いが変わることで、貸出条件や与信枠の判断が変わる可能性がある。ただ、これは規制の一般的な効果であり、実際にどう変わるかは各行の対応次第である。2028年の発効に向け、各行がいつIRBの承認を申請するのか、フロアの水準がどのように示されるのかが注目される。</p>",
+  "dataFigure": "2028年4月1日",
+  "dataLabel": "新しい資本適格性の枠組み（IRB）の発効日",
+  "dataSource": "マレーシア中央銀行（BNM）政策文書、2026年12月1日",
+  "sources": [
+    {
+      "name": "Bank Negara Malaysia",
+      "title": "Capital Adequacy Framework (Internal Ratings-Based Approach for Credit Risk)",
+      "url": "https://www.bnm.gov.my/media/i52pkatm/pd_caf_internal-ratings-based-approach-for-credit-risk_dec2026.pdf",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Business Today",
+      "title": "BNM introduces revised Basel III capital rules, banks have till April 2028 to comply",
+      "url": "https://www.businesstoday.com.my/2026/12/01/bnm-introduces-revised-basel-iii-capital-rules-banks-have-till-april-2028-to-comply/",
+      "date": "2026-12-01"
+    }
+  ],
+  "seoTitle": "マレーシア中銀、IRBの新資本規制を公表",
+  "seoDescription": "マレーシア中銀は12月1日、内部格付手法（IRB）の資本適格性の枠組みを公表した。2028年4月1日に発効し、アウトプット・フロアは7年で段階導入される。内容を整理する。",
+  "publishAt": "2026-12-04T15:50:00+09:00",
+  "tags": [
+    "マレーシア中央銀行",
+    "BNM",
+    "バーゼルIII",
+    "内部格付手法",
+    "資本規制",
+    "銀行",
+    "アウトプット・フロア"
+  ],
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-bnm-irb-capital-adequacy-framework-effective-april-2028.png"
+}

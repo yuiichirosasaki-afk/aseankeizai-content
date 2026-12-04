@@ -1,0 +1,47 @@
+{
+  "slug": "singapore-uob-kay-hian-azalea-data-breach-mas-raises-alert-dec-2026",
+  "title": "UOBケイヒアンとアザリア、顧客情報が流出 MASは金融業界の警戒水準を引き上げ",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "lead": "シンガポール金融管理局（MAS）は12月3日、証券会社UOBケイヒアン（UOB Kay Hian、UOBKH）と、アザリア・インベストメント・マネジメント（Azalea Investment Management）の2社で顧客の個人情報が持ち出されたとする声明を出し、金融業界の警戒を引き上げた。両社とも顧客資産は安全で、不正取引は確認されていないという。",
+  "summaryHtml": "<ul><li>MASは12月3日、UOBKHとアザリアの2社でシステムへの不正アクセスがあり、顧客の個人情報が持ち出されたと説明した。</li><li>MASによると、両社は顧客資産が安全であることを確認し、事案を封じ込めて影響を受けた顧客に通知し、フォレンジック（デジタル鑑識）の専門家を起用した。不正取引は今のところ確認されていない。</li><li>UOBKHは11月30日に事案を把握した。影響を受けた可能性があるのは約8万5,000人と報じられた。ログインID、パスワード、ワンタイムパスワードが漏れた証拠は見つかっていないという。</li><li>アザリアは11月26日に把握して12月1日に開示した。予備調査では約8万7,000人の投資家と債券保有者に影響の可能性がある。ファンド投資と債券の保有に影響はなく、Astrea債の分配は予定どおり行う。</li><li>MASは、AIツールを使う攻撃者がより大規模かつ高速に攻撃できると指摘し、金融セクターの警戒水準を引き上げた。</li></ul>",
+  "bodyHtml": "<h3>事案の経緯</h3><p>MASは12月3日、メディアの問い合わせに答える形で声明を出した。対象はUOBKHとアザリアの2社で、システムへの不正アクセスにより顧客の個人情報が持ち出されたとしている。MASは両社と協力して根本原因の特定と対策を進めており、顧客資産は安全で、業務は通常どおりだと説明した。声明には、影響を受けた人数やデータの種類は書かれていない。</p><p>人数や日付は両社の開示に基づく報道による。Fintech News Singaporeによると、アザリアは11月26日に侵害を把握して12月1日に開示し、予備調査では約8万7,000人の投資家と債券保有者が影響を受けた可能性がある。UOBKHは11月30日に事案を把握した。N Globeは、シンガポール取引所（SGX）への提出書類に基づくとして、UOBKHの対象者を約8万5,000人と伝え、内訳を電子取引報告書（e-statement）の顧客約8万2,600人と口座開設申込者約2,400人としている。</p><h3>流出した可能性のある情報</h3><p>報道によると、アザリアで流出した可能性があるのは、氏名、連絡先、住所、国民登録証（NRIC）または外国人識別番号（FIN）かパスポートの番号、国籍である。UOBKHについては、Fintech News Singaporeが氏名、識別番号、連絡先、生年月日、取引口座番号、保有銘柄、取引明細などを挙げる一方、N Globeはe-statementの顧客で取引口座番号、信託・証拠金残高、保有銘柄、取引明細、申込者で氏名、識別番号、連絡先と書いている。列挙の範囲が報道ごとに異なるため、詳細は各社の通知で確認する必要がある。</p><p>UOBKHは、ログインID、パスワード、ワンタイムパスワードが漏れた証拠は見つかっていないと説明した。攻撃者の素性や手口は、確認した出典のいずれにも書かれていない。MASがAIを使う攻撃者の脅威に触れたのは一般論であり、今回の2件がAIによるものだとする記述はない。</p><h3>金融業界と日系企業への影響</h3><p>MASは、データが漏れた顧客に対し、ログイン情報や送金を求めるメール、SMS、電話に注意し、詐欺の疑いがあれば金融機関と警察に知らせるよう呼びかけた。氏名や識別番号、取引口座番号といった情報は、なりすましや詐欺的な連絡に使われる恐れがあるため、通知を受けた顧客には慎重な対応が求められる。</p><p>シンガポールで証券口座や債券投資を持つ駐在員や、現地法人の財務担当者は、通知の有無を確認し、不審な連絡に注意する必要がある。今後は、両社による原因の特定と、MASが金融業界全体にどのような対策を求めるかが注目される。</p>",
+  "dataFigure": "約8.5万人",
+  "dataLabel": "UOBケイヒアンで影響を受けた可能性のある人数",
+  "dataSource": "N Globe、2026年12月4日（SGX提出書類に基づくと報道）",
+  "sources": [
+    {
+      "name": "MAS",
+      "title": "MAS Statement in Response to Media Queries Regarding Cybersecurity Incidents at Financial Institutions",
+      "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-statement-in-response-to-media-queries-regarding-cybersecurity-incidents-at-fis",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Fintech News Singapore",
+      "title": "MAS Raises Cyber Alert After Breaches at Azalea and UOB Kay Hian",
+      "url": "https://fintechnews.sg/143175/fintech/cybersecurity-azalea-uob-kay-hian-mas-alert",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "N Globe",
+      "title": "Singapore's UOB Kay Hian reports data breach affecting about 85,000 clients as MAS puts sector on heightened alert",
+      "url": "https://nglobenews.com/en/article/singapore-uob-kay-hian-data-breach-85000-clients-2026-12-03",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "UOBケイヒアンとアザリアで情報流出",
+  "seoDescription": "MASは12月3日、UOBケイヒアンとアザリアの顧客情報流出を受け金融業界の警戒を引き上げた。影響は各約8万5,000人と8万7,000人の可能性。流出情報と注意点を整理する。",
+  "publishAt": "2026-12-04T15:10:00+09:00",
+  "tags": [
+    "UOBケイヒアン",
+    "アザリア",
+    "MAS",
+    "情報流出",
+    "サイバーセキュリティ",
+    "シンガポール",
+    "Astrea債"
+  ],
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-uob-kay-hian-azalea-data-breach-mas-raises-alert-dec-2026.png"
+}
