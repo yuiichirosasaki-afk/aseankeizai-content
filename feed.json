@@ -1,7 +1,112 @@
 {
-  "generatedAt": "2026-12-04T16:23:55+09:00",
+  "generatedAt": "2026-12-04T20:23:49+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-harbolnas-2026-dec-10-16-target-rp40-trillion",
+      "title": "インドネシアのネット通販祭り、12月10〜16日 取引額の目標は40兆ルピア（約3,500億円）",
+      "country": "インドネシア",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "インドネシアのブディ・サントソ貿易相は12月4日、全国オンラインショッピングデー「ハルボルナス（Harbolnas）」を12月10〜16日の7日間開くと発表した。取引額の目標は40兆ルピア（約3,500億円）で、2025年の実績36.4兆ルピアから最大10%の増加を見込む。国産品の販売促進を前面に出している。",
+      "summaryHtml": "<ul><li>貿易省は12月4日、ジャカルタで記者会見を開き、Harbolnas 2026を12月10〜16日の7日間で実施すると発表した（Kontan）。</li><li>取引額の目標は40兆ルピア。2025年の実績は36.4兆ルピアで、約5〜10%の増加を見込む。</li><li>7日間のうち6日は国産品の取引促進に充てる。テーマは国産を選んでヌサンタラへ（Pilih Lokal untuk Nusantara）である。</li><li>参加者は1,200社を超える。今年は観光、交通、ゲームなどのデジタル娯楽にも対象を広げた。</li><li>貿易省は、祭りの期間と開かなかった場合を比べて、実際の押し上げ効果を測る計算を用意する。</li></ul>",
+      "bodyHtml": "<h3>発表の中身</h3><p>インドネシア経済紙Kontanによると、貿易省（Kemendag）は12月4日にジャカルタで記者会見を開き、Harbolnas 2026の概要を示した。HarbolnasはHari Belanja Online Nasional（全国オンラインショッピングデー）の略で、貿易省、経済調整省、関係省庁、電子商取引協会（idEA）が共同で進める年末のネット通販の販売期間である。期間は12月10〜16日の7日間で、うち6日は国産品の取引を促すために使う。取引額の目標は40兆ルピアで、2025年の実績36.4兆ルピアを約5〜10%上回る水準にあたる。円換算は1ドル＝約18,400ルピア、約160円による概算で、40兆ルピアは約3,500億円、36.4兆ルピアは約3,200億円となる。</p><p>参加するのは1,200社超で、申し込みは11月28日に締め切られた。今年は商品の販売に加えて、観光サービス、交通、ゲームを含むデジタル娯楽が対象に入る。販売経路としては、オンライン旅行代理店（OTA）、配車アプリ、ソーシャルコマースが挙がった。2026年貿易相規則第19号を根拠に、各プラットフォームに国産品専用のページを設けるよう促す。割引は最大50%とされている。ブディ貿易相は「Harbolnas 2026が経済成長を後押しし、国産品を自国の主役にする」と述べ、2026年第4四半期の成長への寄与に期待を示した。</p><h3>効果をどう測るか</h3><p>貿易省は同日の別の取材で、祭りの終了後に結果を計算し、40兆ルピアに届いたかを確かめると説明した。あわせて、期間中の取引と、祭りがなかった場合の取引を比べる計算も用意するという。目的は、買い物が別の時期から移っただけなのか、新しい需要なのかを見分けることである。貿易相は、前年は単なる移動ではないと確認できた、祭りがなければ購買力はより低かったと主張している。この点は貿易省の説明であり、記事は算定の方法や公表の時期を示していない。</p><p>貿易省は、飲食品、ファッション、工芸品の中小零細事業者を対象に、学生500人を含む研修と支援（事業者番号NIB、国家規格SNI、製品デザイン）も用意している。</p><h3>日系企業にとっての見方</h3><p>インドネシアのネット通販では、国産品を軸にした販売促進が政策として進んでいる。日系のメーカーや小売、物流にとっては、現地で製造・調達した商品をどう位置づけるかが、掲載や集客の条件になる可能性がある。目標が前年比で最大10%増にとどまることから、足元の消費は慎重とみる向きもあるが、記事はその点に触れていない。実績の発表で、取引額が目標に届いたか、増加分のうち新規の需要がどれだけかが注目される。</p>",
+      "dataFigure": "40兆ルピア",
+      "dataLabel": "Harbolnas 2026の取引額目標（2025年実績36.4兆ルピア）",
+      "dataSource": "インドネシア貿易省（Kontan報道）、2026年12月4日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2025実績",
+            "value": 36.4,
+            "display": "36.4兆"
+          },
+          {
+            "label": "2026目標",
+            "value": 40,
+            "display": "40兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Harbolnas 2026 Bidik Transaksi Rp 40 Triliun, Naik hingga 10%",
+          "url": "https://industri.kontan.co.id/news/harbolnas-2026-bidik-transaksi-rp-40-triliun-naik-hingga-10",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Kontan",
+          "title": "Kemendag Siapkan Hitung-Hitungan untuk Ukur Dampak Riil Harbolnas 2026",
+          "url": "https://industri.kontan.co.id/news/kemendag-siapkan-hitung-hitungan-untuk-ukur-dampak-riil-harbolnas-2026",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "インドネシア、12月10〜16日にネット通販祭り",
+      "seoDescription": "インドネシア貿易省は12月10〜16日にオンラインショッピングデーHarbolnasを開く。取引額の目標は40兆ルピアで、国産品の促進を前面に出す。日系企業への影響を整理する。",
+      "publishAt": "2026-12-04T21:05:00+09:00",
+      "tags": [
+        "インドネシア",
+        "Harbolnas",
+        "ハルボルナス",
+        "貿易省",
+        "ブディ・サントソ",
+        "idEA",
+        "ネット通販",
+        "国産品"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-harbolnas-2026-dec-10-16-target-rp40-trillion.png"
+    },
+    {
+      "slug": "vietnam-rating-upgrade-corporate-funding-cost-0-6-point-vnexpress-dec-2026",
+      "title": "ベトナム格上げで外貨借入コスト約0.6ポイント低下 専門家の試算、投資適格でさらに0.8ポイント",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "articleType": "analysis",
+      "lead": "ベトナムの経済紙VnExpressは12月4日、国家信用格付けの引き上げが企業の資金調達に及ぼす影響を報じた。専門家は、Moody'sの格上げ（Ba2からBa1）で外貨建ての借入コストが理論上は約0.6ポイント下がり、投資適格に届けばさらに0.8ポイント下がるとみる。現地で事業を持つ日系企業にも関わる動きである。",
+      "summaryHtml": "<ul><li>Moody'sは11月末、ベトナムの格付けをBa2からBa1へ引き上げた。見通しは安定的で、投資適格まで1段階にある（VnExpress、VietnamPlus）。</li><li>VnExpressによると、S&PとFitchはBB+、日本の格付投資情報センター（R&I）は2026年10月初めにBBB-へ引き上げており、4社の見通しはいずれも安定的である。</li><li>専門家は、外貨建ての借入コストがMoody'sの格上げ分で約0.6ポイント下がりうるとみる。投資適格に上がれば、さらに0.8ポイント下がるという。</li><li>記事は、一部の国内銀行が外貨で調達した金利を6.2%、企業が通常払う水準を6〜8%と伝えている。</li><li>政府は2030年までに国家格付けを投資適格へ引き上げる目標を掲げている（VnExpress）。</li></ul>",
+      "bodyHtml": "<h3>格付けの現在地</h3><p>ベトナムの国家格付けについては、Moody's Ratings（ムーディーズ）が11月27日（ダウ・ジョーンズ配信の日付）に、Ba2からBa1へ1段階引き上げた。ベトナム通信社系のVietnamPlusによれば、Moody'sは制度の質と政策の実効性の改善、とりわけガバナンスの前進を主因に挙げた。同じ報道では、2026年1〜9月の実質GDP成長率が9%（2025年通年は8%）、1〜10月の外国直接投資の登録額が前年同期比74%増とされている。見通しは、ダウ・ジョーンズによるとポジティブから安定的へ変わった。Moody'sは、データの質と透明性、金融システムでの急速な信用拡大と高いレバレッジを懸念材料として残している。</p><p>VnExpressは12月4日付の記事で、他社の評価も並べた。S&PとFitchはいずれもBB+、R&Iは2026年10月初めにBBB-へ引き上げたと記している。記事は変更前の格付けを示していない。4社とも見通しは安定的で、記事は、主要な格付け会社が見通しをそろえるのは初めてだという専門家の見方を紹介している。Ba1とBB+は、投資適格まで1段階手前の位置にある。</p><h3>企業の資金調達に何が起きるか</h3><p>記事によると、VIS Ratings（ベトナムの格付け会社）のチャン・レ・ミン（Trần Lê Minh）社長は、外貨建ての借入コストはMoody'sの格上げだけで理論上は約0.6ポイント下がり、投資適格に上がれば追加で0.8ポイント下がると述べた。記事のリード文は、コストの低下幅を1〜2ポイントとしている。実際の金利は、企業の財務や市場環境で決まるため、この数字は目安にとどまる。記事は参考値として、一部の国内銀行が外貨で調達した金利が6.2%、企業が通常払う水準が6〜8%であることも挙げている。</p><p>FiinGroup（ベトナムの金融情報会社）のグエン・クアン・トゥアン（Nguyễn Quang Thuân）会長は、国の格付けが国内企業の格付けの上限として働くと説明した。上限が上がれば、年金基金や保険会社といった機関投資家に資金を求めやすくなるという。HDBankのキム・ビョンホ（Kim Byoungho）会長は、格付けの向上で銀行の資金調達コストが下がり、より長い期間の資金を調達でき、海外の投資家に近づけたと述べた。一方でミン氏は、格付け会社は関連会社間の取引や資金の目的外の使い方を細かく見ると指摘し、企業統治に問題があれば格付けは大きく下がりうると注意を促した。</p><h3>日系企業にとっての見方と今後</h3><p>トゥアン氏は企業に、国の格上げを待たずに自社の格付けの準備を始めることを勧めている。取締役会で12〜24か月の資金計画をつくること、借り換えを早めに進めること、返済期限を分散すること、監査と情報開示の質を高めることなどが挙がった。ベトナムに現地法人や合弁を持つ日系企業にとっても、現地通貨や外貨での調達条件、取引先の信用力の見方が変わる可能性がある。ただし、金利への波及には時間がかかるとみられ、いまの段階で調達条件がどこまで動くかは分からない。</p><p>政府は2030年までに国家格付けを投資適格へ引き上げる目標を掲げる。次の焦点は、S&PとFitchが追随して格上げするか、そしてMoody'sが残した懸念であるデータの質や金融システムの健全性にどう対応するかである。注目されるのは、格上げで広がった資金の入り口を、企業統治の改善と結びつけられるかどうかである。</p>",
+      "dataFigure": "約0.6ポイント",
+      "dataLabel": "Moody's格上げによる外貨借入コスト低下の理論値",
+      "dataSource": "VnExpress、2026年12月4日",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Doanh nghiệp lợi gì khi Việt Nam được nâng hạng tín nhiệm quốc gia?",
+          "url": "https://vnexpress.net/doanh-nghiep-loi-gi-khi-viet-nam-duoc-nang-hang-tin-nhiem-quoc-gia-5152050.html",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Moody's upgrades Vietnam's rating to Ba1, outlook stable",
+          "url": "https://en.vietnamplus.vn/moodys-upgrades-vietnams-rating-to-ba1-outlook-stable-post356340.vnp",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "Dow Jones（Morningstar掲載）",
+          "title": "Moody's Upgrades Vietnam's Sovereign Rating to Ba1",
+          "url": "https://www.morningstar.com/news/dow-jones/202611272026/moodys-upgrades-vietnams-sovereign-rating-to-ba1",
+          "date": "2026-11-27"
+        }
+      ],
+      "seoTitle": "ベトナム格上げで企業の借入コストは下がるか",
+      "seoDescription": "Moody'sがベトナムをBa1へ引き上げた。専門家は外貨借入コストが約0.6ポイント下がるとみる。S&P、Fitch、R&Iの格付けと、企業・日系企業への影響を整理する。",
+      "publishAt": "2026-12-04T20:55:00+09:00",
+      "tags": [
+        "ベトナム",
+        "ムーディーズ",
+        "国家格付け",
+        "VnExpress",
+        "VIS Ratings",
+        "FiinGroup",
+        "HDBank",
+        "R&I",
+        "投資適格"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-rating-upgrade-corporate-funding-cost-0-6-point-vnexpress-dec-2026.png"
+    },
     {
       "slug": "philippines-national-government-debt-end-october-2026-p19-95-trillion-record",
       "title": "フィリピンの国の債務、10月末は19.95兆ペソで過去最高 政府計画の19.77兆ペソを上回る",
