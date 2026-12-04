@@ -1,0 +1,66 @@
+{
+  "slug": "singapore-pm-wong-contests-us-tariff-up-to-20-percent-misguided",
+  "title": "シンガポール首相、米の最大20%関税案を不当と批判 公式手続きで反論へ",
+  "country": "シンガポール",
+  "category": "貿易・物流",
+  "lead": "シンガポールのローレンス・ウォン首相は11月30日、米国が示した最大20%の関税案について、根拠は誤りだと批判し、米国の公式な手続きに沿って争う考えを示した。米国の関税は理由が変わるたびに税率が上がっていると指摘した。",
+  "summaryHtml": "<ul><li>ウォン首相（財務相を兼務）は11月30日、オンラインの動画で、米国の最大20%の関税案を残念で不当だと批判した（マレー・メール）。</li><li>首相によると、米国の関税は、いわゆる『解放の日』後の基本10%が米最高裁に無効とされたあと、強制労働を理由に12.5%となり、今回は過剰生産能力を理由に最大20%が提案された（同）。</li><li>首相は、過剰生産能力という米側の主張は誤りだと述べ、米国の手続きに沿って反論するとした。新たな関税は早くても1月の発効とされる（AFP）。</li><li>米国とは20年以上前から自由貿易協定（FTA）があり、本来は関税ゼロのはずだと述べた（マレー・メール）。</li><li>首相は、互恵貿易協定（ART）など交渉による取り決めに触れた一方、より低い税率のために経済・貿易政策の決定権や国民の福祉を損なうことはしないと述べた（AFP）。</li></ul>",
+  "bodyHtml": "<h3>首相が示した反論</h3><p>マレー・メール（Malay Mail）によると、ウォン首相は11月30日の動画メッセージで、米国の動きを \"disappointing and unjustified\"（残念で不当）と評し、長年の友人であり経済上のパートナーである国に期待する行動ではないと述べた。AFP通信（ニュー・ストレーツ・タイムズが転載）は、首相が過剰生産能力という米側の主張を \"misguided and wrong\"（誤りで的外れ）と退けたと伝えた。米通商代表部（USTR）の報告書は、シンガポールが公正で市場に基づく競争をゆがめていると指摘している。</p><p>首相は、経常黒字は金融センターとしての役割や人口構成を反映したもので、国内総生産（GDP）に対する黒字の比率は20年前のピークからすでに下がっていると説明した。これらの主張はシンガポール経済の仕組みへの表面的な理解を映していると述べた。</p><h3>関税の理由が変わってきた経緯</h3><p>マレー・メールによれば、首相は米国の関税の経緯を整理した。まず、いわゆる『解放の日』後に基本の関税10%が課されたが、米最高裁が無効とした。その後、強制労働を理由にシンガポールへの税率が12.5%に引き上げられ、今回は過剰生産能力を理由に最大20%が提案された。首相は、理由は変わり続けるのに関税の壁は高くなり続けていると述べた。</p><p>ネーション（The Nation、タイ）によると、米国は通商法301条の調査で、タイに最大18%、シンガポールに最大20%（協議の結果次第で10%に下がりうる）、ベトナムに最大35%（同20%）を提案している。本紙は11月26日付で、シンガポールへの案と、協定交渉が進めば10%になりうることを報じた。意見書の期限は2027年1月5日、公聴会は1月25日にワシントンで始まる予定とされる。</p><h3>交渉の余地と企業への見方</h3><p>首相は、米国の調査結果に異議を申し立てる手続きがあり、強く主張していくと述べた（AFP）。マレー・メールによると、互恵貿易協定（ART）などの交渉による取り決めを探る可能性にも触れた。ただし、AFPによれば、首相は、低い関税率を得るために経済・貿易政策を自ら決める力や国民の福祉を損なうことはしないとも述べ、国民にこれが新しい現実だと理解するよう求めた。</p><p>案はまだ確定しておらず、最終的な税率と発効の時期は、意見聴取と交渉の結果に左右される。シンガポールを地域統括や製造の拠点とし、米国向けに輸出する日系企業では、税率の確定時期が価格や調達の計画に影響するとみられる。米国との協議の進み方と、1月の公聴会に向けた各国の動きが注目される。</p>",
+  "dataFigure": "最大20%",
+  "dataLabel": "米国がシンガポールに提案した関税率の上限（現行は12.5%）",
+  "dataSource": "マレー・メール、2026年11月30日",
+  "chart": {
+    "bars": [
+      {
+        "label": "基本税率",
+        "value": 10,
+        "display": "10%"
+      },
+      {
+        "label": "強制労働",
+        "value": 12.5,
+        "display": "12.5%"
+      },
+      {
+        "label": "過剰能力案",
+        "value": 20,
+        "display": "20%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "'Disappointing and unjustified': Singapore PM Lawrence Wong hits out at proposed US tariffs of up to 20pc",
+      "url": "https://www.malaymail.com/news/singapore/2026/11/30/disappointing-and-unjustified-singapore-pm-lawrence-wong-hits-out-at-proposed-us-tariffs-of-up-to-20pc/245401",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "New Straits Times（AFP）",
+      "title": "Singapore PM says will contest US findings on tariff hike",
+      "url": "https://www.nst.com.my/amp/business/corporate/2026/11/1589524/singapore-pm-says-will-contest-us-findings-tariff-hike",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "The Nation",
+      "title": "Over half of Thai exports to US by value would escape November tariff plan, economist says",
+      "url": "https://www.nationthailand.com/business/40073946",
+      "date": "2026-11-26"
+    }
+  ],
+  "seoTitle": "シンガポール首相、米の関税案に反論",
+  "seoDescription": "シンガポールのウォン首相は11月30日、米国の最大20%の関税案を不当と批判し、公式手続きで争う考えを示した。関税の経緯、ART交渉の可能性、企業への見方を整理する。",
+  "publishAt": "2026-12-04T11:00:00+09:00",
+  "tags": [
+    "シンガポール",
+    "ローレンス・ウォン",
+    "米国関税",
+    "通商法301条",
+    "USTR",
+    "互恵貿易協定",
+    "過剰生産能力"
+  ],
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-pm-wong-contests-us-tariff-up-to-20-percent-misguided.png"
+}
