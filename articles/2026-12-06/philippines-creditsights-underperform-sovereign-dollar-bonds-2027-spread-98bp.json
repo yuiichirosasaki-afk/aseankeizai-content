@@ -1,0 +1,47 @@
+{
+  "slug": "philippines-creditsights-underperform-sovereign-dollar-bonds-2027-spread-98bp",
+  "title": "CreditSights、フィリピン国債の弱気維持 平均スプレッド98bpはリスク織り込み不足と指摘",
+  "country": "フィリピン",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "調査会社CreditSightsは2027年の新興国ソブリン見通しで、フィリピンのドル建て国債の投資判断のアンダーパフォームを据え置いた。スプレッドは平均98ベーシスポイントで、成長鈍化や物価高のリスクを十分に織り込んでいないとみる。",
+  "summaryHtml": "<ul><li>CreditSightsは2027年の新興国ソブリン信用見通しで、フィリピンのドル建て国債のアンダーパフォームを維持した。</li><li>国債のスプレッド（米国債などとの利回り差）は残存期間をならして平均98ベーシスポイント。同社は下振れリスクを十分に反映していないとみる。</li><li>7〜9月期の実質GDPは2.1%増にとどまり、2027年の経常赤字はGDP比3.6%と予測する。</li><li>11月の物価上昇率は7.4%（10月は7.8%）で、中央銀行の政策金利は5.50%。同社は実質金利が大幅なマイナスだと指摘する。</li><li>フィッチ・レーティングスは格付けBBBを維持しつつ、見通しをネガティブにしている。</li></ul>",
+  "bodyHtml": "<h3>何が示されたか</h3><p>フィリピン紙フィリピン・スター（The Philippine Star）が12月6日付で報じたところによると、調査会社CreditSightsは2027年の新興国ソブリン信用見通しで、フィリピンのドル建て国債に対するアンダーパフォームの推奨を維持した。現在の債券価格が、経済の抱えるリスクを十分に映していないというのが理由である。同社が示した国債スプレッド（同程度の満期の米国債などに対する上乗せ利回り）は、満期をならして平均98ベーシスポイント（1.0ポイント弱）だった。同社は、スプレッドが狭すぎるとの見方を示している。なお、これは同社の見解であり、本紙として個別の債券の売買を勧めるものではない。</p><h3>同社が挙げる3つの懸念</h3><p>1つ目は成長の鈍化である。記事によると、7〜9月期の実質GDP成長率は2.1%で、公共インフラ事業をめぐる汚職問題を受けた公共投資の停滞が背景にあるという。同社は、公共投資の混乱が中期の成長を損ない、周辺国に対する成長面の優位が薄れる可能性を警告している。2つ目は対外収支である。2027年の経常赤字をGDP比3.6%と予測し、外貨準備は短期対外債務の約2倍で、この比率は2020年以降低下してきたと指摘する。燃料や商品の輸入コストの上昇が、サービス輸出・観光・海外送金の回復を上回るとの見方も示した。</p><p>3つ目は物価と金融政策だ。11月の物価上昇率は7.4%で、10月の7.8%から鈍化したが、政府の目標である2〜4%を9か月連続で上回った。中央銀行（BSP）は4回連続で利上げし、政策金利は5.50%である。単純に引き算すると実質金利は約マイナス1.9ポイントで、同社は、政策は物価高に対してなお十分に引き締め的とは言えないと指摘している。フィッチ・レーティングス（Fitch Ratings）は格付けをBBBに据え置いたまま、見通しをネガティブに変更している。マニラ・ブレティンによると、この変更は4月20日だった。</p><h3>日系企業・投資家への見方</h3><p>ペソは12月3日に1ドル＝64.148ペソで引け、5営業日続けて下落した。フィリピン・スターによると、最安の終値は10月27日の64.17ペソで、BSPは12月17日に金融政策を決める。ドル建て債の需給や市場の評価が悪化すれば、政府や国営企業、民間企業の外貨調達コストの上昇につながる可能性がある。現地に進出する日系企業にとっては、ペソ安による円建て収益の目減りや、輸入原材料コストの上昇への備えが引き続き課題となる。もっとも、この判断はあくまで一社の見方で、他の機関が同じ判断を示すとは限らない。12月17日のBSP会合の結果と、2027年の公共投資の執行が、見通しを左右するとみられる。</p>",
+  "dataFigure": "98bp",
+  "dataLabel": "フィリピンのドル建て国債の平均スプレッド（CreditSights）",
+  "dataSource": "フィリピン・スター、2026年12月6日",
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "Government dollar bonds may underperform next year",
+      "url": "https://www.philstar.com/business/2026/12/06/2574832/government-dollar-bonds-may-underperform-next-year",
+      "date": "2026-12-06"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "Peso slumps back to 64:$1 territory",
+      "url": "https://www.philstar.com/business/2026/12/04/2574417/peso-slumps-back-641-territory",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Manila Bulletin",
+      "title": "Barclays stays bearish on Philippine bonds after Fitch turns negative",
+      "url": "https://mb.com.ph/2026/04/21/barclays-stays-bearish-on-philippine-bonds-after-fitch-turns-negative",
+      "date": "2026-04-21"
+    }
+  ],
+  "seoTitle": "フィリピン国債、CreditSightsが弱気維持",
+  "seoDescription": "CreditSightsはフィリピンのドル建て国債のアンダーパフォームを維持。スプレッドは平均98bpで、成長鈍化と物価高のリスクを織り込んでいないと指摘した。",
+  "tags": [
+    "フィリピン",
+    "CreditSights",
+    "ドル建て国債",
+    "フィッチ・レーティングス",
+    "BSP",
+    "ペソ",
+    "スプレッド"
+  ],
+  "publishAt": "2026-12-06T07:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-creditsights-underperform-sovereign-dollar-bonds-2027-spread-98bp.png"
+}

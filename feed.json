@@ -1,7 +1,180 @@
 {
-  "generatedAt": "2026-12-05T21:22:13+09:00",
+  "generatedAt": "2026-12-06T06:25:09+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-komdigi-urges-google-fix-rupiah-rate-error-rp18800-vs-rp18400",
+      "title": "インドネシア政府、Googleに為替表示の是正要請 1ドル18,800ルピア表示は実勢と乖離",
+      "country": "インドネシア",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "インドネシアの通信デジタル省は12月5日、Googleの為替表示が1ドル＝18,800ルピアと実勢から外れていたとして、是正を求めたと明らかにした。誤表示は繰り返し起きており、再発すれば制裁もあり得ると警告した。",
+      "summaryHtml": "<ul><li>Googleの通貨表示は1ドル＝18,800ルピアを示していたが、中央銀行（BI）は3日午後の実勢を約18,400ルピアとしていた。</li><li>通信デジタル省のアンガ・ラカ・プラボウォ副大臣は、プラットフォームに是正を求めたと5日に語った。誤りが繰り返し起きているためという。</li><li>是正されず再発すれば制裁があり得ると述べた。</li><li>BIの担当者は4日、ルピアの実勢は18,800ルピアではないと説明し、安定の要因として外国資金の流入と為替介入を挙げた。</li></ul>",
+      "bodyHtml": "<h3>何が起きたか</h3><p>国営アンタラ通信（ANTARA）によると、グーグルの通貨換算表示で、ルピアが1ドル＝18,800ルピアと示されていた。中央銀行のインドネシア銀行（BI）が3日午後に示した実勢は約18,400ルピアで、表示は約400ルピア離れていた。この表示は4日にSNSで話題になった。通信デジタル省（Kemkomdigi）のアンガ・ラカ・プラボウォ（Angga Raka Prabowo）副大臣は5日、アンタラの取材に対し、プラットフォーム側に不具合の是正を求めたと確認した。理由は、同様の誤りが繰り返し起きているためだという。是正がなされず再び誤りが起きれば制裁を科す、との姿勢も示した。</p><p>BIのエルウィン・グナワン・フタペア（Erwin Gunawan Hutapea）氏は4日、ルピアの水準は流布している情報のような18,800ルピアではないと述べた。アンタラによれば、BIはルピアの安定の理由として、国債や中銀証券への外国資金の流入と、為替市場への協調介入を挙げている。換算の目安として、1ドルを約160円とすると、1万ルピアは約87円になる。</p><h3>過去にも同種の誤りがあった</h3><p>同種の問題は過去にもあった。2025年2月には、グーグル検索でルピアが1ドル＝8,170.65ルピアと表示され、当時のネザル・パトリア副大臣が、同社が是正に動いたと述べた。アンタラによると、グーグルはその際、サードパーティーの換算データが原因だと説明している。当時の1月31日の市場の終値は1ドル＝16,305ルピアだった。今回の実勢約18,400ルピアは、当時よりドルが約13%高い水準にあたる（本紙の計算）。今回、グーグルがどう答えたかは、確認した記事には書かれていない。</p><h3>制裁の枠組みと企業への影響</h3><p>アンタラによると、電子システム運営者（PSE）に対しては、警告や説明の要請を経て制裁に進む手続きがあり。インドネシアでサービスを提供する海外のプラットフォーム事業者にとっては、表示や配信するデータの正確性が規制対応の対象になりうることを示す事例といえる。日系企業にとっては、ルピアの変動が大きい局面で、社内の予算や送金の換算に検索サービスの表示をそのまま使うことのリスクが改めて浮き彫りになった。換算には、BIが公表する基準レートや取引銀行のレートを使うのが無難とみられる。今後は、グーグルが実際に表示を直すかどうかと、同省が制裁に踏み込むかどうかが焦点となる。</p>",
+      "dataFigure": "18,800",
+      "dataLabel": "Googleの表示（1ドル当たりルピア）。BIの3日午後の実勢は約18,400",
+      "dataSource": "アンタラ通信、2026年12月5日",
+      "chart": {
+        "bars": [
+          {
+            "label": "BI実勢",
+            "value": 18400,
+            "display": "18,400"
+          },
+          {
+            "label": "G表示",
+            "value": 18800,
+            "display": "18,800"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ANTARA",
+          "title": "Indonesia urges Google to fix recurring rupiah exchange rate error",
+          "url": "https://en.antaranews.com/news/447719/indonesia-urges-google-to-fix-recurring-rupiah-exchange-rate-error",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "ANTARA",
+          "title": "Kemkomdigi: Google perbaiki kesalahan informasi nilai tukar rupiah",
+          "url": "https://www.antaranews.com/berita/4623046/kemkomdigi-google-perbaiki-kesalahan-informasi-nilai-tukar-rupiah",
+          "date": "2025-02-03"
+        }
+      ],
+      "seoTitle": "インドネシア、Googleにルピア表示の是正要請",
+      "seoDescription": "インドネシア通信デジタル省は、1ドル18,800ルピアと表示したGoogleに是正を要請した。BIの実勢は約18,400ルピアで、再発すれば制裁もあり得ると警告した。",
+      "tags": [
+        "インドネシア",
+        "Google",
+        "ルピア",
+        "通信デジタル省",
+        "インドネシア銀行",
+        "アンガ・ラカ・プラボウォ",
+        "為替"
+      ],
+      "publishAt": "2026-12-06T07:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-komdigi-urges-google-fix-rupiah-rate-error-rp18800-vs-rp18400.png"
+    },
+    {
+      "slug": "malaysia-klci-dec-4-2026-1582-down-0-85-percent-fourth-straight-loss",
+      "title": "マレーシアKLCI、0.85%安の1,582.41 4日続落 KOSPI急落など域内株安に連れ安",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "マレーシアの代表株価指数FBM KLCIは12月4日、前日比0.85%安の1,582.41で取引を終え、4営業日続落した。韓国のKOSPIが5%超下げるなど域内の株式が軒並み売られ、リンギも1年ぶり安値圏にある。週間では0.43%下落し、月曜の上げ幅を打ち消した。",
+      "summaryHtml": "<ul><li>FBM KLCIは12月4日、13.64ポイント（0.85%）安の1,582.41で引けた。4営業日続落で、週間の下げ幅は6.83ポイント（0.43%）。</li><li>値下がりは747銘柄、値上がりは337銘柄。売買は29.8億株、22.5億リンギ（約880億円）だった。</li><li>域内は軒並み安で、KOSPIは5.01%安、日経平均は2.7%安、台湾加権指数は2.57%安となった。</li><li>リンギは0.34%安の1ドル＝4.1840リンギと1年ぶり安値圏で、年初来では約3%安となっている。</li></ul>",
+      "bodyHtml": "<h3>4日続落、週間でも下落</h3><p>マレーシア紙ザ・スター（The Star）によると、FBM KLCI（Bursa Malaysia）は12月4日の取引終了時点で1,582.41となり、前日から13.64ポイント（0.85%）下げた。日中の高値は1,600.76、安値は1,578.48だった。月曜日（11月30日）に20.16ポイント上昇した分は、火曜日から金曜日までの4日続落で消えた。週間では6.83ポイント（0.43%）の下落である。値下がり銘柄が747、値上がり銘柄が337、変わらずが457と、売りが広がった。売買高は29.8億株、売買代金は22.5億リンギ（1リンギ＝約39円とすると約880億円）だった。</p><p>指数の終値を日ごとにみると、12月1日は1,608.37、2日は1,602.70、3日は1,596.05、4日は1,582.41と、1,600を挟んで下がってきた。ベルナマ通信が2日に伝えたところでは、ラクテン・トレード（Rakuten Trade）のトン・パク・レン（Thong Pak Leng）氏は、利益確定売りや世界的な債券利回りの上昇の中で1,600を保ったことを前向きに評価し、同週は1,600〜1,630のレンジを見込んでいた。ビジネス・トゥデイ（Business Today）によると、3日にはベルジャヤ・リサーチ（Berjaya Research）が1,600を目先の支持線として挙げていた。4日の終値は、これらの水準を下回った形である。</p><h3>域内株安とリンギ安</h3><p>ザ・スターによると、4日はアジア全体で株が売られた。MSCIアジア（日本除く）は2.45%下落し、日経平均は2.7%安の59,944.73、香港ハンセン指数は1.17%安、中国のCSI300は1.33%安、台湾加権指数は2.57%安、韓国KOSPIは5.01%安の5,241.55だった。シンガポールのSTI（ストレーツ・タイムズ指数）は0.23%安の5,003.49と、下げは比較的小幅にとどまった。原油は北海ブレント先物が1.61%安、WTIが1.46%安だった。個別では、マレーシアン・パシフィック・インダストリーズ（Malaysian Pacific Industries）とネスレ（Nestle）が下げを主導した一方、ハイネケン（Heineken）やカールスバーグ（Carlsberg）など消費関連の一部は上昇した。</p><p>為替ではリンギが対ドルで0.34%下落して4.1840リンギとなり、1年ぶりの安値圏にある。対シンガポールドルは0.04%安の3.2272リンギで、年初来では対ドルで約3%下げた。</p><h3>日系企業への見方</h3><p>株安とリンギ安が同時に進むと、現地に進出する日系企業にとっては、ドル建てで調達する原材料や機械のコスト上昇、円建て決算での利益の目減りといった影響が出やすい。一方で、輸出比率の高い企業には追い風になる面もある。ベルナマによると、同週は4日の米雇用統計が米金融政策を占う材料として注目されていた。週明け7日以降の動きが注目される。ここで示したのは取引終了時点の数字で、1日の動きが今後のトレンドを決めるとは限らない。</p>",
+      "dataFigure": "1,582.41",
+      "dataLabel": "FBM KLCIの12月4日終値（前日比0.85%安）",
+      "dataSource": "ザ・スター、2026年12月4日",
+      "chart": {
+        "bars": [
+          {
+            "label": "12/1",
+            "value": 1608.37,
+            "display": "1,608.37"
+          },
+          {
+            "label": "12/2",
+            "value": 1602.7,
+            "display": "1,602.70"
+          },
+          {
+            "label": "12/3",
+            "value": 1596.05,
+            "display": "1,596.05"
+          },
+          {
+            "label": "12/4",
+            "value": 1582.41,
+            "display": "1,582.41"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Bursa Malaysia extends losses as over 700 stocks end in the red",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/04/bursa-malaysia-extends-losses-as-over-700-stocks-end-in-the-red",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Business Today",
+          "title": "FBM KLCI falls 6.65 points to close below 1600",
+          "url": "https://www.businesstoday.com.my/2026/12/03/fbm-klci-falls-6-65-points-to-close-below-1600/",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Bernama",
+          "title": "Bursa Malaysia Ends Lower As Buying Interest Shifts To Small-cap Stocks",
+          "url": "https://www.bernama.com/en/news.php?id=2642695",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "マレーシアKLCI、4日続落で1,582.41",
+      "seoDescription": "FBM KLCIは12月4日、0.85%安の1,582.41で4日続落。韓国KOSPIが5%超下げるなど域内株安に連れ安となり、リンギも1年ぶり安値圏にある。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "リンギ",
+        "ラクテン・トレード",
+        "ベルジャヤ・リサーチ",
+        "KOSPI"
+      ],
+      "publishAt": "2026-12-06T07:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-klci-dec-4-2026-1582-down-0-85-percent-fourth-straight-loss.png"
+    },
+    {
+      "slug": "philippines-creditsights-underperform-sovereign-dollar-bonds-2027-spread-98bp",
+      "title": "CreditSights、フィリピン国債の弱気維持 平均スプレッド98bpはリスク織り込み不足と指摘",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "調査会社CreditSightsは2027年の新興国ソブリン見通しで、フィリピンのドル建て国債の投資判断のアンダーパフォームを据え置いた。スプレッドは平均98ベーシスポイントで、成長鈍化や物価高のリスクを十分に織り込んでいないとみる。",
+      "summaryHtml": "<ul><li>CreditSightsは2027年の新興国ソブリン信用見通しで、フィリピンのドル建て国債のアンダーパフォームを維持した。</li><li>国債のスプレッド（米国債などとの利回り差）は残存期間をならして平均98ベーシスポイント。同社は下振れリスクを十分に反映していないとみる。</li><li>7〜9月期の実質GDPは2.1%増にとどまり、2027年の経常赤字はGDP比3.6%と予測する。</li><li>11月の物価上昇率は7.4%（10月は7.8%）で、中央銀行の政策金利は5.50%。同社は実質金利が大幅なマイナスだと指摘する。</li><li>フィッチ・レーティングスは格付けBBBを維持しつつ、見通しをネガティブにしている。</li></ul>",
+      "bodyHtml": "<h3>何が示されたか</h3><p>フィリピン紙フィリピン・スター（The Philippine Star）が12月6日付で報じたところによると、調査会社CreditSightsは2027年の新興国ソブリン信用見通しで、フィリピンのドル建て国債に対するアンダーパフォームの推奨を維持した。現在の債券価格が、経済の抱えるリスクを十分に映していないというのが理由である。同社が示した国債スプレッド（同程度の満期の米国債などに対する上乗せ利回り）は、満期をならして平均98ベーシスポイント（1.0ポイント弱）だった。同社は、スプレッドが狭すぎるとの見方を示している。なお、これは同社の見解であり、本紙として個別の債券の売買を勧めるものではない。</p><h3>同社が挙げる3つの懸念</h3><p>1つ目は成長の鈍化である。記事によると、7〜9月期の実質GDP成長率は2.1%で、公共インフラ事業をめぐる汚職問題を受けた公共投資の停滞が背景にあるという。同社は、公共投資の混乱が中期の成長を損ない、周辺国に対する成長面の優位が薄れる可能性を警告している。2つ目は対外収支である。2027年の経常赤字をGDP比3.6%と予測し、外貨準備は短期対外債務の約2倍で、この比率は2020年以降低下してきたと指摘する。燃料や商品の輸入コストの上昇が、サービス輸出・観光・海外送金の回復を上回るとの見方も示した。</p><p>3つ目は物価と金融政策だ。11月の物価上昇率は7.4%で、10月の7.8%から鈍化したが、政府の目標である2〜4%を9か月連続で上回った。中央銀行（BSP）は4回連続で利上げし、政策金利は5.50%である。単純に引き算すると実質金利は約マイナス1.9ポイントで、同社は、政策は物価高に対してなお十分に引き締め的とは言えないと指摘している。フィッチ・レーティングス（Fitch Ratings）は格付けをBBBに据え置いたまま、見通しをネガティブに変更している。マニラ・ブレティンによると、この変更は4月20日だった。</p><h3>日系企業・投資家への見方</h3><p>ペソは12月3日に1ドル＝64.148ペソで引け、5営業日続けて下落した。フィリピン・スターによると、最安の終値は10月27日の64.17ペソで、BSPは12月17日に金融政策を決める。ドル建て債の需給や市場の評価が悪化すれば、政府や国営企業、民間企業の外貨調達コストの上昇につながる可能性がある。現地に進出する日系企業にとっては、ペソ安による円建て収益の目減りや、輸入原材料コストの上昇への備えが引き続き課題となる。もっとも、この判断はあくまで一社の見方で、他の機関が同じ判断を示すとは限らない。12月17日のBSP会合の結果と、2027年の公共投資の執行が、見通しを左右するとみられる。</p>",
+      "dataFigure": "98bp",
+      "dataLabel": "フィリピンのドル建て国債の平均スプレッド（CreditSights）",
+      "dataSource": "フィリピン・スター、2026年12月6日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Government dollar bonds may underperform next year",
+          "url": "https://www.philstar.com/business/2026/12/06/2574832/government-dollar-bonds-may-underperform-next-year",
+          "date": "2026-12-06"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Peso slumps back to 64:$1 territory",
+          "url": "https://www.philstar.com/business/2026/12/04/2574417/peso-slumps-back-641-territory",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Manila Bulletin",
+          "title": "Barclays stays bearish on Philippine bonds after Fitch turns negative",
+          "url": "https://mb.com.ph/2026/04/21/barclays-stays-bearish-on-philippine-bonds-after-fitch-turns-negative",
+          "date": "2026-04-21"
+        }
+      ],
+      "seoTitle": "フィリピン国債、CreditSightsが弱気維持",
+      "seoDescription": "CreditSightsはフィリピンのドル建て国債のアンダーパフォームを維持。スプレッドは平均98bpで、成長鈍化と物価高のリスクを織り込んでいないと指摘した。",
+      "tags": [
+        "フィリピン",
+        "CreditSights",
+        "ドル建て国債",
+        "フィッチ・レーティングス",
+        "BSP",
+        "ペソ",
+        "スプレッド"
+      ],
+      "publishAt": "2026-12-06T07:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-creditsights-underperform-sovereign-dollar-bonds-2027-spread-98bp.png"
+    },
     {
       "slug": "indonesia-idx-hsc-list-386-stocks-dec-3-2026-ojk-free-float-private-placement",
       "title": "インドネシア取引所、高集中保有株を386銘柄に更新 11月の383から増加、OJKは浮動株対策",
