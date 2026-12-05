@@ -1,0 +1,81 @@
+{
+  "slug": "vietnam-industrial-production-nov-2026-up-18-6-percent-11-months-13-percent",
+  "title": "ベトナムの11月鉱工業生産は前年比18.6%増 1〜11月は13%増、2019年以来の高い伸び",
+  "country": "ベトナム",
+  "category": "経済",
+  "articleType": "news",
+  "lead": "ベトナム国家統計局は12月3日、11月の鉱工業生産指数が前年同月比18.6%上昇したと発表した。1〜11月の累計は13%上昇で、VnEconomyは2019年以来で最も速い伸びと伝えている。加工・製造業が全体を牽引した。",
+  "summaryHtml": "<ul><li>11月の鉱工業生産指数は前月比3.6%、前年同月比18.6%上昇した（国家統計局、12月3日発表）。</li><li>1〜11月の累計は前年同期比13%上昇。VnEconomyは2019年以来で最も速い伸びと伝える。</li><li>加工・製造業は11月が19.3%増、1〜11月が13.7%増（2025年同期は10.8%増）。全体の伸びのうち10.7ポイントを占めた。</li><li>1〜11月の品目別では、タブレット端末が36.9%増、ノートパソコンが27.4%増、バイクが26.1%増、自動車が21.7%増だった。</li></ul>",
+  "bodyHtml": "<h3>加工・製造業が伸びを主導</h3><p>ベトナム国家統計局（National Statistics Office）は12月3日、2026年11月と1〜11月の鉱工業生産指数（IIP）を公表した。ベトナムの経済メディアVnEconomyによると、11月は前月比3.6%、前年同月比18.6%の上昇である。1〜11月の累計は前年同期比13%上昇し、同紙は2019年以来で最も速い伸びと報じた。</p><p>牽引役は加工・製造業で、11月は19.3%増、1〜11月は13.7%増だった。2025年の同期間は10.8%増だったため、約3ポイント加速したことになる。製造業の寄与は全体の伸びのうち10.7ポイントとされ、鉱工業全体の拡大は製造業の動きでほぼ説明できる。ほかの部門では、11月に電力が19.8%増、水道が8.6%増、鉱業が8.2%増だった。1〜11月では電力が11.6%増、水道が8.9%増、鉱業が7.4%増である。</p><h3>電子機器と輸送機器が上位に</h3><p>1〜11月の品目別では、タブレット端末が36.9%増、ノートパソコンが27.4%増、バイクが26.1%増、自動車が21.7%増と、電子機器と輸送機器の伸びが目立つ。11月1日時点の鉱工業の雇用は、前月比0.7%増、前年同月比2.9%増だった。生産の伸びに比べて雇用の伸びは小さく、増産の多くが既存の人員と設備の稼働率の向上によるものか、自動化・高付加価値品へのシフトによるものかは、出典の数字だけでは判断できない。</p><h3>PMIは小幅低下、域内では差も</h3><p>OCBC銀行（OCBC）が12月3日付の調査ノートで示した値によると、11月のベトナムの製造業購買担当者景気指数（PMI）は52.1で、10月の52.3から小幅に下がった。50を上回っており、拡大を示す水準である。同じノートでは、タイが55.3、インドネシアが54.8、マレーシアが50.0、フィリピンが48.4とされ、域内でもばらつきがある。統計局の生産指数が大幅に伸びる一方でPMIの勢いがやや鈍っており、年末に向けて生産の増勢が続くかが注目される。</p><p>日系企業にとっては、電子機器、自動車、二輪車などの生産拠点としてのベトナムの稼働が高い水準にあることを示す材料となる。部品や素材を現地で調達する企業では、受注の増加につながる可能性があるとみられる。一方、出典には日系企業ごとの影響は書かれていない。</p>",
+  "dataFigure": "18.6%",
+  "dataLabel": "11月の鉱工業生産指数（前年同月比の上昇率）",
+  "dataSource": "ベトナム国家統計局（VnEconomy報道）、2026年12月3日",
+  "chart": {
+    "bars": [
+      {
+        "label": "タブレット",
+        "value": 36.9,
+        "display": "36.9%"
+      },
+      {
+        "label": "ノートPC",
+        "value": 27.4,
+        "display": "27.4%"
+      },
+      {
+        "label": "バイク",
+        "value": 26.1,
+        "display": "26.1%"
+      },
+      {
+        "label": "自動車",
+        "value": 21.7,
+        "display": "21.7%"
+      },
+      {
+        "label": "製造業",
+        "value": 13.7,
+        "display": "13.7%"
+      },
+      {
+        "label": "全体",
+        "value": 13,
+        "display": "13.0%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VnEconomy",
+      "title": "Vietnam manufacturing powers 13 percent industrial growth in 11 months",
+      "url": "https://en.vneconomy.vn/vietnam-manufacturing-powers-13-percent-industrial-growth-in-11-months.htm",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "ベトナム国家統計局",
+      "title": "Socio-economic situation in November and 11 months of 2026（英語版PDF）",
+      "url": "https://www.nso.gov.vn/wp-content/uploads/2026/12/Thang-11.2026_EN-final.pdf",
+      "date": "2026-12"
+    },
+    {
+      "name": "OCBC",
+      "title": "AI tailwinds may keep the factory cycle resilient into early 2027",
+      "url": "https://www.ocbc.com/iwov-resources/sg/ocbc/gbc/pdf/Regional%20Focus/Singapore/SG.NovemberIP.3Dec26.pdf",
+      "date": "2026-12-03"
+    }
+  ],
+  "seoTitle": "ベトナム11月の鉱工業生産、18.6%増",
+  "seoDescription": "ベトナム国家統計局によると、11月の鉱工業生産指数は前年同月比18.6%上昇。1〜11月は13%上昇し、2019年以来の高い伸び。製造業とPMIの動きを整理する。",
+  "tags": [
+    "ベトナム",
+    "鉱工業生産指数",
+    "国家統計局",
+    "加工・製造業",
+    "PMI",
+    "OCBC",
+    "VnEconomy"
+  ],
+  "publishAt": "2026-12-06T09:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-industrial-production-nov-2026-up-18-6-percent-11-months-13-percent.png"
+}

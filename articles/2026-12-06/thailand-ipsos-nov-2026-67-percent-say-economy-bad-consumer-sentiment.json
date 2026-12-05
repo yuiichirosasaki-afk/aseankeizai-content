@@ -1,0 +1,76 @@
+{
+  "slug": "thailand-ipsos-nov-2026-67-percent-say-economy-bad-consumer-sentiment",
+  "title": "タイ国民の67%が現在の景気を悪いと評価 イプソス11月調査、物価と雇用に不安",
+  "country": "タイ",
+  "category": "消費・小売",
+  "articleType": "analysis",
+  "lead": "調査会社イプソス（Ipsos）のタイ調査で、現在の経済が悪いと答えた人は11月に67%となり、前月から6ポイント、前年同月から9ポイント上がった。7〜9月期のGDPは堅調だったが、家計の景況感は冷えている。",
+  "summaryHtml": "<ul><li>イプソスの11月調査（11月30日公表）で、現在の経済が悪いと答えたタイ人は67%。前月比6ポイント、前年同月比9ポイントの上昇だった。</li><li>住宅や自動車などの大きな買い物に慎重な人は55%、日用品の買い物に慎重な人は43%。いずれも前月より増えた。</li><li>半年後に家計が良くなると見る人は39%で5ポイント減り、悪くなると見る人は19%で2ポイント増えた。</li><li>国民の懸念は汚職が58%で最多。貧困・格差が42%、失業と物価高がそれぞれ27%で続いた。</li></ul>",
+  "bodyHtml": "<h3>景況感の悪化が広がる</h3><p>イプソス（Ipsos）タイ法人が11月30日に公表した月次調査「What Worries Thailand?」によると、現在の経済が悪いと答えた人は67%で、10月から6ポイント、2025年11月から9ポイント増えた。住宅や自動車などの大きな買い物に以前より慎重になった人は55%（前月比2ポイント増）、日用品の買い物に慎重になった人は43%（同3ポイント増）である。今後6か月に自分の家計が強くなると見る人は39%（同5ポイント減）、弱くなると見る人は19%（同2ポイント増）だった。調査の標本数や手法は、参照したページでは確認できていない。</p><h3>懸念の上位に物価と雇用</h3><p>国民の懸念は、金融・政治の汚職が58%で最も多く、前月から7ポイント増えた。貧困・格差が42%、失業が27%（前月比5ポイント増）、物価高が27%（同8ポイント増）で続く。同ページによると、10月の総合インフレ率は前年同月比3.9%で、中央銀行の目標である1〜3%を上回っていた。生活費への不安が景況感を押し下げている構図がうかがえる。</p><h3>GDPと家計の「ずれ」</h3><p>一方で、マクロの数字は悪くない。国家経済社会開発評議会（NESDC）は11月16日、2026年7〜9月期の実質GDPが前年同期比2.9%増になったと発表した。ネーション・タイランド（Nation Thailand）によると、物品輸出は23.6%増、民間投資は16.2%増、民間消費は2.5%増（4〜6月期は2.1%増）だった。同紙は11月23日、2.5%成長の見通しの裏で、好調な分野と弱い分野が分かれるK字型の回復になる可能性があると伝えた。CIMBタイ銀行のアモンテープ・チャワラ氏（Amonthep Chawla）は、季節調整済みの生産は4〜6月期が横ばい、7〜9月期は0.3%増にとどまったと述べている。家計債務は4〜6月期にGDP比85.2%で、1〜3月期の86.0%からわずかに下がったが、依然として高い。</p><p>日系企業にとっては、輸出やデータセンター関連が好調でも、内需向けの消費財、小売り、自動車販売などでは、買い控えの広がりが業績に響く可能性がある。景況感の悪化が実際の支出にどこまで反映されるかは、消費関連の統計で確かめる必要があり、今後の月次調査と小売りの数字が注目される。</p>",
+  "dataFigure": "67%",
+  "dataLabel": "現在の経済が悪いと答えたタイ人の割合（11月、前月比6ポイント増）",
+  "dataSource": "イプソス（Ipsos）タイ、2026年11月30日",
+  "chart": {
+    "bars": [
+      {
+        "label": "汚職",
+        "value": 58,
+        "display": "58%"
+      },
+      {
+        "label": "貧困格差",
+        "value": 42,
+        "display": "42%"
+      },
+      {
+        "label": "失業",
+        "value": 27,
+        "display": "27%"
+      },
+      {
+        "label": "物価高",
+        "value": 27,
+        "display": "27%"
+      },
+      {
+        "label": "犯罪",
+        "value": 21,
+        "display": "21%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Ipsos",
+      "title": "What Worries Thailand? November 2026",
+      "url": "https://www.ipsos.com/en-th/what-worries-thailand-november-2026",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "Nation Thailand",
+      "title": "Thai GDP grows 2.9% in Q3 as exports and investment surge: NESDC",
+      "url": "https://www.nationthailand.com/business/40073554",
+      "date": "2026-11-16"
+    },
+    {
+      "name": "Nation Thailand",
+      "title": "Thailand's 2.5% GDP growth forecast may mask a K-shaped recovery as weaker sectors slide and stronger ones risk stalling",
+      "url": "https://www.nationthailand.com/business/economy/40073806",
+      "date": "2026-11-23"
+    }
+  ],
+  "seoTitle": "タイ国民の67%が景気は悪いと評価",
+  "seoDescription": "イプソスのタイ11月調査で、現在の経済が悪いと答えた人は67%に上った。物価高と雇用不安が広がる一方、7〜9月期GDPは2.9%増。家計と統計のずれを整理する。",
+  "tags": [
+    "タイ",
+    "イプソス",
+    "Ipsos",
+    "消費者心理",
+    "NESDC",
+    "家計債務",
+    "インフレ"
+  ],
+  "publishAt": "2026-12-06T09:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-ipsos-nov-2026-67-percent-say-economy-bad-consumer-sentiment.png"
+}
