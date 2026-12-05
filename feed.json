@@ -1,7 +1,161 @@
 {
-  "generatedAt": "2026-12-05T14:17:41+09:00",
+  "generatedAt": "2026-12-05T16:28:56+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-tnsc-2027-export-growth-6-8-percent-2026-at-least-21-percent",
+      "title": "タイ輸出業協議会、2027年の輸出成長率を6〜8%と予想 2026年は21%以上に上方修正",
+      "country": "タイ",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "タイ全国輸出業協議会（TNSC）は12月4日、2026年のタイの輸出が前年比21%以上伸びるとの見通しを示し、2027年は6〜8%に減速すると予想した。1月時点の2026年予想は2〜4%で、AI関連需要と米国などの前倒し輸入が大きく上振れをもたらした。",
+      "summaryHtml": "<ul><li>TNSC（会長ダナコン・カセートスワン氏）は、2026年の輸出成長率を21%以上、2027年を6〜8%と予想した（ザ・ネーション紙、12月4日）。</li><li>2026年の予想は、1月の2〜4%、7月の8〜10%から段階的に引き上げられてきた。</li><li>要因はAI需要、主要貿易相手国による2026年末2か月の前倒し輸入、米国のAI・データセンター投資。</li><li>リスクにはホルムズ海峡の海運制限、米通商法301条の措置、タイ米互恵貿易協定（ART）の不透明感、高いエネルギー価格、スーパー・エルニーニョを挙げた。</li><li>港湾料金や運賃関連の引き上げ案の延期、レムチャバン港などの混雑解消を政府に求めた。</li></ul>",
+      "bodyHtml": "<h3>年初の予想から大きく上振れ</h3><p>ザ・ネーション（The Nation）が12月4日に伝えたところでは、タイ全国輸出業協議会（TNSC）のダナコン・カセートスワン（Dhanakorn Kasetrsuwan）会長は、2026年の輸出成長率が21%以上になるとの見通しを示した。2027年は2026年の高い水準が基準になるため、6〜8%に減速すると見ている。TNSCの予想は2026年の間に大きく動いた。ロイターが7月3日に伝えたところでは、年初の1月は2〜4%だった予想を、7月に8〜10%へ引き上げていた。7月時点の1〜5月の輸出は前年同期比17%増、2025年通年は12.9%増だった。今回の「21%以上」は、そこからさらに上積みした形である。</p><h3>押し上げ要因と下振れリスク</h3><p>TNSCは上振れの理由として、AI関連の需要、主要な貿易相手国が2026年の最後の2か月に輸入を前倒ししていること、米国のAIとデータセンターへの投資を挙げた。7月の時点でも、電子機器とAI関連品が輸出を支えるとの見方が示されていた。一方で2027年に向けては、ホルムズ海峡の海運制限、米国の通商法301条に基づく措置、タイと米国の互恵貿易協定（ART）をめぐる不透明感、高いエネルギー価格、スーパー・エルニーニョの可能性をリスクとした。ほかに、運賃、欠航（ブランク・セーリング）、AI投資の減速、レムチャバン港やスワンナプーム空港の貨物倉庫の混雑も懸念材料として並ぶ。</p><h3>政府への要望</h3><p>TNSCは、署名済みの3つの自由貿易協定（EFTA加盟4か国、スリランカ、ブータンの計6か国・地域が相手）の活用を急ぐこと、EUやカナダ、ASEAN・カナダとの交渉の加速、タイ・UAE包括的経済連携協定（CEPA）の署名を急ぐことを求めた。港湾関連や運賃関連の料金の引き上げ案は延期するよう要望している。</p><h3>日系企業への示唆</h3><p>タイから電子部品や家電、自動車関連を輸出する日系企業にとって、2026年の高い伸びは、米国の前倒し輸入という一時的な要因を含む可能性がある。TNSC自身も2027年は1桁台の伸びに落ち着くと見ており、2026年の受注の勢いを来年もそのまま見込むのは慎重さが要るとみられる。物流面では、港湾の混雑や料金改定の行方が、輸出コストと納期に直結する。今後は、ARTの最終合意の内容と、米国の追加の関税・通商措置の動きが注目される。</p>",
+      "dataFigure": "6〜8%",
+      "dataLabel": "TNSCによる2027年のタイの輸出成長率予想",
+      "dataSource": "タイ全国輸出業協議会（ザ・ネーション紙）、2026年12月4日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thai shippers cut 2027 export growth forecast to 6-8% after 2026 boom",
+          "url": "https://www.nationthailand.com/business/economy/40074274",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "The Star (Reuters)",
+          "title": "Thai exports seen up 8% to 10% this year, shippers' group says",
+          "url": "https://www.thestar.com.my/business/business-news/2026/07/03/thai-exports-seen-up-8-to-10-this-year-shippers039-group-says",
+          "date": "2026-07-03"
+        },
+        {
+          "name": "The Nation",
+          "title": "TNSC forecasts 2026 exports to grow by at least 8-10% despite headwinds",
+          "url": "https://www.nationthailand.com/business/40068205",
+          "date": "2026-07-03"
+        }
+      ],
+      "seoTitle": "タイ輸出、2027年は6〜8%増 TNSCが予想",
+      "seoDescription": "タイ全国輸出業協議会は2026年の輸出を21%以上、2027年を6〜8%増と予想。AI需要と前倒し輸入が押し上げ、ホルムズ海峡や米関税がリスク。日系企業への影響を解説。",
+      "tags": [
+        "タイ",
+        "TNSC",
+        "全国輸出業協議会",
+        "ダナコン・カセートスワン",
+        "輸出",
+        "レムチャバン港",
+        "タイ米互恵貿易協定"
+      ],
+      "publishAt": "2026-12-05T18:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-tnsc-2027-export-growth-6-8-percent-2026-at-least-21-percent.png"
+    },
+    {
+      "slug": "thailand-tdri-us-chip-curbs-data-centre-42-projects-750-billion-baht",
+      "title": "タイ開発研究所、米AI半導体規制でデータセンター42件・7,500億バーツに警鐘 中国系は12.7%",
+      "country": "タイ",
+      "category": "IT・スタートアップ",
+      "articleType": "analysis",
+      "lead": "タイ開発研究所（TDRI）は、米国のAI半導体の輸出規制が、タイ投資委員会が承認したデータセンター42件・総額7,500億バーツ（約3.5兆円）の計画に影響しうると分析した。ザ・ネーション紙が12月4日に伝えた。中国資本の案件は承認額の12.7%を占めるという。",
+      "summaryHtml": "<ul><li>TDRIの研究者は、2024〜2026年にタイ投資委員会（BOI）が承認したデータセンター42件の投資額が合計7,500億バーツ（約3.5兆円）に上ると指摘した。</li><li>米商務省産業安全保障局（BIS）の措置（11月19日付）により、先端AI半導体を対象国向けに出すには個別の許可が要る。対象はタイ、マレーシア、シンガポール、インドネシア、ブラジル。</li><li>TDRIは案件を3群に分けた。中国資本は少なくとも2件で950億バーツ超（12.7%）、非米中系は17件で3,220億バーツ超（42.9%）、米系は適用除外。</li><li>TDRIは、国内の半導体製造ではなく、設計・検査・パッケージングに絞る「スモールAI」戦略を提言した。</li></ul>",
+      "bodyHtml": "<h3>TDRIが示した3つのリスク群</h3><p>ザ・ネーション（The Nation）によると、タイ開発研究所（TDRI）のサリルトーン・トンミーンスック（Saliltorn Thongmeensuk）上級研究員らは、AI半導体が交渉材料になるとき、タイはどこに賭けるべきかという題の分析を公表した。米商務省産業安全保障局（BIS）の措置は、演算性能の指標（TPP）が4,800以上の先端AI半導体を、タイ、マレーシア、シンガポール、インドネシア、ブラジルに出す際に個別の許可を求める。TDRIの分析は措置を11月19日付とするが、11月19日付のネーション紙は16日に発表され19日に効力が生じたと伝えており、日付の扱いは出典で異なる。TDRIは、BOIが2024〜2026年に承認したデータセンター42件（投資額の合計7,500億バーツ、約3.5兆円、1バーツ＝約4.7円）を所有者の国籍で3群に分けた。</p><p>最も高リスクとされた中国資本の案件は、公開情報で確認できるだけで少なくとも2件、投資額は950億バーツ超（約4,470億円）で、承認額の12.7%に当たる。BOIのデータでは、最終親会社が中国の案件は10件とされる。中リスクはタイや非米中系の事業者で、17件・3,220億バーツ超（約1.5兆円）、42.9%を占める。AWS（アマゾン・ウェブ・サービス）やグーグルなど米系は適用除外で、月次の報告義務を負う。</p><h3>出荷停止の報道と、これまでの当局の見方</h3><p>同紙は、英フィナンシャル・タイムズ（FT）の報道として、エヌビディアが製造パートナーに対し、同社の半導体を搭載したサーバーのタイを含む東南アジア4か国向け出荷を止めるよう伝えたと紹介した。一時的な措置かどうかは分かっていない。米国は、メガスピード（タイランド）社（Megaspeed (Thailand) Co., Ltd.）を輸出管理上のエンティティー・リストに加えたともされる。</p><p>規制発表の直後、タイ当局は影響を限定的とみていた。タイランド・ビジネス・ニュースによると、タイ中央銀行のチャヤワディー・チャイアナン（Chayawadee Chai-anant）総裁補は11月17日、地元企業が投資の正当性を示し、米国の許可要件を満たせば影響は限られるとの見方を示した。ザ・ネーションによると、スパジー・スタムン（Suphajee Suthumpun）商務相は、米国から輸入する対象品目はタイの半導体輸入全体の0.7%にとどまると説明した。今回のTDRIの分析は、こうした楽観に対し、所有構造ごとの違いを数字で示した点に特徴がある。</p><h3>提言と日系企業への示唆</h3><p>TDRIは、短期的な国内の半導体工場の建設は勧めず、チップの設計、検査、パッケージングに強みを絞る「スモールAI」の戦略を提案した。ザ・ネーションによると、TDRIは遵守コスト、法的な不確実性、電力と水を他用途に回せなくなる機会費用、貿易障壁のリスク、中国のレアアース報復の5つを見えにくいコストとして挙げている。</p><p>タイのデータセンター案件には、電力設備、冷却、建設、通信などの分野で日系企業が関わる例もあるとみられる。顧客の所有構造によって許可の難易度が変わる可能性があるため、案件ごとの最終親会社の確認が重要になるとみられる。許可審査の運用や、出荷停止の範囲が明確になるまで、案件の遅れが出るかどうかが注目される。</p>",
+      "dataFigure": "7,500億バーツ",
+      "dataLabel": "BOIが承認したタイのデータセンター42件の投資額合計",
+      "dataSource": "TDRI分析（ザ・ネーション紙）、2026年12月4日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "TDRI warns US chip curbs threaten Thailand's data centre boom",
+          "url": "https://www.nationthailand.com/business/economy/40074254",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "The Nation",
+          "title": "US AI chip rules for 5 countries due Nov 19 could raise Thai data centre costs",
+          "url": "https://www.nationthailand.com/business/economy/40073669",
+          "date": "2026-11-19"
+        },
+        {
+          "name": "Thailand Business News",
+          "title": "US AI Chip Curbs Put Thailand's 750-Billion-Baht Data Centre Pipeline to the Test",
+          "url": "https://thailand-business-news.com/business/340999-us-ai-chip-curbs-put-thailands-750-billion-baht-data-centre-pipeline-to-the-test",
+          "date": "2026-11-18"
+        },
+        {
+          "name": "Thailand Business News",
+          "title": "Bank of Thailand Sees Limited Impact from US AI Chip Curbs on Data Centres",
+          "url": "https://www.thailand-business-news.com/tech/341178-bank-of-thailand-sees-limited-impact-from-us-ai-chip-curbs-on-data-centres",
+          "date": "2026-11-19"
+        }
+      ],
+      "seoTitle": "TDRI、米AI半導体規制でタイのDC計画に警鐘",
+      "seoDescription": "TDRIは米AI半導体規制がタイのデータセンター42件・7,500億バーツに影響しうると分析。中国資本は12.7%、非米中系は42.9%。出荷停止報道と当局の見方も整理する。",
+      "tags": [
+        "TDRI",
+        "タイ開発研究所",
+        "データセンター",
+        "BIS",
+        "エヌビディア",
+        "タイ投資委員会",
+        "BOI",
+        "AI半導体"
+      ],
+      "publishAt": "2026-12-05T17:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-tdri-us-chip-curbs-data-centre-42-projects-750-billion-baht.png"
+    },
+    {
+      "slug": "malaysia-airasia-move-job-cuts-25-30-percent-reuters-capital-a-dec-2026",
+      "title": "エアアジア系の旅行会社MOVE、人員の25〜30%削減か ロイター報道、赤字は1,400万リンギ",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "マレーシアのキャピタルA傘下のオンライン旅行会社エアアジアMOVEが、人員の25〜30%を削減する計画だと、ロイターが12月4日に関係者の話として報じた。航空本体でも給与支払いの繰り延べや比子会社の人員削減が続いており、エアアジア・グループの資金繰りへの警戒が強まっている。",
+      "summaryHtml": "<ul><li>ロイターは12月4日、2人の関係者の話として、エアアジアMOVE（AirAsia MOVE）が人員の25〜30%を削減する計画だと報じた。関係者の1人は約160人が職を失うと推計した（ザ・ネーション紙の転電）。</li><li>キャピタルA（Capital A）やエアアジアは、ロイターの取材要請にすぐには応じなかったという。</li><li>キャピタルAの7〜9月期決算によると、MOVEの1〜9月の赤字は1,400万リンギ（約5.4億円）。基本運賃は約33%上昇した。</li><li>エアアジアは11月、マレーシア従業員の給与支払いを月末にずらした。フィリピン子会社では操縦士約90人が人員整理の対象となり、労組がスト通告を出した。</li></ul>",
+      "bodyHtml": "<h3>関係者の話で明らかになった削減計画</h3><p>タイの経済紙ザ・ネーション（The Nation）は12月5日、ロイターが12月4日に報じた内容を伝えた。それによると、キャピタルAが保有するオンライン旅行会社エアアジアMOVE（AirAsia MOVE）は、人員の25〜30%を削減する計画である。ロイターは2人の関係者の話として伝えており、うち1人は約160人が職を失うと推計している。キャピタルAもエアアジアも、ロイターの取材要請にすぐには回答しなかった。会社自身が認めた計画ではなく、人数や時期は確認されていない。</p><p>ザ・ネーションによれば、キャピタルAは2026年1月に航空事業をエアアジア・グループへ売却している。キャピタルAは従業員の総数を公表しておらず、LinkedInなど第三者サイトに基づく推計では、MOVEの従業員は550〜570人程度とされる。</p><h3>赤字の背景</h3><p>同紙が伝えたキャピタルAの7〜9月期決算では、MOVEの1〜9月の赤字は1,400万リンギ（約5.4億円、1リンギ＝約38.8円）だった。基本運賃は約33%上昇したが、座席数が減ったことでホテルや免税品の販売が落ちたとされる。人件費と販促費で四半期売上高の半分超を占めたという。2025年にワノ・コネクト（Wano Connect）を取り込んで人件費が膨らんだ点も、背景として挙げられている。</p><h3>グループ全体の資金繰り</h3><p>エアアジアをめぐっては、資金面の逼迫を示す報道が続く。ロイターが11月27日に伝えたところでは、同社はマレーシア在勤の従業員に対し、11月から3月まで給与を毎月30日（2月は月末）に支払う方式へ変えると通知した。同社は「一時的な運営上の調整」と説明している。同じ報道によると、エアアジアの従業員は約2万6,000人で、株価は年初来で70%超下落した。7〜9月期は3四半期連続の赤字だったが、前の四半期より赤字幅は縮小した。9月末の現預金は9億500万リンギ（約351億円）で、6月末から5%減った。</p><p>投資家向け資料では、採算の悪い路線の運休と航空機25機のリース会社への返却を挙げ、2027年にも機材がさらに減る可能性を示した。債権者との再編協議が進んでおり、事業の立て直しを経て2028年から再び拡大する方針という。ボー・リンガム（Bo Lingam）最高経営責任者（CEO）は、7〜9月期の結果から「最悪期は過ぎた」との見方を示した一方、10〜12月期は燃料費がさらに上がると見込んだ。ロイターは燃料高の背景にイラン情勢をめぐる戦争があると報じている。マレーシア財務省は、追加支援をする場合には他の貸し手より優先する権利や、取締役会・経営陣への監督強化を求める考えを示した。</p><p>フィリピンでは、子会社エアアジア・フィリピンが11月に人員削減を発表した。ロイターによれば約90人の操縦士が人員整理の対象となり、操縦士労組がスト通告を出した。別の報道は、影響を受ける従業員が約250人に上るとする情報も伝えているが、これは第三者メディアの引用で、会社の公式な数字ではない。</p><h3>日系企業への影響と見通し</h3><p>エアアジアの路線や予約サービスを使う日系企業にとって、MOVEの人員削減が実際に行われた場合に予約対応などへ影響が出るかどうかは、現時点では確認できていない。運航や予約への影響を示す情報も、確認した出典にはない。今後は、キャピタルAからの正式な発表、債権者との再編協議の結果、マレーシア政府の支援の条件が注目される。</p>",
+      "dataFigure": "25〜30%",
+      "dataLabel": "報じられたエアアジアMOVEの人員削減率",
+      "dataSource": "ロイター（ザ・ネーション転電）、2026年12月4日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "AirAsia MOVE could cut 25–30% of jobs after nine-month loss",
+          "url": "https://www.nationthailand.com/business/corporate/40074298",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "New Straits Times (Reuters)",
+          "title": "AirAsia delays staff salary payments to end of month, internal email shows",
+          "url": "https://www.nst.com.my/amp/business/corporate/2026/11/1587029/airasia-delays-staff-salary-payments-end-month-internal-email",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "GMA News Online (Reuters)",
+          "title": "AirAsia delays salary payments for Malaysia-based staff to end of month",
+          "url": "https://www.gmanetwork.com/news/money/companies/1011012/airasia-delays-salary-payments-for-malaysia-based-staff-to-end-of-month/story/",
+          "date": "2026-11-28"
+        },
+        {
+          "name": "People Matters",
+          "title": "AirAsia Philippines confirms 250 job cuts as pilot union dispute intensifies ahead of Christmas",
+          "url": "https://sea.peoplemattersglobal.com/amp/news/strategic-hr/airasia-philippines-confirms-250-job-cuts-as-pilot-union-dispute-intensifies-ahead-of-christmas-53618",
+          "date": "2026-11-30"
+        }
+      ],
+      "seoTitle": "エアアジアMOVE、人員25〜30%削減か ロイター",
+      "seoDescription": "キャピタルA傘下のエアアジアMOVEが人員の25〜30%を削減する計画とロイターが報道。9か月の赤字は1,400万リンギ。給与繰り延べなどグループの資金繰りを整理する。",
+      "tags": [
+        "エアアジア",
+        "AirAsia MOVE",
+        "キャピタルA",
+        "Capital A",
+        "ボー・リンガム",
+        "ロイター",
+        "人員削減"
+      ],
+      "publishAt": "2026-12-05T17:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-airasia-move-job-cuts-25-30-percent-reuters-capital-a-dec-2026.png"
+    },
     {
       "slug": "singapore-lta-tel-extension-changi-t5-tunnels-s433-million-contract-dec-2026",
       "title": "LTA、チャンギ空港T5へのTEL延伸トンネル契約 4.33億Sドル、着工は2027年4〜6月",

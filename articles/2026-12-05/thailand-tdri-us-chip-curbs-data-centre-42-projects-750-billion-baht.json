@@ -1,0 +1,54 @@
+{
+  "slug": "thailand-tdri-us-chip-curbs-data-centre-42-projects-750-billion-baht",
+  "title": "タイ開発研究所、米AI半導体規制でデータセンター42件・7,500億バーツに警鐘 中国系は12.7%",
+  "country": "タイ",
+  "category": "IT・スタートアップ",
+  "articleType": "analysis",
+  "lead": "タイ開発研究所（TDRI）は、米国のAI半導体の輸出規制が、タイ投資委員会が承認したデータセンター42件・総額7,500億バーツ（約3.5兆円）の計画に影響しうると分析した。ザ・ネーション紙が12月4日に伝えた。中国資本の案件は承認額の12.7%を占めるという。",
+  "summaryHtml": "<ul><li>TDRIの研究者は、2024〜2026年にタイ投資委員会（BOI）が承認したデータセンター42件の投資額が合計7,500億バーツ（約3.5兆円）に上ると指摘した。</li><li>米商務省産業安全保障局（BIS）の措置（11月19日付）により、先端AI半導体を対象国向けに出すには個別の許可が要る。対象はタイ、マレーシア、シンガポール、インドネシア、ブラジル。</li><li>TDRIは案件を3群に分けた。中国資本は少なくとも2件で950億バーツ超（12.7%）、非米中系は17件で3,220億バーツ超（42.9%）、米系は適用除外。</li><li>TDRIは、国内の半導体製造ではなく、設計・検査・パッケージングに絞る「スモールAI」戦略を提言した。</li></ul>",
+  "bodyHtml": "<h3>TDRIが示した3つのリスク群</h3><p>ザ・ネーション（The Nation）によると、タイ開発研究所（TDRI）のサリルトーン・トンミーンスック（Saliltorn Thongmeensuk）上級研究員らは、AI半導体が交渉材料になるとき、タイはどこに賭けるべきかという題の分析を公表した。米商務省産業安全保障局（BIS）の措置は、演算性能の指標（TPP）が4,800以上の先端AI半導体を、タイ、マレーシア、シンガポール、インドネシア、ブラジルに出す際に個別の許可を求める。TDRIの分析は措置を11月19日付とするが、11月19日付のネーション紙は16日に発表され19日に効力が生じたと伝えており、日付の扱いは出典で異なる。TDRIは、BOIが2024〜2026年に承認したデータセンター42件（投資額の合計7,500億バーツ、約3.5兆円、1バーツ＝約4.7円）を所有者の国籍で3群に分けた。</p><p>最も高リスクとされた中国資本の案件は、公開情報で確認できるだけで少なくとも2件、投資額は950億バーツ超（約4,470億円）で、承認額の12.7%に当たる。BOIのデータでは、最終親会社が中国の案件は10件とされる。中リスクはタイや非米中系の事業者で、17件・3,220億バーツ超（約1.5兆円）、42.9%を占める。AWS（アマゾン・ウェブ・サービス）やグーグルなど米系は適用除外で、月次の報告義務を負う。</p><h3>出荷停止の報道と、これまでの当局の見方</h3><p>同紙は、英フィナンシャル・タイムズ（FT）の報道として、エヌビディアが製造パートナーに対し、同社の半導体を搭載したサーバーのタイを含む東南アジア4か国向け出荷を止めるよう伝えたと紹介した。一時的な措置かどうかは分かっていない。米国は、メガスピード（タイランド）社（Megaspeed (Thailand) Co., Ltd.）を輸出管理上のエンティティー・リストに加えたともされる。</p><p>規制発表の直後、タイ当局は影響を限定的とみていた。タイランド・ビジネス・ニュースによると、タイ中央銀行のチャヤワディー・チャイアナン（Chayawadee Chai-anant）総裁補は11月17日、地元企業が投資の正当性を示し、米国の許可要件を満たせば影響は限られるとの見方を示した。ザ・ネーションによると、スパジー・スタムン（Suphajee Suthumpun）商務相は、米国から輸入する対象品目はタイの半導体輸入全体の0.7%にとどまると説明した。今回のTDRIの分析は、こうした楽観に対し、所有構造ごとの違いを数字で示した点に特徴がある。</p><h3>提言と日系企業への示唆</h3><p>TDRIは、短期的な国内の半導体工場の建設は勧めず、チップの設計、検査、パッケージングに強みを絞る「スモールAI」の戦略を提案した。ザ・ネーションによると、TDRIは遵守コスト、法的な不確実性、電力と水を他用途に回せなくなる機会費用、貿易障壁のリスク、中国のレアアース報復の5つを見えにくいコストとして挙げている。</p><p>タイのデータセンター案件には、電力設備、冷却、建設、通信などの分野で日系企業が関わる例もあるとみられる。顧客の所有構造によって許可の難易度が変わる可能性があるため、案件ごとの最終親会社の確認が重要になるとみられる。許可審査の運用や、出荷停止の範囲が明確になるまで、案件の遅れが出るかどうかが注目される。</p>",
+  "dataFigure": "7,500億バーツ",
+  "dataLabel": "BOIが承認したタイのデータセンター42件の投資額合計",
+  "dataSource": "TDRI分析（ザ・ネーション紙）、2026年12月4日",
+  "sources": [
+    {
+      "name": "The Nation",
+      "title": "TDRI warns US chip curbs threaten Thailand's data centre boom",
+      "url": "https://www.nationthailand.com/business/economy/40074254",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "The Nation",
+      "title": "US AI chip rules for 5 countries due Nov 19 could raise Thai data centre costs",
+      "url": "https://www.nationthailand.com/business/economy/40073669",
+      "date": "2026-11-19"
+    },
+    {
+      "name": "Thailand Business News",
+      "title": "US AI Chip Curbs Put Thailand's 750-Billion-Baht Data Centre Pipeline to the Test",
+      "url": "https://thailand-business-news.com/business/340999-us-ai-chip-curbs-put-thailands-750-billion-baht-data-centre-pipeline-to-the-test",
+      "date": "2026-11-18"
+    },
+    {
+      "name": "Thailand Business News",
+      "title": "Bank of Thailand Sees Limited Impact from US AI Chip Curbs on Data Centres",
+      "url": "https://www.thailand-business-news.com/tech/341178-bank-of-thailand-sees-limited-impact-from-us-ai-chip-curbs-on-data-centres",
+      "date": "2026-11-19"
+    }
+  ],
+  "seoTitle": "TDRI、米AI半導体規制でタイのDC計画に警鐘",
+  "seoDescription": "TDRIは米AI半導体規制がタイのデータセンター42件・7,500億バーツに影響しうると分析。中国資本は12.7%、非米中系は42.9%。出荷停止報道と当局の見方も整理する。",
+  "tags": [
+    "TDRI",
+    "タイ開発研究所",
+    "データセンター",
+    "BIS",
+    "エヌビディア",
+    "タイ投資委員会",
+    "BOI",
+    "AI半導体"
+  ],
+  "publishAt": "2026-12-05T17:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-tdri-us-chip-curbs-data-centre-42-projects-750-billion-baht.png"
+}
