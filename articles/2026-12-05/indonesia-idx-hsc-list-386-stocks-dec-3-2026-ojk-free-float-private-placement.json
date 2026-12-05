@@ -1,0 +1,60 @@
+{
+  "slug": "indonesia-idx-hsc-list-386-stocks-dec-3-2026-ojk-free-float-private-placement",
+  "title": "インドネシア取引所、高集中保有株を386銘柄に更新 11月の383から増加、OJKは浮動株対策",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "インドネシア証券取引所（BEI）は12月3日、株主構成が少数に偏る高集中保有株（HSC）のリストを386銘柄に更新した。11月中旬の383銘柄から3銘柄増えた。金融サービス庁（OJK）は、浮動株を増やすための私募の緩和案を今月中に公布する方針だ。",
+  "summaryHtml": "<ul><li>BEIは12月3日付の発表で、HSC銘柄を386社とした。11月14日報道の前回リストは383社で、基準日は10月30日だった。今回の基準日は11月30日である。</li><li>基準は、上位10の無券面株主の合計保有に券面株を加えた比率が92.5%以上であること。</li><li>報道によれば、HSC銘柄は総合株価指数（IHSG）の算出に入らない。BEIは、リスト入りが直ちに違反を示すものではないとしている。</li><li>OJKのハサン・ファウジ（Hasan Fawzi）資本市場監督部門責任者は12月3日の記者会見で、浮動株15%以上の規則を満たしやすくする私募の緩和案を、今月中の公布をめざして準備していると述べた。</li><li>アナリストは、S&Pダウ・ジョーンズ・インデックスがHSC銘柄を指数から外す方針で、対象は約383銘柄、IHSGの時価総額の約6%と見積もっている。同社自身の発表は確認できていない。</li></ul>",
+  "bodyHtml": "<h3>BEIが更新したリストの中身</h3><p>CNBC Indonesiaが12月4日に伝えたところでは、BEIは12月3日付で高集中保有株（HSC）の最新リストを公表した。発表番号はPeng-HSC-00089/BEI.WAS/12-2026で、証券保管振替機関（KSEI）の発表（Peng-00033/PWS/KSEI/1226）と合わせて出された。対象は386社で、株主データは11月30日時点である。基準は、上位10の無券面（スクリップレス）株主の合計保有に、券面株の保有を加えた比率が92.5%以上であることとされる。同紙は11月14日にも、10月30日時点で383社のリストを伝えており、今回は3社増えた形だ。</p><p>BEIの発表文は、リスト入りが直ちに規則違反を示すものではないとしている。IHSGへの反映は、発表日から2営業日目に有効になると、同紙は発表文を引いて伝える。</p><h3>指数と投資家への影響</h3><p>リストに入った銘柄は、IHSGの算出対象に入らない扱いになると、報道は伝える。同紙の動画番組に出たピナクル・インベストメントのアンドリ・ヤウハリ（Andri Yauhari）氏は、S&Pダウ・ジョーンズ・インデックス（S&P DJI）がHSC銘柄を指数から外す見通しで、対象は約383銘柄、IHSGの時価総額の約6%に当たると見積もった。この数字は同氏の概算であり、S&P DJI自身の発表は、今回確認した範囲では見つかっていない。指数を参照する運用の売買や、対象銘柄の流動性が今後どう動くかが注目される。</p><p>リスト入りした企業の受け止めもさまざまだ。PT Abadi Lestari Indonesia Tbk（証券コードRLCO）のエドウィン・プラナタ社長は、12月3日の公開説明会で、IHSGの算出から外れても業務や財務の成績に直接の影響はないと述べた。同紙によれば、同社の該当比率は11月14日報道のリストでは96.145%、今回は98.58%である。</p><h3>OJKの浮動株対策と日系企業にとって</h3><p>OJKは、上場企業に浮動株15%以上を求める規則（POJK 2024年第38号）を設けている。ハサン・ファウジ氏は12月3日の記者会見で、浮動株を増やしやすくするため、私募のルールを緩める規則案を作成中で、今月中の公布をめざすと述べた。内容の詳細は、確認した出典には示されていない。</p><p>日系企業や日系の投資家にとっては、インドネシア株のインデックス運用で、組み入れ銘柄の入れ替えが起きる可能性がある。また、日系の出資先が上場している場合は、株主構成が基準に近いかどうかを確かめておく必要があるとみられる。BEIは、どの銘柄がいつ指数から外れるかを、今後の発表で順に示すとみられる。</p>",
+  "dataFigure": "386銘柄",
+  "dataLabel": "BEIが12月3日に更新した高集中保有株（HSC）リストの銘柄数",
+  "dataSource": "BEI発表を伝えるCNBC Indonesia、2026年12月4日",
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "BEI Rilis Daftar Terbaru HSC, Kini Ada 386 Saham",
+      "url": "https://www.cnbcindonesia.com/market/20261204102548-17-791102/bei-rilis-daftar-terbaru-hsc-kini-ada-386-saham",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Daftar 383 Saham Terkonsentrasi Tinggi (HSC)",
+      "url": "https://www.cnbcindonesia.com/market/20261114110559-17-785209/daftar-383-saham-terkonsentrasi-tinggi--hsc--dari-perbankan-tambang",
+      "date": "2026-11-14"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Genjot Free Float Saham, OJK Mau Permudah Private Placement",
+      "url": "https://www.cnbcindonesia.com/market/20261204101116-17-791099/genjot-free-float-saham-ojk-mau-permudah-private-placement",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Tak Masuk Hitungan IHSG Gegara HSC, Ini Kata Bos Abadi Lestari (RLCO)",
+      "url": "https://www.cnbcindonesia.com/market/20261204092339-17-791076/tak-masuk-hitungan-ihsg-gegara-hsc-ini-kata-bos-abadi-lestari--rlco-",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "S&P DJI Siap Depak Saham RI yang Masuk Kategori HSC",
+      "url": "https://www.cnbcindonesia.com/market/20261204143744-19-791197/video-sp-dji-siap-depak-saham-ri-yang-masuk-kategori-hsc",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "インドネシア、高集中保有株を386銘柄に更新",
+  "seoDescription": "インドネシア証券取引所が高集中保有株（HSC）を386銘柄に更新。IHSGの算出から外れる扱いで、OJKは浮動株を増やす私募の緩和案を今月中に公布する方針。",
+  "tags": [
+    "インドネシア証券取引所",
+    "BEI",
+    "HSC",
+    "IHSG",
+    "OJK",
+    "浮動株",
+    "S&P DJI",
+    "KSEI"
+  ],
+  "publishAt": "2026-12-05T22:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-idx-hsc-list-386-stocks-dec-3-2026-ojk-free-float-private-placement.png"
+}
