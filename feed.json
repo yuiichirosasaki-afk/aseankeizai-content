@@ -1,7 +1,48 @@
 {
-  "generatedAt": "2026-12-05T12:24:12+09:00",
+  "generatedAt": "2026-12-05T14:17:41+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-lta-tel-extension-changi-t5-tunnels-s433-million-contract-dec-2026",
+      "title": "LTA、チャンギ空港T5へのTEL延伸トンネル契約 4.33億Sドル、着工は2027年4〜6月",
+      "country": "シンガポール",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "シンガポールの陸上交通庁（LTA）が、トムソン・イーストコースト線（TEL）をチャンギ空港の新ターミナル5（T5）へ延ばす区間のトンネル工事を、4億3,310万Sドル（約533億円）で発注したと報じられた。着工は2027年4〜6月期の予定で、空港と市街地を結ぶ鉄道網の整備が一段進む。",
+      "summaryHtml": "<ul><li>報道によると、LTAはスンガイ・ベドック駅からT5へ向かうTEL延伸区間の土木契約を、4億3,310万Sドルで発注した。</li><li>受注企業は上海隧道工程（Shanghai Tunnel Engineering）と伝えられている。</li><li>工事は並走する2本の鉄道トンネルの建設で、各約3.5キロメートル。</li><li>着工は2027年第2四半期（4〜6月）の予定。</li><li>同契約の入札は2026年1月23日に公告され、締切は4月22日だった。</li></ul>",
+      "bodyHtml": "<h3>契約の内容：T5へ向かう2本のトンネル</h3><p>12月3日付のN環球（nglobenews）の記事は、ストレーツ・タイムズ（The Straits Times）、ビジネス・タイムズ（The Business Times）、陸上交通庁（Land Transport Authority、LTA）の情報として、LTAがTEL延伸区間のトンネル工事契約を4億3,310万Sドルで発注したと伝えた。1Sドル＝約123円で換算すると約533億円にあたる。工事の範囲は、スンガイ・ベドック（Sungei Bedok）駅からチャンギ空港T5へ向かう、並走する2本の鉄道トンネルで、長さは各約3.5キロメートルとされる。受注したのは上海隧道工程（Shanghai Tunnel Engineering）と同記事は書いている。LTA本体の発表文は今回確認できておらず、契約額などは報道に基づく。</p><p>スンガイ・ベドック駅は、将来TELとダウンタウン線（Downtown Line）の乗り換え駅になると同記事は説明している。工事の着工は2027年第2四半期（4〜6月）の予定で、完成時期は同記事に書かれていない。T5の開業目標も同記事には出てこない。</p><h3>背景：入札から発注まで約10か月</h3><p>鉄道情報サイトのランド・トランスポート・グル（Land Transport Guru）が2026年2月4日に報じたところでは、LTAは1月23日にこの契約の入札を公告し、締切は4月22日午後4時だった。契約の名称は「スンガイ・ベドック駅とチャンギ空港T5駅の間のトンネルおよび施設建屋の設計・施工」とされ、T318の番号が付いている。今回の報道の契約額は、この入札の結果とみられるが、両者を結びつける記述は出典にないため、同じ契約である可能性が高いという推測にとどまる。</p><p>同サイトによると、TEL延伸（TELe）は全体で約14キロメートルのプロジェクトで、2019年5月に陸上交通マスタープラン2040の一部として公表された。スンガイ・ベドックから延び、T5を通って、ターミナル1〜3に接続する既存のチャンギ空港駅につながる。東西線（EWL）のタナ・メラ〜チャンギ空港間は、TELeに転換される予定とされる。</p><h3>日系企業への影響と今後の注目点</h3><p>T5はチャンギ空港の拡張計画の中核で、完成後は空港の処理能力が大きく増えると同記事は説明する。鉄道が空港に直結する計画が具体的な工事の段階に入ったことは、シンガポールに駐在員や出張者を送る日本企業にとって、空港と市街地の移動時間の短縮につながる材料になる。建設や機械、資材の分野では、同国の大型インフラ案件の契約が複数の国の企業に開かれていることを示す事例ともいえる。</p><p>ただし、開業の時期は出典に示されていない。今後は、LTAによる公式の発表内容、TELe全体の工程、T5の開業目標の公表が注目される。工事の進み方によって、空港を使う出張や物流の動線の見通しが変わる可能性がある。</p>",
+      "dataFigure": "4.33億Sドル",
+      "dataLabel": "TEL延伸のT5向けトンネル契約額（約533億円）",
+      "dataSource": "N環球（ストレーツ・タイムズ、ビジネス・タイムズ、LTA報道に基づく）、2026年12月3日",
+      "sources": [
+        {
+          "name": "N環球（nglobenews）",
+          "title": "LTA awards S$433m contract for TEL tunnels to Changi Airport T5; work to start in Q2 2027",
+          "url": "https://nglobenews.com/ja/article/singapore-changi-t5-tel-tunnels-contract-2026-12-03",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Land Transport Guru",
+          "title": "LTA calls tender for tunnels linking Thomson-East Coast Line to Changi Airport Terminal 5",
+          "url": "https://landtransportguru.net/lta-calls-tender-for-tunnels-linking-thomson-east-coast-line-to-changi-airport-terminal-5/",
+          "date": "2026-02-04"
+        }
+      ],
+      "seoTitle": "LTA、T5向けTEL延伸トンネルを発注",
+      "seoDescription": "シンガポールLTAがチャンギ空港T5へ向かうTEL延伸区間のトンネルを4億3,310万Sドルで発注と報道。約3.5キロの2本で、着工は2027年4〜6月期の予定。",
+      "tags": [
+        "LTA",
+        "トムソン・イーストコースト線",
+        "チャンギ空港",
+        "ターミナル5",
+        "上海隧道工程",
+        "スンガイ・ベドック",
+        "ダウンタウン線"
+      ],
+      "publishAt": "2026-12-05T15:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-lta-tel-extension-changi-t5-tunnels-s433-million-contract-dec-2026.png"
+    },
     {
       "slug": "indonesia-msme-credit-target-rp2000-trillion-2027-september-growth-2-7-percent",
       "title": "インドネシア、2027年の中小零細向け融資枠を最大2,000兆ルピアに 9月の融資の伸びは2.7%",
