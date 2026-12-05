@@ -1,0 +1,41 @@
+{
+  "slug": "philippines-pdni-national-id-ppp-p2-48-billion-comparative-challenge-feb-2027",
+  "title": "フィリピン統計局、国民IDの刷新に24.8億ペソのPPP 対抗入札の締切は2027年2月11日に延長",
+  "country": "フィリピン",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "フィリピン統計局（PSA）は、24億8,000万ペソ（約62億円）規模の国民ID刷新事業「フィリピン・デジタル国民ID（PDNI）」で、対抗入札を募っている。締切は2027年2月11日で、当初の1月11日から延びた。原提案者はユニシス・パブリック・セクター・サービシズ（Unisys Public Sector Services Corp.）である。",
+  "summaryHtml": "<ul><li>PDNIは24億8,000万ペソ（約62億円）の官民連携（PPP）事業で、国民ID制度の刷新・運営・保守を対象とする。</li><li>原提案者はユニシス・パブリック・セクター・サービシズ（Unisys Public Sector Services Corp.）。承認済みの未承諾提案のため、他社が応札する対抗入札の段階にある。</li><li>入札締切は2027年2月11日（入札情報第3号）。当初の2027年1月11日から延びた。</li><li>事業は20年間のBTO（建設・移転・運営）方式。前月の事前説明会には28社の内外企業が出席した。</li></ul>",
+  "bodyHtml": "<h3>事業の概要</h3><p>フィリピンの経済紙フィリピン・スター（The Philippine Star）は12月3日、フィリピン統計局（PSA）が国民ID事業の対抗入札を募っていると伝えた。事業名はフィリピン・デジタル国民ID（Philippine Digital National Identity、PDNI）で、総額は24億8,000万ペソ（1ペソ＝約2.5円で約62億円）である。原提案者はユニシス・パブリック・セクター・サービシズで、未承諾提案（unsolicited proposal）として出した。対象は国民ID制度の刷新、運営、保守で、登録、カード製造、認証サービス、民間の利用者の統合、主要なIT基盤を含む。期間は20年のBTO方式である。</p><h3>対抗入札の仕組みと日程</h3><p>官民連携法では、承認された未承諾提案には対抗入札（comparative challenge）が必要になる。他社が応札でき、原提案者は提示された条件に合わせる権利を持つ。PSAは、事業が対抗入札の段階に入ったと説明している。</p><p>入札締切は2027年2月11日で、入札情報第3号で当初の1月11日から延ばされた。ID専門メディアのIDテック（ID Tech）は、11月9日の事前説明会に28の内外企業が参加したと伝えた。11月23日の通知で締切が延び、11月25日の第2回説明会は中止された。投資調整委員会が9月に、対抗入札への移行を承認したという。応札の数は、出典に書かれていない。</p><h3>民間利用の広がり</h3><p>IDテックによれば、通信大手のスマート（Smart）がSIM登録で国民IDの自撮り認証を導入し、中央銀行は監督対象の機関に国民ID認証を義務づける案を出している。民間側の利用が増えれば、認証サービスの需要も高まる構図である。</p><p>日系企業にとっては、金融機関や通信、決済事業者が国民IDの認証を使う場面が増える可能性がある。一方で、応札する企業の顔ぶれや日系の関与は、確認した出典には書かれていない。落札者が決まるのは締切以降となり、ID基盤の仕様が固まるまでには時間がかかるとみられる。</p>",
+  "dataFigure": "24.8億ペソ",
+  "dataLabel": "PDNI（国民ID刷新）事業の規模（約62億円、20年BTO）",
+  "dataSource": "フィリピン・スター報道、2026年12月3日",
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "PSA seeks competing bids for P2.48-billion national ID project",
+      "url": "https://www.philstar.com/business/2026/12/03/2574182/psa-seeks-competing-bids-p248-billion-national-id-project",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "ID Tech",
+      "title": "Philippines national ID partnership draws 28 companies as bid deadline moves to February",
+      "url": "https://idtechwire.com/philippines-national-id-partnership-draws-28-companies-as-bid-deadline-moves-to-february/",
+      "date": "2026-12-02"
+    }
+  ],
+  "seoTitle": "フィリピン国民ID刷新、24.8億ペソのPPPで対抗入札",
+  "seoDescription": "フィリピン統計局は24.8億ペソの国民ID刷新事業（PDNI）で対抗入札を募る。締切は2027年2月11日で、原提案者はユニシス系。事業の仕組みを整理する。",
+  "tags": [
+    "フィリピン",
+    "国民ID",
+    "PDNI",
+    "PSA",
+    "ユニシス",
+    "PPP",
+    "対抗入札"
+  ],
+  "publishAt": "2026-12-05T13:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pdni-national-id-ppp-p2-48-billion-comparative-challenge-feb-2027.png"
+}

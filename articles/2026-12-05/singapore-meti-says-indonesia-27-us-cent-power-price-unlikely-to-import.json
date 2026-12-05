@@ -1,0 +1,41 @@
+{
+  "slug": "singapore-meti-says-indonesia-27-us-cent-power-price-unlikely-to-import",
+  "title": "シンガポール政府、インドネシアの電力27米セント提示に難色 輸入は商業的に成り立つ価格が条件",
+  "country": "シンガポール",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "シンガポールのエネルギー・貿易産業省（METI）は12月4日、インドネシアのバリル・ラハダリア（Bahlil Lahadalia）エネルギー鉱物資源相が挙げた1キロワット時27米セント（約43円）の電力価格では、同国からの輸入は見込みにくいとの見解を示した。",
+  "summaryHtml": "<ul><li>METIは12月4日、報道機関への回答で、27米セント／kWhの価格ではインドネシアから電力を輸入する可能性は低いとした。</li><li>送電コストを含めた最終価格は、現在の国内の企業・家庭の支払額より少なくとも56〜72%高くなるという。</li><li>METIは低炭素電力の輸入に関心は残るが、商業的に成り立ち、価格競争力があることが条件だと述べた。</li><li>家庭向けの現行料金は28.59シンガポールセント／kWh（約35円）。27米セントは約35シンガポールセント（約43円）にあたる。</li></ul>",
+  "bodyHtml": "<h3>METIの回答</h3><p>シンガポールのモザーシップ（Mothership）とアジアワン（AsiaOne）によると、METIは12月4日、バリル氏が示した27米セント／kWhの価格について回答した。27米セントは、約35シンガポールセントに相当する。円換算は1米ドル＝約160円、1シンガポールドル＝約123円で行い、約43円になる。METIは、この価格ではインドネシアから電力が輸入される可能性は低いとの立場を示した。理由として、この価格にはシンガポールに届いてからの送電コストが含まれておらず、すべての追加費用を入れた最終価格は、現在の企業や家庭の支払額を少なくとも56〜72%上回ると説明した。モザーシップによれば、シンガポールの家庭向け現行料金は28.59シンガポールセント／kWh（約35円）である。</p><h3>「割に合わない輸入はしない」</h3><p>METIの報道官は、低炭素電力を域内から輸入することにはなお関心があるとしつつ、「いかなる犠牲を払っても輸入はしない」と強調した。電力輸入は、シンガポールの消費者にとって商業的に成り立ち、価格競争力がなければならないという立場だ。電力市場は自由化されており、価格は売り手と買い手の合意で決まるとも述べた。</p><p>当紙は12月3日、バリル氏がシンガポールへの緑の電力輸出に27米セントを挙げたと伝えた。バリル氏の発言日は、モザーシップが12月2日、アジアワンが12月3日と報じ、日付に食い違いがある。同氏は、供給はできるが価格は27セントだという趣旨を語ったという。</p><h3>3.4GW計画への影響</h3><p>モザーシップは、2026年7月にシンガポールのローレンス・ウォン（Lawrence Wong）首相とインドネシアのプラボウォ・スビアント（Prabowo Subianto）大統領が、グリーンエネルギーの輸出で合意したと書く。インドネシアは2035年までに3.4ギガワット（GW）の低炭素電力を供給する計画で、シンガポールの輸入目標6GWの半分を超える規模だという。価格の隔たりが大きいままだと、この計画の進み方に影響する可能性がある。ただし、両政府が正式な価格協議を進めているかどうかは、確認した出典に書かれていない。シンガポールでデータセンターや製造業を展開する日系企業にとっては、将来の電力調達コストを左右するため、価格交渉の行方に注目しておく価値がある。</p>",
+  "dataFigure": "56〜72%",
+  "dataLabel": "27米セントで輸入した場合の最終価格が現在の支払額を上回る幅（METI）",
+  "dataSource": "シンガポールMETIの回答（Mothership報道）、2026年12月4日",
+  "sources": [
+    {
+      "name": "Mothership.SG",
+      "title": "METI responds to Indonesian energy minister's remarks on electricity export price",
+      "url": "https://mothership.sg/2026/12/meti-respond-indo-energy-minister/",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "Singapore unlikely to import green electricity from Indonesia at Bahlil's proposed price: METI",
+      "url": "https://www.asiaone.com/singapore/bahlil-lahadalia-singapore-green-electricity-import-unlikely-meti",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "シンガポール、インドネシアの27セント電力に難色",
+  "seoDescription": "シンガポールのエネルギー・貿易産業省は、インドネシアの示す1kWh=27米セントでは電力輸入は見込みにくいと回答した。最終価格は現在より56〜72%高くなるという。",
+  "tags": [
+    "シンガポール",
+    "インドネシア",
+    "METI",
+    "バリル・ラハダリア",
+    "電力輸入",
+    "3.4GW",
+    "再生可能エネルギー"
+  ],
+  "publishAt": "2026-12-05T12:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-meti-says-indonesia-27-us-cent-power-price-unlikely-to-import.png"
+}

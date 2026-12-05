@@ -1,0 +1,61 @@
+{
+  "slug": "thailand-manufacturing-pmi-nov-2026-55-3-eleven-month-high-record-backlogs",
+  "title": "タイの11月製造業PMIは55.3に上昇 11か月ぶりの高水準 受注残は統計開始以来の速さで増加",
+  "country": "タイ",
+  "category": "経済",
+  "articleType": "news",
+  "lead": "S＆Pグローバルが12月1日に発表したタイの11月の製造業購買担当者景気指数（PMI）は55.3で、10月の54.8から上がり、2025年12月以来の高水準になった。新規受注と生産が伸び、受注残は2015年の統計開始以来の速さで積み上がった。",
+  "summaryHtml": "<ul><li>11月の製造業PMIは55.3で、10月の54.8から上昇。2025年12月以来、11か月ぶりの高水準。</li><li>新規受注は約1年ぶりの速さで増え、生産は11か月ぶりの速さで拡大した。</li><li>受注残は、2015年の統計開始以来で最も速いペースで積み上がった。購買活動は2024年7月以来の速さで増えた。</li><li>販売価格は3月以来の速さで下がり、2か月連続の値下がり。投入コストの上昇は小幅だった。</li></ul>",
+  "bodyHtml": "<h3>11月の調査結果</h3><p>タイランド・ビジネス・ニュース（Thailand Business News）によると、S&amp;Pグローバルが12月1日に発表したタイの11月の製造業PMIは55.3で、10月の54.8から上昇した。PMIは50を上回れば前月より改善、下回れば悪化を示す指標で、55.3は2025年12月以来の高さである。新規受注はほぼ1年ぶりの速さで増え、生産は11か月ぶりの速さで拡大した。受注残は、2015年にデータ収集を始めて以来、最も速いペースで積み上がった。購買活動は2024年7月以来の勢いで増えたが、購入した在庫は減り続けた。雇用は安定に近づいたと報告されている。</p><h3>価格は下落、コストは小幅上昇</h3><p>企業は販売価格を3月以来の速さで引き下げ、出力価格は2か月連続で下がった。一方、投入コストの上昇はわずかだった。受注が増えるなかで値下げが進んでいる点は、需要の強さと競争の厳しさの両面を示す可能性がある。同紙の記事は、この点の要因までは説明していない。</p><h3>景気全体の見方</h3><p>国家経済社会開発評議会（NESDC）は11月16日に、2026年の成長率予想を2.5%に引き上げた（8月は2.2%）。ザ・ネーション（The Nation）が11月23日に伝えたところでは、CIMBタイのアモンテップ・チャワラ（Amonthep Chawla）調査部長は、回復が分野によって偏る「K字型」だと指摘し、「伸びる業種がある一方、落ち込む業種も多い」という趣旨を述べた。製造業PMIの改善は、全体の回復が広がっていることを直ちに意味しない。</p><p>日系の製造業にとっては、タイ国内の受注環境が上向いている一方、販売価格の下落が収益を圧迫する可能性がある。自動車や電機の裾野で、今後の受注の持続性と価格動向に注意が必要だ。なお、S&amp;Pグローバルの公式発表そのものは今回確認できておらず、本稿の数字はタイランド・ビジネス・ニュースとニュースクォーク（Newsquawk）の報道による。</p>",
+  "dataFigure": "55.3",
+  "dataLabel": "タイの11月製造業PMI（10月は54.8、11か月ぶりの高水準）",
+  "dataSource": "S&Pグローバル（Thailand Business News報道）、2026年12月1日",
+  "chart": {
+    "bars": [
+      {
+        "label": "10月",
+        "value": 54.8,
+        "display": "54.8"
+      },
+      {
+        "label": "11月",
+        "value": 55.3,
+        "display": "55.3"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Thailand Business News",
+      "title": "Manufacturing PMI Climbs to 55.3 in November, Highest Since December 2025",
+      "url": "https://www.thailand-business-news.com/news/343397-manufacturing-pmi-climbs-to-55-3-in-november-highest-since-december-2025",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Newsquawk",
+      "title": "Thai S&P Global Manufacturing PMI (Nov) 55.30 (Prev. 54.80)",
+      "url": "https://www.newsquawk.com/headlines/thai-sp-global-manufacturing-pmi-nov-5530-prev-5480",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "The Nation",
+      "title": "Thailand's 2.5% GDP growth forecast may mask a K-shaped recovery",
+      "url": "https://www.nationthailand.com/business/economy/40073806",
+      "date": "2026-11-23"
+    }
+  ],
+  "seoTitle": "タイの11月製造業PMI55.3、11か月ぶり高水準",
+  "seoDescription": "タイの11月の製造業PMIは55.3に上昇し、2025年12月以来の高水準になった。新規受注と生産が伸び、受注残は統計開始以来の速さで増えた。販売価格は下落。",
+  "tags": [
+    "タイ",
+    "製造業PMI",
+    "S&Pグローバル",
+    "NESDC",
+    "K字型回復",
+    "受注残",
+    "製造業"
+  ],
+  "publishAt": "2026-12-05T13:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-manufacturing-pmi-nov-2026-55-3-eleven-month-high-record-backlogs.png"
+}

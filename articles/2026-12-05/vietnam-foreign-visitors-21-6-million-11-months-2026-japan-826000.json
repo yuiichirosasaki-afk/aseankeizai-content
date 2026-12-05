@@ -1,0 +1,76 @@
+{
+  "slug": "vietnam-foreign-visitors-21-6-million-11-months-2026-japan-826000",
+  "title": "ベトナムの訪問外国人、1〜11月で2,160万人 2025年通年の最高超え 日本は82.6万人",
+  "country": "ベトナム",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "ベトナム国家観光総局（VNAT）は、2026年1〜11月の訪問外国人が2,160万人で前年同期比12.6%増になったと発表した。2025年通年の過去最高の2,120万人を上回った。日本は82.6万人で、9.5%増だった。",
+  "summaryHtml": "<ul><li>1〜11月の訪越外国人は2,160万人で、前年同期比12.6%増。11月単月は202万人だった（VietnamPlus）。</li><li>2025年通年の最高2,120万人を超え、2026年の目標2,500万人に対する達成率は約86%。</li><li>主要市場は中国482万人、韓国365万人、ロシア137万人、台湾117万人。韓国は7.2%減と主要市場で唯一の減少だった。</li><li>日本は82.6万人で9.5%増。11月26日には福岡で観光フォーラムが開かれた。</li></ul>",
+  "bodyHtml": "<h3>通年の最高を11か月で更新</h3><p>国営ベトナム通信（VNA）の配信を伝えたベトナムプラス（VietnamPlus）によると、ベトナム国家観光総局（VNAT）は12月3日、1〜11月の訪問外国人が2,160万人で、前年同期より12.6%増えたと発表した。11月単月は202万人で、10月比8.9%増である。ブイエヌエクスプレス・インターナショナル（VnExpress International）は、2025年通年の過去最高2,120万人を上回ったと伝える。2026年の目標は2,500万人で、11か月の累計は目標の約86%に当たる。</p><h3>市場別の動き</h3><p>主要市場は、中国が482万人（前年同期比0.6%増）、韓国が365万人（7.2%減）、ロシアが137万人、台湾が117万人。韓国は主要市場で唯一減った。日本は82.6万人で9.5%増え、市場別では8番目である。ロシアは131.1%増、インドは27%増、米国は16.4%増と伸びが大きい。</p><p>数字は出典で少しずつ異なる。日本はベトナムプラスが82.6万人、ブイエヌエクスプレスが82.5万人で、11月の前月比も8.9%増と9.9%増に割れる。出所の機関も、前者はVNAT、後者は国家統計局とされる。このため、本稿は主にベトナムプラスの数字に従った。</p><h3>日越の観光協力と比較</h3><p>11月26日には福岡で「ベトナム・九州観光フォーラム2026」が開かれ、2027〜2028年の「日越観光協力年」に向けた観光パートナーシップ・ネットワークが発足した（ベトナムプラス）。ハノイとアムステルダムを結ぶ直行便も就航した。</p><p>ブイエヌエクスプレスは、タイの1〜11月の外国人客が2,810万人で前年同期比4.48%減だと伝えており、ベトナムの伸びとの違いが際立つ。成長要因として、統計局はイベント、ビザ政策、治安、プロモーションなどを挙げた。日本から見ると、ベトナムは訪問客数で伸び、日系の旅行・小売・宿泊事業には追い風とみられる。ただし、日本市場の航空座席数や日系企業への影響は、出典には書かれていない。</p>",
+  "dataFigure": "2,160万人",
+  "dataLabel": "ベトナムの1〜11月の訪問外国人数（前年同期比12.6%増）",
+  "dataSource": "ベトナム国家観光総局（VietnamPlus報道）、2026年12月3日",
+  "chart": {
+    "bars": [
+      {
+        "label": "中国",
+        "value": 482,
+        "display": "482万"
+      },
+      {
+        "label": "韓国",
+        "value": 365,
+        "display": "365万"
+      },
+      {
+        "label": "ロシア",
+        "value": 137,
+        "display": "137万"
+      },
+      {
+        "label": "台湾",
+        "value": 117,
+        "display": "117万"
+      },
+      {
+        "label": "日本",
+        "value": 82.6,
+        "display": "82.6万"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VietnamPlus",
+      "title": "Vietnam welcomes 21.6 million foreign visitors in 11 months",
+      "url": "https://en.vietnamplus.vn/vietnam-welcomes-216-million-foreign-visitors-in-11-months-post356504.vnp",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "VnExpress International",
+      "title": "Vietnam's foreign tourist arrivals in 11 months surpass full-year record",
+      "url": "https://e.vnexpress.net/news/travel/vietnam-s-foreign-tourist-arrivals-in-11-months-surpass-full-year-record-5151775.html",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Dtinews",
+      "title": "Vietnam welcomes record 21.6 million foreign visitors in 11 months",
+      "url": "https://dtinews.dantri.com.vn/lifestyle/vietnam-welcomes-record-216-million-foreign-visitors-in-11-months-20261204133618142.htm",
+      "date": "2026-12-05"
+    }
+  ],
+  "seoTitle": "ベトナムの訪問外国人、1〜11月で2,160万人",
+  "seoDescription": "ベトナムの1〜11月の訪問外国人は2,160万人で、2025年通年の最高を更新した。日本は82.6万人で9.5%増。市場別の動きと出典間の数字の差を整理する。",
+  "tags": [
+    "ベトナム",
+    "訪問外国人",
+    "VNAT",
+    "インバウンド",
+    "日越観光協力年",
+    "九州",
+    "観光"
+  ],
+  "publishAt": "2026-12-05T13:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-foreign-visitors-21-6-million-11-months-2026-japan-826000.png"
+}

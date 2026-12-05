@@ -1,0 +1,71 @@
+{
+  "slug": "indonesia-data-center-capacity-target-up-to-4-2gw-2030-komdigi-dec-2026",
+  "title": "インドネシア、データセンター容量を2030年に最大4.2GWへ 2026年は目標の807MWに届かず",
+  "country": "インドネシア",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "インドネシア通信デジタル省（Komdigi）は12月3日、全国のデータセンター容量を2030年に2.5〜4.2ギガワット（GW）にする目標を示した。2026年の見通しは580〜650メガワット（MW）で、中期計画の目標807MWを下回る。",
+  "summaryHtml": "<ul><li>通信デジタル省のデニー・セティアワン（Denny Setiawan）局長は12月3日、2030年の全国のデータセンター容量目標を2.5〜4.2GWと述べた。</li><li>中期開発計画（RPJMN）の目標は、2026年807MW、2027年1.2GW、2028年1.6GW、2029年2GW超。</li><li>2026年の見通しは580〜650MWで、目標に届かない。</li><li>送電事業者PLNのデータでは、接続済みデータセンター電力の約99%がジャワ・マドゥラ・バリ系統に集中している。</li></ul>",
+  "bodyHtml": "<h3>通信デジタル省が示した目標</h3><p>インドネシアの経済メディア、カタダタ（Katadata）によると、通信デジタル省のデジタルインフラ戦略・政策局長のデニー・セティアワン氏は12月3日、ジャカルタの「インドネシア・データセンター・アウトルック2027」で、2030年の全国のデータセンター容量の目標を2.5GWから4.2GWとした。中期開発計画（RPJMN）が定める道筋は、2026年に807MW、2027年に1.2GW、2028年に1.6GW、2029年に2GW超である。</p><p>ただし、2026年の見通しは580〜650MWにとどまり、807MWの目標を下回る。同氏は、目標の達成にはデータセンター容量の整備を加速する必要があると述べた。インドネシア・ビジネス・ポスト（Indonesia Business Post）によれば、人口1人あたりの容量は2025年に1.30ワットで、目標の1.47ワットに届かなかった。</p><h3>地域ハブへの道筋と偏り</h3><p>送電事業者PLNのデータでは、電力が接続されたデータセンターの約99%が、ジャワ・マドゥラ・バリ系統に集まっている。通信デジタル省の工程表は、2027年にデータセンターと海底ケーブルに関する大統領令案を整え、2028年に電力・光ファイバー・水・土地の整備を進め、2029年にジャボデタベック（首都圏）以外のクラスターを稼働させ、2030年に地域ハブとして機能させる内容である。立地の構想としては、ジャボデタベックがクラウドとAI推論、ブカシからカラワン、プルワカルタ、バタンにかけてがハイパースケール、バタムとビンタンが域内・国際需要、カリマンタンやパプアなどがAIの学習や災害復旧向けとされた。</p><p>別の会合を報じたスアラ（Suara.com）は、2030年に3GW超を目指すと書いており、数字には幅がある。目標の設定主体や算定根拠は、確認した出典には書かれていない。</p><h3>日系企業への見方</h3><p>追加投資額や企業名、個別プロジェクトは今回の発表に含まれていない。日系のデータセンター事業者や設備・通信企業にとっては、電力・光ファイバー・水・土地の整備の進み方と、大統領令案の内容が参入条件を左右するとみられる。目標と実績の差が大きいため、整備のペースが目標どおりに進むかは不透明である。</p>",
+  "dataFigure": "2.5〜4.2GW",
+  "dataLabel": "インドネシアのデータセンター容量の2030年目標（2026年見通しは580〜650MW）",
+  "dataSource": "インドネシア通信デジタル省（Katadata報道）、2026年12月3日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2026見通し",
+        "value": 0.65,
+        "display": "最大650MW"
+      },
+      {
+        "label": "2027目標",
+        "value": 1.2,
+        "display": "1.2GW"
+      },
+      {
+        "label": "2028目標",
+        "value": 1.6,
+        "display": "1.6GW"
+      },
+      {
+        "label": "2030上限",
+        "value": 4.2,
+        "display": "4.2GW"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Katadata",
+      "title": "RI Berambisi Jadi Pusat Data Regional, Kapasitas Dibidik 4,2 GW",
+      "url": "https://katadata.co.id/finansial/makro/6b117b494d55d/ri-berambisi-jadi-pusat-data-regional-kapasitas-dibidik-4-2-gw",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Indonesia Business Post",
+      "title": "Indonesia targets up to 4.2 GW of data center capacity by 2030",
+      "url": "https://indonesiabusinesspost.com/7989/energy-and-resources/indonesia-targets-up-to-4-2-gw-of-data-center-capacity-by-2030",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Suara.com",
+      "title": "Indonesia Bidik Jadi Pusat Ekonomi Digital Asia, Kapasitas Data Center Ditargetkan Tembus 3 GW",
+      "url": "https://www.suara.com/tekno/2026/12/03/213835/indonesia-bidik-jadi-pusat-ekonomi-digital-asia-kapasitas-data-center-ditargetkan-tembus-3-gw",
+      "date": "2026-12-03"
+    }
+  ],
+  "seoTitle": "インドネシア、データセンター容量を2030年に最大4.2GW",
+  "seoDescription": "インドネシア通信デジタル省は、データセンター容量を2030年に2.5〜4.2GWにする目標を示した。2026年は580〜650MWで、中期計画の807MWに届かない見通し。",
+  "tags": [
+    "インドネシア",
+    "データセンター",
+    "通信デジタル省",
+    "Komdigi",
+    "PLN",
+    "RPJMN",
+    "ジャボデタベック"
+  ],
+  "publishAt": "2026-12-05T12:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-data-center-capacity-target-up-to-4-2gw-2030-komdigi-dec-2026.png"
+}

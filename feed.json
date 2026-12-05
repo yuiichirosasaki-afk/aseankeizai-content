@@ -1,7 +1,664 @@
 {
-  "generatedAt": "2026-12-05T08:25:31+09:00",
+  "generatedAt": "2026-12-05T10:33:07+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-manufacturing-pmi-nov-2026-55-3-eleven-month-high-record-backlogs",
+      "title": "タイの11月製造業PMIは55.3に上昇 11か月ぶりの高水準 受注残は統計開始以来の速さで増加",
+      "country": "タイ",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "S＆Pグローバルが12月1日に発表したタイの11月の製造業購買担当者景気指数（PMI）は55.3で、10月の54.8から上がり、2025年12月以来の高水準になった。新規受注と生産が伸び、受注残は2015年の統計開始以来の速さで積み上がった。",
+      "summaryHtml": "<ul><li>11月の製造業PMIは55.3で、10月の54.8から上昇。2025年12月以来、11か月ぶりの高水準。</li><li>新規受注は約1年ぶりの速さで増え、生産は11か月ぶりの速さで拡大した。</li><li>受注残は、2015年の統計開始以来で最も速いペースで積み上がった。購買活動は2024年7月以来の速さで増えた。</li><li>販売価格は3月以来の速さで下がり、2か月連続の値下がり。投入コストの上昇は小幅だった。</li></ul>",
+      "bodyHtml": "<h3>11月の調査結果</h3><p>タイランド・ビジネス・ニュース（Thailand Business News）によると、S&amp;Pグローバルが12月1日に発表したタイの11月の製造業PMIは55.3で、10月の54.8から上昇した。PMIは50を上回れば前月より改善、下回れば悪化を示す指標で、55.3は2025年12月以来の高さである。新規受注はほぼ1年ぶりの速さで増え、生産は11か月ぶりの速さで拡大した。受注残は、2015年にデータ収集を始めて以来、最も速いペースで積み上がった。購買活動は2024年7月以来の勢いで増えたが、購入した在庫は減り続けた。雇用は安定に近づいたと報告されている。</p><h3>価格は下落、コストは小幅上昇</h3><p>企業は販売価格を3月以来の速さで引き下げ、出力価格は2か月連続で下がった。一方、投入コストの上昇はわずかだった。受注が増えるなかで値下げが進んでいる点は、需要の強さと競争の厳しさの両面を示す可能性がある。同紙の記事は、この点の要因までは説明していない。</p><h3>景気全体の見方</h3><p>国家経済社会開発評議会（NESDC）は11月16日に、2026年の成長率予想を2.5%に引き上げた（8月は2.2%）。ザ・ネーション（The Nation）が11月23日に伝えたところでは、CIMBタイのアモンテップ・チャワラ（Amonthep Chawla）調査部長は、回復が分野によって偏る「K字型」だと指摘し、「伸びる業種がある一方、落ち込む業種も多い」という趣旨を述べた。製造業PMIの改善は、全体の回復が広がっていることを直ちに意味しない。</p><p>日系の製造業にとっては、タイ国内の受注環境が上向いている一方、販売価格の下落が収益を圧迫する可能性がある。自動車や電機の裾野で、今後の受注の持続性と価格動向に注意が必要だ。なお、S&amp;Pグローバルの公式発表そのものは今回確認できておらず、本稿の数字はタイランド・ビジネス・ニュースとニュースクォーク（Newsquawk）の報道による。</p>",
+      "dataFigure": "55.3",
+      "dataLabel": "タイの11月製造業PMI（10月は54.8、11か月ぶりの高水準）",
+      "dataSource": "S&Pグローバル（Thailand Business News報道）、2026年12月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月",
+            "value": 54.8,
+            "display": "54.8"
+          },
+          {
+            "label": "11月",
+            "value": 55.3,
+            "display": "55.3"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thailand Business News",
+          "title": "Manufacturing PMI Climbs to 55.3 in November, Highest Since December 2025",
+          "url": "https://www.thailand-business-news.com/news/343397-manufacturing-pmi-climbs-to-55-3-in-november-highest-since-december-2025",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "Newsquawk",
+          "title": "Thai S&P Global Manufacturing PMI (Nov) 55.30 (Prev. 54.80)",
+          "url": "https://www.newsquawk.com/headlines/thai-sp-global-manufacturing-pmi-nov-5530-prev-5480",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thailand's 2.5% GDP growth forecast may mask a K-shaped recovery",
+          "url": "https://www.nationthailand.com/business/economy/40073806",
+          "date": "2026-11-23"
+        }
+      ],
+      "seoTitle": "タイの11月製造業PMI55.3、11か月ぶり高水準",
+      "seoDescription": "タイの11月の製造業PMIは55.3に上昇し、2025年12月以来の高水準になった。新規受注と生産が伸び、受注残は統計開始以来の速さで増えた。販売価格は下落。",
+      "tags": [
+        "タイ",
+        "製造業PMI",
+        "S&Pグローバル",
+        "NESDC",
+        "K字型回復",
+        "受注残",
+        "製造業"
+      ],
+      "publishAt": "2026-12-05T13:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-manufacturing-pmi-nov-2026-55-3-eleven-month-high-record-backlogs.png"
+    },
+    {
+      "slug": "philippines-pdni-national-id-ppp-p2-48-billion-comparative-challenge-feb-2027",
+      "title": "フィリピン統計局、国民IDの刷新に24.8億ペソのPPP 対抗入札の締切は2027年2月11日に延長",
+      "country": "フィリピン",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "フィリピン統計局（PSA）は、24億8,000万ペソ（約62億円）規模の国民ID刷新事業「フィリピン・デジタル国民ID（PDNI）」で、対抗入札を募っている。締切は2027年2月11日で、当初の1月11日から延びた。原提案者はユニシス・パブリック・セクター・サービシズ（Unisys Public Sector Services Corp.）である。",
+      "summaryHtml": "<ul><li>PDNIは24億8,000万ペソ（約62億円）の官民連携（PPP）事業で、国民ID制度の刷新・運営・保守を対象とする。</li><li>原提案者はユニシス・パブリック・セクター・サービシズ（Unisys Public Sector Services Corp.）。承認済みの未承諾提案のため、他社が応札する対抗入札の段階にある。</li><li>入札締切は2027年2月11日（入札情報第3号）。当初の2027年1月11日から延びた。</li><li>事業は20年間のBTO（建設・移転・運営）方式。前月の事前説明会には28社の内外企業が出席した。</li></ul>",
+      "bodyHtml": "<h3>事業の概要</h3><p>フィリピンの経済紙フィリピン・スター（The Philippine Star）は12月3日、フィリピン統計局（PSA）が国民ID事業の対抗入札を募っていると伝えた。事業名はフィリピン・デジタル国民ID（Philippine Digital National Identity、PDNI）で、総額は24億8,000万ペソ（1ペソ＝約2.5円で約62億円）である。原提案者はユニシス・パブリック・セクター・サービシズで、未承諾提案（unsolicited proposal）として出した。対象は国民ID制度の刷新、運営、保守で、登録、カード製造、認証サービス、民間の利用者の統合、主要なIT基盤を含む。期間は20年のBTO方式である。</p><h3>対抗入札の仕組みと日程</h3><p>官民連携法では、承認された未承諾提案には対抗入札（comparative challenge）が必要になる。他社が応札でき、原提案者は提示された条件に合わせる権利を持つ。PSAは、事業が対抗入札の段階に入ったと説明している。</p><p>入札締切は2027年2月11日で、入札情報第3号で当初の1月11日から延ばされた。ID専門メディアのIDテック（ID Tech）は、11月9日の事前説明会に28の内外企業が参加したと伝えた。11月23日の通知で締切が延び、11月25日の第2回説明会は中止された。投資調整委員会が9月に、対抗入札への移行を承認したという。応札の数は、出典に書かれていない。</p><h3>民間利用の広がり</h3><p>IDテックによれば、通信大手のスマート（Smart）がSIM登録で国民IDの自撮り認証を導入し、中央銀行は監督対象の機関に国民ID認証を義務づける案を出している。民間側の利用が増えれば、認証サービスの需要も高まる構図である。</p><p>日系企業にとっては、金融機関や通信、決済事業者が国民IDの認証を使う場面が増える可能性がある。一方で、応札する企業の顔ぶれや日系の関与は、確認した出典には書かれていない。落札者が決まるのは締切以降となり、ID基盤の仕様が固まるまでには時間がかかるとみられる。</p>",
+      "dataFigure": "24.8億ペソ",
+      "dataLabel": "PDNI（国民ID刷新）事業の規模（約62億円、20年BTO）",
+      "dataSource": "フィリピン・スター報道、2026年12月3日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "PSA seeks competing bids for P2.48-billion national ID project",
+          "url": "https://www.philstar.com/business/2026/12/03/2574182/psa-seeks-competing-bids-p248-billion-national-id-project",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "ID Tech",
+          "title": "Philippines national ID partnership draws 28 companies as bid deadline moves to February",
+          "url": "https://idtechwire.com/philippines-national-id-partnership-draws-28-companies-as-bid-deadline-moves-to-february/",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "フィリピン国民ID刷新、24.8億ペソのPPPで対抗入札",
+      "seoDescription": "フィリピン統計局は24.8億ペソの国民ID刷新事業（PDNI）で対抗入札を募る。締切は2027年2月11日で、原提案者はユニシス系。事業の仕組みを整理する。",
+      "tags": [
+        "フィリピン",
+        "国民ID",
+        "PDNI",
+        "PSA",
+        "ユニシス",
+        "PPP",
+        "対抗入札"
+      ],
+      "publishAt": "2026-12-05T13:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pdni-national-id-ppp-p2-48-billion-comparative-challenge-feb-2027.png"
+    },
+    {
+      "slug": "vietnam-foreign-visitors-21-6-million-11-months-2026-japan-826000",
+      "title": "ベトナムの訪問外国人、1〜11月で2,160万人 2025年通年の最高超え 日本は82.6万人",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "ベトナム国家観光総局（VNAT）は、2026年1〜11月の訪問外国人が2,160万人で前年同期比12.6%増になったと発表した。2025年通年の過去最高の2,120万人を上回った。日本は82.6万人で、9.5%増だった。",
+      "summaryHtml": "<ul><li>1〜11月の訪越外国人は2,160万人で、前年同期比12.6%増。11月単月は202万人だった（VietnamPlus）。</li><li>2025年通年の最高2,120万人を超え、2026年の目標2,500万人に対する達成率は約86%。</li><li>主要市場は中国482万人、韓国365万人、ロシア137万人、台湾117万人。韓国は7.2%減と主要市場で唯一の減少だった。</li><li>日本は82.6万人で9.5%増。11月26日には福岡で観光フォーラムが開かれた。</li></ul>",
+      "bodyHtml": "<h3>通年の最高を11か月で更新</h3><p>国営ベトナム通信（VNA）の配信を伝えたベトナムプラス（VietnamPlus）によると、ベトナム国家観光総局（VNAT）は12月3日、1〜11月の訪問外国人が2,160万人で、前年同期より12.6%増えたと発表した。11月単月は202万人で、10月比8.9%増である。ブイエヌエクスプレス・インターナショナル（VnExpress International）は、2025年通年の過去最高2,120万人を上回ったと伝える。2026年の目標は2,500万人で、11か月の累計は目標の約86%に当たる。</p><h3>市場別の動き</h3><p>主要市場は、中国が482万人（前年同期比0.6%増）、韓国が365万人（7.2%減）、ロシアが137万人、台湾が117万人。韓国は主要市場で唯一減った。日本は82.6万人で9.5%増え、市場別では8番目である。ロシアは131.1%増、インドは27%増、米国は16.4%増と伸びが大きい。</p><p>数字は出典で少しずつ異なる。日本はベトナムプラスが82.6万人、ブイエヌエクスプレスが82.5万人で、11月の前月比も8.9%増と9.9%増に割れる。出所の機関も、前者はVNAT、後者は国家統計局とされる。このため、本稿は主にベトナムプラスの数字に従った。</p><h3>日越の観光協力と比較</h3><p>11月26日には福岡で「ベトナム・九州観光フォーラム2026」が開かれ、2027〜2028年の「日越観光協力年」に向けた観光パートナーシップ・ネットワークが発足した（ベトナムプラス）。ハノイとアムステルダムを結ぶ直行便も就航した。</p><p>ブイエヌエクスプレスは、タイの1〜11月の外国人客が2,810万人で前年同期比4.48%減だと伝えており、ベトナムの伸びとの違いが際立つ。成長要因として、統計局はイベント、ビザ政策、治安、プロモーションなどを挙げた。日本から見ると、ベトナムは訪問客数で伸び、日系の旅行・小売・宿泊事業には追い風とみられる。ただし、日本市場の航空座席数や日系企業への影響は、出典には書かれていない。</p>",
+      "dataFigure": "2,160万人",
+      "dataLabel": "ベトナムの1〜11月の訪問外国人数（前年同期比12.6%増）",
+      "dataSource": "ベトナム国家観光総局（VietnamPlus報道）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "中国",
+            "value": 482,
+            "display": "482万"
+          },
+          {
+            "label": "韓国",
+            "value": 365,
+            "display": "365万"
+          },
+          {
+            "label": "ロシア",
+            "value": 137,
+            "display": "137万"
+          },
+          {
+            "label": "台湾",
+            "value": 117,
+            "display": "117万"
+          },
+          {
+            "label": "日本",
+            "value": 82.6,
+            "display": "82.6万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Vietnam welcomes 21.6 million foreign visitors in 11 months",
+          "url": "https://en.vietnamplus.vn/vietnam-welcomes-216-million-foreign-visitors-in-11-months-post356504.vnp",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "VnExpress International",
+          "title": "Vietnam's foreign tourist arrivals in 11 months surpass full-year record",
+          "url": "https://e.vnexpress.net/news/travel/vietnam-s-foreign-tourist-arrivals-in-11-months-surpass-full-year-record-5151775.html",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Dtinews",
+          "title": "Vietnam welcomes record 21.6 million foreign visitors in 11 months",
+          "url": "https://dtinews.dantri.com.vn/lifestyle/vietnam-welcomes-record-216-million-foreign-visitors-in-11-months-20261204133618142.htm",
+          "date": "2026-12-05"
+        }
+      ],
+      "seoTitle": "ベトナムの訪問外国人、1〜11月で2,160万人",
+      "seoDescription": "ベトナムの1〜11月の訪問外国人は2,160万人で、2025年通年の最高を更新した。日本は82.6万人で9.5%増。市場別の動きと出典間の数字の差を整理する。",
+      "tags": [
+        "ベトナム",
+        "訪問外国人",
+        "VNAT",
+        "インバウンド",
+        "日越観光協力年",
+        "九州",
+        "観光"
+      ],
+      "publishAt": "2026-12-05T13:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-foreign-visitors-21-6-million-11-months-2026-japan-826000.png"
+    },
+    {
+      "slug": "indonesia-data-center-capacity-target-up-to-4-2gw-2030-komdigi-dec-2026",
+      "title": "インドネシア、データセンター容量を2030年に最大4.2GWへ 2026年は目標の807MWに届かず",
+      "country": "インドネシア",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "インドネシア通信デジタル省（Komdigi）は12月3日、全国のデータセンター容量を2030年に2.5〜4.2ギガワット（GW）にする目標を示した。2026年の見通しは580〜650メガワット（MW）で、中期計画の目標807MWを下回る。",
+      "summaryHtml": "<ul><li>通信デジタル省のデニー・セティアワン（Denny Setiawan）局長は12月3日、2030年の全国のデータセンター容量目標を2.5〜4.2GWと述べた。</li><li>中期開発計画（RPJMN）の目標は、2026年807MW、2027年1.2GW、2028年1.6GW、2029年2GW超。</li><li>2026年の見通しは580〜650MWで、目標に届かない。</li><li>送電事業者PLNのデータでは、接続済みデータセンター電力の約99%がジャワ・マドゥラ・バリ系統に集中している。</li></ul>",
+      "bodyHtml": "<h3>通信デジタル省が示した目標</h3><p>インドネシアの経済メディア、カタダタ（Katadata）によると、通信デジタル省のデジタルインフラ戦略・政策局長のデニー・セティアワン氏は12月3日、ジャカルタの「インドネシア・データセンター・アウトルック2027」で、2030年の全国のデータセンター容量の目標を2.5GWから4.2GWとした。中期開発計画（RPJMN）が定める道筋は、2026年に807MW、2027年に1.2GW、2028年に1.6GW、2029年に2GW超である。</p><p>ただし、2026年の見通しは580〜650MWにとどまり、807MWの目標を下回る。同氏は、目標の達成にはデータセンター容量の整備を加速する必要があると述べた。インドネシア・ビジネス・ポスト（Indonesia Business Post）によれば、人口1人あたりの容量は2025年に1.30ワットで、目標の1.47ワットに届かなかった。</p><h3>地域ハブへの道筋と偏り</h3><p>送電事業者PLNのデータでは、電力が接続されたデータセンターの約99%が、ジャワ・マドゥラ・バリ系統に集まっている。通信デジタル省の工程表は、2027年にデータセンターと海底ケーブルに関する大統領令案を整え、2028年に電力・光ファイバー・水・土地の整備を進め、2029年にジャボデタベック（首都圏）以外のクラスターを稼働させ、2030年に地域ハブとして機能させる内容である。立地の構想としては、ジャボデタベックがクラウドとAI推論、ブカシからカラワン、プルワカルタ、バタンにかけてがハイパースケール、バタムとビンタンが域内・国際需要、カリマンタンやパプアなどがAIの学習や災害復旧向けとされた。</p><p>別の会合を報じたスアラ（Suara.com）は、2030年に3GW超を目指すと書いており、数字には幅がある。目標の設定主体や算定根拠は、確認した出典には書かれていない。</p><h3>日系企業への見方</h3><p>追加投資額や企業名、個別プロジェクトは今回の発表に含まれていない。日系のデータセンター事業者や設備・通信企業にとっては、電力・光ファイバー・水・土地の整備の進み方と、大統領令案の内容が参入条件を左右するとみられる。目標と実績の差が大きいため、整備のペースが目標どおりに進むかは不透明である。</p>",
+      "dataFigure": "2.5〜4.2GW",
+      "dataLabel": "インドネシアのデータセンター容量の2030年目標（2026年見通しは580〜650MW）",
+      "dataSource": "インドネシア通信デジタル省（Katadata報道）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026見通し",
+            "value": 0.65,
+            "display": "最大650MW"
+          },
+          {
+            "label": "2027目標",
+            "value": 1.2,
+            "display": "1.2GW"
+          },
+          {
+            "label": "2028目標",
+            "value": 1.6,
+            "display": "1.6GW"
+          },
+          {
+            "label": "2030上限",
+            "value": 4.2,
+            "display": "4.2GW"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "RI Berambisi Jadi Pusat Data Regional, Kapasitas Dibidik 4,2 GW",
+          "url": "https://katadata.co.id/finansial/makro/6b117b494d55d/ri-berambisi-jadi-pusat-data-regional-kapasitas-dibidik-4-2-gw",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Indonesia Business Post",
+          "title": "Indonesia targets up to 4.2 GW of data center capacity by 2030",
+          "url": "https://indonesiabusinesspost.com/7989/energy-and-resources/indonesia-targets-up-to-4-2-gw-of-data-center-capacity-by-2030",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Suara.com",
+          "title": "Indonesia Bidik Jadi Pusat Ekonomi Digital Asia, Kapasitas Data Center Ditargetkan Tembus 3 GW",
+          "url": "https://www.suara.com/tekno/2026/12/03/213835/indonesia-bidik-jadi-pusat-ekonomi-digital-asia-kapasitas-data-center-ditargetkan-tembus-3-gw",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "インドネシア、データセンター容量を2030年に最大4.2GW",
+      "seoDescription": "インドネシア通信デジタル省は、データセンター容量を2030年に2.5〜4.2GWにする目標を示した。2026年は580〜650MWで、中期計画の807MWに届かない見通し。",
+      "tags": [
+        "インドネシア",
+        "データセンター",
+        "通信デジタル省",
+        "Komdigi",
+        "PLN",
+        "RPJMN",
+        "ジャボデタベック"
+      ],
+      "publishAt": "2026-12-05T12:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-data-center-capacity-target-up-to-4-2gw-2030-komdigi-dec-2026.png"
+    },
+    {
+      "slug": "malaysia-data-centre-approved-investment-rm95-8-billion-h1-2026-reply",
+      "title": "マレーシアのデータセンター承認投資、2026年上期は958億リンギ 電力は半島部供給の約7%を消費",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "マレーシアのデジタル省は12月3日の国会への書面回答で、2026年上期のデータセンター・クラウド分の承認投資が958億リンギ（約3.7兆円）に達し、承認総額の44%近くを占めたと明らかにした。電力や水の使用量も示し、資源への負荷と投資効果の両立を図る姿勢を強調した。",
+      "summaryHtml": "<ul><li>デジタル省は12月3日付の書面回答で、2021年から2026年上期の承認投資額を3,857億リンギ（約14.9兆円）とした。</li><li>2026年上期のデータセンター・クラウド分は958億リンギで、同期の承認総額の44%近く。</li><li>データセンターは半島マレーシアの電力供給の約7%を消費する。新規案件の負荷接続料は1kWあたり89.64リンギ（約3,500円）で、従来の8.50リンギ（約330円）の10倍超。</li><li>2026年1月時点の水使用量は、ジョホール、スランゴール、ヌグリスンビランの合計で1日2,868万リットル。</li></ul>",
+      "bodyHtml": "<h3>国会への書面回答の中身</h3><p>マレー・メール（Malay Mail）によると、デジタル省は12月3日付で、国会のサイトに書面回答を掲載した。ガパール選出のハリマ・アリ（Halimah Ali）議員（野党連合PN）が、データセンターが電力・水・土地に与える負荷と、投資、税収、雇用といった便益の費用対効果を問うたのに答えたものだ。回答によれば、同分野の承認投資は2021年から2026年上期の累計で3,857億リンギ、2026年上期だけでデータセンター・クラウドが958億リンギだった。円換算は1リンギ＝約38.7円とした。データセンターは半島マレーシアの電力供給の約7%を消費している。</p><h3>接続料の引き上げと水</h3><p>新規案件の負荷接続料は1kWあたり89.64リンギで、従来の8.50リンギの10倍を超える。ザ・スター（The Star）は11月11日、ジョホール・アブドゥル・ガニ（Johari Abdul Ghani）貿易相がブルサ・マレーシアの会合で、この引き上げを予約だけして使わない容量への対策として説明したと伝えており、今回の回答はその数字を国会の場で改めて示した形である。マレー・メールは、新規案件には再生可能エネルギーを30%以上使う基準があるとも書く。</p><p>水については、2026年1月時点でジョホール、スランゴール、ヌグリスンビランのデータセンターの使用量が合計で1日2,868万リットルに上る。特別水道料金は1立方メートルあたり5.30〜5.38リンギ（約205〜208円）で、最低2日分の貯水が求められる。下水処理場4か所が、1日1,950万リットルの再生水を供給しているという。</p><h3>雇用と国産化、日系企業にとって</h3><p>デジタル省と投資・貿易・産業省（MITI）が共同で率いるデータセンター・タスクフォースが全申請を審査する。同タスクフォースの案件で見込む雇用は4,035人で、87%が管理・専門・技術職だ。現地調達は最低30%を求め、地場ベンダーは2025年の17社からデータ・センター・ネクサス2026の時点で51社に増えたという。</p><p>投資の勢いと資源への負荷の両面が数字で示されたことで、同国でデータセンターを手がける日系の事業者や設備メーカーにとっては、接続料や水・電力の条件が事業費に影響する。なお、土地の使用面積や税収の定量値は、回答では示されていない。審査は「インフラの容量と資源の持続可能性との均衡」を目指すとされ、今後の承認ペースは慎重になるとみられる。</p>",
+      "dataFigure": "958億リンギ",
+      "dataLabel": "2026年上期のデータセンター・クラウド承認投資額（承認総額の44%近く）",
+      "dataSource": "マレーシア・デジタル省の国会書面回答、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来接続料",
+            "value": 8.5,
+            "display": "RM8.50"
+          },
+          {
+            "label": "新接続料",
+            "value": 89.64,
+            "display": "RM89.64"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "title": "Digital Ministry: Malaysia's RM385.7b data centre boom draws 7pc of Peninsula's electricity supply",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/04/digital-ministry-malaysias-rm3857b-data-centre-boom-draws-7pc-of-peninsulas-electricity-supply/245836",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "The price of Malaysia's data centre boom: RM89.64 per kW to connect, 28.68 million litres of water daily",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/04/the-price-of-malaysias-data-centre-boom-rm8964-per-kw-to-connect-2868-million-litres-of-water-daily/245858",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "The Star",
+          "title": "Curbs on DC grid hoarding",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/11/curbs-on-dc-grid-hoarding",
+          "date": "2026-11-11"
+        }
+      ],
+      "seoTitle": "マレーシアのデータセンター承認投資、上期958億リンギ",
+      "seoDescription": "マレーシアのデジタル省は国会への回答で、2026年上期のデータセンター承認投資が958億リンギ、電力の約7%を消費と明らかにした。接続料は10倍超に。",
+      "tags": [
+        "マレーシア",
+        "データセンター",
+        "デジタル省",
+        "MITI",
+        "ハリマ・アリ",
+        "接続料",
+        "クラウド"
+      ],
+      "publishAt": "2026-12-05T12:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-data-centre-approved-investment-rm95-8-billion-h1-2026-reply.png"
+    },
+    {
+      "slug": "singapore-meti-says-indonesia-27-us-cent-power-price-unlikely-to-import",
+      "title": "シンガポール政府、インドネシアの電力27米セント提示に難色 輸入は商業的に成り立つ価格が条件",
+      "country": "シンガポール",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "シンガポールのエネルギー・貿易産業省（METI）は12月4日、インドネシアのバリル・ラハダリア（Bahlil Lahadalia）エネルギー鉱物資源相が挙げた1キロワット時27米セント（約43円）の電力価格では、同国からの輸入は見込みにくいとの見解を示した。",
+      "summaryHtml": "<ul><li>METIは12月4日、報道機関への回答で、27米セント／kWhの価格ではインドネシアから電力を輸入する可能性は低いとした。</li><li>送電コストを含めた最終価格は、現在の国内の企業・家庭の支払額より少なくとも56〜72%高くなるという。</li><li>METIは低炭素電力の輸入に関心は残るが、商業的に成り立ち、価格競争力があることが条件だと述べた。</li><li>家庭向けの現行料金は28.59シンガポールセント／kWh（約35円）。27米セントは約35シンガポールセント（約43円）にあたる。</li></ul>",
+      "bodyHtml": "<h3>METIの回答</h3><p>シンガポールのモザーシップ（Mothership）とアジアワン（AsiaOne）によると、METIは12月4日、バリル氏が示した27米セント／kWhの価格について回答した。27米セントは、約35シンガポールセントに相当する。円換算は1米ドル＝約160円、1シンガポールドル＝約123円で行い、約43円になる。METIは、この価格ではインドネシアから電力が輸入される可能性は低いとの立場を示した。理由として、この価格にはシンガポールに届いてからの送電コストが含まれておらず、すべての追加費用を入れた最終価格は、現在の企業や家庭の支払額を少なくとも56〜72%上回ると説明した。モザーシップによれば、シンガポールの家庭向け現行料金は28.59シンガポールセント／kWh（約35円）である。</p><h3>「割に合わない輸入はしない」</h3><p>METIの報道官は、低炭素電力を域内から輸入することにはなお関心があるとしつつ、「いかなる犠牲を払っても輸入はしない」と強調した。電力輸入は、シンガポールの消費者にとって商業的に成り立ち、価格競争力がなければならないという立場だ。電力市場は自由化されており、価格は売り手と買い手の合意で決まるとも述べた。</p><p>当紙は12月3日、バリル氏がシンガポールへの緑の電力輸出に27米セントを挙げたと伝えた。バリル氏の発言日は、モザーシップが12月2日、アジアワンが12月3日と報じ、日付に食い違いがある。同氏は、供給はできるが価格は27セントだという趣旨を語ったという。</p><h3>3.4GW計画への影響</h3><p>モザーシップは、2026年7月にシンガポールのローレンス・ウォン（Lawrence Wong）首相とインドネシアのプラボウォ・スビアント（Prabowo Subianto）大統領が、グリーンエネルギーの輸出で合意したと書く。インドネシアは2035年までに3.4ギガワット（GW）の低炭素電力を供給する計画で、シンガポールの輸入目標6GWの半分を超える規模だという。価格の隔たりが大きいままだと、この計画の進み方に影響する可能性がある。ただし、両政府が正式な価格協議を進めているかどうかは、確認した出典に書かれていない。シンガポールでデータセンターや製造業を展開する日系企業にとっては、将来の電力調達コストを左右するため、価格交渉の行方に注目しておく価値がある。</p>",
+      "dataFigure": "56〜72%",
+      "dataLabel": "27米セントで輸入した場合の最終価格が現在の支払額を上回る幅（METI）",
+      "dataSource": "シンガポールMETIの回答（Mothership報道）、2026年12月4日",
+      "sources": [
+        {
+          "name": "Mothership.SG",
+          "title": "METI responds to Indonesian energy minister's remarks on electricity export price",
+          "url": "https://mothership.sg/2026/12/meti-respond-indo-energy-minister/",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "Singapore unlikely to import green electricity from Indonesia at Bahlil's proposed price: METI",
+          "url": "https://www.asiaone.com/singapore/bahlil-lahadalia-singapore-green-electricity-import-unlikely-meti",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "シンガポール、インドネシアの27セント電力に難色",
+      "seoDescription": "シンガポールのエネルギー・貿易産業省は、インドネシアの示す1kWh=27米セントでは電力輸入は見込みにくいと回答した。最終価格は現在より56〜72%高くなるという。",
+      "tags": [
+        "シンガポール",
+        "インドネシア",
+        "METI",
+        "バリル・ラハダリア",
+        "電力輸入",
+        "3.4GW",
+        "再生可能エネルギー"
+      ],
+      "publishAt": "2026-12-05T12:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-meti-says-indonesia-27-us-cent-power-price-unlikely-to-import.png"
+    },
+    {
+      "slug": "thailand-chinese-arrivals-oct-down-13-57-percent-bts-tomorrowland-hotel-bookings",
+      "title": "タイの10月の中国客は13.57%減の30.9万人 安全警告が影、BTS公演などは宿泊予約を押し上げ",
+      "country": "タイ",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "タイの10月の中国人客は前年同月比13.57%減の30万8,942人だった。タイ・ビジネス・ニュースが12月3日に伝えた。一方、ホテル予約システムのサイトマインダー（SiteMinder）は、BTSの公演などの大型イベントが宿泊予約を押し上げていると分析している。",
+      "summaryHtml": "<ul><li>タイの1〜11月の外国人客は11月30日までの累計で2,830万人。うち中国本土は約450万人にとどまる（Thailand Business News）。</li><li>10月の中国客は30万8,942人で、前年同月比13.57%減。中国政府が10月に出した渡航の注意喚起が予約に響いている。</li><li>タイ旅行業協会（ATTA）は、11〜12月の中国客が前年比20%減になりうると警告した。</li><li>サイトマインダーによると、直前2週間と比べた先行予約は、バンコクが31%増、パタヤが11%増、プーケットが45%増。</li></ul>",
+      "bodyHtml": "<h3>中国客の減少が続く</h3><p>タイのメディア、タイランド・ビジネス・ニュース（Thailand Business News）は12月3日、1〜11月の外国人客が11月30日までの累計で2,830万人に達したと伝えた。このうち中国本土からは約450万人である。10月の中国客は30万8,942人で、前年同月比13.57%減だった。同紙は、中国政府が10月に出した渡航の注意喚起が引き続き予約に影を落としていると書く。タイ旅行業協会（ATTA）は、何も手を打たなければ、11月と12月の中国客が前年同期より20%減る可能性があると警告している。</p><p>ザ・ネーション（The Nation）が11月6日に伝えた数字では、1〜10月の中国客は424万4,376人で、累計では前年同期を12.44%上回っていた。つまり年累計はまだ増加だが、直近の単月では減少に転じている。12月1日付の当紙の記事が伝えた1〜11月28日の外国人客2,810万人（前年同期比4.48%減）と合わせると、全体の弱含みの主因として中国市場の動きが注目される。</p><h3>イベント需要が下支え</h3><p>一方、ザ・ネーションが12月4日に伝えたサイトマインダーのデータでは、BTSのバンコク公演（12月3日、5日、6日）、パタヤのトゥモローランド（Tomorrowland、12月11〜13日）、プーケットのEDC（12月18〜20日）の周辺で予約が増えている。直前2週間と比べた先行予約は、バンコクが31%増、パタヤが11%増、プーケットが45%増。予約された宿泊数の伸びは、パタヤが65%、プーケットが57%、バンコクが26%だった。</p><p>平均客室単価は、パタヤが6,377バーツ（約3.0万円）で62%増、プーケットが1万553バーツ（約5.0万円）で23%増、バンコクが4,093バーツ（約1.9万円）で4.8%減と報じられている。円換算は1バーツ＝約4.7円とした。増減率の比較基準は、確認した出典に明記がない。</p><h3>ビジネスへの示唆</h3><p>中国市場の落ち込みを、音楽イベントなどの別の需要がどこまで補えるかが焦点とみられる。ホテルや旅行・小売の日系企業にとっては、客層の入れ替わりで単価や需要の山が変わる可能性がある。ただし、この記事の出典にはイベント以外の需要や日本人客の動向は含まれていない。年末の繁忙期に向け、今後発表される月次の外国人客統計と、中国側の注意喚起の扱いに注意が必要だ。</p>",
+      "dataFigure": "-13.57%",
+      "dataLabel": "タイの10月の中国客数の前年同月比（30万8,942人）",
+      "dataSource": "Thailand Business News、2026年12月3日",
+      "sources": [
+        {
+          "name": "Thailand Business News",
+          "title": "Safety Advisories Weigh on Thailand's Inbound Tourism as November Arrivals Slide",
+          "url": "https://www.thailand-business-news.com/news/343644-safety-advisories-weigh-on-thailands-inbound-tourism-as-november-arrivals-slide",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Nation",
+          "title": "BTS concerts and Tomorrowland lift hotel bookings in Thailand",
+          "url": "https://www.nationthailand.com/business/economy/40074275",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "The Nation",
+          "title": "Chinese arrivals to Thailand could fall 20% in final two months of 2026",
+          "url": "https://www.nationthailand.com/news/tourism/40073165",
+          "date": "2026-11-06"
+        }
+      ],
+      "seoTitle": "タイの10月中国客13.57%減、イベント需要が下支え",
+      "seoDescription": "タイの10月の中国人客は前年同月比13.57%減の30万8,942人。ATTAは11〜12月に20%減を警告。BTS公演などのイベントは宿泊予約を押し上げている。",
+      "tags": [
+        "タイ",
+        "中国人観光客",
+        "ATTA",
+        "サイトマインダー",
+        "BTS",
+        "トゥモローランド",
+        "パタヤ",
+        "プーケット"
+      ],
+      "publishAt": "2026-12-05T12:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-chinese-arrivals-oct-down-13-57-percent-bts-tomorrowland-hotel-bookings.png"
+    },
+    {
+      "slug": "philippines-subic-airport-upgrade-cerberus-no-challenger-p7-billion-ppp",
+      "title": "スービック空港の改修、対抗入札はなく原提案者サーベラスのみ 70億ペソ事業の落札通知は年内の見通し",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "フィリピンの官民連携（PPP）センターは、スービック湾国際空港の改修事業で11月26日の入札締切までに対抗する応札者が現れなかったと確認した。事業は原提案者のサーベラス・アジア・パシフィック・インベストメンツに渡る見通しで、落札通知は年内に出る見込みである。",
+      "summaryHtml": "<ul><li>スービック湾国際空港（SBIA）の改修事業は、入札締切の11月26日までに挑戦者が現れなかった。PPPセンターのリザ・ブランコ・ラトーレ事務局長が確認した。</li><li>原提案者はサーベラス・アジア・パシフィック・インベストメンツ（Cerberus Asia Pacific Investments LLC）。25年間で最大70億ペソ（約175億円）を投じる。</li><li>落札通知は年内の見通し。サーベラスは履行保証の差し入れなどの前提条件を満たす必要がある。</li><li>既存施設の改修、新施設、格納庫の追加を進め、ルソン島向けの貨物の玄関口にする計画。</li></ul>",
+      "bodyHtml": "<h3>無競争で原提案者へ</h3><p>フィリピンの経済紙フィリピン・スター（The Philippine Star）が12月3日に伝えたところでは、PPPセンターのリザ・ブランコ・ラトーレ（Rizza Blanco-Latorre）事務局長は、入札書類の提出期限が11月26日だったことを確認したうえで、対抗する応札者はいなかったと述べた。このため、スービック湾国際空港（SBIA）の改修事業は、未承諾提案を出した原提案者のサーベラス・アジア・パシフィック・インベストメンツに渡る見通しだ。落札通知（notice of award）は、同氏の発言では年内に出したいという。サーベラスは落札までに、履行保証の差し入れなどの事前要件を満たす必要がある。</p><h3>事業の中身と背景</h3><p>同紙によれば、サーベラスは25年間で最大70億ペソ（1ペソ＝約2.5円で約175億円）を投じる。計画は、既存資産の改修、容量を広げる新施設、テナントを呼び込む追加の格納庫で、空港をルソン島向けの貨物の玄関口に変える構想だ。既存テナントとの契約は尊重し、期限が切れた時点で再交渉する。空港を所管するスービック湾首都圏庁（SBMA）が規制し、収益の一部を受け取る。</p><p>海運・港湾専門のポートコールズ・アジア（PortCalls Asia）は8月、サーベラスが2025年3月26日に未承諾提案を出したと伝えた。コンセッションは25年で延長が可能とされ、税の優遇措置も検討されている。サーベラスは2022年に、スービック湾フリーポートの旧ハンジン（Hanjin）跡地約300ヘクタールの権益を取得したとも同誌は書く。空港は2009年にフェデックス（FedEx）がアジアの拠点を中国・広州へ移して以降、主要顧客を失い、近隣のクラーク国際空港と競合している。</p><h3>見通しと留意点</h3><p>今回の事業では、旅客数や貨物量の目標は出典に書かれておらず、収益性は不明だ。物流や製造で比国北部に拠点を持つ日系企業にとっては、貨物機能が整えばクラーク・スービック回廊の輸送選択肢が広がる可能性がある。ただし、落札通知の発出と契約の締結が済むまでは、事業の確定とは言えない。</p>",
+      "dataFigure": "70億ペソ",
+      "dataLabel": "スービック空港改修事業の総事業費（25年間、約175億円）",
+      "dataSource": "フィリピン・スター報道、2026年12月3日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Contract for Subic airport upgrade to be awarded by year-end - PPP Center",
+          "url": "https://www.philstar.com/business/2026/12/03/2574181/contract-subic-airport-upgrade-awarded-yearend-ppp-center",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "PortCalls Asia",
+          "title": "Fiscal incentives await Subic airport operator",
+          "url": "https://portcalls.com/fiscal-incentives-await-subic-airport-operator/",
+          "date": "2026-08-20"
+        }
+      ],
+      "seoTitle": "スービック空港改修、応札はサーベラスのみ",
+      "seoDescription": "スービック湾国際空港の改修（総事業費70億ペソ）は対抗入札がなく、原提案者のサーベラスに渡る見通し。落札通知は年内の見込みで、貨物ハブ化を目指す。",
+      "tags": [
+        "スービック空港",
+        "サーベラス",
+        "Cerberus",
+        "PPPセンター",
+        "フィリピン",
+        "SBMA",
+        "貨物"
+      ],
+      "publishAt": "2026-12-05T12:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-subic-airport-upgrade-cerberus-no-challenger-p7-billion-ppp.png"
+    },
+    {
+      "slug": "indonesia-ojk-says-idx-ipo-only-on-own-exchange-demutualisation-dec-2026",
+      "title": "インドネシアOJK、証券取引所BEIの上場は国内に限ると明言 非相互会社化後は監督を直接担当",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "インドネシア金融サービス庁（OJK）の資本市場監督担当、ハサン・ファウジ（Hasan Fawzi）執行官は12月3日、同国証券取引所（BEI）が上場する場合は海外ではなく自らの取引所に限ると述べた。取引所の株式会社化（非相互会社化）の議論に絡む発言である。",
+      "summaryHtml": "<ul><li>OJKのハサン・ファウジ執行官は12月3日、BEIが新規株式公開（IPO）をするなら海外は認めず、BEI自身の市場に上場することになると述べた。</li><li>BEIが上場会社になれば、OJKは許認可と遵守状況の監督をBEIにも直接担当する。</li><li>BEIの株主は10月28日の臨時株主総会で、非相互会社化を承認している。</li><li>IPOは非相互会社化の選択肢の一つで、決定ではない。時期や規模は報じられていない。</li></ul>",
+      "bodyHtml": "<h3>OJKの発言</h3><p>インドネシアのCNBCインドネシア（CNBC Indonesia）などによると、OJKで資本市場・金融デリバティブ・炭素取引所の監督を担うハサン・ファウジ氏は12月3日、BEIが自身の新規株式公開（IPO）をする場合の扱いを問われて答えた。同氏の発言は、IPOは海外では認められず、BEIは自らの取引所に上場する、という内容である。BEIが上場会社（発行体）になれば、OJKはBEIに対する許認可と監督の権限を引き継ぎ、情報開示などの義務違反には制裁を科せるとしている。CNNインドネシア（CNN Indonesia）は、取引所が上場企業に厳しく臨みながら自身には甘くなる利益相反の懸念があるためと報じた。</p><h3>非相互会社化の流れ</h3><p>BEIの株主は2026年10月28日の臨時株主総会（RUPSLB）で、非相互会社化を承認した。非相互会社化とは、証券会社などの会員が所有する会員制の取引所から、株式を持つ営利企業の取引所へ組織を変えることを指す。同日、BEIのジェフリー・ヘンドリック（Jeffrey Hendrik）社長が定款の変更内容を説明した。定款変更の発効にはOJKと法務大臣の承認が必要とされる。OJKの今回の発言は、その先の選択肢としてIPOが議論されていることを示す。ただしIPOは決まった方針ではなく、時期、規模、評価額は出典に書かれていない。</p><h3>投資家・日系企業への見方</h3><p>取引所自身の上場先が国内に限られれば、BEIの株式は国内の規制の枠内で売買されることになる。海外の機関投資家や日系の金融機関にとっては、取引所の株主構成や配当、手数料体系が変わる可能性があり、今後の定款や関連規則の内容が注目される。一方で、現時点ではOJKの考え方が示されただけで、具体的な手続きは明らかでない。インドネシアの市場でビジネスをする日本企業は、証券会社など取引参加者の権利や費用に関する続報を追っておくとよい。</p>",
+      "dataFigure": "10月28日",
+      "dataLabel": "BEI株主が非相互会社化を承認した臨時株主総会の日",
+      "dataSource": "CNBCインドネシア、2026年12月3日",
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "OJK Larang BEI Melantai di Bursa Asing",
+          "url": "https://www.cnbcindonesia.com/market/20261203132552-17-790845/ojk-larang-bei-melantai-di-bursa-asing",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "CNN Indonesia",
+          "title": "OJK Larang BEI IPO di Bursa Luar Negeri",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261203143408-78-1434606/ojk-larang-bei-ipo-di-bursa-luar-negeri",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Investor.id",
+          "title": "OJK Larang PT BEI Gelar IPO di Bursa Luar Negeri",
+          "url": "https://investor.id/national/464417/ojk-larang-pt-bei-gelar-ipo-di-bursa-luar-negeri",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "OJK、BEIの上場は国内のみと明言",
+      "seoDescription": "インドネシア金融サービス庁（OJK）は12月3日、証券取引所BEIがIPOをするなら海外ではなく自らの市場に限ると述べた。非相互会社化の経緯と今後の注目点を整理する。",
+      "tags": [
+        "OJK",
+        "BEI",
+        "インドネシア証券取引所",
+        "非相互会社化",
+        "IPO",
+        "ハサン・ファウジ",
+        "ジェフリー・ヘンドリック"
+      ],
+      "publishAt": "2026-12-05T12:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-says-idx-ipo-only-on-own-exchange-demutualisation-dec-2026.png"
+    },
+    {
+      "slug": "malaysia-airasia-carbon-surcharge-rm2-rm15-international-flights-jan-15-2027",
+      "title": "エアアジア、国際線に1人2〜15リンギの炭素サーチャージ 2027年1月15日の出発便から",
+      "country": "マレーシア",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "マレーシアのエアアジアは12月4日、2027年1月15日以降に出発する国際線の全便で、1人あたり2〜15リンギ（約80〜580円）の炭素サーチャージを導入すると発表した。国際民間航空機関（ICAO）の排出相殺制度CORSIAへの対応が目的とされる。",
+      "summaryHtml": "<ul><li>エアアジアは12月4日、2027年1月15日以降に出発する国際線に義務のサーチャージを課すと発表した。金額は1人あたり2〜15リンギ。</li><li>短距離のエアアジアは2〜6リンギ、長距離のエアアジアXは5〜15リンギ。プレミアムのフラットベッド座席は倍額となる。</li><li>対象はエアアジア、エアアジアX、タイ・エアアジア、タイ・エアアジアX、インドネシア・エアアジアの5社が運航・販売する国際線。</li><li>集めた資金はCORSIA適格のカーボンクレジットまたは持続可能航空燃料（SAF）の購入に充てる。</li></ul>",
+      "bodyHtml": "<h3>発表の中身</h3><p>マレーシア国営ベルナマ通信の配信を伝えたマレー・メール（Malay Mail）などによると、エアアジアは12月4日、2027年1月15日以降に出発する国際線の全便に、炭素サーチャージを課すと発表した。金額は1人あたり2〜15リンギで、円換算は1リンギ＝約39円とすると約80〜580円にあたる。短距離を飛ぶエアアジアは2〜6リンギ（約80〜230円）、長距離のエアアジアXは5〜15リンギ（約190〜580円）である。プレミアムのフラットベッド座席は倍額になる。</p><p>対象は、エアアジア（AK）、エアアジアX（D7）、タイ・エアアジア（FD）、タイ・エアアジアX（XJ）、インドネシア・エアアジア（QZ）が運航・販売する国際線である。サーチャージは予約時に運賃とは別の項目で表示する。規制上、別項目にできない市場では運賃に含めるという。</p><h3>背景にあるCORSIA</h3><p>CORSIAは、国際民間航空機関（ICAO）が定めた国際航空の排出量を相殺する制度（Carbon Offsetting and Reduction Scheme for International Aviation）である。発表では、強制の段階が2027年1月1日に始まるとされ、ICAOの統計では国際航空の排出量が2024年と2025年に相殺の基準を超えた。エアアジアは、この制度の要件を満たすために費用を乗客に求める形をとる。集めた資金は、CORSIAの要件に合うカーボンクレジットまたは持続可能航空燃料（SAF）の購入に充てる。余った分は将来の遵守期間へ繰り越すか、ASEANでのクレジットやSAFの供給拡大と研究開発に回す。</p><h3>日本からの利用者にとっての注意点</h3><p>CORSIAの強制段階は1月1日からだが、サーチャージの適用は1月15日以降の出発便からと、日付が異なる。日本発着の便が対象に含まれるかは、確認した発表内容に明記がない。5社の国際線全般が対象とされているため、日本路線にも適用される可能性があるとみられるが、予約時の表示で確認する必要がある。他の航空会社が同様の費用を導入するかどうかは、出典には書かれていない。出張費の積算では、2027年1月15日以降の出発に1人あたり最大約580円の追加を見込んでおけばよい水準である。</p>",
+      "dataFigure": "RM2〜15",
+      "dataLabel": "エアアジア国際線の炭素サーチャージ（1人あたり、2027年1月15日以降）",
+      "dataSource": "エアアジアの発表（ベルナマ配信）、2026年12月4日",
+      "chart": {
+        "bars": [
+          {
+            "label": "短距離上限",
+            "value": 6,
+            "display": "RM6"
+          },
+          {
+            "label": "長距離上限",
+            "value": 15,
+            "display": "RM15"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "title": "AirAsia to impose RM2-RM15 carbon surcharge on international flights from January 2027",
+          "url": "https://www.malaymail.com/news/money/2026/12/04/airasia-to-impose-rm2-rm15-carbon-surcharge-on-international-flights-from-january-2027/245896",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "The Star",
+          "title": "AirAsia to impose RM2-RM15 carbon surcharge on international flights from Jan 15",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/04/airasia-to-impose-rm2-rm15-carbon-surcharge-on-international-flights-from-jan-15",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "The Sun",
+          "title": "AirAsia: carbon surcharge on international flights from Jan 15",
+          "url": "https://thesun.my/business/airasia-carbon-surcharge-on-international-flights-from-jan-15/",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "エアアジア、国際線に炭素サーチャージ導入",
+      "seoDescription": "エアアジアは2027年1月15日以降の国際線で、1人あたり2〜15リンギの炭素サーチャージを課す。CORSIAへの対応で、対象は傘下5社の国際線。",
+      "tags": [
+        "エアアジア",
+        "AirAsia",
+        "CORSIA",
+        "炭素サーチャージ",
+        "SAF",
+        "マレーシア",
+        "ICAO"
+      ],
+      "publishAt": "2026-12-05T11:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-airasia-carbon-surcharge-rm2-rm15-international-flights-jan-15-2027.png"
+    },
+    {
+      "slug": "singapore-jetstar-to-end-singapore-flights-bali-jun-2027-melbourne-aug-2027",
+      "title": "ジェットスター、2027年8月までにシンガポール発着を全廃 バリ線は6月、メルボルン線は8月に終了",
+      "country": "シンガポール",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "豪カンタス航空グループのジェットスター航空（Jetstar Airways）は12月4日、シンガポール〜バリ線を2027年6月1日、メルボルン線を同8月1日に終了すると確認した。これで同社のシンガポール発着便はなくなる。需要の強い行楽地へ供給を振り向けるためと説明している。",
+      "summaryHtml": "<ul><li>ジェットスターは12月4日、報道機関の問い合わせに答え、シンガポール〜デンパサール（バリ）線を2027年6月1日、メルボルン〜シンガポール線を同8月1日に終えると確認した。</li><li>パース〜シンガポール線は2026年10月25日に運航を終えている。</li><li>理由は、需要の強い既存の行楽地へ供給を振り向けるため。カンタス本体のメルボルン〜シンガポール線は1日2往復で続く。</li><li>既存の予約には影響しないと報じられている。</li></ul>",
+      "bodyHtml": "<h3>何が決まったか</h3><p>シンガポールのメディア、アジアワン（AsiaOne）によると、ジェットスター航空は12月4日、報道機関の問い合わせに対して、シンガポール〜デンパサール（バリ）線を2027年6月1日に、メルボルン〜シンガポール線を同年8月1日に終了すると確認した。パース〜シンガポール線は2026年10月25日に運航を終えており、2027年8月以降はシンガポール発着の定期便が全てなくなる。既存の予約には影響が出ないと、シンガポールのモザーシップ（Mothership）は報じている。</p><p>同社は終了の理由を、強い需要が見込める既存の人気行楽地へ供給を振り向けるためと説明した。カンタス・グループが2つのブランドを使い分ける戦略の一環でもある。カンタス航空自身は、メルボルン〜シンガポール線を1日2往復で続けるという。</p><h3>背景：地域子会社の閉鎖から続く縮小</h3><p>ジェットスターは2004年12月に、シンガポール拠点の地域子会社ジェットスター・アジア（Jetstar Asia）として就航した。ジェットスター・アジアは2025年7月31日に最終便を飛ばしており、今回の発表はその後に残っていた豪州本体の路線を畳むものだ。モザーシップは、シンガポールでの運航期間を約17年と書いている。</p><p>アジアワンとマレー・メール（Malay Mail）は、日本との関わりも伝えている。カンタスは2026年8月、保有するジェットスター・ジャパン株33.32%を82億円で売却すると発表した。新株主には日本の金融機関が入り、日本航空（JAL）と東京センチュリーは持ち分を維持する。同社は「ジェットスター」の名称を外す計画とされる。今回のシンガポール撤退と併せ、カンタス・グループがアジアでの低コスト運航を縮小する流れが続いている。</p><h3>ビジネス出張・旅行への影響</h3><p>シンガポールとバリ、メルボルンを低運賃で結んでいた選択肢が減るため、運賃競争が弱まる可能性がある。ただし、出典には旅客数や収益、人員への影響は書かれていない。バリ線にはシンガポール航空やスクートなど他社の便が残るとみられるが、本稿の出典では確認していない。日本から豪州やバリへシンガポール経由で移動する旅行者は、2027年の予約時に運航会社を確認しておくのが無難だ。</p>",
+      "dataFigure": "2027年8月",
+      "dataLabel": "ジェットスターがシンガポール発着を全廃する時期（メルボルン線の終了）",
+      "dataSource": "ジェットスター航空の確認（アジアワン報道）、2026年12月4日",
+      "sources": [
+        {
+          "name": "AsiaOne",
+          "title": "Jetstar to cease Singapore flights from mid-2027",
+          "url": "https://www.asiaone.com/singapore/jetstar-end-singapore-flights",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Mothership.SG",
+          "title": "Jetstar ceases flights to and from Singapore",
+          "url": "https://mothership.sg/2026/12/jetstar-ceases-flights-singapore/",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Jetstar to cease Singapore flights from mid-2027",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/04/jetstar-to-cease-singapore-flights-from-mid-2027/245912",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "ジェットスター、シンガポール発着を2027年に全廃",
+      "seoDescription": "ジェットスターはシンガポール〜バリ線を2027年6月、メルボルン線を8月に終える。パース線は2026年10月に終了済みで、同社のシンガポール発着便はなくなる。",
+      "tags": [
+        "ジェットスター",
+        "Jetstar",
+        "カンタス",
+        "シンガポール",
+        "バリ",
+        "メルボルン",
+        "LCC"
+      ],
+      "publishAt": "2026-12-05T11:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-jetstar-to-end-singapore-flights-bali-jun-2027-melbourne-aug-2027.png"
+    },
+    {
+      "slug": "vietnam-vinfast-q3-2026-revenue-up-80-percent-net-loss-27-trillion-dong",
+      "title": "ビンファスト、7〜9月期の売上は80%増の32.1兆ドン 純損失は83.5%拡大し27.3兆ドン",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "ベトナムの電気自動車（EV）大手ビンファスト（VinFast）は、7〜9月期の売上高が前年同期比約80%増の32.1兆ドンになったと12月3日までに明らかにした。EV納車は116.2%増の8万2,580台だったが、継続事業の純損失は83.5%増の27.3兆ドンに膨らんだ。",
+      "summaryHtml": "<ul><li>9月30日までの3か月の売上高は32.1兆ドン（約12.2億ドル、約1,950億円）で、前年同期比約80%増。車両販売は80.8%増の30.16兆ドンだった。</li><li>継続事業の純損失は83.5%増の27.31兆ドン（約10.4億ドル、約1,660億円）。粗損失は16.46兆ドンで、前年同期の5.59兆ドンから拡大した。</li><li>EVの世界納車は8万2,580台で、前年同期比116.2%増、前期比17.8%増。</li><li>11月30日にメキシコの完成車工場COMPASの全株を約3.7億ドル（約590億円）で取得することで合意した。完了は2027年1〜3月期の見込み。</li><li>フィリピンには初期年産5万台の組立工場を新設し、2028年の生産開始を目指す。</li></ul>",
+      "bodyHtml": "<h3>売上は伸びたが、赤字も拡大</h3><p>ベトナム経済メディアのジ・インベスター（The Investor）が12月3日に伝えた決算内容によると、ビンファストの7〜9月期の売上高は32.1兆ドンだった。同紙は米ドルで12.2億ドルと換算しており、円換算は1ドル＝約160円で行うと約1,950億円になる。車両販売が80.8%増の30.16兆ドンと売上の大半を占める。一方で売上原価は107.4%増の48.56兆ドンと売上より速く増え、粗損失は16.46兆ドン（約6.3億ドル、約1,000億円）と、前年同期の5.59兆ドン（約2.1億ドル、約340億円）の約3倍に広がった。継続事業の純損失は27.31兆ドンである。</p><p>調整後EBITDA（利払い・税引き・減価償却前利益）の損失は8.88億ドル（約1,420億円）で、4〜6月期の11億ドル（約1,760億円）からは縮んだ。ただし同社が黒字化の時期を示したとは、確認した出典には書かれていない。</p><h3>海外比率が上昇、工場は国外へ</h3><p>納車は世界で8万2,580台と、前年同期比116.2%増だった。1〜9月の累計はEVが21万1,242台である。海外向けはEV納車の25%と、4〜6月期の11%から上がった（ジ・インベスター）。同社は会長のファム・ニャット・ブオン（Pham Nhat Vuong）氏が、最大50兆ドンの資金支援を約束し、9月30日までに47.5兆ドンを実行したとも開示している。</p><p>国外の生産拠点づくりも動く。メキシコ・アグアスカリエンテス州のCOMPAS（Cooperation Manufacturing Plant Aguascalientes）は旧メルセデス・ベンツと日産自動車のメキシコ法人の合弁工場で、ビンファストは全株を約3.7億ドルで取得する。メキシコの報道（Mexico News Daily）によれば、主な資金は3.45億ドル（約550億円）の借入で、メキシコの独占禁止当局の承認も必要だ。電動車専門メディアのエレクトリーブ（electrive）は、稼働開始時期は未発表だと伝える。</p><h3>日系企業にとっての意味</h3><p>日産のメキシコ法人が売り手の一方であり、ASEAN発の新興EV勢が日系メーカーの旧拠点を引き継ぐ構図になった。東南アジアのEV市場でビンファストが量を伸ばす一方、赤字の大きさは資金支援に依存する経営の脆さも示す。日系の自動車・部品メーカーにとっては、ベトナム国内の価格競争と、フィリピンなど周辺国での現地生産の広がりが当面の注目点とみられる。なお、メキシコ報道は82,580台を1〜9月の納車と書いているが、ジ・インベスターは7〜9月期の数字としており、本稿は後者に従った。</p>",
+      "dataFigure": "32.1兆ドン",
+      "dataLabel": "ビンファストの7〜9月期売上高（前年同期比約80%増）",
+      "dataSource": "ジ・インベスター（The Investor）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年粗損失",
+            "value": 5.59,
+            "display": "5.59兆"
+          },
+          {
+            "label": "今期粗損失",
+            "value": 16.46,
+            "display": "16.46兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Investor",
+          "title": "VinFast's Q3 revenue jumps 80% on EV delivery surge, net loss widens",
+          "url": "https://theinvestor.vn/vinfasts-q3-revenue-jumps-80-on-ev-delivery-surge-net-loss-widens-d20582.html",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Mexico News Daily",
+          "title": "VinFast to acquire Mexican plant (COMPAS)",
+          "url": "https://mexiconewsdaily.com/business/vinfast-plant-mexico/",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "electrive.com",
+          "title": "VinFast to produce electric cars in Mexico at COMPAS plant",
+          "url": "https://www.electrive.com/2026/12/03/vinfast-to-produce-electric-cars-in-mexico-at-compas-plant/",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "ビンファスト7〜9月期、売上80%増も赤字拡大",
+      "seoDescription": "ビンファストの7〜9月期売上は32.1兆ドンと約80%増。EV納車は8万2,580台に倍増した一方、純損失は27.3兆ドンに拡大した。メキシコ工場取得やフィリピン新工場の計画も整理する。",
+      "tags": [
+        "ビンファスト",
+        "VinFast",
+        "ベトナム",
+        "EV",
+        "COMPAS",
+        "メキシコ",
+        "日産",
+        "決算"
+      ],
+      "publishAt": "2026-12-05T11:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vinfast-q3-2026-revenue-up-80-percent-net-loss-27-trillion-dong.png"
+    },
     {
       "slug": "malaysia-mof-mydigital-id-financial-sector-phased-not-mandatory-rm1-2-billion",
       "title": "マレーシア財務省、MyDigital IDを金融分野へ段階導入 銀行取引では現時点で義務にせず",

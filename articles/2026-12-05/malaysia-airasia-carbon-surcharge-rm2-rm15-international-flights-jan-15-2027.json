@@ -1,0 +1,61 @@
+{
+  "slug": "malaysia-airasia-carbon-surcharge-rm2-rm15-international-flights-jan-15-2027",
+  "title": "エアアジア、国際線に1人2〜15リンギの炭素サーチャージ 2027年1月15日の出発便から",
+  "country": "マレーシア",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "マレーシアのエアアジアは12月4日、2027年1月15日以降に出発する国際線の全便で、1人あたり2〜15リンギ（約80〜580円）の炭素サーチャージを導入すると発表した。国際民間航空機関（ICAO）の排出相殺制度CORSIAへの対応が目的とされる。",
+  "summaryHtml": "<ul><li>エアアジアは12月4日、2027年1月15日以降に出発する国際線に義務のサーチャージを課すと発表した。金額は1人あたり2〜15リンギ。</li><li>短距離のエアアジアは2〜6リンギ、長距離のエアアジアXは5〜15リンギ。プレミアムのフラットベッド座席は倍額となる。</li><li>対象はエアアジア、エアアジアX、タイ・エアアジア、タイ・エアアジアX、インドネシア・エアアジアの5社が運航・販売する国際線。</li><li>集めた資金はCORSIA適格のカーボンクレジットまたは持続可能航空燃料（SAF）の購入に充てる。</li></ul>",
+  "bodyHtml": "<h3>発表の中身</h3><p>マレーシア国営ベルナマ通信の配信を伝えたマレー・メール（Malay Mail）などによると、エアアジアは12月4日、2027年1月15日以降に出発する国際線の全便に、炭素サーチャージを課すと発表した。金額は1人あたり2〜15リンギで、円換算は1リンギ＝約39円とすると約80〜580円にあたる。短距離を飛ぶエアアジアは2〜6リンギ（約80〜230円）、長距離のエアアジアXは5〜15リンギ（約190〜580円）である。プレミアムのフラットベッド座席は倍額になる。</p><p>対象は、エアアジア（AK）、エアアジアX（D7）、タイ・エアアジア（FD）、タイ・エアアジアX（XJ）、インドネシア・エアアジア（QZ）が運航・販売する国際線である。サーチャージは予約時に運賃とは別の項目で表示する。規制上、別項目にできない市場では運賃に含めるという。</p><h3>背景にあるCORSIA</h3><p>CORSIAは、国際民間航空機関（ICAO）が定めた国際航空の排出量を相殺する制度（Carbon Offsetting and Reduction Scheme for International Aviation）である。発表では、強制の段階が2027年1月1日に始まるとされ、ICAOの統計では国際航空の排出量が2024年と2025年に相殺の基準を超えた。エアアジアは、この制度の要件を満たすために費用を乗客に求める形をとる。集めた資金は、CORSIAの要件に合うカーボンクレジットまたは持続可能航空燃料（SAF）の購入に充てる。余った分は将来の遵守期間へ繰り越すか、ASEANでのクレジットやSAFの供給拡大と研究開発に回す。</p><h3>日本からの利用者にとっての注意点</h3><p>CORSIAの強制段階は1月1日からだが、サーチャージの適用は1月15日以降の出発便からと、日付が異なる。日本発着の便が対象に含まれるかは、確認した発表内容に明記がない。5社の国際線全般が対象とされているため、日本路線にも適用される可能性があるとみられるが、予約時の表示で確認する必要がある。他の航空会社が同様の費用を導入するかどうかは、出典には書かれていない。出張費の積算では、2027年1月15日以降の出発に1人あたり最大約580円の追加を見込んでおけばよい水準である。</p>",
+  "dataFigure": "RM2〜15",
+  "dataLabel": "エアアジア国際線の炭素サーチャージ（1人あたり、2027年1月15日以降）",
+  "dataSource": "エアアジアの発表（ベルナマ配信）、2026年12月4日",
+  "chart": {
+    "bars": [
+      {
+        "label": "短距離上限",
+        "value": 6,
+        "display": "RM6"
+      },
+      {
+        "label": "長距離上限",
+        "value": 15,
+        "display": "RM15"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "AirAsia to impose RM2-RM15 carbon surcharge on international flights from January 2027",
+      "url": "https://www.malaymail.com/news/money/2026/12/04/airasia-to-impose-rm2-rm15-carbon-surcharge-on-international-flights-from-january-2027/245896",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "The Star",
+      "title": "AirAsia to impose RM2-RM15 carbon surcharge on international flights from Jan 15",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/04/airasia-to-impose-rm2-rm15-carbon-surcharge-on-international-flights-from-jan-15",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "The Sun",
+      "title": "AirAsia: carbon surcharge on international flights from Jan 15",
+      "url": "https://thesun.my/business/airasia-carbon-surcharge-on-international-flights-from-jan-15/",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "エアアジア、国際線に炭素サーチャージ導入",
+  "seoDescription": "エアアジアは2027年1月15日以降の国際線で、1人あたり2〜15リンギの炭素サーチャージを課す。CORSIAへの対応で、対象は傘下5社の国際線。",
+  "tags": [
+    "エアアジア",
+    "AirAsia",
+    "CORSIA",
+    "炭素サーチャージ",
+    "SAF",
+    "マレーシア",
+    "ICAO"
+  ],
+  "publishAt": "2026-12-05T11:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-airasia-carbon-surcharge-rm2-rm15-international-flights-jan-15-2027.png"
+}

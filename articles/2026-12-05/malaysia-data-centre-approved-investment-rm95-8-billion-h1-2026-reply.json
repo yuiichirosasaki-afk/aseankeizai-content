@@ -1,0 +1,61 @@
+{
+  "slug": "malaysia-data-centre-approved-investment-rm95-8-billion-h1-2026-reply",
+  "title": "マレーシアのデータセンター承認投資、2026年上期は958億リンギ 電力は半島部供給の約7%を消費",
+  "country": "マレーシア",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "マレーシアのデジタル省は12月3日の国会への書面回答で、2026年上期のデータセンター・クラウド分の承認投資が958億リンギ（約3.7兆円）に達し、承認総額の44%近くを占めたと明らかにした。電力や水の使用量も示し、資源への負荷と投資効果の両立を図る姿勢を強調した。",
+  "summaryHtml": "<ul><li>デジタル省は12月3日付の書面回答で、2021年から2026年上期の承認投資額を3,857億リンギ（約14.9兆円）とした。</li><li>2026年上期のデータセンター・クラウド分は958億リンギで、同期の承認総額の44%近く。</li><li>データセンターは半島マレーシアの電力供給の約7%を消費する。新規案件の負荷接続料は1kWあたり89.64リンギ（約3,500円）で、従来の8.50リンギ（約330円）の10倍超。</li><li>2026年1月時点の水使用量は、ジョホール、スランゴール、ヌグリスンビランの合計で1日2,868万リットル。</li></ul>",
+  "bodyHtml": "<h3>国会への書面回答の中身</h3><p>マレー・メール（Malay Mail）によると、デジタル省は12月3日付で、国会のサイトに書面回答を掲載した。ガパール選出のハリマ・アリ（Halimah Ali）議員（野党連合PN）が、データセンターが電力・水・土地に与える負荷と、投資、税収、雇用といった便益の費用対効果を問うたのに答えたものだ。回答によれば、同分野の承認投資は2021年から2026年上期の累計で3,857億リンギ、2026年上期だけでデータセンター・クラウドが958億リンギだった。円換算は1リンギ＝約38.7円とした。データセンターは半島マレーシアの電力供給の約7%を消費している。</p><h3>接続料の引き上げと水</h3><p>新規案件の負荷接続料は1kWあたり89.64リンギで、従来の8.50リンギの10倍を超える。ザ・スター（The Star）は11月11日、ジョホール・アブドゥル・ガニ（Johari Abdul Ghani）貿易相がブルサ・マレーシアの会合で、この引き上げを予約だけして使わない容量への対策として説明したと伝えており、今回の回答はその数字を国会の場で改めて示した形である。マレー・メールは、新規案件には再生可能エネルギーを30%以上使う基準があるとも書く。</p><p>水については、2026年1月時点でジョホール、スランゴール、ヌグリスンビランのデータセンターの使用量が合計で1日2,868万リットルに上る。特別水道料金は1立方メートルあたり5.30〜5.38リンギ（約205〜208円）で、最低2日分の貯水が求められる。下水処理場4か所が、1日1,950万リットルの再生水を供給しているという。</p><h3>雇用と国産化、日系企業にとって</h3><p>デジタル省と投資・貿易・産業省（MITI）が共同で率いるデータセンター・タスクフォースが全申請を審査する。同タスクフォースの案件で見込む雇用は4,035人で、87%が管理・専門・技術職だ。現地調達は最低30%を求め、地場ベンダーは2025年の17社からデータ・センター・ネクサス2026の時点で51社に増えたという。</p><p>投資の勢いと資源への負荷の両面が数字で示されたことで、同国でデータセンターを手がける日系の事業者や設備メーカーにとっては、接続料や水・電力の条件が事業費に影響する。なお、土地の使用面積や税収の定量値は、回答では示されていない。審査は「インフラの容量と資源の持続可能性との均衡」を目指すとされ、今後の承認ペースは慎重になるとみられる。</p>",
+  "dataFigure": "958億リンギ",
+  "dataLabel": "2026年上期のデータセンター・クラウド承認投資額（承認総額の44%近く）",
+  "dataSource": "マレーシア・デジタル省の国会書面回答、2026年12月3日",
+  "chart": {
+    "bars": [
+      {
+        "label": "従来接続料",
+        "value": 8.5,
+        "display": "RM8.50"
+      },
+      {
+        "label": "新接続料",
+        "value": 89.64,
+        "display": "RM89.64"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "Digital Ministry: Malaysia's RM385.7b data centre boom draws 7pc of Peninsula's electricity supply",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/04/digital-ministry-malaysias-rm3857b-data-centre-boom-draws-7pc-of-peninsulas-electricity-supply/245836",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "The price of Malaysia's data centre boom: RM89.64 per kW to connect, 28.68 million litres of water daily",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/04/the-price-of-malaysias-data-centre-boom-rm8964-per-kw-to-connect-2868-million-litres-of-water-daily/245858",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "The Star",
+      "title": "Curbs on DC grid hoarding",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/11/curbs-on-dc-grid-hoarding",
+      "date": "2026-11-11"
+    }
+  ],
+  "seoTitle": "マレーシアのデータセンター承認投資、上期958億リンギ",
+  "seoDescription": "マレーシアのデジタル省は国会への回答で、2026年上期のデータセンター承認投資が958億リンギ、電力の約7%を消費と明らかにした。接続料は10倍超に。",
+  "tags": [
+    "マレーシア",
+    "データセンター",
+    "デジタル省",
+    "MITI",
+    "ハリマ・アリ",
+    "接続料",
+    "クラウド"
+  ],
+  "publishAt": "2026-12-05T12:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-data-centre-approved-investment-rm95-8-billion-h1-2026-reply.png"
+}

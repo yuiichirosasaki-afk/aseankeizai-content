@@ -1,0 +1,62 @@
+{
+  "slug": "vietnam-vinfast-q3-2026-revenue-up-80-percent-net-loss-27-trillion-dong",
+  "title": "ビンファスト、7〜9月期の売上は80%増の32.1兆ドン 純損失は83.5%拡大し27.3兆ドン",
+  "country": "ベトナム",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "ベトナムの電気自動車（EV）大手ビンファスト（VinFast）は、7〜9月期の売上高が前年同期比約80%増の32.1兆ドンになったと12月3日までに明らかにした。EV納車は116.2%増の8万2,580台だったが、継続事業の純損失は83.5%増の27.3兆ドンに膨らんだ。",
+  "summaryHtml": "<ul><li>9月30日までの3か月の売上高は32.1兆ドン（約12.2億ドル、約1,950億円）で、前年同期比約80%増。車両販売は80.8%増の30.16兆ドンだった。</li><li>継続事業の純損失は83.5%増の27.31兆ドン（約10.4億ドル、約1,660億円）。粗損失は16.46兆ドンで、前年同期の5.59兆ドンから拡大した。</li><li>EVの世界納車は8万2,580台で、前年同期比116.2%増、前期比17.8%増。</li><li>11月30日にメキシコの完成車工場COMPASの全株を約3.7億ドル（約590億円）で取得することで合意した。完了は2027年1〜3月期の見込み。</li><li>フィリピンには初期年産5万台の組立工場を新設し、2028年の生産開始を目指す。</li></ul>",
+  "bodyHtml": "<h3>売上は伸びたが、赤字も拡大</h3><p>ベトナム経済メディアのジ・インベスター（The Investor）が12月3日に伝えた決算内容によると、ビンファストの7〜9月期の売上高は32.1兆ドンだった。同紙は米ドルで12.2億ドルと換算しており、円換算は1ドル＝約160円で行うと約1,950億円になる。車両販売が80.8%増の30.16兆ドンと売上の大半を占める。一方で売上原価は107.4%増の48.56兆ドンと売上より速く増え、粗損失は16.46兆ドン（約6.3億ドル、約1,000億円）と、前年同期の5.59兆ドン（約2.1億ドル、約340億円）の約3倍に広がった。継続事業の純損失は27.31兆ドンである。</p><p>調整後EBITDA（利払い・税引き・減価償却前利益）の損失は8.88億ドル（約1,420億円）で、4〜6月期の11億ドル（約1,760億円）からは縮んだ。ただし同社が黒字化の時期を示したとは、確認した出典には書かれていない。</p><h3>海外比率が上昇、工場は国外へ</h3><p>納車は世界で8万2,580台と、前年同期比116.2%増だった。1〜9月の累計はEVが21万1,242台である。海外向けはEV納車の25%と、4〜6月期の11%から上がった（ジ・インベスター）。同社は会長のファム・ニャット・ブオン（Pham Nhat Vuong）氏が、最大50兆ドンの資金支援を約束し、9月30日までに47.5兆ドンを実行したとも開示している。</p><p>国外の生産拠点づくりも動く。メキシコ・アグアスカリエンテス州のCOMPAS（Cooperation Manufacturing Plant Aguascalientes）は旧メルセデス・ベンツと日産自動車のメキシコ法人の合弁工場で、ビンファストは全株を約3.7億ドルで取得する。メキシコの報道（Mexico News Daily）によれば、主な資金は3.45億ドル（約550億円）の借入で、メキシコの独占禁止当局の承認も必要だ。電動車専門メディアのエレクトリーブ（electrive）は、稼働開始時期は未発表だと伝える。</p><h3>日系企業にとっての意味</h3><p>日産のメキシコ法人が売り手の一方であり、ASEAN発の新興EV勢が日系メーカーの旧拠点を引き継ぐ構図になった。東南アジアのEV市場でビンファストが量を伸ばす一方、赤字の大きさは資金支援に依存する経営の脆さも示す。日系の自動車・部品メーカーにとっては、ベトナム国内の価格競争と、フィリピンなど周辺国での現地生産の広がりが当面の注目点とみられる。なお、メキシコ報道は82,580台を1〜9月の納車と書いているが、ジ・インベスターは7〜9月期の数字としており、本稿は後者に従った。</p>",
+  "dataFigure": "32.1兆ドン",
+  "dataLabel": "ビンファストの7〜9月期売上高（前年同期比約80%増）",
+  "dataSource": "ジ・インベスター（The Investor）、2026年12月3日",
+  "chart": {
+    "bars": [
+      {
+        "label": "前年粗損失",
+        "value": 5.59,
+        "display": "5.59兆"
+      },
+      {
+        "label": "今期粗損失",
+        "value": 16.46,
+        "display": "16.46兆"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Investor",
+      "title": "VinFast's Q3 revenue jumps 80% on EV delivery surge, net loss widens",
+      "url": "https://theinvestor.vn/vinfasts-q3-revenue-jumps-80-on-ev-delivery-surge-net-loss-widens-d20582.html",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Mexico News Daily",
+      "title": "VinFast to acquire Mexican plant (COMPAS)",
+      "url": "https://mexiconewsdaily.com/business/vinfast-plant-mexico/",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "electrive.com",
+      "title": "VinFast to produce electric cars in Mexico at COMPAS plant",
+      "url": "https://www.electrive.com/2026/12/03/vinfast-to-produce-electric-cars-in-mexico-at-compas-plant/",
+      "date": "2026-12-03"
+    }
+  ],
+  "seoTitle": "ビンファスト7〜9月期、売上80%増も赤字拡大",
+  "seoDescription": "ビンファストの7〜9月期売上は32.1兆ドンと約80%増。EV納車は8万2,580台に倍増した一方、純損失は27.3兆ドンに拡大した。メキシコ工場取得やフィリピン新工場の計画も整理する。",
+  "tags": [
+    "ビンファスト",
+    "VinFast",
+    "ベトナム",
+    "EV",
+    "COMPAS",
+    "メキシコ",
+    "日産",
+    "決算"
+  ],
+  "publishAt": "2026-12-05T11:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vinfast-q3-2026-revenue-up-80-percent-net-loss-27-trillion-dong.png"
+}

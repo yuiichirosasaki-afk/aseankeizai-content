@@ -1,0 +1,47 @@
+{
+  "slug": "indonesia-ojk-says-idx-ipo-only-on-own-exchange-demutualisation-dec-2026",
+  "title": "インドネシアOJK、証券取引所BEIの上場は国内に限ると明言 非相互会社化後は監督を直接担当",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "インドネシア金融サービス庁（OJK）の資本市場監督担当、ハサン・ファウジ（Hasan Fawzi）執行官は12月3日、同国証券取引所（BEI）が上場する場合は海外ではなく自らの取引所に限ると述べた。取引所の株式会社化（非相互会社化）の議論に絡む発言である。",
+  "summaryHtml": "<ul><li>OJKのハサン・ファウジ執行官は12月3日、BEIが新規株式公開（IPO）をするなら海外は認めず、BEI自身の市場に上場することになると述べた。</li><li>BEIが上場会社になれば、OJKは許認可と遵守状況の監督をBEIにも直接担当する。</li><li>BEIの株主は10月28日の臨時株主総会で、非相互会社化を承認している。</li><li>IPOは非相互会社化の選択肢の一つで、決定ではない。時期や規模は報じられていない。</li></ul>",
+  "bodyHtml": "<h3>OJKの発言</h3><p>インドネシアのCNBCインドネシア（CNBC Indonesia）などによると、OJKで資本市場・金融デリバティブ・炭素取引所の監督を担うハサン・ファウジ氏は12月3日、BEIが自身の新規株式公開（IPO）をする場合の扱いを問われて答えた。同氏の発言は、IPOは海外では認められず、BEIは自らの取引所に上場する、という内容である。BEIが上場会社（発行体）になれば、OJKはBEIに対する許認可と監督の権限を引き継ぎ、情報開示などの義務違反には制裁を科せるとしている。CNNインドネシア（CNN Indonesia）は、取引所が上場企業に厳しく臨みながら自身には甘くなる利益相反の懸念があるためと報じた。</p><h3>非相互会社化の流れ</h3><p>BEIの株主は2026年10月28日の臨時株主総会（RUPSLB）で、非相互会社化を承認した。非相互会社化とは、証券会社などの会員が所有する会員制の取引所から、株式を持つ営利企業の取引所へ組織を変えることを指す。同日、BEIのジェフリー・ヘンドリック（Jeffrey Hendrik）社長が定款の変更内容を説明した。定款変更の発効にはOJKと法務大臣の承認が必要とされる。OJKの今回の発言は、その先の選択肢としてIPOが議論されていることを示す。ただしIPOは決まった方針ではなく、時期、規模、評価額は出典に書かれていない。</p><h3>投資家・日系企業への見方</h3><p>取引所自身の上場先が国内に限られれば、BEIの株式は国内の規制の枠内で売買されることになる。海外の機関投資家や日系の金融機関にとっては、取引所の株主構成や配当、手数料体系が変わる可能性があり、今後の定款や関連規則の内容が注目される。一方で、現時点ではOJKの考え方が示されただけで、具体的な手続きは明らかでない。インドネシアの市場でビジネスをする日本企業は、証券会社など取引参加者の権利や費用に関する続報を追っておくとよい。</p>",
+  "dataFigure": "10月28日",
+  "dataLabel": "BEI株主が非相互会社化を承認した臨時株主総会の日",
+  "dataSource": "CNBCインドネシア、2026年12月3日",
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "OJK Larang BEI Melantai di Bursa Asing",
+      "url": "https://www.cnbcindonesia.com/market/20261203132552-17-790845/ojk-larang-bei-melantai-di-bursa-asing",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "CNN Indonesia",
+      "title": "OJK Larang BEI IPO di Bursa Luar Negeri",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261203143408-78-1434606/ojk-larang-bei-ipo-di-bursa-luar-negeri",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Investor.id",
+      "title": "OJK Larang PT BEI Gelar IPO di Bursa Luar Negeri",
+      "url": "https://investor.id/national/464417/ojk-larang-pt-bei-gelar-ipo-di-bursa-luar-negeri",
+      "date": "2026-12-03"
+    }
+  ],
+  "seoTitle": "OJK、BEIの上場は国内のみと明言",
+  "seoDescription": "インドネシア金融サービス庁（OJK）は12月3日、証券取引所BEIがIPOをするなら海外ではなく自らの市場に限ると述べた。非相互会社化の経緯と今後の注目点を整理する。",
+  "tags": [
+    "OJK",
+    "BEI",
+    "インドネシア証券取引所",
+    "非相互会社化",
+    "IPO",
+    "ハサン・ファウジ",
+    "ジェフリー・ヘンドリック"
+  ],
+  "publishAt": "2026-12-05T12:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-says-idx-ipo-only-on-own-exchange-demutualisation-dec-2026.png"
+}
