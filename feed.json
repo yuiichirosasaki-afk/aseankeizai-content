@@ -1,7 +1,606 @@
 {
-  "generatedAt": "2026-12-06T20:21:47+09:00",
+  "generatedAt": "2026-12-07T08:43:28+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-mas-ilp-product-highlights-sheet-brought-forward-1-june-2027",
+      "title": "MAS、投資連動型保険の商品要点書を2027年6月1日に前倒し 複雑な商品への分類は別途",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "lead": "シンガポール金融管理局（MAS）は11月30日、投資連動型保険（ILP）に標準化した商品要点書（PHS）を求める開始時期を、2027年6月1日に前倒しすると発表した。複雑な商品への分類は、法改正を待って別途実施する。",
+      "summaryHtml": "<ul><li>保険会社は2027年6月1日から、ILPの販売時に標準化した商品要点書（PHS）を提供する。当初予定より早い。</li><li>PHSには、主な特徴、リスク、手数料・費用を標準化して載せる。現行のILPサブファンドのPHSと同じ黄色の見出し帯を使う。</li><li>ILPを複雑な商品に分類する枠組みは、追加の法改正が必要で、時期は後日発表される。</li><li>ILPは、2026年1〜9月の加重新規保険料の46%を占め、前の期の43%から上がった（LIA）。</li></ul>",
+      "bodyHtml": "<h3>前倒しの内容：2027年6月1日からPHS</h3><p>MASは11月30日、ILPに標準化した商品要点書（PHS）を求める実施時期を前倒しすると発表した。保険会社は2027年6月1日から、ILPの販売時にPHSを提供する。移行期間は6か月である。PHSには、主な特徴、リスク、手数料・費用を標準化して載せ、現行のILPサブファンドのPHSと同じ黄色の見出し帯を使う。</p><p>MASは2026年5月に、ILPにPHSを求め、複雑な商品に分類する方針を示していた。今回は、このうちPHSを先に実施する形になる。</p><h3>複雑な商品への分類は、法改正の後</h3><p>改定後の複雑な商品の枠組みには、追加の法改正が必要で、MASは時期を後日発表するとしている。枠組みが発効すると、ILPは複雑な商品に分類され、PHSは赤い見出し帯と複雑性の警告を持つ。取引前に警告への同意が必要になる。英語に不慣れな高齢者などの選択顧客は、顧客知識評価（CKA）に合格し、助言不要の意思を示さない限り、助言を受ける必要がある。それまでは、現行のCKAと助言の要件が続く。</p><h3>市場の規模と背景</h3><p>インシュアランス・ビジネス（Insurance Business）によると、シンガポール生命保険協会（LIA）は、2026年1〜9月の加重新規保険料に占めるILPの割合が46%で、43%から上がったと説明した。11月16日からは、ILPの運用例に0%のリターンのシナリオが加わった。既存の下限・上限は4%と8%である。</p><p>MASとLIAは6月、ILPを元本保証と表現しないよう注意を促している。シンガポールで保険に加入する日本人駐在員にとっても、販売時の説明資料が標準化されれば、手数料やリスクの比較がしやすくなるとみられる。ただし、個別の商品の優劣や購入の可否は、本稿では扱わない。</p>",
+      "dataFigure": "46%",
+      "dataLabel": "新規保険料に占めるILPの割合（2026年1〜9月、LIA）",
+      "dataSource": "Insurance Business、2026年12月2日",
+      "sources": [
+        {
+          "name": "シンガポール金融管理局（MAS）",
+          "title": "MAS Brings Forward Implementation of Standardised Disclosures for Investment-Linked Insurance Policies",
+          "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-brings-forward-implementation-of-standardised-disclosures-for-ilps",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Insurance Business",
+          "title": "Singapore fast-tracks product highlights sheet for investment-linked policies",
+          "url": "https://www.insurancebusinessmag.com/asia/news/life-insurance/singapore-fasttracks-product-highlights-sheet-for-investmentlinked-policies-599478.aspx",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "MAS、ILPの商品要点書を2027年6月に前倒し",
+      "seoDescription": "MASが投資連動型保険（ILP）の標準化した商品要点書を2027年6月1日に前倒し。複雑な商品への分類は法改正を待って別途実施する。ILPは新規保険料の46%を占める。",
+      "tags": [
+        "MAS",
+        "投資連動型保険",
+        "ILP",
+        "商品要点書",
+        "PHS",
+        "複雑な商品",
+        "シンガポール生命保険協会"
+      ],
+      "publishAt": "2026-12-07T11:10:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mas-ilp-product-highlights-sheet-brought-forward-1-june-2027.png"
+    },
+    {
+      "slug": "vietnam-czech-pm-babis-official-visit-dec-6-9-business-delegation-50-firms",
+      "title": "チェコ首相がベトナム公式訪問、企業約50社が同行 商工相は協力協定12件以上を見込む",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "lead": "チェコのバビシュ首相は12月6日、ハノイ入りした。企業約50社の代表が同行し、12月7日にハノイ、8日にホーチミン市で商談会を開く。ハブリーチェク商工相は、少なくとも12件の協力協定が見込まれると述べた。",
+      "summaryHtml": "<ul><li>アンドレイ・バビシュ（Andrej Babiš）首相は12月6日午後、ハノイのノイバイ空港に到着した。公式訪問は6〜9日の日程とされる。</li><li>自動車、運輸、防衛、鉱業などの企業約50社が同行し、7日にハノイ、8日にホーチミン市でビジネスフォーラムを開く。</li><li>カレル・ハブリーチェク（Karel Havlíček）商工相は、少なくとも12件の協力協定を見込むと述べた。</li><li>二国間貿易の規模は出典で食い違い、2026年1〜9月は20億ドル超とも24億ドル超とも伝えられている。</li></ul>",
+      "bodyHtml": "<h3>訪問の日程と同行企業</h3><p>チェコ在住の外国人向け英字メディアのエクスパッツ（Expats.cz）によると、バビシュ首相は12月5日にプラハを出発した。自動車、運輸、防衛、鉱業を中心に、企業約50社の代表が同行する。ニャンザン（Nhan Dan）紙などによると、首相は6日午後にハノイのノイバイ空港へ到着した。招待したのは、レ・ミン・フン（Le Minh Hung）首相である。</p><p>ラジオ・プラハ（Radio Prague）によれば、会談はレ・ミン・フン首相のほか、ト・ラム（To Lam）国家主席、チャン・タイン・マン（Tran Thanh Man）国会議長と行う。議題は貿易・投資、防衛産業の協力、教育で、ビジネスフォーラムはハノイとホーチミン市で開く。エクスパッツによれば、フォーラムは12月7日にハノイ、8日にホーチミン市で開く。ハブリーチェク商工相は、少なくとも12件の協力協定が見込まれると述べ、バビシュ氏はベトナムを「1億人の市場」と表現した。案件の候補には、航空機メーカーのアエロ・ヴォドホディ（Aero Vodochody）の練習機L-39 Skyfoxの追加納入が挙がっている。</p><h3>二国間の関係：戦略的パートナーシップの実務化</h3><p>ニャンザン（Nhan Dan）紙によると、両国は1950年（当時はチェコスロバキア）に外交関係を結び、2025年に戦略的パートナーシップの関係に入った。優先分野は、エネルギー、鉄道技術と車両、農業機械、医薬品、医療機器、環境技術である。チェコは、EUとベトナムの自由貿易協定（EVFTA）と投資保護協定（EVIPA）を早く批准したEU加盟国の一つとされる。</p><p>ベトナム紙VietNamNetによると、チェコの対ベトナム投資は46件、登録資本9,210万ドル（約147億円、1ドル＝約160円で換算）で、154か国・地域の52位だった。ベトナム国防省は、L-39NG練習機12機をチェコから購入している。VietnamPlusは、駐ベトナム・チェコ大使の訪問前の紹介記事で、2025年にシュコダ・オート（Škoda Auto）がベトナムで組立工場を開所し、10月からプラハ〜ハノイの直行便が就航したと伝えた。</p><h3>貿易額の食い違いと日系企業への示唆</h3><p>二国間貿易の規模は、出典で大きく食い違う。ニャンザン紙は、2025年が約23億ドルで前年比15%増、2026年1〜9月が20億ドル超と伝えた。VietNamNetは、2026年1〜9月を24億ドル超としている。一方、VietnamPlusは、2026年通年で初めて70億ドルを超える見込みだと伝えた。統計の範囲が違う可能性があるが、出典からは判断できないため、数字は出典別に受け止める必要がある。</p><p>日系企業にとって、今回の訪問は、自動車、鉄道、エネルギーの分野で欧州勢との競争や協業が進む場面を示している。チェコは、ベトナムを東南アジアでの協力拡大の拠点と位置づけているとみられる。ただし、署名される協定の内容や金額は出典に示されておらず、成果は訪問後の発表で確認する必要がある。</p>",
+      "dataFigure": "約50社",
+      "dataLabel": "バビシュ首相に同行するチェコ企業の代表",
+      "dataSource": "Expats.cz、2026年12月6日",
+      "sources": [
+        {
+          "name": "Expats.cz",
+          "title": "Babiš heads to Vietnam with 50 Czech firms seeking new business deals",
+          "url": "https://www.expats.cz/czech-news/article/babis-heads-to-vietnam-with-50-czech-firms-seeking-new-business-deals",
+          "date": "2026-12-06"
+        },
+        {
+          "name": "Radio Prague International",
+          "title": "PM Babiš leads large business delegation to Vietnam",
+          "url": "https://english.radio.cz/pm-babis-leads-large-business-delegation-vietnam-8904493",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Czech PM's upcoming Vietnam visit to open new chapter in bilateral ties: Ambassador",
+          "url": "https://en.vietnamplus.vn/czech-pms-upcoming-vietnam-visit-to-open-new-chapter-in-bilateral-ties-ambassador-post356511.vnp",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "VietNamNet",
+          "title": "Czech Prime Minister Andrej Babis to pay official visit to Vietnam",
+          "url": "https://vietnamnet.vn/en/czech-prime-minister-andrej-babis-to-pay-official-visit-to-vietnam-2581633.html",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Nhan Dan",
+          "title": "Lifting Viet Nam-Czech strategic partnership to new heights",
+          "url": "https://en.nhandan.vn/lifting-viet-namczech-strategic-partnership-to-new-heights-post170033.html",
+          "date": "2026-12-06"
+        }
+      ],
+      "seoTitle": "チェコ首相が訪越、企業約50社が同行",
+      "seoDescription": "チェコのバビシュ首相が12月6日にベトナム公式訪問を開始。企業約50社が同行し、商工相は協力協定12件以上の署名を見込む。二国間貿易の数字は出典で食い違う。",
+      "tags": [
+        "チェコ",
+        "バビシュ首相",
+        "ベトナム",
+        "ハブリーチェク商工相",
+        "EVFTA",
+        "シュコダ・オート",
+        "L-39"
+      ],
+      "publishAt": "2026-12-07T11:00:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-czech-pm-babis-official-visit-dec-6-9-business-delegation-50-firms.png"
+    },
+    {
+      "slug": "thailand-three-airport-high-speed-rail-talks-end-no-agreement",
+      "title": "タイの3空港高速鉄道、60日の協議が合意なく終了 国鉄は法務長官室に相談へ",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "lead": "タイ国鉄とCPグループ主導の企業連合による3空港高速鉄道の60日間の協議は、11月28日に合意なく終わった。国鉄は法務長官室に相談する方針で、エアポート・レール・リンクの運行は2027年2月1日に国鉄子会社が引き継ぐ予定だ。",
+      "summaryHtml": "<ul><li>3空港高速鉄道をめぐる国鉄（SRT）と民間側の60日間の協議は、11月28日に合意なく終わった。</li><li>国鉄は法務長官室に相談する方針。民間側のAsia Era One（AERA 1）は、契約を終了させる意向を示している。</li><li>エアポート・レール・リンクの運行は、2027年2月1日から国鉄子会社SRTETが引き継ぐ予定だ。</li><li>車両の点検が12月15日に予定され、9編成の状態が論点になっている。</li></ul>",
+      "bodyHtml": "<h3>協議は合意なく終了、国鉄は法務長官室に相談へ</h3><p>パタヤ・メール（Pattaya Mail）によると、タイ国鉄（SRT）と民間側の3空港高速鉄道をめぐる60日間の協議は、11月28日に合意なく終わった。国鉄は、法務長官室に相談する方針である。民間側は、CPグループ主導のAsia Era One（AERA 1）で、総延長220キロ、事業費2,245.4億バーツ（約1.1兆円、1バーツ＝約4.7円で換算）の事業について、契約を終了させる意向を示している。</p><p>なお、双方の主張は食い違っており、どちらが正しいかは出典からは判断できない。本稿は、協議が合意なく終わったこと、国鉄が法務長官室に相談する方針であること、民間側が契約終了の意向を示していることだけを事実として扱う。ネーションによれば、国鉄側は、契約は有効で、民間側の終了の理由は認められないとし、着工通知を出して義務を果たしたと主張している。国鉄の総裁は、提訴に進む前に法的な助言を求める考えも示した（パタヤ・メール）。本稿の執筆時点で、法務長官室の回答は確認できていない。</p><h3>運行の引き継ぎと車両の点検</h3><p>エアポート・レール・リンクの運行は、2027年2月1日から、国鉄の子会社SRT Electrified Train（SRTET）が引き継ぐ予定だ。AERA 1は、覚書に基づき4か月間の暫定運行を続けており、期限は2027年1月31日である。パタヤ・メールによれば、施設と信号の点検に問題はなかった。車両の点検は12月15日に予定されている。</p><p>論点は車両の状態で、9編成の扱いが焦点になっている。2026年7月21日にクロンタン車庫で脱線した車両が未修理とされる。AERA 1は11月3日付の書簡で、現状のままで資産を返還すると国鉄に通知した。</p><h3>背景と日系企業への示唆</h3><p>ネーション（The Nation）の11月22日付の記事によれば、事業は契約期間が50年で、政府の支援は最大1,496.5億バーツ（約7,000億円）。当初の運行開始目標は2024年だった。土地の引き渡しをめぐり、民間側は全面的な引き渡しを、国鉄は50%からの段階的な引き渡しを主張した。AERA 1は7月6日に契約条項6.2に基づく終了を通知し、国鉄は10月14日に着工通知（NTP）を出している。</p><p>事業の行方が不透明なまま、運行主体の変更だけが2月に迫る。バンコクで空港アクセスや沿線開発に関わる日系企業にとっても、事業の遅れは計画の前提に影響しうる。今後は、法務長官室の見解、契約終了をめぐる手続き、運行の引き継ぎの混乱の有無が注目点になる。</p>",
+      "dataFigure": "2,245億バーツ",
+      "dataLabel": "3空港高速鉄道の事業費（約1.1兆円）",
+      "dataSource": "Pattaya Mail、2026年12月2日",
+      "sources": [
+        {
+          "name": "Pattaya Mail",
+          "title": "Thailand's Airport Rail Link handover raises questions over nine trains",
+          "url": "https://www.pattayamail.com/thailandnews/thailands-airport-rail-link-handover-raises-questions-over-nine-trains-573680",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "The Nation",
+          "title": "Three-airport rail dispute deepens as CP seeks contract exit",
+          "url": "https://www.nationthailand.com/business/40073785",
+          "date": "2026-11-22"
+        }
+      ],
+      "seoTitle": "3空港高速鉄道の協議が合意なく終了",
+      "seoDescription": "タイ国鉄とCP系の3空港高速鉄道の60日間の協議が11月28日に合意なく終了。国鉄は法務長官室に相談し、エアポート・レール・リンクは2027年2月に国鉄子会社が運行する。",
+      "tags": [
+        "3空港高速鉄道",
+        "タイ国鉄",
+        "Asia Era One",
+        "CPグループ",
+        "エアポート・レール・リンク",
+        "SRTET",
+        "空港アクセス"
+      ],
+      "publishAt": "2026-12-07T10:50:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-three-airport-high-speed-rail-talks-end-no-agreement.png"
+    },
+    {
+      "slug": "indonesia-pier-outlook-2027-growth-5-2-5-3-percent-rupiah-19528",
+      "title": "インドネシアの2027年成長率は5.2〜5.3% PIER予測、MSCI次第でルピア19,528",
+      "country": "インドネシア",
+      "category": "経済",
+      "articleType": "analysis",
+      "lead": "ペルマタ銀行系のシンクタンクPIERは12月1日、インドネシアの2027年の成長率を5.2〜5.3%と予測した。MSCIが市場分類を引き下げるかどうかで、2027年末のルピアは1ドル18,202〜19,528ルピアと大きく分かれる。",
+      "summaryHtml": "<ul><li>PIERは12月1日、2027年の実質GDP成長率を5.2〜5.3%と予測した。政府目標は6%で、投資の7%増が前提とされる。</li><li>2026年7〜9月期の成長率は前年比5.47%、1〜9月累計は5.45%だった。</li><li>MSCIが新興国の地位を維持する場合、2027年末のルピアは1ドル18,202ルピア。スタンドアローン市場に再分類されれば19,528ルピアとなる。</li><li>再分類による資金流出は、パッシブ約40億ドル、アクティブ最大150億ドルと推計される。PIERは、2つのシナリオに確率を付けていない。</li></ul>",
+      "bodyHtml": "<h3>2027年の成長率予測：5.2〜5.3%</h3><p>ペルマタ銀行系の経済研究所PIER（Permata Institute for Economic Research）は12月1日、ジャカルタで「PIER Economic Outlook 2027」を開いた。2027年の実質GDP成長率は5.2〜5.3%と予測し、政府目標の6%には届かないとみる。目標の達成には投資の7%増が前提になる。</p><p>2026年7〜9月期の成長率は前年比5.47%で、前期の5.29%から上がった。1〜9月累計は5.45%だった。需要項目の2027年予測は、家計消費が5.10%、政府消費が5.49%、固定資本形成が5.64%。年末のインフレ率は2.96%、失業率は約4.63%と見込む。財政赤字は国内総生産（GDP）比で約2.62%、経常赤字は約400億ドル（約6.4兆円、1ドル＝約160円で換算）を想定し、GDP比は出典により2.73%と2.58%の2つの数字がある。シナリオの違いによる可能性があるが、出典には明記がない。出典は、この成長率の予測がどちらのシナリオの値かも示していない。</p><h3>分かれ目はMSCIの市場分類</h3><p>PIERは、MSCI（モルガン・スタンレー・キャピタル・インターナショナル）の判断を2つのシナリオに分けた。新興国の地位が維持される場合、2027年末のルピアは1ドル18,202ルピア（2026年末予測は18,340ルピア）、10年国債利回りは7.44%、中銀の政策金利は25bp引き上げて6.25%になる。</p><p>スタンドアローン市場に再分類されれば、2027年末は19,528ルピア、年平均は19,389ルピアに下がる。10年国債利回りは8.51%、政策金利は6.5%と見込む。2つのシナリオの差は1ドルあたり1,326ルピアにのぼる。再分類で流出する資金は、パッシブ運用が約40億ドル（約6,400億円）、アクティブ運用が最大150億ドル（約2.4兆円）と推計する。2027年のポートフォリオ投資は、新興国維持で133.9億ドル（約2.1兆円）の純流入、再分類で59.6億ドル（約9,500億円）の純流出となる。</p><h3>リスクと日系企業への示唆</h3><p>PIERは、この2つのシナリオはMSCIの判断の予測ではなく、確率も付けないと断っている。ファイサル・ラフマン氏は、新興国を維持できる可能性はなお残っていると述べた。出典によって、2027年末のルピアの想定幅の下限（18,202か18,500か）も異なる。リスク要因には、米国の新関税、地政学リスク、世界的な金融引き締め、中国の弱い需要、エルニーニョが挙がる。財政の余地は限られ、財政と経常の「双子の赤字」への注意も促した。</p><p>参考として、12月4日のルピアの市場レートは1ドル18,420.6ルピアだった（Katadata集計）。インドネシアで現地通貨建ての売上を円やドルに換える日系企業にとって、2027年末の水準が1ドル18,000ルピア台前半になるか、19,000ルピア台に入るかで、換算後の収益は大きく変わる。為替予約や現地調達比率の見直しの検討材料になるが、予測には幅があり、前提条件が変われば結果も変わる。</p>",
+      "dataFigure": "5.2〜5.3%",
+      "dataLabel": "PIERによる2027年の実質GDP成長率予測",
+      "dataSource": "PIER Economic Outlook 2027、2026年12月1日",
+      "sources": [
+        {
+          "name": "Katadata databoks",
+          "title": "Rupiah exchange rate weakens to IDR 18,420.6 per US dollar, Friday 04 December 2026",
+          "url": "https://databoks.katadata.co.id/en/market/statistics/32ec67c22c32882/rupiah-exchange-rate-weakens-to-idr-184206-per-us-dollar-friday-04-december-2026",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Pasardana",
+          "title": "Ekonomi RI diprediksi melambat ke 5,2% pada 2027, rupiah terancam tembus Rp19.500 per dolar AS",
+          "url": "https://pasardana.id/news/2026/12/1/ekonomi-ri-diprediksi-melambat-ke-5-2-pada-2027-rupiah-terancam-tembus-rp19-500-per-dolar-as",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Kabar Bursa",
+          "title": "PIER Proyeksikan Ekonomi RI 2027 Cuma Tumbuh 5,3 Persen, Kenapa?",
+          "url": "https://www.kabarbursa.com/makro/pier-proyeksikan-ekonomi-ri-2027-cuma-tumbuh-53-persen-kenapa",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Investortrust",
+          "title": "PIER: status emerging market diprediksi bertahan, rupiah cenderung menguat pada 2027",
+          "url": "https://investortrust.id/market/124353/pier-status-emerging-market-diprediksi-bertahan-rupiah-cenderung-menguat-pada-2027",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "PIER、インドネシア2027年成長率5.2〜5.3%",
+      "seoDescription": "ペルマタ系PIERがインドネシアの2027年成長率を5.2〜5.3%と予測。MSCIが新興国を維持するか再分類するかで、年末のルピアは1ドル18,202〜19,528ルピアに分かれる。",
+      "tags": [
+        "PIER",
+        "ペルマタ銀行",
+        "MSCI",
+        "ルピア",
+        "2027年見通し",
+        "スタンドアローン市場",
+        "ファイサル・ラフマン"
+      ],
+      "publishAt": "2026-12-07T10:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-pier-outlook-2027-growth-5-2-5-3-percent-rupiah-19528.png"
+    },
+    {
+      "slug": "malaysia-yinson-privatisation-board-decision-misc-epf-rm2-50-per-share",
+      "title": "Yinson非公開化、取締役会が株主に諮る決議 MISC・EPF・創業家連合が1株2.50リンギ",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "lead": "洋上石油・ガス設備大手のYinson Holdingsは12月4日、MISC、従業員積立基金（EPF）、創業家の連合による非公開化案を株主に諮ると決めた。買い取り価格は1株2.50リンギ（約97円）で、完了は2028年1月期の第4四半期を見込む。",
+      "summaryHtml": "<ul><li>Yinson Holdingsの取締役会は12月4日、スキーム・オブ・アレンジメントによる非公開化案を株主に諮ると決議した。</li><li>買い手は創業家のYinson Legacy、MISC、従業員積立基金（EPF）の連合で、価格は1株2.50リンギ。直近終値は2.19リンギだった。</li><li>成立には、利害関係のない株主の承認、高等裁判所の認可、複数の法域の競争当局やガーナ・ノルウェーの当局の承認が要る。</li><li>完了後の実効持ち分は、MISCと創業家が各41.464%、EPFが17.072%となる（従業員株式報酬の決済による変動がないと仮定した場合）。</li></ul>",
+      "bodyHtml": "<h3>取締役会の決議：1株2.50リンギは維持</h3><p>マレーシアの経済紙エッジ（The Edge）によると、Yinson Holdings Bhdの取締役会は12月4日（金）、スキーム・オブ・アレンジメントによる非公開化案を株主に諮ると決めた。独立アドバイザーはKenanga Investment Bankで、利害関係のある取締役は審議を棄権した。</p><p>価格は1株2.50リンギ（約97円、1リンギ＝約38.8円で換算）。12月18日に支払う1セン（約0.4円）の中間配当があっても、2.50リンギは変わらない。直近の終値は2.19リンギで、2.50リンギは終値を約14%上回る（本紙の計算）。時価総額は自己株式を除いて約64億リンギ（約2,480億円）。提案額の総額について、エッジは40.3億リンギ（約1,560億円）、Yinsonの評価額を73.1億リンギ（約2,840億円）と書いている。</p><h3>買い手と成立条件</h3><p>買い手は、創業家のYinson Legacy Sdn Bhd、石油大手ペトロナス系の海運会社MISC Bhd、EPFの3者の連合である。現在の持ち株は、リム家が27.7%、EPFがYinsonの17.07%（MISCの15.46%も保有）。ペトロナスはMISCの51%を支配し、Yinsonも0.51%を直接持つ。完了後の実効持ち分は、MISCと創業家が各41.464%、EPFが17.072%となる（従業員株式報酬の決済による変動がないと仮定した場合）。</p><p>成立には、YinsonとMISCの利害関係のない株主の承認、高等裁判所の認可、ブラジル、アンゴラ、EUを含む6法域の競争当局の承認、ガーナの石油規制当局とノルウェーのエネルギー省の承認が要る。Yinson側の議決では、出席した利害関係のない株主の過半数に加え、賛成が議決権価値で75%を超え、反対が利害関係のない全株式の10%以下であることが条件になる。完了は2028年1月31日を期末とする会計年度の第4四半期を見込む。</p><h3>11月の正式提案との違い</h3><p>ザ・スター（The Star）によれば、連合は11月6日、MY Offshore Holdings Sdn Bhdを通じて、残りの全株式を現金で取得する正式提案を出した。協議が初めて開示される前の最終取引日である8月28日の終値2.15リンギに対して16.28%、3か月の出来高加重平均価格に対して30.14%の上乗せだった。EV/EBITDAは8.72倍、株価純資産倍率は1.36倍とされた。Bursaのメインマーケットから上場廃止する意向も示されている。</p><p>ただし出典間で数字に差がある。11月の記事は総額を約80億リンギとし、承認が要る法域をアンゴラ、ブラジル、ナイジェリア、ベトナム、EUと書いた。12月の記事は40.3億リンギと73.1億リンギを並べ、承認先にガーナとノルウェーを加えている。40.3億リンギが何を指すかは記事に説明がない。今後は株主総会の日程と当局の承認の進み方が焦点になる。</p>",
+      "dataFigure": "2.50リンギ",
+      "dataLabel": "Yinson非公開化案の1株あたり価格（約97円）",
+      "dataSource": "The Edge、2026年12月4日",
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Yinson board to put RM4 bil privatisation offer to shareholders",
+          "url": "https://theedgemalaysia.com/node/828539",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "The Star",
+          "title": "MISC-led consortium proposes to privatise Yinson for RM2.50 per share",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/06/consortium-proposes-to-privatise-yinson-for-rm250-per-share",
+          "date": "2026-11-06"
+        }
+      ],
+      "seoTitle": "Yinson非公開化、取締役会が株主に諮問",
+      "seoDescription": "Yinson Holdingsの取締役会が12月4日、MISC・EPF・創業家連合による1株2.50リンギの非公開化案を株主に諮ると決議。成立条件と持ち株比率を整理する。",
+      "tags": [
+        "Yinson Holdings",
+        "MISC",
+        "EPF",
+        "非公開化",
+        "FPSO",
+        "Kenanga Investment Bank",
+        "ブルサ・マレーシア"
+      ],
+      "publishAt": "2026-12-07T10:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-yinson-privatisation-board-decision-misc-epf-rm2-50-per-share.png"
+    },
+    {
+      "slug": "philippines-bank-npl-ratio-oct-2026-3-25-percent-10-month-low",
+      "title": "フィリピンの銀行の不良債権比率、10月は3.25%で10か月ぶり低水準 貸出残高は過去最高",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "lead": "フィリピンの銀行の10月の不良債権（NPL）比率は3.25%に下がり、2025年12月以来の低さとなった。貸出残高は過去最高の18.15兆ペソ（約45兆円）に達し、貸出の伸びが比率を押し下げた。BSP統計をもとにフィリピン・スターが伝えた。",
+      "summaryHtml": "<ul><li>10月の総不良債権比率は3.25%で、9月の3.27%、前年同月の3.33%を下回った。2025年12月の3.07%以来の低さ。</li><li>不良債権額は5,907.2億ペソで、9月から0.4%減った。前年同月比では10%多い。</li><li>貸出総額は過去最高の18.15兆ペソで、前年の16.1兆ペソから12.7%増えた。</li><li>貸倒引当金の不良債権に対する比率（カバレッジ）は94.97%で、9月の94.04%から上がった。</li></ul>",
+      "bodyHtml": "<h3>10月の数字：比率は低下、金額は前年より増加</h3><p>フィリピン・スター（Philippine Star）が、フィリピン中央銀行（BSP）の統計として報じたところによると、銀行の10月の総不良債権比率は3.25%だった。9月は3.27%、前年同月は3.33%で、2025年12月の3.07%以来の低水準となる。</p><p>不良債権の金額は5,907.2億ペソ（約1.5兆円、1ペソ＝約2.5円で換算）で、9月の5,933.5億ペソから0.4%減った。ただし前年同月の5,370.3億ペソと比べると10%多い。比率が下がった一方で、金額は前年を上回っている点には注意が要る。</p><h3>貸出の伸びが比率を押し下げた</h3><p>貸出総額は過去最高の18.15兆ペソで、前年の16.1兆ペソから12.7%増えた。分母にあたる貸出が12.7%伸びる一方、不良債権の金額は10%増にとどまったため、比率は低下した。</p><p>内訳では、延滞債権が7,795.3億ペソ（前年比13.3%増）、条件変更債権が3,442.2億ペソ（3.4%増）、貸倒引当金が5,610.3億ペソ（10.4%増）だった。引当金の不良債権に対する比率は94.97%で、9月の94.04%から上がった。</p><h3>専門家の見方と今後の注目点</h3><p>シニアアドバイザーのジョナサン・ラベラス（Jonathan Ravelas、Reyes Tacandong & Co.）氏は、比率の低下は貸出の伸びを反映していると述べた。信用への圧力は和らいだが、完全には消えていないとも指摘し、高インフレ、高い借入コスト、成長の減速が融資の質の重しになりうると警告した。</p><p>既報のとおり、11月のインフレ率は前年比7.4%と、前月の7.8%から鈍化したものの高い水準にある。フィリピンで融資や資金調達を行う日系企業にとっては、金利の動向とともに、銀行の資産の質が貸出姿勢にどう影響するかが注目点になる。ただし、今回の数字は1か月分で、傾向の判断には11月以降の統計が必要だ。</p>",
+      "dataFigure": "3.25%",
+      "dataLabel": "10月の銀行の総不良債権比率",
+      "dataSource": "BSP統計（Philippine Star報道）、2026年12月7日",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年10月",
+            "value": 3.33,
+            "display": "3.33%"
+          },
+          {
+            "label": "25年12月",
+            "value": 3.07,
+            "display": "3.07%"
+          },
+          {
+            "label": "9月",
+            "value": 3.27,
+            "display": "3.27%"
+          },
+          {
+            "label": "10月",
+            "value": 3.25,
+            "display": "3.25%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Banks' bad loan ratio eases to 10-month low",
+          "url": "https://www.philstar.com/business/2026/12/07/2575016/banks-bad-loan-ratio-eases-10-month-low",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "Astig.ph",
+          "title": "Bad loans eased to a 10-month low of 3.25 percent in October, but P591 billion is still unpaid",
+          "url": "https://astig.ph/philippine-banks-bad-loan-ratio-3-25-percent-october-2026/",
+          "date": "2026-12-06"
+        }
+      ],
+      "seoTitle": "比銀行の不良債権比率、10月3.25%に低下",
+      "seoDescription": "フィリピンの銀行の10月の不良債権比率は3.25%と10か月ぶりの低水準。貸出残高は過去最高の18.15兆ペソ。不良債権の金額は前年同月比10%増だった。",
+      "tags": [
+        "不良債権比率",
+        "BSP",
+        "フィリピン中央銀行",
+        "銀行貸出",
+        "貸倒引当金",
+        "ジョナサン・ラベラス"
+      ],
+      "publishAt": "2026-12-07T10:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bank-npl-ratio-oct-2026-3-25-percent-10-month-low.png"
+    },
+    {
+      "slug": "singapore-standard-chartered-digital-banking-suspended-mas-cyber-controls",
+      "title": "スタンダードチャータード、シンガポールなどでネット銀行を停止 MASは追加のサイバー対策と説明",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "lead": "スタンダードチャータード（Standard Chartered）は12月5日、シンガポールなど複数の市場でネット・モバイルバンキングを停止した。MASは、同行が追加のサイバー対策を実施するための判断だと説明したと報じられている。同行は具体的な契機を明かしていない。",
+      "summaryHtml": "<ul><li>12月5日午後2時10分ごろ、同行シンガポールがFacebookで、ネット・モバイルバンキングが一時利用できないと告知した。</li><li>障害は6日も続き、同行は順次復旧を始めたと説明した。</li><li>同行はMASに「一時停止」を報告し、広報は追加のセキュリティ対策を実施する間の予防措置と述べた。</li><li>MASは、停止は同行グループが複数市場で追加のサイバー管理を導入する判断によるものと説明したと報じられている。</li><li>影響を受けた市場の範囲は報道で異なる。サイバー攻撃かどうかは確認されていない。</li></ul>",
+      "bodyHtml": "<h3>停止の経緯</h3><p>ストレーツ・タイムズとAsiaOneの報道を編集したヘッドトピックス（HeadTopics）によると、スタンダードチャータード・シンガポールは12月5日（土）午後2時10分ごろ、Facebookで、オンラインとモバイルのバンキングが一時的に利用できないと告知した。同行は、通常のサービスの回復に努めるとも投稿した。障害は6日（日）も続き、同行のサイトには保守を告げる通知が残った。6日正午には、モバイルアプリには接続できたという。</p><p>ロイター通信とブルームバーグを引用したデイリー・エイジアン・エイジ（The Daily Asian Age）によると、同行の広報は6日、ネットとモバイルのバンキングを一時停止したのは、追加のセキュリティ対策を実施する間の予防措置だと説明し、順次復旧を始めたと述べた。同行は5日にシンガポール金融管理局（MAS）へ停止を報告している。</p><h3>原因をめぐる説明と、報道の食い違い</h3><p>同じ報道によると、MASは、今回の停止はスタンダードチャータード・グループが複数の市場で追加のサイバー管理を導入するために下した判断だと説明した。この説明は二次報道で確認したもので、MAS自身の発表文は確認できていない。同行は、停止に至った具体的な契機を明かしておらず、サイバー攻撃を受けたかどうかも確認していない。復旧の完了時期も示していない。サイバー攻撃と断定できる材料はない。</p><p>影響を受けた市場は、報道ごとに異なる。シンガポール、香港、インド、パキスタン、ケニア、ボツワナ、ナイジェリアなどが挙がり、国によって停止の範囲も異なるとみられる。障害の報告サイトDowndetectorに基づき、シンガポールでの障害が24時間を超えたとする報道もあるが、同行の公式な数字ではない。ストレーツ・タイムズの初報は、5日の時点で障害が6時間以上続いていると伝えた。</p><h3>利用者への影響と今後の注目点</h3><p>シンガポールに口座を持つ駐在員や企業にとって、給与の受け取り、送金、納税などの資金管理に支障が出た可能性がある。同行は顧客に、コンタクトセンター、自動銀行サービス、支店の利用を案内した。顧客からは、復旧の見通しが示されず、電話窓口でも情報が得られないとの不満が出たという。日系企業への具体的な影響は、出典に書かれていない。</p><p>報道によれば、シンガポールでは、重要なシステムに影響する計画外の停止を年間4時間以内に抑えるよう求められている。ただし、これは二次報道の記述で、MASの規則の原文は確認していない。MASは12月3日、UOBケイヒアンとアザリアの顧客情報の流出を受けて金融業界に警戒を促す声明を出したが、今回の停止とそれらを結びつける出典はない。今後は、同行による原因と復旧の説明、MASの追加の発表が注目点になる。</p>",
+      "dataFigure": "12月5日",
+      "dataLabel": "スタンダードチャータードがネット・モバイルバンキングを停止した日",
+      "dataSource": "AsiaOne報道（HeadTopics転載）、2026年12月6日",
+      "sources": [
+        {
+          "name": "HeadTopics（Straits TimesとAsiaOneの報道を編集）",
+          "title": "Standard Chartered Digital Banking Outages Continue Into Second Day in Singapore",
+          "url": "https://sg.headtopics.com/news/standard-chartered-bank-faces-widespread-digital-banking-90489103",
+          "date": "2026-12-06"
+        },
+        {
+          "name": "The Daily Asian Age（Reuters・Bloomberg引用）",
+          "title": "Standard Chartered suffers mass outage",
+          "url": "https://dailyasianage.com/news/360973/standard-chartered-suffers-mass-outage",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "Newswire.lk（Bloomberg引用）",
+          "title": "Standard Chartered hit by widespread digital banking outages: what happened",
+          "url": "https://www.newswire.lk/2026/12/06/standard-chartered-hit-by-widespread-digital-banking-outages-what-happened/",
+          "date": "2026-12-06"
+        }
+      ],
+      "seoTitle": "スタンダードチャータード、ネット銀行を停止",
+      "seoDescription": "スタンダードチャータードが12月5日、シンガポールなど複数市場でネット・モバイルバンキングを停止。MASは追加のサイバー対策のためと説明。原因は未公表。",
+      "tags": [
+        "スタンダードチャータード",
+        "Standard Chartered",
+        "MAS",
+        "ネットバンキング",
+        "システム障害",
+        "サイバーセキュリティ",
+        "シンガポール"
+      ],
+      "publishAt": "2026-12-07T10:10:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-standard-chartered-digital-banking-suspended-mas-cyber-controls.png"
+    },
+    {
+      "slug": "vietnam-japan-joint-initiative-phase1-review-local-content-38-1-percent",
+      "title": "日越共同イニシアティブ、第1期を総括 日系の現地調達率38.1%、目標は45〜50%",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "lead": "ベトナム財務省、在ベトナム日本大使館、経団連の日越経済委員会は12月1日、日越共同イニシアティブ（VJJI）の第1期を総括した。日系企業の現地調達率は38.1%に上がったが、目標の45〜50%には届いていない。",
+      "summaryHtml": "<ul><li>12月1日、ハノイで日越共同イニシアティブ（VJJI）の第1期（19か月）の総括会合が開かれた。</li><li>5つの作業班が12の課題群、37の行動項目に取り組み、エネルギーではLNG火力・再生可能エネルギーの優先15案件を選んだ。</li><li>日系企業の現地調達率は2025年に38.1%へ上昇した（以前は36.6%）。目標は45〜50%。</li><li>ファム・ザー・トゥック副首相は経団連代表団に、半導体・AI・量子などの中核技術の移転を求めた（ザ・スター）。</li></ul>",
+      "bodyHtml": "<h3>第1期の成果：5作業班、37の行動項目</h3><p>ベトナムの英字紙ベトナム・インベストメント・レビュー（VIR）によると、12月1日にハノイで、財務省、在ベトナム日本大使館、経団連の日越経済委員会が、日越共同イニシアティブ（VJJI）の第1期（19か月）を総括する会合を開いた。国際協力機構（JICA）、日本貿易振興機構（JETRO）、国際協力銀行（JBIC）なども参加した。</p><p>第1期では、5つの作業班が12の課題群と37の行動項目に取り組んだ。エネルギーでは、アジア・ゼロエミッション共同体（AZEC）の上級会合を4回開き、LNG火力と再生可能エネルギーの優先15案件を選んだ。11月21日に国会で可決された電力法の改正には、日本側の意見17回分が反映され、洋上風力に関する規定5項目も含まれた。</p><h3>裾野産業と人材：現地調達率は38.1%</h3><p>裾野産業では、日系企業の現地調達率が36.6%から2025年に38.1%へ上がった。目標は45〜50%で、差はなお大きい。支援のタスクフォースは、ドンナイ省から5つの地方へ広げる。人材では、AI人材250人と技術専門家100人を共同で育成した。国家イノベーションセンター（NIC）は、20件超のBtoBの結びつけと63のAI案件を支援した。JICAの代表は、3.1億ドル（約500億円、1ドル＝約160円で換算）の政府開発援助（ODA）パッケージの実施を強調した。柱は、科学技術・AI・デジタル、国内企業のバリューチェーン高度化、環境インフラ、人材育成の4つである。</p><p>日本はベトナムへの投資で、6,000件超、登録資本810億ドル超（約13兆円）と、154か国・地域のなかで3位にある。日本のシェアは、20年間で9%から16%に上がった。ベトナムで有効な外国直接投資（FDI）は48,676件、登録資本は5,770億ドル（約92兆円）にのぼる。</p><h3>副首相の要請と今後の注目点</h3><p>ザ・スター（The Star）によると、12月にファム・ザー・トゥック（Pham Gia Tuc）副首相は経団連の代表団と会談した。副首相は、戦略分野への投資拡大に加え、半導体、AI、量子技術の中核技術の移転を求め、研究開発センターや共同ラボ、データセンターへの投資を促した。優先分野には、科学技術・デジタル、戦略インフラ、LNG火力や洋上風力などのエネルギー転換、デジタルと半導体の人材、ベトナム国際金融センター（VIFC）への参画が挙がった。ベトナムは2030年まで年10%以上の成長を目標とする。</p><p>今後、財務省は航空、複合輸送、インフラ、エネルギーのテーマ別会議を開く。現地調達率を目標へ近づけるには、日系の部品メーカーと現地の中小企業を結ぶ支援の広がりが鍵になる。ベトナム側が技術移転を強く求めており、進出する日系企業は、技術の扱いと知的財産の保護の線引きを事前に確認する必要がある。ただし、移転の具体的な条件は出典に示されていない。</p>",
+      "dataFigure": "38.1%",
+      "dataLabel": "日系企業の現地調達率（2025年、目標は45〜50%）",
+      "dataSource": "VIR、2026年12月2日",
+      "chart": {
+        "bars": [
+          {
+            "label": "以前",
+            "value": 36.6,
+            "display": "36.6%"
+          },
+          {
+            "label": "2025年",
+            "value": 38.1,
+            "display": "38.1%"
+          },
+          {
+            "label": "目標下限",
+            "value": 45,
+            "display": "45%"
+          },
+          {
+            "label": "目標上限",
+            "value": 50,
+            "display": "50%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Vietnam Investment Review",
+          "title": "Vietnam-Japan initiative reviews progress, sets course for next phase",
+          "url": "https://vir.com.vn/vietnam-japan-initiative-reviews-progress-sets-course-for-next-phase-166456.html",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "The Star（VNS/ANN配信）",
+          "title": "Hanoi targets more Tokyo investment, tech transfer",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/03/hanoi-targets-more-tokyo-investment-tech-transfer",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "日越共同イニシアティブ、第1期を総括",
+      "seoDescription": "ベトナム財務省・日本大使館・経団連が日越共同イニシアティブの第1期を総括。日系企業の現地調達率は38.1%に上昇、目標は45〜50%。副首相は中核技術の移転を要請した。",
+      "tags": [
+        "日越共同イニシアティブ",
+        "VJJI",
+        "経団連",
+        "現地調達率",
+        "ファム・ザー・トゥック",
+        "JICA",
+        "AZEC"
+      ],
+      "publishAt": "2026-12-07T10:00:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-japan-joint-initiative-phase1-review-local-content-38-1-percent.png"
+    },
+    {
+      "slug": "malaysia-miyoshi-oil-fat-first-overseas-plant-johor-rm132-million",
+      "title": "三芳油脂、マレーシア・ジョホールに初の海外工場 1.32億リンギ投資で化粧品原料を生産",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "lead": "日本の油脂メーカー、三芳油脂（Miyoshi Oil and Fat）は12月1日、マレーシア・ジョホール州タンジュン・ランサットで初の海外工場を開所した。投資額は1億3,200万リンギ（約51億円）で、化粧品原料などを生産する。",
+      "summaryHtml": "<ul><li>三芳油脂（Miyoshi Oil and Fat Co Ltd）は12月1日、ジョホール州タンジュン・ランサットに海外初の製造拠点を開いた。</li><li>投資額は1億3,200万リンギで、場所はジョホール・シンガポール経済特区（JS-SEZ）内にある。</li><li>製品は高級化粧品原料と、出典が「tissue agents」と呼ぶ製品。販売先は日本と中国を中心に、アジア太平洋を見込む。</li><li>年産能力は化粧品原料1万3,000トン、tissue agents1万1,000トン、現地雇用は約30人とBusiness Todayが伝えた。</li></ul>",
+      "bodyHtml": "<h3>海外初の生産拠点：JS-SEZに1.32億リンギ</h3><p>マレーシアの報道や投資開発庁（MIDA）の発表によると、三芳油脂は12月1日、ジョホール州タンジュン・ランサットで製造施設の開所式を行った。投資額は1億3,200万リンギ（約51億円、1リンギ＝約38.8円で換算）。場所はジョホール・シンガポール経済特区（JS-SEZ）内にある。</p><p>同社は名古屋、千葉、神戸に工場を持ち、これまで生産を日本国内に限ってきた。今回の工場は、同社にとって日本国外で初の製造拠点となる。製品は高級化粧品原料とtissue agents（出典の表記）で、主な販売先は日本と中国、その他のアジア太平洋地域とされる。</p><h3>能力と雇用、立地の理由</h3><p>ビジネス・トゥデイ（Business Today）によれば、年産能力は高級化粧品原料が1万3,000トン、tissue agentsが1万1,000トン。現地雇用は経営、生産、品質保証、サプライチェーンの約30人である。ザ・スター（The Star）とMIDAの発表には、能力と雇用の人数の記載がなく、これらの数字はビジネス・トゥデイのものである。</p><p>設備にはイオン交換システムを使い、原料を日本の化粧品グレードと国際基準に精製する。ジョホールを選んだ理由として、JS-SEZの立地、持続可能なパーム油原料の確保、港湾との接続、熟練労働力が挙げられた。MIDAは、近くにあるタンジュン・ペラパス港とパシル・グダン港も挙げた。社長兼CEOのイツロー・ミキ（Itsuro Miki）氏は、こうした利点が製造と将来の成長の土台になると述べた。</p><h3>マレーシア政府の位置づけと今後</h3><p>MIDAは、今回の投資を「量から価値へ」の転換を目指す政策に沿うものと説明した。新産業マスタープラン（NIMP 2030）と化学産業ロードマップ2030に合致するという。ジョホール州の投資・貿易・消費者問題・人的資源委員会のリー・ティンハン（Lee Ting Han）委員長は、日本国外の最初の拠点にジョホールを選んだことは同州への信任を示すものだと述べた。</p><p>パーム油を原料とするオレオケミカルは、マレーシアの主力産業の一つである。日本の素材メーカーにとって、現地の原料に近い場所で化粧品グレードまで精製する体制を持つ意味は大きい。一方、能力の稼働率や追加投資の予定は出典に示されておらず、今後の拡張計画は確認できない。</p>",
+      "dataFigure": "1.32億リンギ",
+      "dataLabel": "三芳油脂のジョホール工場への投資額（約51億円）",
+      "dataSource": "The Star・MIDA、2026年12月1日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Miyoshi Oil & Fat opens first overseas manufacturing facility in Johor, boosts Malaysia-Japan oleochemical ties",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/01/miyoshi-oil--fat-opens-first-overseas-manufacturing-facility-in-johor-boosts-malaysia-japan-oleochemical-ties",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "マレーシア投資開発庁（MIDA）",
+          "title": "Miyoshi Oil & Fat Co., Ltd. launches first overseas manufacturing facility in Johor, strengthening Malaysia-Japan oleochemical partnership",
+          "url": "https://www.mida.gov.my/media-release/miyoshi-oil-fat-co-ltd-launches-first-overseas-manufacturing-facility-in-johor-strengthening-malaysia-japan-oleochemical-partnership/",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Business Today",
+          "title": "Miyoshi Oil & Fat invests RM132 million in first overseas manufacturing plant in Johor",
+          "url": "https://www.businesstoday.com.my/2026/12/02/miyoshi-oil-fat-invests-rm132-million-in-first-overseas-manufacturing-plant-in-johor/",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "三芳油脂、ジョホールに初の海外工場",
+      "seoDescription": "日本の油脂メーカー三芳油脂がマレーシア・ジョホール州に海外初の工場を開所。投資額は1億3,200万リンギで、高級化粧品原料などを生産する。",
+      "tags": [
+        "三芳油脂",
+        "Miyoshi Oil & Fat",
+        "ジョホール",
+        "JS-SEZ",
+        "MIDA",
+        "オレオケミカル",
+        "タンジュン・ランサット"
+      ],
+      "publishAt": "2026-12-07T09:50:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-miyoshi-oil-fat-first-overseas-plant-johor-rm132-million.png"
+    },
+    {
+      "slug": "thailand-bot-bnpl-regulation-jan-2027-credit-limit-20000-baht",
+      "title": "タイ中銀、後払い（BNPL）を2027年1月から規制 与信は2万バーツまで、金利は年20%以内",
+      "country": "タイ",
+      "category": "金融・市場",
+      "lead": "タイ中央銀行は、後払い決済（BNPL）の規則を2026年12月18日までに公布する見込みで、施行は2027年1月1日の予定だ。与信は1人2万バーツ（約9.4万円）まで、返済は最長6か月で、金利は年20%以内とする。",
+      "summaryHtml": "<ul><li>BNPLの規則は2026年12月18日までに公布される見込みで、2027年1月1日に施行される予定だ。</li><li>利用者は20歳以上、与信は1人2万バーツまで、返済期間は最長6か月。金利の上限は年率20%とされる。</li><li>既存の事業者は、施行から60日以内に免許を申請するか届け出る。1年以内に国家信用情報機関（NCB）への加入とデータ提出が必要になる。</li><li>中銀は、自動車・バイクの割賦会社700社超の監督を消費者保護委員会事務局から引き継ぐ計画だ。</li></ul>",
+      "bodyHtml": "<h3>BNPL規制の中身：与信上限と金利上限</h3><p>パタヤ・メール（Pattaya Mail）がプラチャーチャート（Prachachat Business）を引用して報じたところによると、タイ中銀のBNPL規則は、2026年12月18日までに公布される見込みで、2027年1月1日に施行される予定だ。利用者の年齢は20歳以上で、与信は1人あたり2万バーツ（約9.4万円、1バーツ＝約4.7円で換算）まで、返済期間は最長6か月とされた。</p><p>金利の上限は年率20%（報道によっては金利・手数料）とされる。法律事務所ベーカー・マッケンジー（Baker McKenzie）とパタヤ・メールは、当初案の15%から20%へ引き上げたと書く。一方、ネーション（The Nation）は、デジタル個人ローンの免許の上限25%に対し、提案は実効年率20%と書いており、比較の基準の説明が異なる。いずれの出典も、上限を年20%とする点は一致している。</p><h3>事業者への移行措置と監督範囲の拡大</h3><p>既存の事業者は、施行から60日以内に免許を申請するか届け出る。中銀の審査期間はその後の60日で、全面適用は施行から120日以内になる。事業者は1年以内に国家信用情報機関（NCB）に加入し、データの提出を始める必要がある。</p><p>ネーションによれば、中銀のウィタイ・ラタナコーン（Vitai Ratanakorn）総裁は、2027年の優先課題として、家計債務の削減、中小企業の信用へのアクセス改善、ノンバンクの監督拡大を挙げた。中銀は、自動車・バイクの割賦会社700社超の監督を、消費者保護委員会事務局から引き継ぐ計画だ。割賦の規則は2027年6月ごろまでに見直す。ベーカー・マッケンジーによると、割賦・リースの規則案の公聴会は12月24日まで行われる。</p><h3>背景：家計債務と日系企業への影響</h3><p>ネーションは、家計債務の対GDP比が、ピークの95%近くから約85%に下がったと伝えた。中銀の成長率予測は2026年が2.4%、2027年が2.1%、政策金利は1%である。中小企業向けでは、支援プログラム「Credit Boost」を5年間とし、年1,000億バーツ（約4,700億円）、5年で5,000億バーツ（約2.4兆円）を目標にする。中小企業向けの信用ポータルは、12月下旬から2027年1月に始める予定だ。</p><p>割賦会社が中銀の直接の監督に入ることで、自動車・バイクの割賦販売での与信審査や顧客保護の運用が変わる可能性がある。自動車関連の日系企業にも関わりうるが、現時点の出典には日系企業の名前も具体的な影響も出ていない。規則の最終版と、割賦・リースの新ルールの内容を確認する必要がある。</p>",
+      "dataFigure": "2万バーツ",
+      "dataLabel": "BNPLの与信上限（1人あたり、約9.4万円）",
+      "dataSource": "Pattaya Mail、2026年12月1日",
+      "sources": [
+        {
+          "name": "Pattaya Mail",
+          "title": "Bank of Thailand sets January 2027 timeline for regulating buy-now-pay-later loans",
+          "url": "https://www.pattayamail.com/news/bank-of-thailand-sets-january-2027-timeline-for-regulating-buy-now-pay-later-loans-573595",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Baker McKenzie",
+          "title": "Thailand: BOT Updates BNPL and Car/Motorcycle Leasing Rules",
+          "url": "https://www.bakermckenzie.com/en/insight/publications/2026/12/thailand-bot-updates-bnpl-and-car-motorcycle-leasing-rules",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Nation",
+          "title": "BOT's 11-point 2027 plan tackles the structural causes of household debt and tightens non-bank oversight",
+          "url": "https://www.nationthailand.com/business/banking-finance/40074086",
+          "date": "2026-11-30"
+        }
+      ],
+      "seoTitle": "タイ中銀、BNPLを2027年1月に規制",
+      "seoDescription": "タイ中央銀行が後払い（BNPL）の規則を2027年1月1日に施行。与信は1人2万バーツ、返済は最長6か月、金利は年20%以内。割賦会社700社超も中銀の監督下に入る。",
+      "tags": [
+        "タイ中央銀行",
+        "BNPL",
+        "後払い",
+        "割賦会社",
+        "ウィタイ・ラタナコーン",
+        "国家信用情報機関",
+        "Credit Boost"
+      ],
+      "publishAt": "2026-12-07T09:40:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bot-bnpl-regulation-jan-2027-credit-limit-20000-baht.png"
+    },
+    {
+      "slug": "indonesia-danantara-cio-pandu-sjahrir-resigns-rosan-leads-directly",
+      "title": "ダナンタラのCIOパンドゥ氏が辞任 ロザンCEOが当面直轄、後任は期限を設けず選考",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "lead": "インドネシアの政府系ファンド、ダナンタラは12月1日、最高投資責任者（CIO）のパンドゥ・シャリル氏が辞任したと発表した。ロザンCEOは当面、投資を直接指揮し、後任は期限を設けずに探すと説明している。",
+      "summaryHtml": "<ul><li>ダナンタラは12月1日、CIOのパンドゥ・シャリル（Pandu Sjahrir）氏（47歳）の辞任を発表した。辞任は11月30日付で、理由は家族に専念するためとされる。</li><li>ロザン・ロースラニ（Rosan Perkasa Roeslani）CEOは12月3日、当面は自分が投資を直接指揮し、後任は期限を設けず選ぶと述べた。</li><li>政府広報庁の長官は12月2日、プラボウォ大統領が3日前に、株式市場に利益相反がない人物を条件に後任の選考のやり直しを求めたと説明した。</li><li>ロイターによると、ダナンタラの投資部門の2026年の純利益見通しは約8,000億ルピア（約70億円）で、議員から批判を受けた。</li></ul>",
+      "bodyHtml": "<h3>辞任の発表と当面の体制</h3><p>ロイター通信によると、ダナンタラは12月1日（火）、パンドゥ・シャリル氏が辞任したと発表した。辞任は11月30日付だと、CNBCインドネシアなど現地メディアは伝えている。理由は「家族に専念するため」と説明された。ダナンタラ傘下の運用会社ダナンタラ・インベストメント・マネジメント（DIM）は、ロザン・ロースラニCEOが直接率いる。この体制が恒久的かどうかは明らかにされていない。</p><p>ロザン氏は12月3日、バリ島で開かれたニュー・アジア・フォーラムで、当面は自分が投資を直接指揮すると述べ、投資案件の計画に変更はないとした。後任は期限を設けず「最良の人」を探す方針で、外資を呼び込む仕組みは特定の個人に頼らないとも説明した。同じ場でダナンタラのパハラ・ヌグラハ・マンスリ（Pahala Nugraha Mansury）氏は、投資チームを約30人と説明した。CNBCインドネシアによれば、ロザン氏は候補者名も選考基準も示していない。</p><h3>大統領の条件と、持ち株をめぐる別の報道</h3><p>ジャカルタ・グローブ（Jakarta Globe）によると、政府広報庁のシャガンダ・ナインゴラン（Syahganda Nainggolan）長官は12月2日、後任探しの条件は株式市場に利益相反がないことだと説明した。長官によれば、後任候補はすでに大統領に示されていたが、大統領が3日前にやり直しを求めたという。この「利益相反」が誰の何を指すかは、出典に書かれていない。</p><p>同紙は別に、パンドゥ氏が証券会社スプラ・セクリタス・インドネシアの株式27.5%を間接保有していたと伝えた。インドネシア金融サービス庁（OJK）は10月16日、同社にディアン・スワティカ・セントサ（DSSA）株の取引をめぐり14億ルピア（約1,200万円）の罰金を科した。同紙によると、パンドゥ氏は6月1日に持ち分の処分を始めた。同氏は、ダナンタラと同社の業務提携はなく、DSSA株の取引から利益を得ておらず、取引も知らなかったと説明している。罰金の対象は同社で、パンドゥ氏個人ではない。ダナンタラが公表した辞任の理由は家族で、この件が理由だとする出典はない。出典間で任期の表記が分かれる点も含め、事実は公表の範囲で受け取る必要がある。</p><h3>運用の実績と今後の注目点</h3><p>CNBCインドネシアによると、DIMの格付けはS&PとフィッチがBBB、ムーディーズがBaa2で、いずれもインドネシア国債と同じ水準にある。6月には初の国際債15億ドル（約2,400億円、1ドル＝約160円で換算）を発行し、応募は3倍を超えた。一方、ロイターは、インドネシア株が40%超下落し、ルピアが過去最安値を付けていると背景を説明している。ダナンタラの投資部門の2026年の純利益見通しは約8,000億ルピア（約4,400万ドル）で、目標の4分の1に届かず、議員から批判を受けたとも伝えた。</p><p>投資家にとっては、後任人事の時期と、運用方針が変わるかどうかが焦点になる。日本企業にとっても、ダナンタラは国内外の投資や共同出資の窓口になりうるため、体制の安定は重要だ。ただし、後任の選考基準や時期は示されておらず、今後の発表を確認する必要がある。</p>",
+      "dataFigure": "11月30日付",
+      "dataLabel": "ダナンタラのCIOパンドゥ氏の辞任日",
+      "dataSource": "CNBCインドネシア、2026年12月4日",
+      "sources": [
+        {
+          "name": "Reuters（Investing.com掲載）",
+          "title": "Indonesia's Danantara investment chief quits in latest high-level exit",
+          "url": "https://www.investing.com/news/stock-market-news/sovereign-fund-danantara-indonesiaschief-investment-officer-steps-down-5057555",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Katadata",
+          "title": "Rosan sebut investasi Danantara berjalan normal usai Pandu Sjahrir mundur",
+          "url": "https://katadata.co.id/finansial/bursa/6b112335177ea/rosan-sebut-investasi-danantara-berjalan-normal-usai-pandu-sjahrir-mundur",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Bos Danantara ungkap sosok pengganti Pandu Sjahrir",
+          "url": "https://cnbcindonesia.com/market/20261204091348-17-791073/bos-danantara-ungkap-sosok-pengganti-pandu-sjahrir",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Jakarta Globe",
+          "title": "Prabowo seeks Danantara investment chief with no stock market conflicts",
+          "url": "https://jakartaglobe.id/business/prabowo-seeks-danantara-investment-chief-with-no-stock-market-conflicts",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "ダナンタラCIOが辞任 後任は期限なし",
+      "seoDescription": "インドネシアの政府系ファンド、ダナンタラのCIOパンドゥ・シャリル氏が11月30日付で辞任。ロザンCEOが当面直轄し、後任は期限を設けず選考する。",
+      "tags": [
+        "ダナンタラ",
+        "パンドゥ・シャリル",
+        "ロザン・ロースラニ",
+        "DIM",
+        "プラボウォ大統領",
+        "OJK",
+        "ニュー・アジア・フォーラム"
+      ],
+      "publishAt": "2026-12-07T09:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-danantara-cio-pandu-sjahrir-resigns-rosan-leads-directly.png"
+    },
+    {
+      "slug": "philippines-sfa-semicon-clark-expansion-over-p100-billion-dec-2026",
+      "title": "比クラークのSFAセミコン、1,000億ペソ超で拡張 財務長官はサムスン供給網の呼び水と説明",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "lead": "サムスンの供給業者SFA Semicon Philippinesが、クラークの工場拡張に1,000億ペソ超（約2,500億円）を投じる。フレデリック・ゴー財務長官が明らかにした。敷地を約5ヘクタール広げ、完了まで約2年かかる見通しだ。",
+      "summaryHtml": "<ul><li>SFA Semicon Philippines（SSP）は、クラークの製造施設の拡張に1,000億ペソ超を投資する。</li><li>既存の約14ヘクタールの敷地に約5ヘクタールを加え、完了までは約2年とされる。</li><li>発表したのはフレデリック・ゴー（Frederick Go）財務長官で、投資は他の電子機器メーカーを呼ぶ呼び水になると位置づけた。</li><li>1〜10月の商品輸出は847.1億ドルで前年同期比20%増。10月単月は105.7億ドルで、統計開始以来初めて100億ドルを超えた。</li></ul>",
+      "bodyHtml": "<h3>1,000億ペソ超の拡張：既存施設に重点</h3><p>フィリピンの経済紙フィリピン・スター（Philippine Star）とデイリー・トリビューン（Daily Tribune）によると、SFA Semicon Philippines Corp.（SSP）はクラークの製造施設の拡張に1,000億ペソ超（約2,500億円、1ペソ＝約2.5円で換算）を投じる。SSPはサムスンの供給業者で、半導体の後工程（パッケージングとテスト）を手がける。</p><p>拡張では、既存の約14ヘクタールの敷地に約5ヘクタールを加える。完了までは約2年とされる（スター）。トリビューンによれば、投資は主に既存施設に充てる。発表したのはゴー財務長官で、マニラ首都圏パシグ市のホテルでの報道関係者との夕食会で明らかにした（トリビューン）。</p><h3>政策の追い風と輸出の拡大</h3><p>ゴー氏は、この投資を他の投資を呼び込む「アンカー」となる案件と位置づけ、サムスンの他の供給企業など、電子機器メーカーが続いて進出するとの期待を示した。投資を後押しする要因として、CREATE MORE法による優遇、99年間の土地賃貸、改正された用地取得法（Right-of-Way Act）、官民連携（PPP）に関する法整備を挙げた。</p><p>輸出は伸びている。スターによると、1〜10月の商品輸出は847.1億ドル（約13.6兆円、1ドル＝約160円で換算）で、前年同期の705.3億ドルから20%増えた。トリビューンによれば、10月単月の輸出は105.7億ドル（約1.7兆円）で、前年同月の74.5億ドルから41.8%増え、1991年に統計を取り始めてから月間で初めて100億ドルを超えた。</p><h3>今後の注目点と日系企業への示唆</h3><p>スターによると、クラーク開発公社（CDC）のアグネス・デベナデラ（Agnes Devenadera）社長は、SFAの1〜10月の輸出額が250億ドルを超えたと述べた。ただし、この数字の範囲や算出の基準は出典に示されておらず、前述の全国の輸出額との関係も確認できない。このため本稿では、この数字は評価の材料にしない。</p><p>同じクラークでは、12月4日付の既報のとおり、ぬいぐるみ製造のタニカも44.7億ペソの投資を決めている。半導体の後工程では、日系を含む部材・装置メーカーにとって、サムスン供給網の拡大は取引機会になる可能性がある。一方、投資の実行時期や雇用規模は出典に示されておらず、拡張の進み方は今後の発表で確認する必要がある。</p>",
+      "dataFigure": "1,000億ペソ超",
+      "dataLabel": "SFA Semiconのクラーク拡張投資（約2,500億円）",
+      "dataSource": "Philippine Star、2026年12月7日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "SFA Semicon invests over P100 billion to expand Clark site",
+          "url": "https://www.philstar.com/business/2026/12/07/2575001/sfa-semicon-invests-over-p100-billion-expand-clark-site",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Semicon firm pours P100-B Clark expansion",
+          "url": "https://tribune.net.ph/2026/12/06/semicon-firm-pours-p100-b-clark-expansion",
+          "date": "2026-12-06"
+        }
+      ],
+      "seoTitle": "SFAセミコン、クラークに1,000億ペソ超",
+      "seoDescription": "サムスンの供給業者SFA Semicon Philippinesがクラークの工場拡張に1,000億ペソ超を投資。敷地を約5ヘクタール広げ、完了まで約2年。財務長官が発表した。",
+      "tags": [
+        "SFA Semicon Philippines",
+        "クラーク",
+        "サムスン",
+        "フレデリック・ゴー",
+        "CREATE MORE法",
+        "半導体後工程",
+        "クラーク開発公社"
+      ],
+      "publishAt": "2026-12-07T09:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-sfa-semicon-clark-expansion-over-p100-billion-dec-2026.png"
+    },
     {
       "slug": "indonesia-prabowo-five-smart-cities-java-50b-usd-groundbreaking-mar-2027",
       "title": "インドネシア大統領、ジャワ島に新都市5つ 総額500億ドル 3都市は2027年3月に着工",

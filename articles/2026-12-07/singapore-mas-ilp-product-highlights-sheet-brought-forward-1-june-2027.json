@@ -1,0 +1,41 @@
+{
+  "slug": "singapore-mas-ilp-product-highlights-sheet-brought-forward-1-june-2027",
+  "title": "MAS、投資連動型保険の商品要点書を2027年6月1日に前倒し 複雑な商品への分類は別途",
+  "country": "シンガポール",
+  "category": "政治・政策",
+  "lead": "シンガポール金融管理局（MAS）は11月30日、投資連動型保険（ILP）に標準化した商品要点書（PHS）を求める開始時期を、2027年6月1日に前倒しすると発表した。複雑な商品への分類は、法改正を待って別途実施する。",
+  "summaryHtml": "<ul><li>保険会社は2027年6月1日から、ILPの販売時に標準化した商品要点書（PHS）を提供する。当初予定より早い。</li><li>PHSには、主な特徴、リスク、手数料・費用を標準化して載せる。現行のILPサブファンドのPHSと同じ黄色の見出し帯を使う。</li><li>ILPを複雑な商品に分類する枠組みは、追加の法改正が必要で、時期は後日発表される。</li><li>ILPは、2026年1〜9月の加重新規保険料の46%を占め、前の期の43%から上がった（LIA）。</li></ul>",
+  "bodyHtml": "<h3>前倒しの内容：2027年6月1日からPHS</h3><p>MASは11月30日、ILPに標準化した商品要点書（PHS）を求める実施時期を前倒しすると発表した。保険会社は2027年6月1日から、ILPの販売時にPHSを提供する。移行期間は6か月である。PHSには、主な特徴、リスク、手数料・費用を標準化して載せ、現行のILPサブファンドのPHSと同じ黄色の見出し帯を使う。</p><p>MASは2026年5月に、ILPにPHSを求め、複雑な商品に分類する方針を示していた。今回は、このうちPHSを先に実施する形になる。</p><h3>複雑な商品への分類は、法改正の後</h3><p>改定後の複雑な商品の枠組みには、追加の法改正が必要で、MASは時期を後日発表するとしている。枠組みが発効すると、ILPは複雑な商品に分類され、PHSは赤い見出し帯と複雑性の警告を持つ。取引前に警告への同意が必要になる。英語に不慣れな高齢者などの選択顧客は、顧客知識評価（CKA）に合格し、助言不要の意思を示さない限り、助言を受ける必要がある。それまでは、現行のCKAと助言の要件が続く。</p><h3>市場の規模と背景</h3><p>インシュアランス・ビジネス（Insurance Business）によると、シンガポール生命保険協会（LIA）は、2026年1〜9月の加重新規保険料に占めるILPの割合が46%で、43%から上がったと説明した。11月16日からは、ILPの運用例に0%のリターンのシナリオが加わった。既存の下限・上限は4%と8%である。</p><p>MASとLIAは6月、ILPを元本保証と表現しないよう注意を促している。シンガポールで保険に加入する日本人駐在員にとっても、販売時の説明資料が標準化されれば、手数料やリスクの比較がしやすくなるとみられる。ただし、個別の商品の優劣や購入の可否は、本稿では扱わない。</p>",
+  "dataFigure": "46%",
+  "dataLabel": "新規保険料に占めるILPの割合（2026年1〜9月、LIA）",
+  "dataSource": "Insurance Business、2026年12月2日",
+  "sources": [
+    {
+      "name": "シンガポール金融管理局（MAS）",
+      "title": "MAS Brings Forward Implementation of Standardised Disclosures for Investment-Linked Insurance Policies",
+      "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-brings-forward-implementation-of-standardised-disclosures-for-ilps",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "Insurance Business",
+      "title": "Singapore fast-tracks product highlights sheet for investment-linked policies",
+      "url": "https://www.insurancebusinessmag.com/asia/news/life-insurance/singapore-fasttracks-product-highlights-sheet-for-investmentlinked-policies-599478.aspx",
+      "date": "2026-12-02"
+    }
+  ],
+  "seoTitle": "MAS、ILPの商品要点書を2027年6月に前倒し",
+  "seoDescription": "MASが投資連動型保険（ILP）の標準化した商品要点書を2027年6月1日に前倒し。複雑な商品への分類は法改正を待って別途実施する。ILPは新規保険料の46%を占める。",
+  "tags": [
+    "MAS",
+    "投資連動型保険",
+    "ILP",
+    "商品要点書",
+    "PHS",
+    "複雑な商品",
+    "シンガポール生命保険協会"
+  ],
+  "publishAt": "2026-12-07T11:10:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mas-ilp-product-highlights-sheet-brought-forward-1-june-2027.png"
+}

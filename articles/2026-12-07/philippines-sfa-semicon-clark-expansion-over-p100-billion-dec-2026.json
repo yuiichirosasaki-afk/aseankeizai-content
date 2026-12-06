@@ -1,0 +1,41 @@
+{
+  "slug": "philippines-sfa-semicon-clark-expansion-over-p100-billion-dec-2026",
+  "title": "比クラークのSFAセミコン、1,000億ペソ超で拡張 財務長官はサムスン供給網の呼び水と説明",
+  "country": "フィリピン",
+  "category": "企業・産業",
+  "lead": "サムスンの供給業者SFA Semicon Philippinesが、クラークの工場拡張に1,000億ペソ超（約2,500億円）を投じる。フレデリック・ゴー財務長官が明らかにした。敷地を約5ヘクタール広げ、完了まで約2年かかる見通しだ。",
+  "summaryHtml": "<ul><li>SFA Semicon Philippines（SSP）は、クラークの製造施設の拡張に1,000億ペソ超を投資する。</li><li>既存の約14ヘクタールの敷地に約5ヘクタールを加え、完了までは約2年とされる。</li><li>発表したのはフレデリック・ゴー（Frederick Go）財務長官で、投資は他の電子機器メーカーを呼ぶ呼び水になると位置づけた。</li><li>1〜10月の商品輸出は847.1億ドルで前年同期比20%増。10月単月は105.7億ドルで、統計開始以来初めて100億ドルを超えた。</li></ul>",
+  "bodyHtml": "<h3>1,000億ペソ超の拡張：既存施設に重点</h3><p>フィリピンの経済紙フィリピン・スター（Philippine Star）とデイリー・トリビューン（Daily Tribune）によると、SFA Semicon Philippines Corp.（SSP）はクラークの製造施設の拡張に1,000億ペソ超（約2,500億円、1ペソ＝約2.5円で換算）を投じる。SSPはサムスンの供給業者で、半導体の後工程（パッケージングとテスト）を手がける。</p><p>拡張では、既存の約14ヘクタールの敷地に約5ヘクタールを加える。完了までは約2年とされる（スター）。トリビューンによれば、投資は主に既存施設に充てる。発表したのはゴー財務長官で、マニラ首都圏パシグ市のホテルでの報道関係者との夕食会で明らかにした（トリビューン）。</p><h3>政策の追い風と輸出の拡大</h3><p>ゴー氏は、この投資を他の投資を呼び込む「アンカー」となる案件と位置づけ、サムスンの他の供給企業など、電子機器メーカーが続いて進出するとの期待を示した。投資を後押しする要因として、CREATE MORE法による優遇、99年間の土地賃貸、改正された用地取得法（Right-of-Way Act）、官民連携（PPP）に関する法整備を挙げた。</p><p>輸出は伸びている。スターによると、1〜10月の商品輸出は847.1億ドル（約13.6兆円、1ドル＝約160円で換算）で、前年同期の705.3億ドルから20%増えた。トリビューンによれば、10月単月の輸出は105.7億ドル（約1.7兆円）で、前年同月の74.5億ドルから41.8%増え、1991年に統計を取り始めてから月間で初めて100億ドルを超えた。</p><h3>今後の注目点と日系企業への示唆</h3><p>スターによると、クラーク開発公社（CDC）のアグネス・デベナデラ（Agnes Devenadera）社長は、SFAの1〜10月の輸出額が250億ドルを超えたと述べた。ただし、この数字の範囲や算出の基準は出典に示されておらず、前述の全国の輸出額との関係も確認できない。このため本稿では、この数字は評価の材料にしない。</p><p>同じクラークでは、12月4日付の既報のとおり、ぬいぐるみ製造のタニカも44.7億ペソの投資を決めている。半導体の後工程では、日系を含む部材・装置メーカーにとって、サムスン供給網の拡大は取引機会になる可能性がある。一方、投資の実行時期や雇用規模は出典に示されておらず、拡張の進み方は今後の発表で確認する必要がある。</p>",
+  "dataFigure": "1,000億ペソ超",
+  "dataLabel": "SFA Semiconのクラーク拡張投資（約2,500億円）",
+  "dataSource": "Philippine Star、2026年12月7日",
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "SFA Semicon invests over P100 billion to expand Clark site",
+      "url": "https://www.philstar.com/business/2026/12/07/2575001/sfa-semicon-invests-over-p100-billion-expand-clark-site",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Semicon firm pours P100-B Clark expansion",
+      "url": "https://tribune.net.ph/2026/12/06/semicon-firm-pours-p100-b-clark-expansion",
+      "date": "2026-12-06"
+    }
+  ],
+  "seoTitle": "SFAセミコン、クラークに1,000億ペソ超",
+  "seoDescription": "サムスンの供給業者SFA Semicon Philippinesがクラークの工場拡張に1,000億ペソ超を投資。敷地を約5ヘクタール広げ、完了まで約2年。財務長官が発表した。",
+  "tags": [
+    "SFA Semicon Philippines",
+    "クラーク",
+    "サムスン",
+    "フレデリック・ゴー",
+    "CREATE MORE法",
+    "半導体後工程",
+    "クラーク開発公社"
+  ],
+  "publishAt": "2026-12-07T09:20:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-sfa-semicon-clark-expansion-over-p100-billion-dec-2026.png"
+}

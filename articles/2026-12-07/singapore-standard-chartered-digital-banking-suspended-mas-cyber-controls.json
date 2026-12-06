@@ -1,0 +1,47 @@
+{
+  "slug": "singapore-standard-chartered-digital-banking-suspended-mas-cyber-controls",
+  "title": "スタンダードチャータード、シンガポールなどでネット銀行を停止 MASは追加のサイバー対策と説明",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "lead": "スタンダードチャータード（Standard Chartered）は12月5日、シンガポールなど複数の市場でネット・モバイルバンキングを停止した。MASは、同行が追加のサイバー対策を実施するための判断だと説明したと報じられている。同行は具体的な契機を明かしていない。",
+  "summaryHtml": "<ul><li>12月5日午後2時10分ごろ、同行シンガポールがFacebookで、ネット・モバイルバンキングが一時利用できないと告知した。</li><li>障害は6日も続き、同行は順次復旧を始めたと説明した。</li><li>同行はMASに「一時停止」を報告し、広報は追加のセキュリティ対策を実施する間の予防措置と述べた。</li><li>MASは、停止は同行グループが複数市場で追加のサイバー管理を導入する判断によるものと説明したと報じられている。</li><li>影響を受けた市場の範囲は報道で異なる。サイバー攻撃かどうかは確認されていない。</li></ul>",
+  "bodyHtml": "<h3>停止の経緯</h3><p>ストレーツ・タイムズとAsiaOneの報道を編集したヘッドトピックス（HeadTopics）によると、スタンダードチャータード・シンガポールは12月5日（土）午後2時10分ごろ、Facebookで、オンラインとモバイルのバンキングが一時的に利用できないと告知した。同行は、通常のサービスの回復に努めるとも投稿した。障害は6日（日）も続き、同行のサイトには保守を告げる通知が残った。6日正午には、モバイルアプリには接続できたという。</p><p>ロイター通信とブルームバーグを引用したデイリー・エイジアン・エイジ（The Daily Asian Age）によると、同行の広報は6日、ネットとモバイルのバンキングを一時停止したのは、追加のセキュリティ対策を実施する間の予防措置だと説明し、順次復旧を始めたと述べた。同行は5日にシンガポール金融管理局（MAS）へ停止を報告している。</p><h3>原因をめぐる説明と、報道の食い違い</h3><p>同じ報道によると、MASは、今回の停止はスタンダードチャータード・グループが複数の市場で追加のサイバー管理を導入するために下した判断だと説明した。この説明は二次報道で確認したもので、MAS自身の発表文は確認できていない。同行は、停止に至った具体的な契機を明かしておらず、サイバー攻撃を受けたかどうかも確認していない。復旧の完了時期も示していない。サイバー攻撃と断定できる材料はない。</p><p>影響を受けた市場は、報道ごとに異なる。シンガポール、香港、インド、パキスタン、ケニア、ボツワナ、ナイジェリアなどが挙がり、国によって停止の範囲も異なるとみられる。障害の報告サイトDowndetectorに基づき、シンガポールでの障害が24時間を超えたとする報道もあるが、同行の公式な数字ではない。ストレーツ・タイムズの初報は、5日の時点で障害が6時間以上続いていると伝えた。</p><h3>利用者への影響と今後の注目点</h3><p>シンガポールに口座を持つ駐在員や企業にとって、給与の受け取り、送金、納税などの資金管理に支障が出た可能性がある。同行は顧客に、コンタクトセンター、自動銀行サービス、支店の利用を案内した。顧客からは、復旧の見通しが示されず、電話窓口でも情報が得られないとの不満が出たという。日系企業への具体的な影響は、出典に書かれていない。</p><p>報道によれば、シンガポールでは、重要なシステムに影響する計画外の停止を年間4時間以内に抑えるよう求められている。ただし、これは二次報道の記述で、MASの規則の原文は確認していない。MASは12月3日、UOBケイヒアンとアザリアの顧客情報の流出を受けて金融業界に警戒を促す声明を出したが、今回の停止とそれらを結びつける出典はない。今後は、同行による原因と復旧の説明、MASの追加の発表が注目点になる。</p>",
+  "dataFigure": "12月5日",
+  "dataLabel": "スタンダードチャータードがネット・モバイルバンキングを停止した日",
+  "dataSource": "AsiaOne報道（HeadTopics転載）、2026年12月6日",
+  "sources": [
+    {
+      "name": "HeadTopics（Straits TimesとAsiaOneの報道を編集）",
+      "title": "Standard Chartered Digital Banking Outages Continue Into Second Day in Singapore",
+      "url": "https://sg.headtopics.com/news/standard-chartered-bank-faces-widespread-digital-banking-90489103",
+      "date": "2026-12-06"
+    },
+    {
+      "name": "The Daily Asian Age（Reuters・Bloomberg引用）",
+      "title": "Standard Chartered suffers mass outage",
+      "url": "https://dailyasianage.com/news/360973/standard-chartered-suffers-mass-outage",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Newswire.lk（Bloomberg引用）",
+      "title": "Standard Chartered hit by widespread digital banking outages: what happened",
+      "url": "https://www.newswire.lk/2026/12/06/standard-chartered-hit-by-widespread-digital-banking-outages-what-happened/",
+      "date": "2026-12-06"
+    }
+  ],
+  "seoTitle": "スタンダードチャータード、ネット銀行を停止",
+  "seoDescription": "スタンダードチャータードが12月5日、シンガポールなど複数市場でネット・モバイルバンキングを停止。MASは追加のサイバー対策のためと説明。原因は未公表。",
+  "tags": [
+    "スタンダードチャータード",
+    "Standard Chartered",
+    "MAS",
+    "ネットバンキング",
+    "システム障害",
+    "サイバーセキュリティ",
+    "シンガポール"
+  ],
+  "publishAt": "2026-12-07T10:10:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-standard-chartered-digital-banking-suspended-mas-cyber-controls.png"
+}

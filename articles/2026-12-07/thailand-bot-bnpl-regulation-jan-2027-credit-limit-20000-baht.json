@@ -1,0 +1,47 @@
+{
+  "slug": "thailand-bot-bnpl-regulation-jan-2027-credit-limit-20000-baht",
+  "title": "タイ中銀、後払い（BNPL）を2027年1月から規制 与信は2万バーツまで、金利は年20%以内",
+  "country": "タイ",
+  "category": "金融・市場",
+  "lead": "タイ中央銀行は、後払い決済（BNPL）の規則を2026年12月18日までに公布する見込みで、施行は2027年1月1日の予定だ。与信は1人2万バーツ（約9.4万円）まで、返済は最長6か月で、金利は年20%以内とする。",
+  "summaryHtml": "<ul><li>BNPLの規則は2026年12月18日までに公布される見込みで、2027年1月1日に施行される予定だ。</li><li>利用者は20歳以上、与信は1人2万バーツまで、返済期間は最長6か月。金利の上限は年率20%とされる。</li><li>既存の事業者は、施行から60日以内に免許を申請するか届け出る。1年以内に国家信用情報機関（NCB）への加入とデータ提出が必要になる。</li><li>中銀は、自動車・バイクの割賦会社700社超の監督を消費者保護委員会事務局から引き継ぐ計画だ。</li></ul>",
+  "bodyHtml": "<h3>BNPL規制の中身：与信上限と金利上限</h3><p>パタヤ・メール（Pattaya Mail）がプラチャーチャート（Prachachat Business）を引用して報じたところによると、タイ中銀のBNPL規則は、2026年12月18日までに公布される見込みで、2027年1月1日に施行される予定だ。利用者の年齢は20歳以上で、与信は1人あたり2万バーツ（約9.4万円、1バーツ＝約4.7円で換算）まで、返済期間は最長6か月とされた。</p><p>金利の上限は年率20%（報道によっては金利・手数料）とされる。法律事務所ベーカー・マッケンジー（Baker McKenzie）とパタヤ・メールは、当初案の15%から20%へ引き上げたと書く。一方、ネーション（The Nation）は、デジタル個人ローンの免許の上限25%に対し、提案は実効年率20%と書いており、比較の基準の説明が異なる。いずれの出典も、上限を年20%とする点は一致している。</p><h3>事業者への移行措置と監督範囲の拡大</h3><p>既存の事業者は、施行から60日以内に免許を申請するか届け出る。中銀の審査期間はその後の60日で、全面適用は施行から120日以内になる。事業者は1年以内に国家信用情報機関（NCB）に加入し、データの提出を始める必要がある。</p><p>ネーションによれば、中銀のウィタイ・ラタナコーン（Vitai Ratanakorn）総裁は、2027年の優先課題として、家計債務の削減、中小企業の信用へのアクセス改善、ノンバンクの監督拡大を挙げた。中銀は、自動車・バイクの割賦会社700社超の監督を、消費者保護委員会事務局から引き継ぐ計画だ。割賦の規則は2027年6月ごろまでに見直す。ベーカー・マッケンジーによると、割賦・リースの規則案の公聴会は12月24日まで行われる。</p><h3>背景：家計債務と日系企業への影響</h3><p>ネーションは、家計債務の対GDP比が、ピークの95%近くから約85%に下がったと伝えた。中銀の成長率予測は2026年が2.4%、2027年が2.1%、政策金利は1%である。中小企業向けでは、支援プログラム「Credit Boost」を5年間とし、年1,000億バーツ（約4,700億円）、5年で5,000億バーツ（約2.4兆円）を目標にする。中小企業向けの信用ポータルは、12月下旬から2027年1月に始める予定だ。</p><p>割賦会社が中銀の直接の監督に入ることで、自動車・バイクの割賦販売での与信審査や顧客保護の運用が変わる可能性がある。自動車関連の日系企業にも関わりうるが、現時点の出典には日系企業の名前も具体的な影響も出ていない。規則の最終版と、割賦・リースの新ルールの内容を確認する必要がある。</p>",
+  "dataFigure": "2万バーツ",
+  "dataLabel": "BNPLの与信上限（1人あたり、約9.4万円）",
+  "dataSource": "Pattaya Mail、2026年12月1日",
+  "sources": [
+    {
+      "name": "Pattaya Mail",
+      "title": "Bank of Thailand sets January 2027 timeline for regulating buy-now-pay-later loans",
+      "url": "https://www.pattayamail.com/news/bank-of-thailand-sets-january-2027-timeline-for-regulating-buy-now-pay-later-loans-573595",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Baker McKenzie",
+      "title": "Thailand: BOT Updates BNPL and Car/Motorcycle Leasing Rules",
+      "url": "https://www.bakermckenzie.com/en/insight/publications/2026/12/thailand-bot-updates-bnpl-and-car-motorcycle-leasing-rules",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "The Nation",
+      "title": "BOT's 11-point 2027 plan tackles the structural causes of household debt and tightens non-bank oversight",
+      "url": "https://www.nationthailand.com/business/banking-finance/40074086",
+      "date": "2026-11-30"
+    }
+  ],
+  "seoTitle": "タイ中銀、BNPLを2027年1月に規制",
+  "seoDescription": "タイ中央銀行が後払い（BNPL）の規則を2027年1月1日に施行。与信は1人2万バーツ、返済は最長6か月、金利は年20%以内。割賦会社700社超も中銀の監督下に入る。",
+  "tags": [
+    "タイ中央銀行",
+    "BNPL",
+    "後払い",
+    "割賦会社",
+    "ウィタイ・ラタナコーン",
+    "国家信用情報機関",
+    "Credit Boost"
+  ],
+  "publishAt": "2026-12-07T09:40:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bot-bnpl-regulation-jan-2027-credit-limit-20000-baht.png"
+}
