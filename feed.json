@@ -1,7 +1,108 @@
 {
-  "generatedAt": "2026-12-06T12:23:20+09:00",
+  "generatedAt": "2026-12-06T14:23:19+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-sia-malaysia-airlines-earlier-flight-switch-early-2027",
+      "title": "シンガポール航空とマレーシア航空、2027年初めに新運賃 相手の早い便に変更可能に",
+      "country": "シンガポール",
+      "category": "観光・航空",
+      "lead": "シンガポールのローレンス・ウォン首相は12月5日、シンガポール航空とマレーシア航空が2027年初めに新たな運賃の仕組みを導入すると明らかにした。対象の旅客は、予定が変わったときに両社のどちらの早い便にも変更できる。",
+      "summaryHtml": "<ul><li>ウォン首相は12月5日、マレーシア北部イポーで開いた第13回シンガポール・マレーシア首脳会議（リトリート）後の共同記者会見で、両社が新たな運賃の仕組みの導入を進めていると述べた。</li><li>対象の旅客は、予定が変わったときに、どちらの航空会社でも早い便に変更できる。開始時期は「来年初め」とされ、具体的な日付はない。</li><li>対象となる条件や運賃の水準、運航便数などの詳細は示されていない。ザ・ネーション（The Nation）は、詳細は2027年初めに発表される見通しと伝えている。</li><li>両社は2026年1月に共同事業を正式に始め、6月にはシンガポール・クアラルンプール線で共同運賃を投入していた。</li></ul>",
+      "bodyHtml": "<h3>何が発表されたか</h3><p>シンガポール首相府（PMO）が公表した記者会見の発言録によると、ウォン首相は12月5日、マレーシアのアンワル・イブラヒム（Anwar Ibrahim）首相との共同記者会見で、シンガポール航空（Singapore Airlines、SIA）とマレーシア航空（Malaysia Airlines）が、来年初めに新たな運賃の仕組みを導入する準備を進めていると述べた。首相は、対象となる旅客が予定を変更した場合に、どちらの航空会社でも早い便に変更できるようになると説明し、シンガポールとクアラルンプールを行き来する人にとって実用面の改善になるとした。</p><p>会見の会場は、マレーシアのペラ州イポーである。タイの英字紙ザ・ネーションも同日、この発表を伝えた。ただし首相の発言にも同紙の記事にも、開始の日付、対象の旅客の条件、運賃の金額、適用される便数は書かれていない。ザ・ネーションは、資格要件や運賃条件を含む詳細は2027年初めに発表される見通しとしている。</p><h3>両社の提携の経緯</h3><p>ザ・ネーションによると、両社は2026年1月に規制当局の承認を得て共同事業を正式に始め、6月にはシンガポールとクアラルンプールを結ぶ路線で共同運賃の商品を投入している。両社は以前から共同運航（コードシェア）を行っており、ラウンジの相互利用、ダイヤの調整、企業向けの共同の出張手配なども計画しているという。今回の仕組みは、この提携の延長にあるとみられる。</p><h3>ビジネス出張への影響と今後</h3><p>首脳会議では、ジョホール・シンガポール経済特区（JS-SEZ）の投資計画（ブループリントとマスタープラン）を来年初めに公表する方針や、航空当局が航空交通の共同調査の範囲におおむね合意したことも示された。シンガポールとクアラルンプールの間を頻繁に往来する日系企業の駐在員や出張者にとっては、予定が変わった際に便を変えやすくなる可能性がある。ただし、変更の手数料や、対象となる運賃の区分が示されていないため、実際の使いやすさはまだ判断できない。2027年初めに予定される詳細の発表が、次の注目点である。</p>",
+      "dataFigure": "2027年初め",
+      "dataLabel": "SIAとマレーシア航空の新運賃の導入予定",
+      "dataSource": "シンガポール首相府、2026年12月5日",
+      "sources": [
+        {
+          "name": "シンガポール首相府（PMO）",
+          "title": "PM Lawrence Wong at the 13th Malaysia-Singapore Leaders' Retreat Joint Press Conference with Malaysia PM Dato' Seri Anwar Ibrahim",
+          "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-13th-malaysia-singapore-leaders-retreat-joint-press-conference-with-malaysia-pm-dato-seri-anwar-ibrahim/",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "The Nation",
+          "title": "Singapore and Malaysia Airlines plan flexible flight changes for 2027",
+          "url": "https://www.nationthailand.com/news/asean/40074307",
+          "date": "2026-12-05"
+        }
+      ],
+      "seoTitle": "SIAとマレーシア航空、新運賃を2027年初め",
+      "seoDescription": "ウォン首相は12月5日、シンガポール航空とマレーシア航空が2027年初めに新運賃を導入し、予定変更時に両社の早い便へ変更できると発表。詳細は未発表。",
+      "tags": [
+        "シンガポール航空",
+        "マレーシア航空",
+        "ローレンス・ウォン",
+        "アンワル・イブラヒム",
+        "リトリート",
+        "シンガポール・KL線"
+      ],
+      "publishAt": "2026-12-06T15:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sia-malaysia-airlines-earlier-flight-switch-early-2027.png"
+    },
+    {
+      "slug": "vietnam-j-power-ttc-energy-49-percent-stake-rooftop-solar-partnership",
+      "title": "J-POWER、ベトナムのTTCエナジー株49%を取得へ 屋上太陽光で戦略提携、12月3日に契約",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "lead": "日本の電力卸大手J-POWERは12月3日、ベトナムのTTCグループと戦略提携で合意し、再生可能エネルギー子会社TTCエナジーの株式49%を取得する契約を結んだ。工業団地向けの屋上太陽光などを共同で広げる狙いで、取得額は公表されていない。",
+      "summaryHtml": "<ul><li>J-POWERは12月3日、ホーチミン市でTTCグループと戦略提携を発表し、TTCエナジー（TTC Energy）の株式49%を取得する契約を結んだ。取引が合意した条件のもとで完了した時点で保有する。</li><li>TTCエナジーは屋上太陽光を主力とし、商工業（C&I）向けの案件は合計70MWp超。取得額は出典に示されていない。</li><li>TTCの工業団地・産業クラスターは計1,423ヘクタール超で、既存団地の屋上太陽光の潜在設置容量は175MWp超と見積もられている。</li><li>両社は蓄電池（BESS）、直接電力購入契約（DPPA）、工業団地内の配電網なども検討する。</li><li>J-POWERは1952年の設立で、ベトナムでは1993年から事業を行い、技術コンサルティングを30案件で手がけてきた。</li></ul>",
+      "bodyHtml": "<h3>何が決まったか</h3><p>ベトナムのTTCグループ（TTC Group）と日本のJ-POWERは12月3日、ホーチミン市で戦略提携の調印式を開いた。ベトナムの経済紙コンタン（Báo Công Thương）によると、結んだのは株式譲渡契約で、J-POWERは取引が合意した条件のもとで完了した時点で、TTCグループの再生可能エネルギー子会社TTCエナジー（Công ty CP Năng lượng TTC、TTC Energy）の株式49%を保有する。ザ・インベスター（The Investor）は、J-POWERが取締役会に代表者を送ることも伝えている。</p><p>取得額や、既存株の譲渡か新株の発行かは、確認した出典のいずれにも書かれていない。完了の時期も示されていないため、現時点では契約の締結段階にとどまるとみられる。</p><h3>TTCエナジーの事業と提携の中身</h3><p>TTCエナジーは屋上太陽光を中核とする会社で、保有する案件は合計70MWp超。主な顧客は工場や商業施設などの商工業（C&amp;I）分野で、設備を投資して賃貸する方式と、設計・調達・建設を一括で請け負うEPC方式を使い分けている。同社のダン・フイン・アイン・トゥアン（Đặng Huỳnh Anh Tuấn）会長は、2030年に向けた成長の柱として、国際水準に沿った経営管理の整備と、屋上太陽光から製造業向けの総合的なエネルギー事業への拡大を挙げた。</p><p>両社はまず、TTCグループの工業団地・産業クラスター（合計1,423ヘクタール超）で電力事業の可能性を探る。既存の団地で屋上に設置できる太陽光の潜在容量は175MWp超、利用可能な屋根の面積は最大で約300万平方メートルと見積もられている。この175MWpはあくまで潜在量の試算で、確定した案件の規模ではない。さらに、団地内の送配電網、スマートグリッド、蓄電池（BESS）の導入、直接電力購入契約（DPPA）なども検討対象に挙がったが、顧客の需要、採算、ベトナムの法制度の範囲で進めるとされ、具体的な容量や投資額は示されていない。</p><h3>J-POWERの狙いと日系企業への影響</h3><p>J-POWERは1952年の設立で、世界で約26GWの発電容量を持つ日本最大の卸電力会社と紹介されている。ベトナムでは1993年から事業を行い、ソンラ（Sơn La）水力、ダイニン（Đại Ninh）水力、バックアイ（Bác Ái）揚水発電など30案件で技術コンサルティングを担ってきた。J-POWERのRyoji Sekine取締役兼執行役員副社長は、長期のパートナーとしてTTCの経営陣と案件担当者を評価し、水力・風力・太陽光の経験と産業顧客のネットワークに期待を示した。アジア事業部長のAkihiro Osajima氏は、TTCエナジーをベトナムで最も信頼される屋上太陽光事業者に育て、蓄電池や工業団地向けの電力サービスを新たな機会とする考えを述べた。</p><p>TTCグループのダン・ヴァン・タイン（Đặng Văn Thành）会長は、2026〜2030年に年10%以上の経済成長を目指すベトナムではエネルギー需要が大きく伸びるとみて、協力の余地は大きいと話した。ベトナムの工業団地に工場を構える日系企業にとっては、屋上太陽光やDPPAなど、再生可能エネルギーを調達する選択肢が広がる可能性がある。ただし、TTCの団地での具体的な料金や契約条件はまだ示されていない。今後は、取得額、取引の完了時期、DPPAを巡る制度面の整備が注目される。</p>",
+      "dataFigure": "49%",
+      "dataLabel": "J-POWERが取得するTTCエナジー株の割合",
+      "dataSource": "ザ・インベスター、コンタン、2026年12月3〜5日",
+      "chart": {
+        "bars": [
+          {
+            "label": "既存案件",
+            "value": 70,
+            "display": "70MWp超"
+          },
+          {
+            "label": "潜在量",
+            "value": 175,
+            "display": "175MWp超"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Investor",
+          "title": "Japanese utility J-Power acquires 49% stake in Vietnam's TTC Energy",
+          "url": "https://theinvestor.vn/japanese-utility-j-power-acquires-49-stake-in-vietnams-ttc-energy-d20592.html",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "Báo Công Thương",
+          "title": "TTC và J-POWER ký hợp tác chiến lược phát triển năng lượng xanh",
+          "url": "https://congthuong.vn/ttc-va-j-power-ky-hop-tac-chien-luoc-phat-trien-nang-luong-xanh-483799.html",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Doanh nghiệp và Hội nhập",
+          "title": "Lễ ký kết hợp đồng và công bố đối tác chiến lược giữa Tập đoàn TTC và J-POWER",
+          "url": "https://doanhnghiephoinhap.vn/le-ky-ket-hop-dong-va-cong-bo-doi-tac-chien-luoc-giua-tap-doan-ttc-va-j-power-155834.html",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "J-POWER、TTCエナジー株49%取得へ",
+      "seoDescription": "J-POWERは12月3日、ベトナムのTTCグループと戦略提携し、再エネ子会社TTCエナジーの株式49%を取得する契約を結んだ。屋上太陽光の潜在容量は175MWp超。",
+      "tags": [
+        "J-POWER",
+        "TTCグループ",
+        "TTCエナジー",
+        "屋上太陽光",
+        "DPPA",
+        "蓄電池",
+        "ダン・ヴァン・タイン"
+      ],
+      "publishAt": "2026-12-06T15:00:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-j-power-ttc-energy-49-percent-stake-rooftop-solar-partnership.png"
+    },
     {
       "slug": "singapore-gls-1h2027-private-housing-9200-confirmed-4760",
       "title": "シンガポール、2027年上期の民間住宅用地は最大9,200戸 確定リスト4,760戸で前期比15戸増",
