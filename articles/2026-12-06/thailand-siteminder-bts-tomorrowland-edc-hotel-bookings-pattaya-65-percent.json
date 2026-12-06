@@ -1,0 +1,61 @@
+{
+  "slug": "thailand-siteminder-bts-tomorrowland-edc-hotel-bookings-pattaya-65-percent",
+  "title": "タイのホテル予約、BTS公演など控え急増 パタヤの客室泊数は65%増",
+  "country": "タイ",
+  "category": "観光・航空",
+  "lead": "ホテル向けソフトを手がけるサイトマインダー（SiteMinder）のデータによると、BTSの公演、パタヤのトゥモローランド、プーケットのEDCを控え、先行予約が11〜45%増えた。パタヤの客室泊数は65%増で、平均客室単価は6,377バーツ（約3.0万円）と通常より62%高い。",
+  "summaryHtml": "<ul><li>先行予約は、バンコク（BTS公演）が31%増、パタヤ（トゥモローランド）が11%増、プーケット（EDC）が45%増。</li><li>客室泊数は、バンコクが26%増、プーケットが57%増、パタヤが65%増。パタヤは平均滞在も41%延びて2.7泊になった。</li><li>予約から宿泊までの平均日数は、パタヤが227日（通常114日）、プーケットが126日（同99日）、バンコクが113日（同80日）。</li><li>平均客室単価は、パタヤが6,377バーツで62%高、プーケットが10,553バーツで23%高。バンコクは4,093バーツで4.8%低かった。</li></ul>",
+  "bodyHtml": "<h3>3都市で予約が増加</h3><p>ザ・ネーション（The Nation）とホスピタリティ・ネット（Hospitality Net）が伝えたサイトマインダーの調べによると、タイでは12月のコンサートや音楽フェスに合わせて、ホテルの予約が増えている。対象のイベントは、バンコクのBTS公演（12月3日、5日、6日）、パタヤのトゥモローランド（Tomorrowland）（12月11〜13日）、プーケットのEDC（12月18〜20日）。予約データは11月23日までの分で、公演前の比較期間と比べている。</p><p>先行予約の伸びはプーケットが45%、バンコクが31%、パタヤが11%。実際に予約された客室泊数では、パタヤが65%増で最も大きく、プーケットが57%、バンコクが26%の増加となった。パタヤは平均滞在日数が41%延びて2.7泊になり、長く泊まる客が増えたことが泊数を押し上げた。</p><h3>早い予約と料金の違い</h3><p>予約から宿泊までの日数も長くなった。パタヤのトゥモローランドは227日と通常の114日の約2倍、プーケットのEDCは126日（通常99日）、バンコクのBTS公演は113日（同80日）だった。</p><p>平均客室単価（ADR）はパタヤが6,377バーツで62%高く、プーケットは23%上がって10,553バーツ（約5.0万円、1バーツ＝約4.75円で換算）だった。これに対し、バンコクはBTS公演の日程でも4,093バーツ（約1.9万円）と、4.8%低かった。需要が増えても、都市によって料金への反映が異なることを示す数字だ。</p><h3>ホテルと日系企業への示唆</h3><p>サイトマインダーのタイ担当のスパクリット・パンソムブーン（Supakrit Phansomboon）氏は、早い予約を重要な兆候として受け止め、需要に応じて料金を柔軟に変える運営が有利になると説明している。同社の2027年版旅行者調査では、世界の旅行者の62%が需要に応じた価格設定を受け入れ、80%が特別な体験のためなら多く払うと答え、Z世代では94%にのぼる。</p><p>タイへ出張する日系企業の担当者にとっては、パタヤやプーケットでイベントのある週は、宿泊費が上がり、早くから部屋が埋まる可能性があるとみられる。会議や研修の日程を決める際は、イベントの日程と宿泊の予約状況を早めに確認しておく必要がある。</p>",
+  "dataFigure": "65%",
+  "dataLabel": "パタヤの客室泊数の増加率（トゥモローランド期、比較期間比）",
+  "dataSource": "SiteMinder、2026年12月3日",
+  "chart": {
+    "bars": [
+      {
+        "label": "バンコク",
+        "value": 26,
+        "display": "26%"
+      },
+      {
+        "label": "プーケット",
+        "value": 57,
+        "display": "57%"
+      },
+      {
+        "label": "パタヤ",
+        "value": 65,
+        "display": "65%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Nation",
+      "title": "BTS concerts and Tomorrowland lift hotel bookings in Thailand",
+      "url": "https://www.nationthailand.com/business/economy/40074275",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Hospitality Net（SiteMinder発表）",
+      "title": "International music acts, festivals push demand season to a new peak for Thailand’s hotels",
+      "url": "https://www.hospitalitynet.org/news/4135839/international-music-acts-festivals-push-demand-season-to-a-new-peak-for-thailands-hotels",
+      "date": "2026-12-03"
+    }
+  ],
+  "seoTitle": "タイのホテル予約、パタヤの客室泊数65%増",
+  "seoDescription": "サイトマインダーによると、BTS公演やトゥモローランド、EDCを控えタイのホテルの先行予約が11〜45%増。パタヤの客室泊数は65%増で平均客室単価は62%高い。",
+  "tags": [
+    "SiteMinder",
+    "BTS",
+    "トゥモローランド",
+    "EDC",
+    "パタヤ",
+    "プーケット",
+    "ホテル",
+    "タイ"
+  ],
+  "publishAt": "2026-12-06T19:30:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-siteminder-bts-tomorrowland-edc-hotel-bookings-pattaya-65-percent.png"
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "malaysia-anwar-accepts-us-chip-rule-us-firms-akmal-investment-intact",
+  "title": "マレーシア首相、米のチップ規則は米企業向けのみ受け入れ 経済相は投資意欲に影響なしと説明",
+  "country": "マレーシア",
+  "category": "政治・政策",
+  "lead": "マレーシアのアンワル首相は12月1日、米国企業が国内で生産するチップを米国市場向けに使う条件は受け入れるが、他国の企業への同様の制限は認めないと述べた。アクマル経済相は12月6日、チップ規制で投資意欲に大きな影響は出ていないとの認識を示した。",
+  "summaryHtml": "<ul><li>アンワル首相は12月1日の国会答弁で、米企業の国内生産チップを米国市場向けに限る条件は受け入れ、他国の企業には同様の条件を認めないと述べた。</li><li>首相はこの立場を、ASEAN首脳会議の機会にマニラでトランプ大統領らに伝えたと説明した。</li><li>米商務省産業安全保障局（BIS）は11月16日に先端半導体の新規制を発表し、11月19日に発効した。マレーシアなど5か国が対象に含まれる。</li><li>アクマル経済相は12月6日、グーグルの150億ドルの投資計画を例に、投資の意欲は維持されていると述べた。</li><li>関税交渉は未確定で、2027年1〜3月期に行われる見通し。</li></ul>",
+  "bodyHtml": "<h3>首相の線引き：米企業向けは受け入れ</h3><p>ザ・スター（The Star）によると、アンワル・イブラヒム（Anwar Ibrahim）首相は12月1日、下院の首相質疑で、米国企業がマレーシアで生産するチップを米国市場向けに使う条件は受け入れると述べた。一方で、他国の企業に同様の制限を課すことは認めない立場だ。首相は「この線を超える条件には同意しない」と述べた。この立場は、ASEAN首脳会議に合わせてマニラで開いたトランプ大統領との会談や、ルビオ国務長官、グリア通商代表にも伝えたという。</p><p>中国が同様の条件を課すかどうかについては、企業の判断だとの認識を示した。首相は、エヌビディア（Nvidia）とグーグル（Google）に言及した。グーグルはマレーシアで150億ドル（約2.4兆円、1ドル＝約160円で換算）の事業を計画している。</p><h3>経済相：投資意欲は維持</h3><p>マレーシアのメール（Malay Mail）によると、アクマル・ナスルラ・モハド・ナシル（Akmal Nasrullah Mohd Nasir）経済相は12月6日、ジョホールバルで記者団に、チップの供給規制がマレーシアへの投資意欲に大きな影響を与えていないと述べた。グーグルが2027〜2028年に150億ドル（約611億リンギ）を投じると発表したことを、投資が続く例に挙げた。「米国との投資から良い恩恵を得ているが、他国からの投資を得続けることも妨げない」と述べ、マレーシアは投資源の多様化を重視し続けるとした。通商産業省（MITI）はチップ規制の問題を注視している。</p><p>経済相は、関税交渉は未確定で、2027年1〜3月期に行われる見通しだとも述べた。交渉では、電気・電子や半導体の分野で、後工程の試験・パッケージングなどを通じて世界のサプライチェーンに貢献している点を強調すべきだと語った。</p><h3>規制の中身と日系企業への影響</h3><p>経済相の説明によると、BISは11月16日に先端半導体の新規制を発表し、11月19日に発効した。第三国のデータセンターを使った遠隔アクセスによる技術規制の回避を狙うもので、一部の先端半導体のマレーシア、シンガポール、インドネシア、タイ、ブラジルへの、あるいはこれらの国内での輸出、再輸出、移転に、ライセンスが必要になる。</p><p>ジョホール州などで、データセンターや半導体関連の投資計画に関わる日系企業にとっては、使用するチップや顧客の国籍によって、規制の対象になるかどうかが変わる可能性があるとみられる。マレーシア政府の立場は、米企業と他国の企業を分けて扱うものだ。今後の米国との協議の結果や、関税交渉の進み方は、改めて確認する必要がある。</p>",
+  "dataFigure": "150億ドル",
+  "dataLabel": "グーグルが2027〜2028年にマレーシアへ投じる計画額",
+  "dataSource": "Malay Mail、2026年12月6日",
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Malaysia agrees to US chip export rule for American firms, draws line on non-US investors",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/01/malaysia-agrees-to-us-chip-export-rule-for-american-firms-draws-line-on-non-us-investors",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Malaysia’s investment momentum holds despite tighter US chip restrictions, economy minister says",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/06/malaysias-investment-momentum-holds-despite-tighter-us-chip-restrictions-economy-minister-says/246182",
+      "date": "2026-12-06"
+    }
+  ],
+  "seoTitle": "マレーシア首相、米のチップ規則は米企業向けのみ",
+  "seoDescription": "アンワル首相は米企業が国内で生産するチップを米国市場向けとする条件は受け入れ、他国企業には認めない立場。経済相は投資意欲に大きな影響はないと説明。",
+  "tags": [
+    "アンワル首相",
+    "アクマル経済相",
+    "米国",
+    "半導体規制",
+    "グーグル",
+    "MITI",
+    "データセンター",
+    "マレーシア"
+  ],
+  "publishAt": "2026-12-06T19:40:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-anwar-accepts-us-chip-rule-us-firms-akmal-investment-intact.png"
+}

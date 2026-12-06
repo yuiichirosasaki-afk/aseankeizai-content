@@ -1,7 +1,272 @@
 {
-  "generatedAt": "2026-12-06T16:21:53+09:00",
+  "generatedAt": "2026-12-06T18:21:33+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-anwar-accepts-us-chip-rule-us-firms-akmal-investment-intact",
+      "title": "マレーシア首相、米のチップ規則は米企業向けのみ受け入れ 経済相は投資意欲に影響なしと説明",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "lead": "マレーシアのアンワル首相は12月1日、米国企業が国内で生産するチップを米国市場向けに使う条件は受け入れるが、他国の企業への同様の制限は認めないと述べた。アクマル経済相は12月6日、チップ規制で投資意欲に大きな影響は出ていないとの認識を示した。",
+      "summaryHtml": "<ul><li>アンワル首相は12月1日の国会答弁で、米企業の国内生産チップを米国市場向けに限る条件は受け入れ、他国の企業には同様の条件を認めないと述べた。</li><li>首相はこの立場を、ASEAN首脳会議の機会にマニラでトランプ大統領らに伝えたと説明した。</li><li>米商務省産業安全保障局（BIS）は11月16日に先端半導体の新規制を発表し、11月19日に発効した。マレーシアなど5か国が対象に含まれる。</li><li>アクマル経済相は12月6日、グーグルの150億ドルの投資計画を例に、投資の意欲は維持されていると述べた。</li><li>関税交渉は未確定で、2027年1〜3月期に行われる見通し。</li></ul>",
+      "bodyHtml": "<h3>首相の線引き：米企業向けは受け入れ</h3><p>ザ・スター（The Star）によると、アンワル・イブラヒム（Anwar Ibrahim）首相は12月1日、下院の首相質疑で、米国企業がマレーシアで生産するチップを米国市場向けに使う条件は受け入れると述べた。一方で、他国の企業に同様の制限を課すことは認めない立場だ。首相は「この線を超える条件には同意しない」と述べた。この立場は、ASEAN首脳会議に合わせてマニラで開いたトランプ大統領との会談や、ルビオ国務長官、グリア通商代表にも伝えたという。</p><p>中国が同様の条件を課すかどうかについては、企業の判断だとの認識を示した。首相は、エヌビディア（Nvidia）とグーグル（Google）に言及した。グーグルはマレーシアで150億ドル（約2.4兆円、1ドル＝約160円で換算）の事業を計画している。</p><h3>経済相：投資意欲は維持</h3><p>マレーシアのメール（Malay Mail）によると、アクマル・ナスルラ・モハド・ナシル（Akmal Nasrullah Mohd Nasir）経済相は12月6日、ジョホールバルで記者団に、チップの供給規制がマレーシアへの投資意欲に大きな影響を与えていないと述べた。グーグルが2027〜2028年に150億ドル（約611億リンギ）を投じると発表したことを、投資が続く例に挙げた。「米国との投資から良い恩恵を得ているが、他国からの投資を得続けることも妨げない」と述べ、マレーシアは投資源の多様化を重視し続けるとした。通商産業省（MITI）はチップ規制の問題を注視している。</p><p>経済相は、関税交渉は未確定で、2027年1〜3月期に行われる見通しだとも述べた。交渉では、電気・電子や半導体の分野で、後工程の試験・パッケージングなどを通じて世界のサプライチェーンに貢献している点を強調すべきだと語った。</p><h3>規制の中身と日系企業への影響</h3><p>経済相の説明によると、BISは11月16日に先端半導体の新規制を発表し、11月19日に発効した。第三国のデータセンターを使った遠隔アクセスによる技術規制の回避を狙うもので、一部の先端半導体のマレーシア、シンガポール、インドネシア、タイ、ブラジルへの、あるいはこれらの国内での輸出、再輸出、移転に、ライセンスが必要になる。</p><p>ジョホール州などで、データセンターや半導体関連の投資計画に関わる日系企業にとっては、使用するチップや顧客の国籍によって、規制の対象になるかどうかが変わる可能性があるとみられる。マレーシア政府の立場は、米企業と他国の企業を分けて扱うものだ。今後の米国との協議の結果や、関税交渉の進み方は、改めて確認する必要がある。</p>",
+      "dataFigure": "150億ドル",
+      "dataLabel": "グーグルが2027〜2028年にマレーシアへ投じる計画額",
+      "dataSource": "Malay Mail、2026年12月6日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Malaysia agrees to US chip export rule for American firms, draws line on non-US investors",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/01/malaysia-agrees-to-us-chip-export-rule-for-american-firms-draws-line-on-non-us-investors",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Malaysia’s investment momentum holds despite tighter US chip restrictions, economy minister says",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/06/malaysias-investment-momentum-holds-despite-tighter-us-chip-restrictions-economy-minister-says/246182",
+          "date": "2026-12-06"
+        }
+      ],
+      "seoTitle": "マレーシア首相、米のチップ規則は米企業向けのみ",
+      "seoDescription": "アンワル首相は米企業が国内で生産するチップを米国市場向けとする条件は受け入れ、他国企業には認めない立場。経済相は投資意欲に大きな影響はないと説明。",
+      "tags": [
+        "アンワル首相",
+        "アクマル経済相",
+        "米国",
+        "半導体規制",
+        "グーグル",
+        "MITI",
+        "データセンター",
+        "マレーシア"
+      ],
+      "publishAt": "2026-12-06T19:40:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-anwar-accepts-us-chip-rule-us-firms-akmal-investment-intact.png"
+    },
+    {
+      "slug": "thailand-siteminder-bts-tomorrowland-edc-hotel-bookings-pattaya-65-percent",
+      "title": "タイのホテル予約、BTS公演など控え急増 パタヤの客室泊数は65%増",
+      "country": "タイ",
+      "category": "観光・航空",
+      "lead": "ホテル向けソフトを手がけるサイトマインダー（SiteMinder）のデータによると、BTSの公演、パタヤのトゥモローランド、プーケットのEDCを控え、先行予約が11〜45%増えた。パタヤの客室泊数は65%増で、平均客室単価は6,377バーツ（約3.0万円）と通常より62%高い。",
+      "summaryHtml": "<ul><li>先行予約は、バンコク（BTS公演）が31%増、パタヤ（トゥモローランド）が11%増、プーケット（EDC）が45%増。</li><li>客室泊数は、バンコクが26%増、プーケットが57%増、パタヤが65%増。パタヤは平均滞在も41%延びて2.7泊になった。</li><li>予約から宿泊までの平均日数は、パタヤが227日（通常114日）、プーケットが126日（同99日）、バンコクが113日（同80日）。</li><li>平均客室単価は、パタヤが6,377バーツで62%高、プーケットが10,553バーツで23%高。バンコクは4,093バーツで4.8%低かった。</li></ul>",
+      "bodyHtml": "<h3>3都市で予約が増加</h3><p>ザ・ネーション（The Nation）とホスピタリティ・ネット（Hospitality Net）が伝えたサイトマインダーの調べによると、タイでは12月のコンサートや音楽フェスに合わせて、ホテルの予約が増えている。対象のイベントは、バンコクのBTS公演（12月3日、5日、6日）、パタヤのトゥモローランド（Tomorrowland）（12月11〜13日）、プーケットのEDC（12月18〜20日）。予約データは11月23日までの分で、公演前の比較期間と比べている。</p><p>先行予約の伸びはプーケットが45%、バンコクが31%、パタヤが11%。実際に予約された客室泊数では、パタヤが65%増で最も大きく、プーケットが57%、バンコクが26%の増加となった。パタヤは平均滞在日数が41%延びて2.7泊になり、長く泊まる客が増えたことが泊数を押し上げた。</p><h3>早い予約と料金の違い</h3><p>予約から宿泊までの日数も長くなった。パタヤのトゥモローランドは227日と通常の114日の約2倍、プーケットのEDCは126日（通常99日）、バンコクのBTS公演は113日（同80日）だった。</p><p>平均客室単価（ADR）はパタヤが6,377バーツで62%高く、プーケットは23%上がって10,553バーツ（約5.0万円、1バーツ＝約4.75円で換算）だった。これに対し、バンコクはBTS公演の日程でも4,093バーツ（約1.9万円）と、4.8%低かった。需要が増えても、都市によって料金への反映が異なることを示す数字だ。</p><h3>ホテルと日系企業への示唆</h3><p>サイトマインダーのタイ担当のスパクリット・パンソムブーン（Supakrit Phansomboon）氏は、早い予約を重要な兆候として受け止め、需要に応じて料金を柔軟に変える運営が有利になると説明している。同社の2027年版旅行者調査では、世界の旅行者の62%が需要に応じた価格設定を受け入れ、80%が特別な体験のためなら多く払うと答え、Z世代では94%にのぼる。</p><p>タイへ出張する日系企業の担当者にとっては、パタヤやプーケットでイベントのある週は、宿泊費が上がり、早くから部屋が埋まる可能性があるとみられる。会議や研修の日程を決める際は、イベントの日程と宿泊の予約状況を早めに確認しておく必要がある。</p>",
+      "dataFigure": "65%",
+      "dataLabel": "パタヤの客室泊数の増加率（トゥモローランド期、比較期間比）",
+      "dataSource": "SiteMinder、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "バンコク",
+            "value": 26,
+            "display": "26%"
+          },
+          {
+            "label": "プーケット",
+            "value": 57,
+            "display": "57%"
+          },
+          {
+            "label": "パタヤ",
+            "value": 65,
+            "display": "65%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "BTS concerts and Tomorrowland lift hotel bookings in Thailand",
+          "url": "https://www.nationthailand.com/business/economy/40074275",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Hospitality Net（SiteMinder発表）",
+          "title": "International music acts, festivals push demand season to a new peak for Thailand’s hotels",
+          "url": "https://www.hospitalitynet.org/news/4135839/international-music-acts-festivals-push-demand-season-to-a-new-peak-for-thailands-hotels",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "タイのホテル予約、パタヤの客室泊数65%増",
+      "seoDescription": "サイトマインダーによると、BTS公演やトゥモローランド、EDCを控えタイのホテルの先行予約が11〜45%増。パタヤの客室泊数は65%増で平均客室単価は62%高い。",
+      "tags": [
+        "SiteMinder",
+        "BTS",
+        "トゥモローランド",
+        "EDC",
+        "パタヤ",
+        "プーケット",
+        "ホテル",
+        "タイ"
+      ],
+      "publishAt": "2026-12-06T19:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-siteminder-bts-tomorrowland-edc-hotel-bookings-pattaya-65-percent.png"
+    },
+    {
+      "slug": "philippines-philguarantee-q3-2026-guaranteed-loans-p379-billion-up-15-5-percent",
+      "title": "フィリピン政府系保証機関、9月末の保証総額は3,792億ペソ 前年比15.5%増",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "lead": "フィリピンの政府系保証機関、フィリピン保証公社（PhilGuarantee）の9月末の保証総額は3,791.7億ペソ（約9,500億円）で、前年同期から15.5%増えた。住宅向けが約96%を占め、農業向けは25.4%増と伸びが最も大きかった。",
+      "summaryHtml": "<ul><li>9月末の保証総額は3,791.7億ペソで、前年同期の3,282.6億ペソから15.5%増えた。</li><li>住宅向けは3,655.2億ペソで、同じく15.5%増。保証総額の約96%を占める。</li><li>農業向け（農家・漁民）は25.4%増の73.2億ペソ、中小零細企業向けは6.4%増の63.3億ペソ。</li><li>保証を受けた住宅・中小零細・農業の利用者は52万5,890人。2019年以降の累計は7,084.7億ペソ。</li></ul>",
+      "bodyHtml": "<h3>保証総額は前年比15.5%増</h3><p>フィリピン・スター（The Philippine Star）によると、フィリピン保証公社（Philippine Guarantee Corp.、PhilGuarantee）の9月末の保証総額（gross guaranteed loans）は3,791.7億ペソ（約9,500億円）だった。前年同期は3,282.6億ペソで、15.5%増にあたる。同公社も12月3日に、7〜9月期の保証残高が3,790億ペソに達し、15.5%伸びたと発表している。ペソの円換算は、1ドル＝約64ペソ、1ドル＝約160円（1ペソ＝約2.5円）を使った。</p><p>同公社は、銀行などの金融機関に信用保証を提供し、貸し倒れのリスクを抑えて特定分野への融資を促す役割を担う。増加は、住宅、中小零細企業（MSME）、農業の保証と、同公社が運営する信用保証基金によるものだという。</p><h3>分野別：住宅が大半、農業の伸びが目立つ</h3><p>最も大きいのは住宅向けで、3,655.2億ペソ（約9,100億円）。前年比の伸びは全体と同じ15.5%で、保証総額の約96%を占める。農業向け（農家と漁民）は25.4%増の73.2億ペソ（約180億円）と、伸び率は最も高いが、全体に占める割合は2%程度にとどまる。中小零細企業向けは6.4%増の63.3億ペソ（約160億円）で、伸びは3分野の中で最も低かった。</p><p>保証を受けた利用者は、住宅、中小零細、農業をあわせて52万5,890人。同公社が2019年以降に保証した融資の累計は7,084.7億ペソ（約1.8兆円）となった。</p><h3>日系企業にとっての見方</h3><p>この数字からは、保証の中心が住宅ローンで、中小零細企業向けの比率は小さいことが分かる。フィリピンで住宅や不動産関連の事業を営む日系企業にとっては、公的保証の裏づけがある住宅融資の拡大が、需要を支える材料になるとみられる。一方、中小零細企業への資金の流れは、今回の保証の伸びからは強くは見えない。記事は、保証の増加が実際の融資や住宅販売の拡大にどこまでつながるかについては触れておらず、今後の四半期データで確認する必要がある。</p>",
+      "dataFigure": "+15.5%",
+      "dataLabel": "PhilGuaranteeの保証総額の前年比（9月末）",
+      "dataSource": "フィリピン・スター、2026年12月5日",
+      "chart": {
+        "bars": [
+          {
+            "label": "全体",
+            "value": 15.5,
+            "display": "15.5%"
+          },
+          {
+            "label": "住宅",
+            "value": 15.5,
+            "display": "15.5%"
+          },
+          {
+            "label": "農業",
+            "value": 25.4,
+            "display": "25.4%"
+          },
+          {
+            "label": "中小零細",
+            "value": 6.4,
+            "display": "6.4%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "PhilGuarantee loans hit P379 billion in 9 months",
+          "url": "https://www.philstar.com/business/2026/12/05/2574631/philguarantee-loans-hit-p379-billion-9-months",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "PhilGuarantee（フィリピン保証公社）",
+          "title": "PHILGUARANTEE portfolio reaches P379 billion, posts 15.5% growth in Q3 2026",
+          "url": "https://www.philguarantee.gov.ph/category/news/",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "PhilGuarantee、保証総額3,792億ペソ",
+      "seoDescription": "フィリピン保証公社の9月末の保証総額は3,791.7億ペソで前年比15.5%増。住宅向けが約96%を占め、農業向けは25.4%増。利用者は52万5,890人。",
+      "tags": [
+        "PhilGuarantee",
+        "フィリピン保証公社",
+        "信用保証",
+        "住宅ローン",
+        "中小零細企業",
+        "フィリピン"
+      ],
+      "publishAt": "2026-12-06T19:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-philguarantee-q3-2026-guaranteed-loans-p379-billion-up-15-5-percent.png"
+    },
+    {
+      "slug": "indonesia-idx-free-float-15-percent-smcb-supr-btpn-go-private-delisting",
+      "title": "インドネシア、浮動株15%規則で上場廃止の動き SMCBなど3社が非公開化へ",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "lead": "インドネシア証券取引所（BEI）が最低浮動株比率を15%に引き上げたことを受け、ソルシ・バングン・インドネシア（SMCB）など少なくとも3社が非公開化と上場廃止の計画を示した。SMCBには太平洋セメントが15.16%を出資している。",
+      "summaryHtml": "<ul><li>BEIは2026年3月31日から、最低浮動株比率を7.5%から15%に引き上げた。</li><li>時価総額5兆ルピア以上は最短で2027年3月、5兆ルピア未満は2029年3月末までに満たす必要がある。</li><li>SMCBは12月2日付の書簡でBEIと金融サービス庁（OJK）に非公開化・上場廃止の計画を伝え、12月4日に開示した。</li><li>SMCBの10月31日時点の株主は、セメント・インドネシア（SMGR）が83.52%、太平洋セメントが15.16%で、一般株主は約1%。</li><li>ソルシ・トゥナス・プラタマ（SUPR）とバンクSMBCインドネシア（BTPN）も同様の計画を示した。</li></ul>",
+      "bodyHtml": "<h3>新ルールの中身：浮動株比率を7.5%から15%へ</h3><p>CNBCインドネシア（CNBC Indonesia）によると、BEIは2026年3月31日から、上場会社の最低浮動株比率を7.5%から15%へ引き上げた（取引所規則I-Aの改正）。猶予は時価総額で分かれる。5兆ルピア（約430億円、1ドル＝約18,400ルピア、1ドル＝約160円で換算）以上の会社は、最短で2027年3月が期限になる。このうち一部は、まず12.5%、2028年3月までに15%を満たせばよい。5兆ルピア未満の会社には2029年3月末までの猶予がある。</p><p>OJKの資本市場監督の幹部は10月8日、すべての会社が基準を満たすのは容易でなく、期限の延長、自発的な非公開化、上場廃止といった選択肢があると述べた。退出は「必ずしも悪いことではない」との見方も示している。</p><h3>3社の計画：SMCBは売買停止が続く</h3><p>SMCBは、12月2日付の書簡でBEIとOJKに非公開化と上場廃止の計画を伝え、12月4日に開示した。エミテンニュース（Emitennews）によると、同社は基準を満たせないと説明している。同社は、近く資本市場で資金を調達する計画はなく、非公開化のほうが資金調達と成長の戦略に合うとしている。社長のリズキ・クレスノ・エディ・ハンバリ（Rizki Kresno Edhie Hambali）氏は、一般株主が会社に株式を売却できる機会になると述べた。詳細は、12月8日に予定する臨時株主総会（RUPSLB）の公告と合わせて開示する。SMCBの株式は、BEIの通知により2025年1月31日から売買が停止されたままだ。</p><p>CNBCインドネシアによると、ほかにSUPRが、親会社などが97.33%を持つ状況で非公開化と上場廃止を計画している。BTPN（SMBCインドネシア）も全株の上場廃止を計画しており、臨時株主総会の詳細を今後開示する見通しだ。</p><h3>日系企業への影響と今後</h3><p>SMCBの株主には、日本の太平洋セメント（Taiheiyo Cement Corporation）が含まれる。BTPNは三井住友フィナンシャルグループ系の銀行で、いずれもインドネシアで事業を持つ日系資本が関わる。非公開化の条件や、一般株主への買い取り価格は、今後の総会の公告で明らかになる。</p><p>浮動株15%の期限は、時価総額の大きい会社ほど早く来る。基準を満たせない会社が増えれば、非公開化や上場廃止の発表が続く可能性があるとみられる。インドネシア株に投資する日本の投資家や、現地の上場子会社を持つ日系企業は、各社の開示と株主総会の日程を確認する必要がある。</p>",
+      "dataFigure": "15%",
+      "dataLabel": "BEIが2026年3月31日から求める最低浮動株比率（従来7.5%）",
+      "dataSource": "CNBCインドネシア、2026年12月4日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来",
+            "value": 7.5,
+            "display": "7.5%"
+          },
+          {
+            "label": "新規則",
+            "value": 15,
+            "display": "15%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBCインドネシア",
+          "title": "Free Float di Bawah 15%, Deretan Emiten Ini Pilih Delisting Sukarela",
+          "url": "https://www.cnbcindonesia.com/market/20261204144427-17-791194/free-float-di-bawah-15-deretan-emiten-ini-pilih-delisting-sukarela",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Emitennews",
+          "title": "Gara-gara Free Float, SMCB Go Private dan Delisting",
+          "url": "https://emitennews.com/news/gara-gara-free-float-smcb-go-private-dan-delisting",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "浮動株15%規則でSMCBなど3社が非公開化へ",
+      "seoDescription": "インドネシア証券取引所が最低浮動株比率を15%に引き上げ、SMCBなど3社が非公開化・上場廃止の計画を示した。SMCBには太平洋セメントが15.16%を出資。",
+      "tags": [
+        "SMCB",
+        "ソルシ・バングン・インドネシア",
+        "太平洋セメント",
+        "浮動株",
+        "BEI",
+        "OJK",
+        "SMBCインドネシア",
+        "上場廃止"
+      ],
+      "publishAt": "2026-12-06T19:10:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-idx-free-float-15-percent-smcb-supr-btpn-go-private-delisting.png"
+    },
+    {
+      "slug": "thailand-anutin-carmakers-stay-japan-makers-ev-local-content-55-percent",
+      "title": "タイ首相、トヨタなど3社が生産拠点を維持と説明 EVの現地調達は55%",
+      "country": "タイ",
+      "category": "企業・産業",
+      "lead": "タイのアヌティン首相は12月5日、内燃機関車とEVの主要メーカーはタイでの生産を維持・拡大すると述べた。トヨタ、いすゞ、三菱は主力拠点として残る考えを伝え、拡大への政府支援を求めたという。EV生産の現地調達率は約55%と説明した。",
+      "summaryHtml": "<ul><li>アヌティン首相は12月5日、主要メーカーが生産を海外へ移すとの報道を否定し、タイでの生産を維持・拡大すると述べた。</li><li>トヨタ、いすゞ、三菱は、タイを主力の生産拠点とし続ける考えを首相に伝え、拡大への政府支援を求めたという。</li><li>EV生産の現地調達率は約55%で、以前の50%超から上がったと首相は説明した。</li><li>2027年1月から、投資委員会（BOI）の試験制度で、条件を満たすメーカーに法人所得税の免除を1年上乗せする。</li></ul>",
+      "bodyHtml": "<h3>首相の説明：海外移転の報道を否定</h3><p>ザ・ネーション（The Nation）によると、アヌティン・チャーンウィーラクン（Anutin Charnvirakul）首相は12月5日、定例のテレビ番組で、内燃機関車とEVの主要メーカーがタイの生産を維持し、拡大する考えだと述べた。生産拠点を海外へ移そうとしているとの報道は否定した。</p><p>首相はEV生産の現地調達率が約55%に達したと説明した。EVメーカーは当初、輸入部品に頼る比率が高かったが、現地調達が進み、タイの部品メーカーの追い風になっているという。フォード（Ford）の経営陣も生産拡大の意向を伝え、首相は約30億ドル（約4,800億円）の数字に言及した。この額について、政府が11月30日のフォードとの会談を説明した際は、フォードが調達するタイ製部品の額とされている。フォードは、タイ当局と協力して工場間の連携を進め、保税倉庫を使う計画とされる。</p><h3>日系メーカーの動き</h3><p>首相によると、トヨタ（Toyota）、いすゞ（Isuzu）、三菱（Mitsubishi）の3社は、タイを主力の生産拠点として維持する考えを示し、拡大に向けた政府の支援を求めた。同じ記事は、11月20日の東京での協議で、日本の自動車メーカー6社が2026〜2030年にタイで1,340億バーツ超（約6,400億円、1バーツ＝約4.75円で換算）を投資する計画を示したことにも触れている。一方、日本の大使が11月に、スズキとスバルはタイでの完成車の生産をすでに終えたと述べたことも同記事は伝えている。</p><p>首相は、政府がEVと並んで内燃機関車の生産も引き続き支えると述べた。ピックアップトラックは、オーストラリア、中東、アフリカ、インドへの輸出で重要な車種だという。</p><h3>優遇策と今後の注目点</h3><p>2027年1月から、BOIの試験制度で、現地調達の条件を満たしメード・イン・タイランドの認証を受けたメーカーは、法人所得税の免除をさらに1年受けられる。BOIのタイランド・ファストパスは、工場の立ち上げを遅らせかねない規制上の問題の解消を進めているという。</p><p>ザ・ネーションの別の記事によると、首相は12月4日、旧車を廃棄して国内製のピックアップトラックなどに買い替える場合に8万バーツ（約38万円）を値引きする案を発表した。政府が4万バーツを負担し、メーカーが同額を負担する仕組みで、対象メーカーは三菱、日産、長城汽車、フォード、いすゞ、トヨタの6社。閣議には12月8日の週に諮られる予定で、契約は2027年1月1日から結べるとされる。</p><p>日系メーカーや部品各社にとっては、現地調達率の引き上げと税の優遇が、タイでの投資判断を左右する材料になるとみられる。優遇策の細目や閣議の結果は、今後の発表で確認する必要がある。</p>",
+      "dataFigure": "55%",
+      "dataLabel": "EV生産の現地調達率（首相の説明）",
+      "dataSource": "The Nation、2026年12月5日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Anutin says carmakers are staying in Thailand, puts local EV content at 55% in December 5 address",
+          "url": "https://www.nationthailand.com/business/automobile/40074303",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thailand plans THB80,000 pickup discount from Jan 1 to cut oil imports",
+          "url": "https://www.nationthailand.com/business/automobile/40074324",
+          "date": "2026-12-06"
+        }
+      ],
+      "seoTitle": "タイ首相、日系3社は生産拠点を維持と説明",
+      "seoDescription": "タイのアヌティン首相は12月5日、トヨタ、いすゞ、三菱などが生産を維持・拡大すると説明。EVの現地調達率は約55%。2027年1月から法人所得税の免除を1年上乗せする。",
+      "tags": [
+        "アヌティン首相",
+        "トヨタ",
+        "いすゞ",
+        "三菱",
+        "フォード",
+        "EV",
+        "BOI",
+        "タイ"
+      ],
+      "publishAt": "2026-12-06T19:00:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-anutin-carmakers-stay-japan-makers-ev-local-content-55-percent.png"
+    },
     {
       "slug": "malaysia-ecrl-72646-tickets-first-12-hours-virtual-queue-dec-12-launch",
       "title": "マレーシアECRL、乗車券は発売12時間で7万2,646枚 仮想待機列で混雑 12日に開業",

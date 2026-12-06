@@ -1,0 +1,64 @@
+{
+  "slug": "philippines-philguarantee-q3-2026-guaranteed-loans-p379-billion-up-15-5-percent",
+  "title": "フィリピン政府系保証機関、9月末の保証総額は3,792億ペソ 前年比15.5%増",
+  "country": "フィリピン",
+  "category": "金融・市場",
+  "lead": "フィリピンの政府系保証機関、フィリピン保証公社（PhilGuarantee）の9月末の保証総額は3,791.7億ペソ（約9,500億円）で、前年同期から15.5%増えた。住宅向けが約96%を占め、農業向けは25.4%増と伸びが最も大きかった。",
+  "summaryHtml": "<ul><li>9月末の保証総額は3,791.7億ペソで、前年同期の3,282.6億ペソから15.5%増えた。</li><li>住宅向けは3,655.2億ペソで、同じく15.5%増。保証総額の約96%を占める。</li><li>農業向け（農家・漁民）は25.4%増の73.2億ペソ、中小零細企業向けは6.4%増の63.3億ペソ。</li><li>保証を受けた住宅・中小零細・農業の利用者は52万5,890人。2019年以降の累計は7,084.7億ペソ。</li></ul>",
+  "bodyHtml": "<h3>保証総額は前年比15.5%増</h3><p>フィリピン・スター（The Philippine Star）によると、フィリピン保証公社（Philippine Guarantee Corp.、PhilGuarantee）の9月末の保証総額（gross guaranteed loans）は3,791.7億ペソ（約9,500億円）だった。前年同期は3,282.6億ペソで、15.5%増にあたる。同公社も12月3日に、7〜9月期の保証残高が3,790億ペソに達し、15.5%伸びたと発表している。ペソの円換算は、1ドル＝約64ペソ、1ドル＝約160円（1ペソ＝約2.5円）を使った。</p><p>同公社は、銀行などの金融機関に信用保証を提供し、貸し倒れのリスクを抑えて特定分野への融資を促す役割を担う。増加は、住宅、中小零細企業（MSME）、農業の保証と、同公社が運営する信用保証基金によるものだという。</p><h3>分野別：住宅が大半、農業の伸びが目立つ</h3><p>最も大きいのは住宅向けで、3,655.2億ペソ（約9,100億円）。前年比の伸びは全体と同じ15.5%で、保証総額の約96%を占める。農業向け（農家と漁民）は25.4%増の73.2億ペソ（約180億円）と、伸び率は最も高いが、全体に占める割合は2%程度にとどまる。中小零細企業向けは6.4%増の63.3億ペソ（約160億円）で、伸びは3分野の中で最も低かった。</p><p>保証を受けた利用者は、住宅、中小零細、農業をあわせて52万5,890人。同公社が2019年以降に保証した融資の累計は7,084.7億ペソ（約1.8兆円）となった。</p><h3>日系企業にとっての見方</h3><p>この数字からは、保証の中心が住宅ローンで、中小零細企業向けの比率は小さいことが分かる。フィリピンで住宅や不動産関連の事業を営む日系企業にとっては、公的保証の裏づけがある住宅融資の拡大が、需要を支える材料になるとみられる。一方、中小零細企業への資金の流れは、今回の保証の伸びからは強くは見えない。記事は、保証の増加が実際の融資や住宅販売の拡大にどこまでつながるかについては触れておらず、今後の四半期データで確認する必要がある。</p>",
+  "dataFigure": "+15.5%",
+  "dataLabel": "PhilGuaranteeの保証総額の前年比（9月末）",
+  "dataSource": "フィリピン・スター、2026年12月5日",
+  "chart": {
+    "bars": [
+      {
+        "label": "全体",
+        "value": 15.5,
+        "display": "15.5%"
+      },
+      {
+        "label": "住宅",
+        "value": 15.5,
+        "display": "15.5%"
+      },
+      {
+        "label": "農業",
+        "value": 25.4,
+        "display": "25.4%"
+      },
+      {
+        "label": "中小零細",
+        "value": 6.4,
+        "display": "6.4%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "PhilGuarantee loans hit P379 billion in 9 months",
+      "url": "https://www.philstar.com/business/2026/12/05/2574631/philguarantee-loans-hit-p379-billion-9-months",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "PhilGuarantee（フィリピン保証公社）",
+      "title": "PHILGUARANTEE portfolio reaches P379 billion, posts 15.5% growth in Q3 2026",
+      "url": "https://www.philguarantee.gov.ph/category/news/",
+      "date": "2026-12-03"
+    }
+  ],
+  "seoTitle": "PhilGuarantee、保証総額3,792億ペソ",
+  "seoDescription": "フィリピン保証公社の9月末の保証総額は3,791.7億ペソで前年比15.5%増。住宅向けが約96%を占め、農業向けは25.4%増。利用者は52万5,890人。",
+  "tags": [
+    "PhilGuarantee",
+    "フィリピン保証公社",
+    "信用保証",
+    "住宅ローン",
+    "中小零細企業",
+    "フィリピン"
+  ],
+  "publishAt": "2026-12-06T19:20:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-philguarantee-q3-2026-guaranteed-loans-p379-billion-up-15-5-percent.png"
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "indonesia-idx-free-float-15-percent-smcb-supr-btpn-go-private-delisting",
+  "title": "インドネシア、浮動株15%規則で上場廃止の動き SMCBなど3社が非公開化へ",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "lead": "インドネシア証券取引所（BEI）が最低浮動株比率を15%に引き上げたことを受け、ソルシ・バングン・インドネシア（SMCB）など少なくとも3社が非公開化と上場廃止の計画を示した。SMCBには太平洋セメントが15.16%を出資している。",
+  "summaryHtml": "<ul><li>BEIは2026年3月31日から、最低浮動株比率を7.5%から15%に引き上げた。</li><li>時価総額5兆ルピア以上は最短で2027年3月、5兆ルピア未満は2029年3月末までに満たす必要がある。</li><li>SMCBは12月2日付の書簡でBEIと金融サービス庁（OJK）に非公開化・上場廃止の計画を伝え、12月4日に開示した。</li><li>SMCBの10月31日時点の株主は、セメント・インドネシア（SMGR）が83.52%、太平洋セメントが15.16%で、一般株主は約1%。</li><li>ソルシ・トゥナス・プラタマ（SUPR）とバンクSMBCインドネシア（BTPN）も同様の計画を示した。</li></ul>",
+  "bodyHtml": "<h3>新ルールの中身：浮動株比率を7.5%から15%へ</h3><p>CNBCインドネシア（CNBC Indonesia）によると、BEIは2026年3月31日から、上場会社の最低浮動株比率を7.5%から15%へ引き上げた（取引所規則I-Aの改正）。猶予は時価総額で分かれる。5兆ルピア（約430億円、1ドル＝約18,400ルピア、1ドル＝約160円で換算）以上の会社は、最短で2027年3月が期限になる。このうち一部は、まず12.5%、2028年3月までに15%を満たせばよい。5兆ルピア未満の会社には2029年3月末までの猶予がある。</p><p>OJKの資本市場監督の幹部は10月8日、すべての会社が基準を満たすのは容易でなく、期限の延長、自発的な非公開化、上場廃止といった選択肢があると述べた。退出は「必ずしも悪いことではない」との見方も示している。</p><h3>3社の計画：SMCBは売買停止が続く</h3><p>SMCBは、12月2日付の書簡でBEIとOJKに非公開化と上場廃止の計画を伝え、12月4日に開示した。エミテンニュース（Emitennews）によると、同社は基準を満たせないと説明している。同社は、近く資本市場で資金を調達する計画はなく、非公開化のほうが資金調達と成長の戦略に合うとしている。社長のリズキ・クレスノ・エディ・ハンバリ（Rizki Kresno Edhie Hambali）氏は、一般株主が会社に株式を売却できる機会になると述べた。詳細は、12月8日に予定する臨時株主総会（RUPSLB）の公告と合わせて開示する。SMCBの株式は、BEIの通知により2025年1月31日から売買が停止されたままだ。</p><p>CNBCインドネシアによると、ほかにSUPRが、親会社などが97.33%を持つ状況で非公開化と上場廃止を計画している。BTPN（SMBCインドネシア）も全株の上場廃止を計画しており、臨時株主総会の詳細を今後開示する見通しだ。</p><h3>日系企業への影響と今後</h3><p>SMCBの株主には、日本の太平洋セメント（Taiheiyo Cement Corporation）が含まれる。BTPNは三井住友フィナンシャルグループ系の銀行で、いずれもインドネシアで事業を持つ日系資本が関わる。非公開化の条件や、一般株主への買い取り価格は、今後の総会の公告で明らかになる。</p><p>浮動株15%の期限は、時価総額の大きい会社ほど早く来る。基準を満たせない会社が増えれば、非公開化や上場廃止の発表が続く可能性があるとみられる。インドネシア株に投資する日本の投資家や、現地の上場子会社を持つ日系企業は、各社の開示と株主総会の日程を確認する必要がある。</p>",
+  "dataFigure": "15%",
+  "dataLabel": "BEIが2026年3月31日から求める最低浮動株比率（従来7.5%）",
+  "dataSource": "CNBCインドネシア、2026年12月4日",
+  "chart": {
+    "bars": [
+      {
+        "label": "従来",
+        "value": 7.5,
+        "display": "7.5%"
+      },
+      {
+        "label": "新規則",
+        "value": 15,
+        "display": "15%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNBCインドネシア",
+      "title": "Free Float di Bawah 15%, Deretan Emiten Ini Pilih Delisting Sukarela",
+      "url": "https://www.cnbcindonesia.com/market/20261204144427-17-791194/free-float-di-bawah-15-deretan-emiten-ini-pilih-delisting-sukarela",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Emitennews",
+      "title": "Gara-gara Free Float, SMCB Go Private dan Delisting",
+      "url": "https://emitennews.com/news/gara-gara-free-float-smcb-go-private-dan-delisting",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "浮動株15%規則でSMCBなど3社が非公開化へ",
+  "seoDescription": "インドネシア証券取引所が最低浮動株比率を15%に引き上げ、SMCBなど3社が非公開化・上場廃止の計画を示した。SMCBには太平洋セメントが15.16%を出資。",
+  "tags": [
+    "SMCB",
+    "ソルシ・バングン・インドネシア",
+    "太平洋セメント",
+    "浮動株",
+    "BEI",
+    "OJK",
+    "SMBCインドネシア",
+    "上場廃止"
+  ],
+  "publishAt": "2026-12-06T19:10:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-idx-free-float-15-percent-smcb-supr-btpn-go-private-delisting.png"
+}
