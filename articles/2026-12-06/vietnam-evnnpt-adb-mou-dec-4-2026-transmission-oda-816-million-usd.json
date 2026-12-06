@@ -1,0 +1,55 @@
+{
+  "slug": "vietnam-evnnpt-adb-mou-dec-4-2026-transmission-oda-816-million-usd",
+  "title": "ベトナム送電公社EVNNPT、ADBと覚書 送電網の近代化で約8.16億ドルの借款を予定",
+  "country": "ベトナム",
+  "category": "エネルギー・環境",
+  "lead": "ベトナム国家送電公社（EVNNPT）とアジア開発銀行（ADB）は12月4日、ハノイで送電網の開発と近代化に関する覚書に署名した。10の事業を4期に分け、ODA借款は約8.16億ドル（約1,300億円）を予定する。",
+  "summaryHtml": "<ul><li>EVNNPTのホアン・スアン・コイ（Hoàng Xuân Khôi）総経理代行とADBのスコット・ロバーツ（Scott Roberts）ベトナム・カントリーディレクターが覚書に署名した。</li><li>対象は主に500キロボルト（kV）の送電線と変電所で、10の小事業を4期に分ける。</li><li>ODA借款は約8.16億ドルを予定しており、確定した融資額ではない。</li><li>2011〜2020年のADBの優遇ODAは約4.3億ドルで、今回の予定額はその約2倍にあたるとコイ氏は述べた。</li><li>ADBは、政府保証のない融資についても協議に応じる用意があるとした。</li></ul>",
+  "bodyHtml": "<h3>覚書の中身：10事業を4期に分ける</h3><p>ベトナムの商工省系紙コントゥオン（Báo Công Thương）と建設省系紙サイズン（Báo Xây dựng）によると、EVNNPTとADBは12月4日にハノイで、送電網の開発・近代化に関する覚書（MOU）に署名した。署名したのは、EVNNPTのホアン・スアン・コイ総経理代行と、ADBのスコット・ロバーツ・ベトナム・カントリーディレクターである。</p><p>対象は10の小事業で、4つの期に分ける。第1期は500kVビンディン〜クロンブク線。第2期は500kVソンラ1変電所と接続線、ソンラ1〜ソンタイ線。第3期は500kVハイフォン2、ナムハノイ、バクザンの各変電所など5件。第4期は500kVイエンテー変電所と接続する220kV線、イエンテー〜タイグエン線である。ODA借款は約8.16億ドル（円換算は1ドル＝約160円の概算で約1,300億円）を予定するが、借款の金利や期間、各期の金額は、いずれの記事にも書かれていない。</p><h3>背景：個別借款から長期プログラムへ</h3><p>コイ氏は、今回の予定額が2011〜2020年のADBのODA（約4.3億ドル、約690億円）のほぼ2倍の規模だと説明した。</p><p>協力は資金面にとどまらない。両紙によると、高圧直流送電（HVDC）、建築情報モデリング（BIM）、デジタルツイン、人工知能（AI）などの技術や経験の共有も含む。ロバーツ氏は、政府保証のない融資の可能性についても協議に応じる考えを示した。</p><h3>日系企業への影響と今後の注目点</h3><p>ベトナムでは、電力需要の増加に対応して、送電網の増強が課題になっているとみられる。500kVの送電線や変電所の整備は、現地で工場を稼働させる日系メーカーにとって、電力供給の安定につながる基盤だ。送電機器や変電設備の調達に、日本企業が関わる余地があるかどうかは、出典からは確認できない。</p><p>今回の約8.16億ドルは「予定」の数字で、ADB理事会の承認や融資契約の署名の時期は示されていない。事業が計画どおり進むかどうかは、今後の手続きの進み具合を見る必要がある。</p>",
+  "dataFigure": "8.16億ドル",
+  "dataLabel": "ADBが予定する送電10事業向けのODA借款（約1,300億円）",
+  "dataSource": "コントゥオン紙、2026年12月4日",
+  "chart": {
+    "bars": [
+      {
+        "label": "11〜20年",
+        "value": 4.3,
+        "display": "4.3億ドル"
+      },
+      {
+        "label": "今回予定",
+        "value": 8.16,
+        "display": "8.16億ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Báo Công Thương",
+      "title": "EVNNPT và ADB ký kết Biên bản ghi nhớ hợp tác phát triển, hiện đại hóa lưới truyền tải điện",
+      "url": "https://congthuong.vn/evnnpt-va-adb-ky-ket-bien-ban-ghi-nho-hop-tac-phat-trien-hien-dai-hoa-luoi-truyen-tai-dien-483853.html",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Báo Xây dựng",
+      "title": "ADB dự kiến thu xếp 816 triệu USD vốn vay cho 10 dự án truyền tải điện Việt Nam",
+      "url": "https://baoxaydung.vn/adb-du-kien-thu-xep-816-trieu-usd-von-vay-cho-10-du-an-truyen-tai-dien-viet-nam-192261205095459476.htm",
+      "date": "2026-12-05"
+    }
+  ],
+  "seoTitle": "EVNNPTとADB、送電網で覚書 借款8.16億ドル",
+  "seoDescription": "ベトナム国家送電公社EVNNPTとADBが12月4日、送電網の近代化で覚書に署名。500kVの10事業を4期に分け、ODA借款は約8.16億ドルを予定する。HVDCやAIの技術協力も含む。",
+  "tags": [
+    "EVNNPT",
+    "ADB",
+    "アジア開発銀行",
+    "送電網",
+    "500kV",
+    "ODA",
+    "ベトナム電力"
+  ],
+  "publishAt": "2026-12-06T12:00:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-evnnpt-adb-mou-dec-4-2026-transmission-oda-816-million-usd.png"
+}

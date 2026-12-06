@@ -1,7 +1,573 @@
 {
-  "generatedAt": "2026-12-06T08:18:57+09:00",
+  "generatedAt": "2026-12-06T10:33:01+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-security-bank-nearly-p400-billion-renewable-financing-6-23gw",
+      "title": "セキュリティバンク、再エネ向けに約4,000億ペソを動員 揚水発電に1,516億ペソのグリーンローン",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "lead": "フィリピンのセキュリティバンク（Security Bank）は、再生可能エネルギー事業向けに約4,000億ペソ（約1兆円）の資金を動員したと報じられた。2025年から2026年6月までに、太陽光・風力・水力で計6.23ギガワット超を支えるローン9件を取りまとめた。",
+      "summaryHtml": "<ul><li>投資銀行部門のセキュリティバンク・キャピタルは、2025年から2026年6月までにプロジェクトファイナンスのローン9件を取りまとめた。</li><li>対象は太陽光・風力・水力の計6.23ギガワット超で、動員額は約4,000億ペソ。</li><li>アフナン・パワー（Ahunan Power）向けには、1,516億ペソのシンジケート・グリーンローンを組んだ。ラグナ州パキルの出力1,400メガワットの揚水発電の資金の一部にあたる。</li><li>メラルコ・テラ・ソーラー（Meralco Terra Solar）向けには、1,500億ペソのタームローンを共同で手配した。</li><li>エネルギー省は、必要なエネルギー投資を1,530億ドルと推計している。</li></ul>",
+      "bodyHtml": "<h3>取りまとめの実績：9件、6.23ギガワット超</h3><p>フィリピンの日刊紙フィリピン・スター（The Philippine Star）が12月5日に伝えたところでは、セキュリティバンクは投資銀行部門のセキュリティバンク・キャピタルを通じて、2025年から2026年6月までにプロジェクトファイナンスのローン9件を取りまとめた。対象は太陽光、風力、水力の計6.23ギガワット超で、動員した資金は約4,000億ペソ（円換算は1ペソ＝約2.5円の概算で約1兆円）にのぼる。記事は、プロジェクトファイナンスを、事業の収入を返済の裏づけにして大規模インフラの資金を調達する手法だと説明している。</p><p>社長兼最高経営責任者（CEO）のビクター・リー（Victor Lee）氏は、持続可能な影響は同行の長期戦略の一部だと述べた。</p><h3>大型案件：揚水発電と太陽光・蓄電</h3><p>最大の案件は、アフナン・パワー向けの1,516億ペソ（約3,790億円）のシンジケート・グリーンローンで、ラグナ州パキルの出力1,400メガワットの揚水発電事業の資金の一部にあたる。もう1件は、メラルコ・テラ・ソーラー向けの1,500億ペソ（約3,750億円）のタームローンの共同手配で、ピーク時3,500メガワットの太陽光と、4,500メガワット時の蓄電を組み合わせる事業である。</p><p>パキルの揚水発電については、フィリピン・スターが3月13日に、プライム・インフラストラクチャー・キャピタル（Prime Infrastructure Capital）がラグナ州とリサール州の水力2事業向けに、地元と外国の貸し手から2,734.7億ペソ（約6,840億円）の資金を確保したと伝えている。うち2,148.7億ペソ（約5,370億円）のシンジケートローンはグリーンローンで、セキュリティバンクも貸し手に名を連ねる。586億ペソ（約1,470億円）の二通貨のクレジット枠には、三菱UFJ銀行、みずほ銀行、三井住友銀行が加わった。完工は2030年を見込む。ただし、この3月のローンとアフナン向けの1,516億ペソが同じ融資かどうかは、出典からは確認できない。</p><h3>背景と日系企業への影響</h3><p>エネルギー省（DOE）は、フィリピンに必要なエネルギー投資を1,530億ドル（約24.5兆円）と推計し、うち再生可能エネルギーが943億ドル（約15.1兆円）にのぼるとしている。円換算は1ドル＝約160円の概算による。巨額の資金需要に対し、国内銀行がシンジケートローンを組む動きが続いている。</p><p>日本のメガバンクが貸し手に入る案件があることは、日系金融機関にとって、フィリピンの再エネ・蓄電事業に関わる接点になる。ただし、約4,000億ペソの内訳は、記事に示された大型案件以外は確認できない。事業が計画どおり完工するかは、今後の進捗を見る必要がある。</p>",
+      "dataFigure": "約4,000億ペソ",
+      "dataLabel": "セキュリティバンクが動員した再エネ向け資金（約1兆円）",
+      "dataSource": "The Philippine Star、2026年12月5日",
+      "chart": {
+        "bars": [
+          {
+            "label": "揚水発電",
+            "value": 151.6,
+            "display": "1,516億ペソ"
+          },
+          {
+            "label": "太陽光",
+            "value": 150,
+            "display": "1,500億ペソ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Security Bank arranges P400 billion renewable energy financing",
+          "url": "https://www.philstar.com/business/2026/12/05/2574634/security-bank-arranges-p400-billion-renewable-energy-financing",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Prime Infrastructure secures P273.5 billion financing for hydro projects",
+          "url": "https://www.philstar.com/business/2026/03/13/2513837/prime-infrastructure-secures-p2735-billion-financing-hydro-projects",
+          "date": "2026-03-13"
+        }
+      ],
+      "seoTitle": "セキュリティバンク、再エネ向け約4,000億ペソ",
+      "seoDescription": "フィリピンのセキュリティバンクが、2025年〜2026年6月に再エネ向けプロジェクトファイナンス9件、約4,000億ペソを動員。パキル揚水発電に1,516億ペソのグリーンローン。",
+      "tags": [
+        "セキュリティバンク",
+        "Security Bank",
+        "揚水発電",
+        "メラルコ・テラ・ソーラー",
+        "グリーンローン",
+        "プロジェクトファイナンス",
+        "パキル"
+      ],
+      "publishAt": "2026-12-06T12:40:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-security-bank-nearly-p400-billion-renewable-financing-6-23gw.png"
+    },
+    {
+      "slug": "indonesia-danantara-idcx-commodities-exchange-19-institutions-mou-jan-2027",
+      "title": "ダナンタラ、戦略鉱物・商品取引所IDCXで19機関と覚書 2027年1月1日に開業予定",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "lead": "インドネシアの政府系ファンド、ダナンタラ（Danantara）傘下のダナンタラ・インベストメント・マネジメント（DIM）は12月3日、戦略鉱物・商品取引所「IDCX」の整備に向け、国内外の19機関と覚書を結んだ。取引所は2027年1月1日に営業を始める予定だ。",
+      "summaryHtml": "<ul><li>DIMは、バリ島で開いたNew Asia Forumで、国内外19機関と覚書を結んだ。法的拘束力はない。</li><li>対象は、戦略鉱物・商品取引所（BMKS、別名IDCX）で、2027年1月1日に営業開始を予定している。</li><li>参加機関には、国際的な商品トレーダー、国営銀行、国営企業、商品生産者、物流・市場インフラ事業者が含まれる。</li><li>設立の根拠は、2023年法律第4号の第132A条（2026年法律第4号で改正）。</li><li>DIMの幹部は、流動性があり、透明で公正、統治の整った商品市場をつくりたいと述べた。</li></ul>",
+      "bodyHtml": "<h3>覚書の内容：19機関、拘束力なし</h3><p>インドネシアの経済紙コンタン（Kontan）によると、DIMは12月3日、バリ島で開いたNew Asia Forum 2026の場で、国内外19機関と覚書（MOU）に署名した。対象は、戦略鉱物・商品取引所（Bursa Mineral dan Komoditas Strategis、BMKS）、別名インドネシア商品取引所（Indonesia Commodities Exchange、IDCX）の整備である。</p><p>覚書は法的拘束力がなく、確定した契約に向けた協議の土台と位置づけられている。各機関は参加の機会を探り、取引所の会員資格や支援サービス、技術・インフラの強化、規則や運営手順づくりの支援、人材の提供などの形での協力を協議する。次の段取りは、法令、社内承認、デューデリジェンス（資産査定）に従って進む。</p><h3>参加機関と設立の根拠</h3><p>金融ニュースサイトのディールストリートアジア（DealStreetAsia）は、参加機関として、アグリナス・パルマ・ヌサンタラ（Agrinas Palma Nusantara）、アネカ・タンバン（Antam）、国営銀行のBNI・BRI・BSI、ブキット・アサム（Bukit Asam）、DBS、フリーポート・インドネシア（Freeport Indonesia）、グレンコア（Glencore）、ID Survey、インドネシア先物清算機関、MIND ID、ペリンドー（Pelindo）などを挙げている。DealStreetAsiaはこの記事で、署名の日を「木曜日」と書いており、12月3日と整合する。</p><p>取引所は、金融セクター開発・強化法（2023年法律第4号）の第132A条に基づいて設立される。同法は2026年法律第4号で改正されている。DIMのジャマル・アッタミミ（Djamal Attamimi）氏は、流動性があり、透明で公正、統治の整った商品市場を求めていると述べた。開業前に、DIMは参加機関と関係当局とともに、システム、規則、運営手順を整える。</p><h3>日系企業への影響と今後の注目点</h3><p>インドネシアで鉱物や資源関連の調達・販売に関わる日系企業にとって、国内に商品取引所ができれば、価格の指標や取引の透明性が変わる可能性があるが、どの商品をどのような形で取引するのか、外国企業が参加できるのかは、開いた記事には書かれていない。</p><p>開業まで4週間を切っているが、覚書は拘束力のない段階で、参加機関の確定や規則の細目は今後の課題だ。2027年1月1日の営業開始が予定どおり実現するかどうかは、関係当局の発表を待つ必要がある。</p>",
+      "dataFigure": "19機関",
+      "dataLabel": "DIMがIDCX整備で覚書を結んだ機関数（拘束力なし）",
+      "dataSource": "Kontan、2026年12月3日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Danantara Gandeng 19 Institusi Kembangkan Bursa Mineral dan Komoditas Strategis",
+          "url": "https://industri.kontan.co.id/news/danantara-gandeng-19-institusi-kembangkan-bursa-mineral-dan-komoditas-strategis",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "DealStreetAsia",
+          "title": "Danantara unveils $194b project pipeline at first annual summit",
+          "url": "https://www.dealstreetasia.com/?p=503089",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "ダナンタラ、IDCXで19機関と覚書",
+      "seoDescription": "ダナンタラ傘下のDIMは12月3日、戦略鉱物・商品取引所IDCXの整備で国内外19機関と覚書を締結。法的拘束力はなく、取引所は2027年1月1日に営業開始の予定。",
+      "tags": [
+        "ダナンタラ",
+        "IDCX",
+        "商品取引所",
+        "DIM",
+        "New Asia Forum",
+        "インドネシア",
+        "鉱物"
+      ],
+      "publishAt": "2026-12-06T12:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-danantara-idcx-commodities-exchange-19-institutions-mou-jan-2027.png"
+    },
+    {
+      "slug": "malaysia-kk-mart-ipo-oversubscribed-11-33-times-final-price-53-sen",
+      "title": "マレーシアのKKマート、公募は11.33倍の応募 最終価格53センに下げ12月15日上場",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "lead": "マレーシアのコンビニ運営会社KKマート（KK Mart）の新規株式公開（IPO）で、国民向け公募枠に11.33倍の応募が集まった。最終価格は目安の55センから53センに下げ、調達額は4億4,520万リンギ（約173億円）。12月15日にブルサ・マレーシアのメインマーケットに上場する。",
+      "summaryHtml": "<ul><li>国民向け公募枠は11.33倍の応募超過。申込は18,772件、計8億6,310万株だった。</li><li>最終価格は1株53セン。個人向けの目安価格55センから約3.6%下げた。</li><li>調達総額は4億4,520万リンギ（約173億円）で、当初想定の4億6,200万リンギ（約179億円）より少ない。</li><li>上場時の時価総額は18.6億リンギ（約722億円）。2026年6月期の純利益は1億250万リンギ、売上高は17.7億リンギ。</li><li>店舗は1,100超で、2028年6月末までに約1,500店を目標とする。</li></ul>",
+      "bodyHtml": "<h3>IPOの結果：価格は引き下げ、応募は大幅超過</h3><p>マレーシアの経済紙ジ・エッジ（The Edge Malaysia）が12月4日に伝えたところでは、KKマートの個人向けの最終価格は、目安の55センから53センに引き下げられた。国民向け公募は11.33倍の応募超過で、申込は18,772件、8億6,310万株だった。同社は12月15日にブルサ・マレーシアのメインマーケットに上場する。</p><p>公募は新株2億1,000万株と、既存株最大6億3,000万株の売り出しからなる。調達総額は4億4,520万リンギ（約173億円）で、当初想定の4億6,200万リンギから減った。うちKKマート自身に入るのは1億1,130万リンギ（約43億円）で、差し引きの約3億3,390万リンギは既存株主に渡る。売り出す株主は、創業者のダトゥ・スリ・チャイ・キー・カン（Datuk Seri Chai Kee Kan）夫妻の私的な投資会社と、ダイモン・アジア・プライベート・エクイティ（Dymon Asia Private Equity）である。上場時の時価総額は18.6億リンギ（約722億円）、実績の株価収益率（PER）は18.1倍となる。円換算は1リンギ＝約38.8円の概算による。</p><h3>事業の姿：1,100店超、2028年に1,500店を目標</h3><p>KKマートは、1,100店超のコンビニを運営する。2026年6月期は、売上高17.7億リンギ（約687億円）に対し、純利益は1億250万リンギ（約40億円）だった。2028年6月30日までに全国で約1,500店に増やす計画で、2027年6月までにトレンガヌ、クランタン、ペルリス、サバの4地域に新たに進出する。</p><p>目論見書段階の11月26日の報道（マレーシアの通信社ベルナマ配信、ザ・スター掲載）によると、新株分の調達額の使途は、新規出店に2,500万リンギ（21.7%）、物流センターの拡充に4,840万リンギ（41.9%）、デジタル投資に2,800万リンギ（24.2%）、上場費用に1,410万リンギ（12.2%）だった。この内訳は価格が確定する前の計画で、最終価格に伴い調達額が変わったため、今後の開示で確認する必要がある。ジョホール州スナイには、南部の物流センターを2027年上半期に稼働させる予定とされる。</p><h3>日系企業への影響と今後の注目点</h3><p>マレーシアで食品や飲料、日用品を販売する日系メーカーにとって、コンビニの出店が地方に広がれば、販路や物流の見直しにつながる可能性がある。KKマートが上場資金で物流拠点と出店を拡大する計画の具体的な影響は、出典には示されていない。</p><p>上場後の株価や取引は、12月15日以降にならないと分からない。価格を下げた点は、需給や評価に対する投資家の見方を映した可能性があるが、理由は出典に書かれていない。本稿は特定の銘柄の売買を勧めるものではない。</p>",
+      "dataFigure": "11.33倍",
+      "dataLabel": "KKマートの国民向け公募の応募倍率",
+      "dataSource": "The Edge Malaysia、2026年12月4日",
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "KK Mart's IPO oversubscribed by 11.33 times, final price lowered to 53 sen",
+          "url": "https://theedgemalaysia.com/node/828533",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "The Star（Bernama配信）",
+          "title": "Main Market-bound KK Mart aims to raise RM115.5mil from IPO",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/26/main-market-bound-kk-mart-aims-to-raise-rm1155mil-from-ipo",
+          "date": "2026-11-26"
+        }
+      ],
+      "seoTitle": "KKマートIPO、公募11.33倍 最終価格53セン",
+      "seoDescription": "マレーシアのコンビニ大手KKマートのIPOで、国民向け公募は11.33倍の応募超過。最終価格は53セン、調達額は4億4,520万リンギ。12月15日にブルサ・マレーシアへ上場する。",
+      "tags": [
+        "KKマート",
+        "KK Mart",
+        "IPO",
+        "ブルサ・マレーシア",
+        "コンビニ",
+        "メインマーケット",
+        "マレーシア小売"
+      ],
+      "publishAt": "2026-12-06T12:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-kk-mart-ipo-oversubscribed-11-33-times-final-price-53-sen.png"
+    },
+    {
+      "slug": "thailand-groreit-completes-royal-orchid-sheraton-sale-5-3-billion-baht",
+      "title": "タイのGROREIT、ロイヤルオーキッド・シェラトンを53億バーツで売却完了 信託の清算へ",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "lead": "タイの不動産投資信託GROREITは12月3日、バンコクのホテル「ロイヤルオーキッド・シェラトン」の売却を53億バーツ（約250億円）で完了したとタイ証券取引所（SET）に通知した。売却をめぐっては、買い戻し権を主張するROHとの争いが法廷で続いている。",
+      "summaryHtml": "<ul><li>GROREITは、ロイヤルオーキッド・シェラトン・ホテル＆タワーズをオーキッド・ホスピタリティ（Orchid Hospitality）に53億バーツで売却した。</li><li>所有権の移転は12月3日にバンコク土地局で登記された。</li><li>売却代金で、政府貯蓄銀行（Government Savings Bank）からの借入と未払い利息を全額返済する。</li><li>今後は資本の払い戻しと配当を行ったうえで、信託の解散・清算に進む。</li><li>ROHは契約上の買い戻し権は有効だと主張しており、争いは続いている。</li></ul>",
+      "bodyHtml": "<h3>売却の完了：53億バーツで登記も済む</h3><p>タイの英字紙ネーション（The Nation）によると、GROREITの運用会社ワン・アセット・マネジメント（One Asset Management、ONEAM）は12月3日（木）、シェラトンの売却完了をSETに通知した。買い手はオーキッド・ホスピタリティ・カンパニー・リミテッドで、売却額は53億バーツ。所有権移転は同日、バンコク土地局で登記された。円換算は1バーツ＝約4.7円の概算による。</p><p>売却代金の一部は、政府貯蓄銀行からの借入残高と未払い利息の全額返済に充てる。借入額は、開いた記事には書かれていない。記事によると、その後は資本の払い戻しと配当で受益者に還元し、信託を解散・清算する。1口あたりの金額は示されていない。</p><h3>背景：買い戻しをめぐる争い</h3><p>ネーションによると、ホテルを売却して賃借していたROHには、2026年7月14日までに48億7,300万バーツ（約229億円）で買い戻す契約上の権利があった。今回の売却額はこれより約4億2,700万バーツ（約20億円）高い。ROHは期限内に買い戻しを完了できず、買い戻し権の扱いをめぐって争いになった。ROHは、契約上の買い戻し権は有効だと主張している。</p><p>GROREITの受益者の97%超は、オーキッド・ホスピタリティへの売却に賛成した。11月9日にはバンコク南部民事裁判所が、売却を止める条件付きの仮の保護命令をROHに認めた。しかし、延長の3回目（2027年1月15日まで）は却下され、12月1日が最終期限となった。別のSET開示によれば、保護命令の失効は、本訴訟の手続きや買い戻し権についての判断を意味しないという。</p><h3>今後の注目点：訴訟の行方と日系企業への示唆</h3><p>訴訟の結論は出ておらず、売却の有効性や買い戻し権の有無について、裁判所がどう判断するかは、現時点では確認できない。双方の主張は、それぞれの立場からのものとして読む必要がある。</p><p>バンコクのホテル資産の取引は、タイへの投資や進出を検討する日系の不動産・ホテル関連企業にとって、価格形成や法的リスクを知る材料になる。売却額が買い戻し価格を上回った点は、ホテル資産への買い手の需要を示す可能性があるが、市況全体を判断するには追加の取引事例が必要だ。</p>",
+      "dataFigure": "53億バーツ",
+      "dataLabel": "GROREITによるホテル売却額（約250億円）",
+      "dataSource": "The Nation、2026年12月4日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "GROREIT completes 5.3-billion-baht sale of Royal Orchid Sheraton, prepares to return capital",
+          "url": "https://www.nationthailand.com/business/property/40074249",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Kaohoon International",
+          "title": "GROREIT Completes THB5.3 Billion Sale of Royal Orchid Sheraton Hotel",
+          "url": "https://www.kaohooninternational.com/?p=596049",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "GROREIT、シェラトン売却完了 53億バーツ",
+      "seoDescription": "タイのGROREITがロイヤルオーキッド・シェラトンを53億バーツで売却完了と12月3日に通知。借入を全額返済し、信託の清算へ進む。買い戻し権をめぐる訴訟は続く。",
+      "tags": [
+        "GROREIT",
+        "ロイヤルオーキッド・シェラトン",
+        "ONEAM",
+        "オーキッド・ホスピタリティ",
+        "ROH",
+        "バンコク",
+        "ホテル売却"
+      ],
+      "publishAt": "2026-12-06T12:10:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-groreit-completes-royal-orchid-sheraton-sale-5-3-billion-baht.png"
+    },
+    {
+      "slug": "vietnam-evnnpt-adb-mou-dec-4-2026-transmission-oda-816-million-usd",
+      "title": "ベトナム送電公社EVNNPT、ADBと覚書 送電網の近代化で約8.16億ドルの借款を予定",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "lead": "ベトナム国家送電公社（EVNNPT）とアジア開発銀行（ADB）は12月4日、ハノイで送電網の開発と近代化に関する覚書に署名した。10の事業を4期に分け、ODA借款は約8.16億ドル（約1,300億円）を予定する。",
+      "summaryHtml": "<ul><li>EVNNPTのホアン・スアン・コイ（Hoàng Xuân Khôi）総経理代行とADBのスコット・ロバーツ（Scott Roberts）ベトナム・カントリーディレクターが覚書に署名した。</li><li>対象は主に500キロボルト（kV）の送電線と変電所で、10の小事業を4期に分ける。</li><li>ODA借款は約8.16億ドルを予定しており、確定した融資額ではない。</li><li>2011〜2020年のADBの優遇ODAは約4.3億ドルで、今回の予定額はその約2倍にあたるとコイ氏は述べた。</li><li>ADBは、政府保証のない融資についても協議に応じる用意があるとした。</li></ul>",
+      "bodyHtml": "<h3>覚書の中身：10事業を4期に分ける</h3><p>ベトナムの商工省系紙コントゥオン（Báo Công Thương）と建設省系紙サイズン（Báo Xây dựng）によると、EVNNPTとADBは12月4日にハノイで、送電網の開発・近代化に関する覚書（MOU）に署名した。署名したのは、EVNNPTのホアン・スアン・コイ総経理代行と、ADBのスコット・ロバーツ・ベトナム・カントリーディレクターである。</p><p>対象は10の小事業で、4つの期に分ける。第1期は500kVビンディン〜クロンブク線。第2期は500kVソンラ1変電所と接続線、ソンラ1〜ソンタイ線。第3期は500kVハイフォン2、ナムハノイ、バクザンの各変電所など5件。第4期は500kVイエンテー変電所と接続する220kV線、イエンテー〜タイグエン線である。ODA借款は約8.16億ドル（円換算は1ドル＝約160円の概算で約1,300億円）を予定するが、借款の金利や期間、各期の金額は、いずれの記事にも書かれていない。</p><h3>背景：個別借款から長期プログラムへ</h3><p>コイ氏は、今回の予定額が2011〜2020年のADBのODA（約4.3億ドル、約690億円）のほぼ2倍の規模だと説明した。</p><p>協力は資金面にとどまらない。両紙によると、高圧直流送電（HVDC）、建築情報モデリング（BIM）、デジタルツイン、人工知能（AI）などの技術や経験の共有も含む。ロバーツ氏は、政府保証のない融資の可能性についても協議に応じる考えを示した。</p><h3>日系企業への影響と今後の注目点</h3><p>ベトナムでは、電力需要の増加に対応して、送電網の増強が課題になっているとみられる。500kVの送電線や変電所の整備は、現地で工場を稼働させる日系メーカーにとって、電力供給の安定につながる基盤だ。送電機器や変電設備の調達に、日本企業が関わる余地があるかどうかは、出典からは確認できない。</p><p>今回の約8.16億ドルは「予定」の数字で、ADB理事会の承認や融資契約の署名の時期は示されていない。事業が計画どおり進むかどうかは、今後の手続きの進み具合を見る必要がある。</p>",
+      "dataFigure": "8.16億ドル",
+      "dataLabel": "ADBが予定する送電10事業向けのODA借款（約1,300億円）",
+      "dataSource": "コントゥオン紙、2026年12月4日",
+      "chart": {
+        "bars": [
+          {
+            "label": "11〜20年",
+            "value": 4.3,
+            "display": "4.3億ドル"
+          },
+          {
+            "label": "今回予定",
+            "value": 8.16,
+            "display": "8.16億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Báo Công Thương",
+          "title": "EVNNPT và ADB ký kết Biên bản ghi nhớ hợp tác phát triển, hiện đại hóa lưới truyền tải điện",
+          "url": "https://congthuong.vn/evnnpt-va-adb-ky-ket-bien-ban-ghi-nho-hop-tac-phat-trien-hien-dai-hoa-luoi-truyen-tai-dien-483853.html",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Báo Xây dựng",
+          "title": "ADB dự kiến thu xếp 816 triệu USD vốn vay cho 10 dự án truyền tải điện Việt Nam",
+          "url": "https://baoxaydung.vn/adb-du-kien-thu-xep-816-trieu-usd-von-vay-cho-10-du-an-truyen-tai-dien-viet-nam-192261205095459476.htm",
+          "date": "2026-12-05"
+        }
+      ],
+      "seoTitle": "EVNNPTとADB、送電網で覚書 借款8.16億ドル",
+      "seoDescription": "ベトナム国家送電公社EVNNPTとADBが12月4日、送電網の近代化で覚書に署名。500kVの10事業を4期に分け、ODA借款は約8.16億ドルを予定する。HVDCやAIの技術協力も含む。",
+      "tags": [
+        "EVNNPT",
+        "ADB",
+        "アジア開発銀行",
+        "送電網",
+        "500kV",
+        "ODA",
+        "ベトナム電力"
+      ],
+      "publishAt": "2026-12-06T12:00:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-evnnpt-adb-mou-dec-4-2026-transmission-oda-816-million-usd.png"
+    },
+    {
+      "slug": "philippines-7-eleven-5000th-store-lapu-lapu-cebu-psc-dec-2026",
+      "title": "フィリピンのセブン-イレブン、5,000店を達成 セブ島に初の太陽光・EV充電付き店舗",
+      "country": "フィリピン",
+      "category": "消費・小売",
+      "lead": "フィリピンでセブン-イレブンを運営するフィリピン・セブン（Philippine Seven Corp.、PSC）は、国内5,000店目をセブ州ラプラプ市に開いた。1984年の1号店から42年で、ルソン島の外で節目の店を開くのは初めてという。",
+      "summaryHtml": "<ul><li>PSCは5,000店目の「7-Eleven Legacy 5000」を、セブ州ラプラプ市に開いた。</li><li>1号店は1984年、4,000店目は2024年にパサイで開いた。</li><li>新店舗は、ビサヤ地方初の太陽光発電のセブン-イレブンで、同地方で初のEV充電器を備え、セブ初の上位カフェ業態も入る。</li><li>ジョセ・ビクトル・パテルノ（Jose Victor Paterno）会長は、ルソン島の外で節目を祝うのは初めてだと述べた。</li><li>6月末の店舗数は4,650店で、2027年は約600店の出店もありうるが、経済情勢次第とされる。</li></ul>",
+      "bodyHtml": "<h3>5,000店目はセブ島に：環境配慮型の店舗</h3><p>フィリピンの経済紙フィリピン・スター（The Philippine Star）が12月5日に伝えたところでは、国内で独占ライセンスを持つPSCが、「7-Eleven Legacy 5000」の名で5,000店目をセブ州ラプラプ市に開いた。1号店は1984年にエドサ通りとカミアス通りの角に開き、4,000店目は2024年にパサイで開いた。</p><p>5,000店目は、ビサヤ地方初の太陽光発電を使うセブン-イレブンで、同地方のセブン-イレブンとして初めてEV（電気自動車）の充電器を備える。セブでは初の上位カフェ業態「Cafe Reserve」も入る。太陽光パネルと雨水タンクで環境負荷を減らすという。パテルノ会長は、500店に届くまでに25年かかったと振り返り、ルソン島の外で節目を祝うのは初めてだと述べた。今後はビサヤとミンダナオの拡大に力を入れる方針だ。</p><h3>業績と出店計画：2027年は約600店の可能性</h3><p>フィリピンの日刊紙インクワイアラー（Philippine Daily Inquirer）は、5,000店目の開店を12月3日に予定していると伝えていた。同紙によると、PSCの6月末の店舗数は4,650店で、5,000店とは約350店の差があった。2026年上期の純利益は3.8%増の18.4億ペソ（約46億円）、全店売上は15.1%増だった。円換算は1ペソ＝約2.5円の概算による。</p><p>出店のペースについて、パテルノ会長は2027年に約600店を新たに開く可能性があるとしつつ、最終的な数は経済情勢によると述べた。フィリピンのメディアのコンテキスト（Context.ph）は9月3日に、2026年は500店超の新規出店を目標にしていると報じている。西ミンダナオのサンボアンガ市などにも広げる考えだ。</p><p>事業環境では、中東危機に伴う燃料、人件費、光熱費の上昇が経済面の圧力になっている。会長は、小型・低価格の業態（ハードディスカウンター）とは商品の重なりが少なく、あまり心配していないという趣旨の見方を示した。</p><h3>日系企業への影響と今後の注目点</h3><p>フィリピン市場では、コンビニの出店が地方に広がれば、日系の食品、飲料、日用品メーカーにとって、販路の拡大や物流の整備が課題になるとみられる。</p><p>今回の5,000店という数字は、会社が示した節目の達成であり、2027年の出店計画は景気次第とされる。人件費と光熱費の上昇が採算にどう響くかは、今後の決算で確認される。</p>",
+      "dataFigure": "5,000店",
+      "dataLabel": "フィリピンのセブン-イレブン店舗数（5,000店目を開業）",
+      "dataSource": "The Philippine Star、2026年12月5日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2024年",
+            "value": 4000,
+            "display": "4,000店"
+          },
+          {
+            "label": "26年6月末",
+            "value": 4650,
+            "display": "4,650店"
+          },
+          {
+            "label": "今回",
+            "value": 5000,
+            "display": "5,000店"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "7-Eleven hits 5,000-store milestone in Philippines",
+          "url": "https://www.philstar.com/business/2026/12/05/2574636/7-eleven-hits-5000-store-milestone-philippines",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "7-Eleven to open 5,000th PH store in Cebu",
+          "url": "https://business.inquirer.net/609092/7-eleven-to-open-5000th-ph-store-in-cebu",
+          "date": "2026年12月3日の開店予定を報じた記事（日付はページに明記なし）"
+        },
+        {
+          "name": "Context.ph",
+          "title": "7-Eleven targets 5,000 stores, shrugs off discounters",
+          "url": "https://context.ph/2026/09/03/7-eleven-targets-5000-stores-shrugs-off-discounters/",
+          "date": "2026-09-03"
+        }
+      ],
+      "seoTitle": "フィリピンのセブン-イレブン、5,000店を達成",
+      "seoDescription": "フィリピン・セブン（PSC）が国内5,000店目をセブ州ラプラプ市に開業。ビサヤ初の太陽光・EV充電付き店舗で、ルソン島外での節目は初。2027年は約600店の出店もありうる。",
+      "tags": [
+        "セブン-イレブン",
+        "フィリピン・セブン",
+        "PSC",
+        "ジョセ・ビクトル・パテルノ",
+        "セブ",
+        "コンビニ",
+        "ラプラプ"
+      ],
+      "publishAt": "2026-12-06T11:50:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-7-eleven-5000th-store-lapu-lapu-cebu-psc-dec-2026.png"
+    },
+    {
+      "slug": "malaysia-singapore-retreat-js-sez-rm88-83-billion-rts-link-february-2027",
+      "title": "JS-SEZの承認投資は888.3億リンギ RTSリンクは2027年2月開業の見通し 両国首脳会談",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "lead": "マレーシアとシンガポールの首脳会談で、ジョホール・シンガポール経済特区（JS-SEZ）の承認投資額が888.3億リンギ（約3.4兆円）に上ると確認された。ジョホールバルとシンガポールを結ぶRTSリンクは、2027年2月の旅客開始を見込む。",
+      "summaryHtml": "<ul><li>共同声明によると、JS-SEZの承認投資額は2025年1月〜2026年6月で888.3億リンギ。うち403億リンギ（約45%）が実施済み。</li><li>承認案件に関わる潜在的な雇用は2万8,755人で、うち実施済み案件に関わる雇用は1万2,796人。</li><li>両首脳は、JS-SEZの基本計画（Blueprint）の公表を待つとした。公表時期は出典に示されていない。</li><li>RTSリンクの運営会社は、旅客サービスの開始を2027年2月と見込む。従来の目標は2026年末だった。</li><li>越境タクシーの台数枠は、各国300台から500台に増え、11月16日に発効した。</li></ul>",
+      "bodyHtml": "<h3>JS-SEZ：承認額は888.3億リンギ、実施は45%</h3><p>シンガポール外務省が12月5日に公表した共同声明によると、JS-SEZは2025年1月から2026年6月までに、マレーシア投資開発庁（MIDA）の所管で888.3億リンギ（約3.4兆円）の承認投資を記録した。このうち403億リンギ（約1.6兆円）、約45%が実施済みだという。円換算は1リンギ＝約38.8円の概算による。</p><p>承認案件がもたらす潜在的な雇用は2万8,755人で、実施済み案件に関わる雇用は1万2,796人とされる。マレーシアの通信社ベルナマ配信のマレーメールの記事は、特区の当初目標が5年で50案件、10年で100案件、5年で熟練雇用2万人だったと伝えている。</p><p>両首脳は、長期ビジョンと実施計画をまとめるJS-SEZの基本計画の公表を待つ姿勢を示した。本紙は11月29日に、公表が2027年初めに延びる見通しだと報じており、今回の声明にも具体的な時期は書かれていない。</p><h3>RTSリンク：2027年2月の旅客開始を見込む</h3><p>ジョホールバルとシンガポールを結ぶ越境鉄道RTSリンクについて、共同声明は、運営会社RTSオペレーションズ（RTS Operations）が旅客サービスの開始を2027年2月と見込んでいると記した。両国のインフラ工事は実質的に完了し、残るのは試験と試運転だという。</p><p>マレーメールによると、従来は2026年末の開始を目標にしていた。路線は全長4キロで、所要時間は約5分。ピーク時は各方向で1時間に最大1万人を運べる。</p><p>人の往来では、越境タクシーの台数枠が各国300台から500台に増え、2026年11月16日に発効している。</p><h3>日系企業への影響と今後の注目点</h3><p>JS-SEZに進出している、あるいは検討している日系の製造業や物流企業にとっては、承認から実施までの進み具合と、基本計画で示される優遇策や分野の絞り込みが判断材料になる。実施済みが約45%にとどまることは、承認と実際の投資の間に時間差があることを示す。</p><p>RTSリンクの開業は、ジョホール側に拠点を置き、シンガポールの顧客や人材と行き来する企業の通勤・出張の手段を変える可能性がある。ただし、開業は試験・試運転の完了が条件で、時期は変わりうる。基本計画の公表時期とともに、今後の発表を注視する必要がある。</p>",
+      "dataFigure": "888.3億リンギ",
+      "dataLabel": "JS-SEZの承認投資額（2025年1月〜2026年6月、約3.4兆円）",
+      "dataSource": "シンガポール外務省の共同声明、2026年12月5日",
+      "chart": {
+        "bars": [
+          {
+            "label": "承認額",
+            "value": 88.83,
+            "display": "888億リンギ"
+          },
+          {
+            "label": "実施済み",
+            "value": 40.3,
+            "display": "403億リンギ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "シンガポール外務省",
+          "title": "Joint Statement by PM Lawrence Wong and Malaysia PM Dato' Seri Anwar Ibrahim at the 13th Malaysia-Singapore Leaders' Retreat",
+          "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato--seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders--retreat/",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "Malay Mail（Bernama配信）",
+          "title": "With RM88.83b in approved investments, Anwar and Wong eye next phase of Johor-Singapore Special Economic Zone",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/05/with-rm8883b-in-approved-investments-anwar-and-wong-eye-next-phase-of-johor-singapore-special-economic-zone/246074",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "JB-Singapore RTS Link clears key hurdles ahead of expected February 2027 opening, say Anwar and Wong",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/05/jb-singapore-rts-link-clears-key-hurdles-ahead-of-expected-february-2027-opening-say-anwar-and-wong/246071",
+          "date": "2026-12-05"
+        }
+      ],
+      "seoTitle": "JS-SEZ承認投資888億リンギ RTSは来年2月",
+      "seoDescription": "マレーシア・シンガポール首脳会談の共同声明で、JS-SEZの承認投資は888.3億リンギ、実施済みは約45%と判明。RTSリンクは2027年2月の旅客開始を見込む。",
+      "tags": [
+        "JS-SEZ",
+        "RTSリンク",
+        "ジョホール",
+        "MIDA",
+        "マレーシア・シンガポール首脳会談",
+        "ジョホールバル",
+        "越境鉄道"
+      ],
+      "publishAt": "2026-12-06T11:40:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-singapore-retreat-js-sez-rm88-83-billion-rts-link-february-2027.png"
+    },
+    {
+      "slug": "thailand-ktc-2027-target-card-spending-growth-8-10-percent-npl-2-percent",
+      "title": "タイのKTC、2027年のカード取扱高を8〜10%増と計画 高所得層に軸足、不良債権2%以下",
+      "country": "タイ",
+      "category": "金融・市場",
+      "lead": "タイのクレジットカード大手クルンタイ・カード（Krungthai Card、KTC）は、2027年のカード取扱高の伸びを8〜10%とする計画を明らかにした。消費の二極化が続くとみて、高所得層を主な対象にし、不良債権（NPL）比率は2%以下に抑える。",
+      "summaryHtml": "<ul><li>KTCは2027年の目標として、カード取扱高の伸び8〜10%、新規カード30万枚、総貸出の伸び1〜2%、NPL比率2%以下を掲げた。</li><li>2026年1〜9月のカード取扱高は前年同期比4.7%増で、業界平均の3.1%を上回った（インフォクエストの記事では業界は3.0%）。</li><li>個人ローンのNPL比率は2.7%で、業界平均の3.6%を下回る。</li><li>2027年に満期を迎える長期社債は約92億バーツ（約430億円）で、約110億バーツ（約520億円）の長期資金を調達する予定。</li><li>調達コストは2026年比で10〜15ベーシスポイント下がる見通し。</li></ul>",
+      "bodyHtml": "<h3>計画の中身：量より質、高所得層に軸足</h3><p>タイの英字紙ネーション（The Nation）によると、KTCは12月3日に2027年の計画を示した。社長兼最高経営責任者（CEO）のピッタヤ・ウォラパンヤサクン（Pittaya Vorapanyasakul）氏は、国内総生産（GDP）の予測は小幅に上方修正されたものの、消費者の購買力は二極化したままだと説明した。</p><p>目標は、カード取扱高の伸び8〜10%、新規カード30万枚、総貸出と個人ローンの伸びが各1〜2%、NPL比率が2%以下。月収5万バーツ（約23万5,000円）以上の層を主な対象にし、貸し出しは量よりも質を重視する。タイの経済紙インフォクエスト（InfoQuest）が11月17日に伝えた2026年7〜9月期の決算説明会でも、2027年のカード取扱高の伸び8〜10%、貸出1〜2%、NPL2%以下という同じ目標が示されている。</p><h3>足元の実績：業界平均を上回る伸び</h3><p>ネーションによると、2026年1〜9月のKTCのカード取扱高は前年同期比4.7%増で、業界平均の3.1%増を上回った。インフォクエストは業界の伸びを3.0%と書いており、両紙の数字は食い違う。KTCの個人ローンのNPL比率は2.7%で、業界平均3.6%を下回る。インフォクエストによると、2026年9月末の全体のNPL比率は1.92%、NPLカバレッジ比率は413.4%だった。配当は純利益の55%を払う方針だ。</p><p>客層では、Z世代の利用額が前年比33%増えたと伝えられている。KTCは、タイで約200万枚あるJCBブランドのカードのうち約45万枚を発行している。JCBは日本発のブランドだが、利用先の国・地域別の数字は出典に示されていない。</p><h3>資金調達と今後の注目点</h3><p>2027年に満期を迎える長期社債は約92億バーツで、平均クーポンは3.37%。KTCは約110億バーツ（円換算は1バーツ＝約4.7円の概算）の長期資金を調達し、貸し出し、技術投資、債務返済に充てる。調達コストは2026年比で10〜15ベーシスポイント下がると見込む。</p><p>ネーションは、高所得層の需要と調達コストの低下が、低所得層の与信の弱さを補えるかどうかが、2027年の収益の質を左右すると指摘している。タイで個人向けの金融やカード決済に関わる日系企業にとっては、消費の二極化が続くという前提を押さえておく必要がある。これらはいずれも会社の計画で、実際の成果は今後の決算で確認される。</p>",
+      "dataFigure": "8〜10%",
+      "dataLabel": "KTCの2027年カード取扱高の成長目標",
+      "dataSource": "The Nation、2026年12月4日（KTCの12月3日の発表）",
+      "chart": {
+        "bars": [
+          {
+            "label": "KTC",
+            "value": 4.7,
+            "display": "4.7%"
+          },
+          {
+            "label": "業界平均",
+            "value": 3.1,
+            "display": "3.1%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "KTC Targets 10% Card Spend Growth in 2027 Amid Uneven Thai Recovery",
+          "url": "https://www.nationthailand.com/business/banking-finance/40074241",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "KTC วางเป้าปี 70 ยอดใช้จ่ายผ่านบัตรโต 8-10% พอร์ตสินเชื่อขยาย 1-2% คุมหนี้ NPL ไม่เกิน 2%",
+          "url": "https://infoquest.co.th/2026/681310",
+          "date": "2026-11-17"
+        }
+      ],
+      "seoTitle": "KTC、2027年のカード取扱高8〜10%増を計画",
+      "seoDescription": "タイのクルンタイ・カード（KTC）は2027年のカード取扱高を8〜10%増とする計画。高所得層に軸足を置き、NPL比率は2%以下を目指す。2026年1〜9月は4.7%増だった。",
+      "tags": [
+        "KTC",
+        "クルンタイ・カード",
+        "ピッタヤ・ウォラパンヤサクン",
+        "クレジットカード",
+        "NPL",
+        "JCB",
+        "タイ消費"
+      ],
+      "publishAt": "2026-12-06T11:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-ktc-2027-target-card-spending-growth-8-10-percent-npl-2-percent.png"
+    },
+    {
+      "slug": "vietnam-hnx-stocks-move-to-hose-dec-28-prime-standard-board",
+      "title": "ベトナム、HNX上場株を12月28日にHOSEへ集約 プライム入りは資本金1兆ドン以上など4条件",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "lead": "ベトナム証券取引所（VNX）は、ハノイ証券取引所（HNX）の上場株を12月28日にホーチミン証券取引所（HOSE）へ集約し、「プライム」「スタンダード」の2つの板に分ける予定だ。プライム入りには資本金1兆ドン（約62億円）以上など4つの条件を満たす必要がある。",
+      "summaryHtml": "<ul><li>HNX上場株の最終取引日は12月23日、24〜25日にシステムを移管し、28日にHOSEで取引を始める予定とされる。</li><li>28日は、第1回の板の分類結果を公表する予定の日でもある。</li><li>プライム板の条件は、資本金が1兆ドン以上、監視・管理などの対象でない、フリーフロート50%以上、外国人持株上限50%以上の4つ。</li><li>フリーフロートや外国人持株上限が50%に満たない場合は、換算後の資本金が5,000億ドン以上であれば条件を満たす。</li><li>分類は年1回、6月の最終取引日を基準に見直し、新規上場株はまずスタンダード板に入る。</li></ul>",
+      "bodyHtml": "<h3>日程：12月23日が最終取引日、28日がHOSEでの初日</h3><p>ベトナムの通信社系メディアのBnews（Vnanet）は12月5日、HNXに上場する全株式がHOSEに移り、12月28日から2つの板に分かれると伝えた。証券専門紙のティンニャンチュンカイン（Tin nhanh chứng khoán）によると、HNXでの最終取引日は12月23日で、24日と25日は両取引所がシステムを移管し、28日（月曜）がHOSEでの初日になる。いずれも「予定」の表現で、確定した日程ではない。</p><p>28日には、第1回の板の分類結果も公表される予定だ。ただし、HNXから移る銘柄数や、プライム板に入る見通しの銘柄数は、開いた2つの記事には書かれていない。</p><h3>プライム板の4条件：資本金、監視状態、浮動株、外国人持株</h3><p>分類では、HOSEの株式をプライム板（Bảng Chính）とスタンダード板（Bảng Tiêu chuẩn）に分ける。両紙によると、プライム板に入るには、次の4つをすべて満たす必要がある。</p><p>1つ目は、資本金（vốn điều lệ）が1兆ドン（約62億円）以上であること。2つ目は、警告、管理、取引停止などの対象でないこと。3つ目は、フリーフロートが50%以上であること（50%未満なら、資本金にその比率を掛けた額が5,000億ドン、約31億円以上）。4つ目は、外国人持株上限が50%以上であること（50%未満なら、同様に5,000億ドン以上）。円換算は、1ドル＝約160円、1ドル＝約26,000ドンの概算による。1つでも満たさなければスタンダード板になる。</p><h3>見直しのルールと今後の注目点</h3><p>分類は年に1回見直す。基準にするデータは6月の最終取引日のもので、結果は10営業日以内に公表する。新規上場株は、まずスタンダード板に入り、フリーフロートが確定してから10営業日以内に正式に分類される。管理や取引停止の対象になった銘柄は、随時、プライム板から外れる。</p><p>日本からベトナム株に投資する機関投資家や、現地の上場企業に出資する日系企業にとっては、保有銘柄がどちらの板に入るかが、指数や投資判断の見え方に影響する可能性がある。実際の分類結果は、12月28日の公表を待つ必要がある。</p>",
+      "dataFigure": "12月28日",
+      "dataLabel": "HNX上場株のHOSE初取引日と第1回分類結果の公表予定日",
+      "dataSource": "Bnews（Vnanet）、2026年12月5日",
+      "sources": [
+        {
+          "name": "Bnews（Vnanet）",
+          "title": "Cổ phiếu niêm yết tập trung về HOSE, hình thành hai bảng giao dịch từ ngày 28/12/2026",
+          "url": "https://bnews.vn/co-phieu-niem-yet-tap-trung-ve-hose-hinh-thanh-hai-bang-giao-dich-tu-ngay-28-12-2026/465674.html",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "Tin nhanh chứng khoán",
+          "title": "Tiêu chí để doanh nghiệp vào bảng chính HOSE: Vốn tối thiểu 1.000 tỷ đồng, Free float tối thiểu 50%, FOL tối thiểu 50%",
+          "url": "https://www.tinnhanhchungkhoan.vn/tieu-chi-de-doanh-nghiep-vao-bang-chinh-hose-von-toi-thieu-1000-ty-dong-free-float-toi-thieu-50-fol-toi-thieu-50-post402638.html",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "ベトナム、12月28日にHOSE集約 2板制へ",
+      "seoDescription": "ベトナムはHNX上場株を12月28日にHOSEへ集約し、プライムとスタンダードの2板に分ける予定。プライムは資本金1兆ドン以上など4条件。日程と見直しルールを整理する。",
+      "tags": [
+        "HOSE",
+        "HNX",
+        "ベトナム証券取引所",
+        "プライム板",
+        "スタンダード板",
+        "フリーフロート",
+        "外国人持株上限"
+      ],
+      "publishAt": "2026-12-06T11:20:00+09:00",
+      "language": "ja",
+      "articleType": "explainer",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hnx-stocks-move-to-hose-dec-28-prime-standard-board.png"
+    },
+    {
+      "slug": "indonesia-energy-subsidy-2026-rp800-trillion-vs-rp338-trillion-budget",
+      "title": "インドネシアのエネルギー補助金、2026年は800兆ルピア規模に 当初枠の2.4倍と副大臣",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "lead": "インドネシアのエネルギー・鉱物資源省は、2026年の政府のエネルギー補助金負担が800兆ルピア（約7兆円）規模に膨らむとの見方を示した。当初の予算枠は338兆ルピアで、原油価格の想定が実勢から大きく離れたことが要因とされる。",
+      "summaryHtml": "<ul><li>エネルギー・鉱物資源省のユリオット・タンジュン（Yuliot Tanjung）副大臣は12月2日、2026年のエネルギー補助金が約800兆ルピアに達しうると述べた。</li><li>2026年予算の補助金枠は約338兆ルピア。800兆ルピアは、2026年予算の歳出全体の約23〜24%にあたるという。</li><li>予算の原油価格（ICP）の想定は1バレル70ドルだが、2026年1〜11月の平均は105ドルだった。</li><li>副大臣は、補助金が膨らむとインフラ、医療、教育などに回せる財政の余地が狭まると警告した。</li><li>燃料は日量約100万バレル、LPGは年約740万トンを輸入に頼っているとされる。</li></ul>",
+      "bodyHtml": "<h3>何が起きたか：当初枠の2.4倍に</h3><p>インドネシアの経済紙カタダタ（Katadata）とコンタン（Kontan）は12月3日、エネルギー・鉱物資源省（ESDM）のユリオット・タンジュン副大臣の発言を伝えた。副大臣は12月2日、同国のオンブズマン（Ombudsman RI）が開いた調査報告書の発表の場で、地政学の動きに伴う世界のエネルギー価格の上昇により、2026年の政府のエネルギー補助金負担が800兆ルピア規模になるとの省の試算を説明した。</p><p>金額の表現は両紙で少し異なる。コンタンは「800兆ルピア超」、カタダタは「800兆ルピアまで」と書いている。2026年予算（APBN）の当初枠は約338兆ルピアで、800兆ルピアはその約2.4倍にあたる。円換算は1ドル＝約160円、1ドル＝約18,400ルピアの概算で、800兆ルピアは約7兆円、338兆ルピアは約2.9兆円になる。800兆ルピアの算出方法や、燃料・LPG・電力といった内訳は、いずれの記事にも書かれていない。</p><h3>背景：原油価格の想定との乖離</h3><p>副大臣の説明では、2026年予算が前提にしたインドネシア原油価格（ICP）は1バレル70ドルだが、2026年1〜11月の平均は105ドルに達した。カタダタは、バリル・ラハダリア（Bahlil Lahadalia）エネルギー・鉱物資源相が4月の時点では、年初来のICPは77ドルを下回っていると述べていたことも併記している。つまり、想定と実勢の差は年の後半にかけて広がったとみられる。</p><p>コンタンによると、燃料の国内消費は日量約160万バレルで、国内生産は約60万バレルにとどまり、不足の約100万バレルを輸入している。LPGは輸入需要が年約740万トンに上る。3キロ入りの補助金付きLPGの価格は政府が1本1万8,000ルピア（約160円）に設定しており、輸入価格の上昇が財政負担にはね返りやすい構造とみられる。</p><h3>日系企業への影響と今後の注目点</h3><p>副大臣は、補助金の負担が増えるほど、インフラ整備や医療、教育（奨学金を含む）に振り向ける財政の余地が減ると警告した。インドネシアで事業を展開する日系企業にとっては、インフラ事業の予算配分や、燃料・エネルギー価格の改定の有無が、物流費や工場の操業コストに響く可能性がある。</p><p>ただし、今回の数字は省の試算の段階で、財務省の見解や、予算の組み替えなどの対応策は出典には示されていない。政府が補助金付き燃料の価格を据え置くのか、2027年に向けて見直すのかは、今後の発表が注目される。</p>",
+      "dataFigure": "800兆ルピア",
+      "dataLabel": "2026年エネルギー補助金の省の試算（約7兆円）",
+      "dataSource": "インドネシア・エネルギー・鉱物資源省副大臣の発言、2026年12月2日",
+      "chart": {
+        "bars": [
+          {
+            "label": "当初枠",
+            "value": 338,
+            "display": "338兆"
+          },
+          {
+            "label": "試算",
+            "value": 800,
+            "display": "800兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Subsidi Energi Bengkak Rp800 Triliun, Anggaran Pembangunan Tertekan",
+          "url": "https://katadata.co.id/berita/energi/6b10e5ebe9893/subsidi-energi-bengkak-rp800-triliun-anggaran-pembangunan-tertekan",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Kontan",
+          "title": "Beban Subsidi Energi 2026 Membengkak, Kementerian ESDM Hitung Tembus Rp800 Triliun",
+          "url": "https://industri.kontan.co.id/news/beban-subsidi-energi-2026-membengkak-kementerian-esdm-hitung-tembus-rp800-triliun",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "インドネシアのエネルギー補助金800兆ルピアに",
+      "seoDescription": "インドネシアのエネルギー・鉱物資源省は、2026年のエネルギー補助金が約800兆ルピアに膨らむと試算。当初枠338兆ルピアの2.4倍で、原油価格の想定は70ドル、実績は105ドル。",
+      "tags": [
+        "インドネシア",
+        "エネルギー補助金",
+        "ユリオット・タンジュン",
+        "インドネシア原油価格",
+        "APBN 2026",
+        "LPG",
+        "エネルギー・鉱物資源省"
+      ],
+      "publishAt": "2026-12-06T11:10:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-energy-subsidy-2026-rp800-trillion-vs-rp338-trillion-budget.png"
+    },
+    {
+      "slug": "singapore-malaysia-retreat-dec-2026-us-tariffs-semiconductor-joint-strategy",
+      "title": "シンガポールとマレーシア、米関税・半導体規制で情報共有 首脳会談で連携を確認",
+      "country": "シンガポール",
+      "category": "貿易・物流",
+      "lead": "シンガポールのローレンス・ウォン首相とマレーシアのアンワル・イブラヒム首相は12月5日、2日間の首脳会談を終えた。アンワル氏は米国の関税と半導体規制について、情報を共有し可能なら共同戦略をとる考えを示した。2025年の二国間貿易は940.7億ドル（約15.1兆円）に達する。",
+      "summaryHtml": "<ul><li>第13回マレーシア・シンガポール首脳会談は、12月4〜5日にマレーシア北部ペラ州タンブンで開かれた。</li><li>アンワル首相は、米国の関税と半導体規制について両国が情報を共有し、可能なら共同戦略をとる考えを示した。</li><li>ウォン首相は、競争力と回復力を高めることが両国にできる対応だと述べ、両国は米側と別々に協議するとされる。</li><li>共同声明によると、2025年の二国間貿易は940.7億ドル、2026年1〜9月は41.4%増の988.7億ドルだった。</li><li>越境タクシーの台数枠は、各国300台から500台に増え、11月16日に発効した。</li></ul>",
+      "bodyHtml": "<h3>会談の概要：米国の政策変更への対応が議題に</h3><p>シンガポール外務省が12月5日に公表した共同声明によると、第13回マレーシア・シンガポール首脳会談（Leaders' Retreat）は12月4日と5日、マレーシア・ペラ州のタンブン（Tambun）で開かれた。ウォン首相とアンワル首相が出席した。</p><p>会談後、米国の関税と半導体規制が話題になった。マレーシアの通信社ベルナマ（Bernama）が配信し、マレーメール（Malay Mail）が掲載した記事によると、アンワル首相は「マレーシアは今や半導体・チップのハブでもある」と述べたうえで、情報を共有して突き合わせ、可能なら共同戦略をとることに賛成すると語った。具体的な米国の措置や対象企業の名前は、本稿の出典には出ていない。</p><p>ウォン首相は、世界情勢の変化がジョホール・シンガポール経済特区（JS-SEZ）の意義を高めていると述べた。同首相は、JS-SEZは関税や半導体規制への反応ではなく、両国の補完的な強みを組み合わせる取り組みだと説明したと伝えられている。両国は米国の担当者とは別々に協議する。</p><h3>背景：貿易額は2026年に入り急増</h3><p>共同声明によると、2025年の二国間貿易額は940.7億ドル（約15.1兆円）だった。2026年1〜9月は前年同期比41.4%増の988.7億ドル（約15.8兆円）に達し、9か月ですでに2025年の通年を上回っている。円換算は1ドル＝約160円の概算による。</p><p>増加の内訳は出典に示されておらず、米国の関税や半導体規制がこの流れにどう影響するかも、現時点では確認できない。</p><h3>日系企業への影響と今後の注目点</h3><p>シンガポールとマレーシアに生産や調達の拠点を置く日系の電子・半導体関連企業にとって、両国政府が米国の政策への対応で足並みをそろえるかどうかは、輸出入の手続きや投資判断を左右する材料になる。ただし、共同戦略の中身はまだ示されていない。</p><p>会談では、越境タクシーの台数枠が各国300台から500台に増え、2026年11月16日に発効したことも確認された。人の往来を円滑にする取り組みが続く一方、米国との個別協議の行方は、今後の両国の発表を待つ必要がある。</p>",
+      "dataFigure": "41.4%",
+      "dataLabel": "2026年1〜9月のマレーシア・シンガポール貿易額の伸び",
+      "dataSource": "シンガポール外務省の共同声明、2026年12月5日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2025年",
+            "value": 94.07,
+            "display": "940.7億ドル"
+          },
+          {
+            "label": "26年1-9",
+            "value": 98.87,
+            "display": "988.7億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "シンガポール外務省",
+          "title": "Joint Statement by PM Lawrence Wong and Malaysia PM Dato' Seri Anwar Ibrahim at the 13th Malaysia-Singapore Leaders' Retreat",
+          "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato--seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders--retreat/",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "Malay Mail（Bernama配信）",
+          "title": "Anwar: Malaysia, Singapore to compare notes on tariffs, semiconductor restrictions",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/05/anwar-malaysia-singapore-to-compare-notes-on-tariffs-semiconductor-restrictions/246069",
+          "date": "2026-12-05"
+        }
+      ],
+      "seoTitle": "星・馬首脳、米関税と半導体規制で連携",
+      "seoDescription": "シンガポールとマレーシアの首脳が12月5日の会談で、米国の関税と半導体規制について情報共有し共同戦略も視野に入れると表明。2026年1〜9月の貿易は41.4%増の988.7億ドル。",
+      "tags": [
+        "ローレンス・ウォン",
+        "アンワル・イブラヒム",
+        "米国関税",
+        "半導体規制",
+        "JS-SEZ",
+        "マレーシア・シンガポール首脳会談",
+        "二国間貿易"
+      ],
+      "publishAt": "2026-12-06T11:00:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-malaysia-retreat-dec-2026-us-tariffs-semiconductor-joint-strategy.png"
+    },
     {
       "slug": "thailand-ipsos-nov-2026-67-percent-say-economy-bad-consumer-sentiment",
       "title": "タイ国民の67%が現在の景気を悪いと評価 イプソス11月調査、物価と雇用に不安",

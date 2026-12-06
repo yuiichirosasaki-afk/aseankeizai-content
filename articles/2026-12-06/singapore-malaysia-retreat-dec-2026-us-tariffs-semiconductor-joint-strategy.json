@@ -1,0 +1,55 @@
+{
+  "slug": "singapore-malaysia-retreat-dec-2026-us-tariffs-semiconductor-joint-strategy",
+  "title": "シンガポールとマレーシア、米関税・半導体規制で情報共有 首脳会談で連携を確認",
+  "country": "シンガポール",
+  "category": "貿易・物流",
+  "lead": "シンガポールのローレンス・ウォン首相とマレーシアのアンワル・イブラヒム首相は12月5日、2日間の首脳会談を終えた。アンワル氏は米国の関税と半導体規制について、情報を共有し可能なら共同戦略をとる考えを示した。2025年の二国間貿易は940.7億ドル（約15.1兆円）に達する。",
+  "summaryHtml": "<ul><li>第13回マレーシア・シンガポール首脳会談は、12月4〜5日にマレーシア北部ペラ州タンブンで開かれた。</li><li>アンワル首相は、米国の関税と半導体規制について両国が情報を共有し、可能なら共同戦略をとる考えを示した。</li><li>ウォン首相は、競争力と回復力を高めることが両国にできる対応だと述べ、両国は米側と別々に協議するとされる。</li><li>共同声明によると、2025年の二国間貿易は940.7億ドル、2026年1〜9月は41.4%増の988.7億ドルだった。</li><li>越境タクシーの台数枠は、各国300台から500台に増え、11月16日に発効した。</li></ul>",
+  "bodyHtml": "<h3>会談の概要：米国の政策変更への対応が議題に</h3><p>シンガポール外務省が12月5日に公表した共同声明によると、第13回マレーシア・シンガポール首脳会談（Leaders' Retreat）は12月4日と5日、マレーシア・ペラ州のタンブン（Tambun）で開かれた。ウォン首相とアンワル首相が出席した。</p><p>会談後、米国の関税と半導体規制が話題になった。マレーシアの通信社ベルナマ（Bernama）が配信し、マレーメール（Malay Mail）が掲載した記事によると、アンワル首相は「マレーシアは今や半導体・チップのハブでもある」と述べたうえで、情報を共有して突き合わせ、可能なら共同戦略をとることに賛成すると語った。具体的な米国の措置や対象企業の名前は、本稿の出典には出ていない。</p><p>ウォン首相は、世界情勢の変化がジョホール・シンガポール経済特区（JS-SEZ）の意義を高めていると述べた。同首相は、JS-SEZは関税や半導体規制への反応ではなく、両国の補完的な強みを組み合わせる取り組みだと説明したと伝えられている。両国は米国の担当者とは別々に協議する。</p><h3>背景：貿易額は2026年に入り急増</h3><p>共同声明によると、2025年の二国間貿易額は940.7億ドル（約15.1兆円）だった。2026年1〜9月は前年同期比41.4%増の988.7億ドル（約15.8兆円）に達し、9か月ですでに2025年の通年を上回っている。円換算は1ドル＝約160円の概算による。</p><p>増加の内訳は出典に示されておらず、米国の関税や半導体規制がこの流れにどう影響するかも、現時点では確認できない。</p><h3>日系企業への影響と今後の注目点</h3><p>シンガポールとマレーシアに生産や調達の拠点を置く日系の電子・半導体関連企業にとって、両国政府が米国の政策への対応で足並みをそろえるかどうかは、輸出入の手続きや投資判断を左右する材料になる。ただし、共同戦略の中身はまだ示されていない。</p><p>会談では、越境タクシーの台数枠が各国300台から500台に増え、2026年11月16日に発効したことも確認された。人の往来を円滑にする取り組みが続く一方、米国との個別協議の行方は、今後の両国の発表を待つ必要がある。</p>",
+  "dataFigure": "41.4%",
+  "dataLabel": "2026年1〜9月のマレーシア・シンガポール貿易額の伸び",
+  "dataSource": "シンガポール外務省の共同声明、2026年12月5日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2025年",
+        "value": 94.07,
+        "display": "940.7億ドル"
+      },
+      {
+        "label": "26年1-9",
+        "value": 98.87,
+        "display": "988.7億ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "シンガポール外務省",
+      "title": "Joint Statement by PM Lawrence Wong and Malaysia PM Dato' Seri Anwar Ibrahim at the 13th Malaysia-Singapore Leaders' Retreat",
+      "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato--seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders--retreat/",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Malay Mail（Bernama配信）",
+      "title": "Anwar: Malaysia, Singapore to compare notes on tariffs, semiconductor restrictions",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/05/anwar-malaysia-singapore-to-compare-notes-on-tariffs-semiconductor-restrictions/246069",
+      "date": "2026-12-05"
+    }
+  ],
+  "seoTitle": "星・馬首脳、米関税と半導体規制で連携",
+  "seoDescription": "シンガポールとマレーシアの首脳が12月5日の会談で、米国の関税と半導体規制について情報共有し共同戦略も視野に入れると表明。2026年1〜9月の貿易は41.4%増の988.7億ドル。",
+  "tags": [
+    "ローレンス・ウォン",
+    "アンワル・イブラヒム",
+    "米国関税",
+    "半導体規制",
+    "JS-SEZ",
+    "マレーシア・シンガポール首脳会談",
+    "二国間貿易"
+  ],
+  "publishAt": "2026-12-06T11:00:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-malaysia-retreat-dec-2026-us-tariffs-semiconductor-joint-strategy.png"
+}

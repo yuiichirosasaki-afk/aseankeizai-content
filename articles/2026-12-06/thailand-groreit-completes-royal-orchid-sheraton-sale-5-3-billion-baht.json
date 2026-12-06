@@ -1,0 +1,41 @@
+{
+  "slug": "thailand-groreit-completes-royal-orchid-sheraton-sale-5-3-billion-baht",
+  "title": "タイのGROREIT、ロイヤルオーキッド・シェラトンを53億バーツで売却完了 信託の清算へ",
+  "country": "タイ",
+  "category": "不動産・インフラ",
+  "lead": "タイの不動産投資信託GROREITは12月3日、バンコクのホテル「ロイヤルオーキッド・シェラトン」の売却を53億バーツ（約250億円）で完了したとタイ証券取引所（SET）に通知した。売却をめぐっては、買い戻し権を主張するROHとの争いが法廷で続いている。",
+  "summaryHtml": "<ul><li>GROREITは、ロイヤルオーキッド・シェラトン・ホテル＆タワーズをオーキッド・ホスピタリティ（Orchid Hospitality）に53億バーツで売却した。</li><li>所有権の移転は12月3日にバンコク土地局で登記された。</li><li>売却代金で、政府貯蓄銀行（Government Savings Bank）からの借入と未払い利息を全額返済する。</li><li>今後は資本の払い戻しと配当を行ったうえで、信託の解散・清算に進む。</li><li>ROHは契約上の買い戻し権は有効だと主張しており、争いは続いている。</li></ul>",
+  "bodyHtml": "<h3>売却の完了：53億バーツで登記も済む</h3><p>タイの英字紙ネーション（The Nation）によると、GROREITの運用会社ワン・アセット・マネジメント（One Asset Management、ONEAM）は12月3日（木）、シェラトンの売却完了をSETに通知した。買い手はオーキッド・ホスピタリティ・カンパニー・リミテッドで、売却額は53億バーツ。所有権移転は同日、バンコク土地局で登記された。円換算は1バーツ＝約4.7円の概算による。</p><p>売却代金の一部は、政府貯蓄銀行からの借入残高と未払い利息の全額返済に充てる。借入額は、開いた記事には書かれていない。記事によると、その後は資本の払い戻しと配当で受益者に還元し、信託を解散・清算する。1口あたりの金額は示されていない。</p><h3>背景：買い戻しをめぐる争い</h3><p>ネーションによると、ホテルを売却して賃借していたROHには、2026年7月14日までに48億7,300万バーツ（約229億円）で買い戻す契約上の権利があった。今回の売却額はこれより約4億2,700万バーツ（約20億円）高い。ROHは期限内に買い戻しを完了できず、買い戻し権の扱いをめぐって争いになった。ROHは、契約上の買い戻し権は有効だと主張している。</p><p>GROREITの受益者の97%超は、オーキッド・ホスピタリティへの売却に賛成した。11月9日にはバンコク南部民事裁判所が、売却を止める条件付きの仮の保護命令をROHに認めた。しかし、延長の3回目（2027年1月15日まで）は却下され、12月1日が最終期限となった。別のSET開示によれば、保護命令の失効は、本訴訟の手続きや買い戻し権についての判断を意味しないという。</p><h3>今後の注目点：訴訟の行方と日系企業への示唆</h3><p>訴訟の結論は出ておらず、売却の有効性や買い戻し権の有無について、裁判所がどう判断するかは、現時点では確認できない。双方の主張は、それぞれの立場からのものとして読む必要がある。</p><p>バンコクのホテル資産の取引は、タイへの投資や進出を検討する日系の不動産・ホテル関連企業にとって、価格形成や法的リスクを知る材料になる。売却額が買い戻し価格を上回った点は、ホテル資産への買い手の需要を示す可能性があるが、市況全体を判断するには追加の取引事例が必要だ。</p>",
+  "dataFigure": "53億バーツ",
+  "dataLabel": "GROREITによるホテル売却額（約250億円）",
+  "dataSource": "The Nation、2026年12月4日",
+  "sources": [
+    {
+      "name": "The Nation",
+      "title": "GROREIT completes 5.3-billion-baht sale of Royal Orchid Sheraton, prepares to return capital",
+      "url": "https://www.nationthailand.com/business/property/40074249",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "Kaohoon International",
+      "title": "GROREIT Completes THB5.3 Billion Sale of Royal Orchid Sheraton Hotel",
+      "url": "https://www.kaohooninternational.com/?p=596049",
+      "date": "2026-12-03"
+    }
+  ],
+  "seoTitle": "GROREIT、シェラトン売却完了 53億バーツ",
+  "seoDescription": "タイのGROREITがロイヤルオーキッド・シェラトンを53億バーツで売却完了と12月3日に通知。借入を全額返済し、信託の清算へ進む。買い戻し権をめぐる訴訟は続く。",
+  "tags": [
+    "GROREIT",
+    "ロイヤルオーキッド・シェラトン",
+    "ONEAM",
+    "オーキッド・ホスピタリティ",
+    "ROH",
+    "バンコク",
+    "ホテル売却"
+  ],
+  "publishAt": "2026-12-06T12:10:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-groreit-completes-royal-orchid-sheraton-sale-5-3-billion-baht.png"
+}

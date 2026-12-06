@@ -1,0 +1,61 @@
+{
+  "slug": "malaysia-singapore-retreat-js-sez-rm88-83-billion-rts-link-february-2027",
+  "title": "JS-SEZの承認投資は888.3億リンギ RTSリンクは2027年2月開業の見通し 両国首脳会談",
+  "country": "マレーシア",
+  "category": "不動産・インフラ",
+  "lead": "マレーシアとシンガポールの首脳会談で、ジョホール・シンガポール経済特区（JS-SEZ）の承認投資額が888.3億リンギ（約3.4兆円）に上ると確認された。ジョホールバルとシンガポールを結ぶRTSリンクは、2027年2月の旅客開始を見込む。",
+  "summaryHtml": "<ul><li>共同声明によると、JS-SEZの承認投資額は2025年1月〜2026年6月で888.3億リンギ。うち403億リンギ（約45%）が実施済み。</li><li>承認案件に関わる潜在的な雇用は2万8,755人で、うち実施済み案件に関わる雇用は1万2,796人。</li><li>両首脳は、JS-SEZの基本計画（Blueprint）の公表を待つとした。公表時期は出典に示されていない。</li><li>RTSリンクの運営会社は、旅客サービスの開始を2027年2月と見込む。従来の目標は2026年末だった。</li><li>越境タクシーの台数枠は、各国300台から500台に増え、11月16日に発効した。</li></ul>",
+  "bodyHtml": "<h3>JS-SEZ：承認額は888.3億リンギ、実施は45%</h3><p>シンガポール外務省が12月5日に公表した共同声明によると、JS-SEZは2025年1月から2026年6月までに、マレーシア投資開発庁（MIDA）の所管で888.3億リンギ（約3.4兆円）の承認投資を記録した。このうち403億リンギ（約1.6兆円）、約45%が実施済みだという。円換算は1リンギ＝約38.8円の概算による。</p><p>承認案件がもたらす潜在的な雇用は2万8,755人で、実施済み案件に関わる雇用は1万2,796人とされる。マレーシアの通信社ベルナマ配信のマレーメールの記事は、特区の当初目標が5年で50案件、10年で100案件、5年で熟練雇用2万人だったと伝えている。</p><p>両首脳は、長期ビジョンと実施計画をまとめるJS-SEZの基本計画の公表を待つ姿勢を示した。本紙は11月29日に、公表が2027年初めに延びる見通しだと報じており、今回の声明にも具体的な時期は書かれていない。</p><h3>RTSリンク：2027年2月の旅客開始を見込む</h3><p>ジョホールバルとシンガポールを結ぶ越境鉄道RTSリンクについて、共同声明は、運営会社RTSオペレーションズ（RTS Operations）が旅客サービスの開始を2027年2月と見込んでいると記した。両国のインフラ工事は実質的に完了し、残るのは試験と試運転だという。</p><p>マレーメールによると、従来は2026年末の開始を目標にしていた。路線は全長4キロで、所要時間は約5分。ピーク時は各方向で1時間に最大1万人を運べる。</p><p>人の往来では、越境タクシーの台数枠が各国300台から500台に増え、2026年11月16日に発効している。</p><h3>日系企業への影響と今後の注目点</h3><p>JS-SEZに進出している、あるいは検討している日系の製造業や物流企業にとっては、承認から実施までの進み具合と、基本計画で示される優遇策や分野の絞り込みが判断材料になる。実施済みが約45%にとどまることは、承認と実際の投資の間に時間差があることを示す。</p><p>RTSリンクの開業は、ジョホール側に拠点を置き、シンガポールの顧客や人材と行き来する企業の通勤・出張の手段を変える可能性がある。ただし、開業は試験・試運転の完了が条件で、時期は変わりうる。基本計画の公表時期とともに、今後の発表を注視する必要がある。</p>",
+  "dataFigure": "888.3億リンギ",
+  "dataLabel": "JS-SEZの承認投資額（2025年1月〜2026年6月、約3.4兆円）",
+  "dataSource": "シンガポール外務省の共同声明、2026年12月5日",
+  "chart": {
+    "bars": [
+      {
+        "label": "承認額",
+        "value": 88.83,
+        "display": "888億リンギ"
+      },
+      {
+        "label": "実施済み",
+        "value": 40.3,
+        "display": "403億リンギ"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "シンガポール外務省",
+      "title": "Joint Statement by PM Lawrence Wong and Malaysia PM Dato' Seri Anwar Ibrahim at the 13th Malaysia-Singapore Leaders' Retreat",
+      "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/joint-statement-by-pm-lawrence-wong-and-malaysia-pm-dato--seri-anwar-ibrahim-at-the-13th-malaysia-singapore-leaders--retreat/",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Malay Mail（Bernama配信）",
+      "title": "With RM88.83b in approved investments, Anwar and Wong eye next phase of Johor-Singapore Special Economic Zone",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/05/with-rm8883b-in-approved-investments-anwar-and-wong-eye-next-phase-of-johor-singapore-special-economic-zone/246074",
+      "date": "2026-12-05"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "JB-Singapore RTS Link clears key hurdles ahead of expected February 2027 opening, say Anwar and Wong",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/05/jb-singapore-rts-link-clears-key-hurdles-ahead-of-expected-february-2027-opening-say-anwar-and-wong/246071",
+      "date": "2026-12-05"
+    }
+  ],
+  "seoTitle": "JS-SEZ承認投資888億リンギ RTSは来年2月",
+  "seoDescription": "マレーシア・シンガポール首脳会談の共同声明で、JS-SEZの承認投資は888.3億リンギ、実施済みは約45%と判明。RTSリンクは2027年2月の旅客開始を見込む。",
+  "tags": [
+    "JS-SEZ",
+    "RTSリンク",
+    "ジョホール",
+    "MIDA",
+    "マレーシア・シンガポール首脳会談",
+    "ジョホールバル",
+    "越境鉄道"
+  ],
+  "publishAt": "2026-12-06T11:40:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-singapore-retreat-js-sez-rm88-83-billion-rts-link-february-2027.png"
+}
