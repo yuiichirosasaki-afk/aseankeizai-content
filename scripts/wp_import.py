@@ -166,6 +166,30 @@ def audit():
     print(f'AUDIT SUMMARY total={len(feed["articles"])} status={counts} problems={kinds}')
 
 
+LOOKUP_CHUNK = 50
+
+
+def existing_posts(slugs):
+    """slug → 既存の投稿（context=edit）。まとめて問い合わせる。
+    以前は記事1本ごとに GET していたため、毎時の実行のたびに feed の全記事ぶん（30日分・数百本）の
+    キャッシュの効かない問い合わせが連続し、サイトの同時実行の上限に当たって読者にも 503 が出ていた（2026-12-06）。
+    1回で LOOKUP_CHUNK 本ずつ引き、合間に1秒あける。"""
+    found = {}
+    uniq = list(dict.fromkeys(s for s in slugs if s))
+    for i in range(0, len(uniq), LOOKUP_CHUNK):
+        chunk = uniq[i:i + LOOKUP_CHUNK]
+        r = S.get(f'{API}/posts', params={'slug[]': chunk, 'status': 'any', 'context': 'edit',
+                                          'per_page': 100})
+        body = r.json()
+        if not isinstance(body, list):
+            raise RuntimeError(f'posts lookup failed: {r.status_code} {str(body)[:200]}')
+        for p in body:
+            # 同じ slug が複数あれば、1本ずつ引いていたときと同じく最初の1件を使う
+            found.setdefault(p['slug'], []).append(p)
+        time.sleep(1)
+    return found
+
+
 def main():
     if '--audit' in sys.argv:
         audit()
@@ -174,9 +198,11 @@ def main():
     now = datetime.now(timezone.utc)
     done = 0
     failed = []
+    olds = existing_posts([a.get('slug') for a in feed['articles']])
+    print(f'looked up {len(feed["articles"])} slugs in {-(-len(feed["articles"]) // LOOKUP_CHUNK)} requests, {len(olds)} exist')
     for a in feed['articles']:
         try:
-            done += import_one(a, now)
+            done += import_one(a, now, olds.get(a.get('slug'), []))
         except Exception as e:  # noqa: BLE001
             # 1本の失敗で、後ろの記事の取り込みを止めない
             print(f'FAILED {a.get("slug")}: {e}', file=sys.stderr)
@@ -186,16 +212,14 @@ def main():
         sys.exit(1)  # 失敗した記事があれば実行を赤にする（ただし他の記事は取り込み済み）
 
 
-def import_one(a, now):
-    """1本を取り込み、作成・更新したら1、何もしなければ0を返す。失敗したら例外を投げる。"""
+def import_one(a, now, old):
+    """1本を取り込み、作成・更新したら1、何もしなければ0を返す。失敗したら例外を投げる。
+    old は existing_posts() で引いた、同じ slug の既存投稿のリスト（無ければ空）。"""
     body = render(a)
     digest = hashlib.sha256(json.dumps(a, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
     marker = f'<!-- feed:{digest} -->'
     when = datetime.fromisoformat(a['publishAt']).astimezone(timezone.utc)
     status = decide_status(when, now)
-    old = S.get(f'{API}/posts', params={'slug': a['slug'], 'status': 'any', 'context': 'edit'}).json()
-    if not isinstance(old, list):
-        raise RuntimeError(f'posts lookup failed: {str(old)[:200]}')
     if old and marker in old[0]['content']['raw']:
         p = old[0]
         # 中身は取り込み済み。切り替え後に、公開してよい記事（publish_from 以後）がまだ下書きなら、予約・公開に上げる
