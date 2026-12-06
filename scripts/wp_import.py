@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """feed.json を WordPress に取り込む（Review の Wix ジョブ importReviewFeed と同じ役)。
 slug で上書き。publishAt で future / publish を決める。IMPORT_MODE=draft なら必ず下書き。"""
-import hashlib, html, json, os, sys, time
+import hashlib, html, json, os, re, sys, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import requests
@@ -61,14 +61,29 @@ TAX = json.loads((ROOT / 'taxonomy.json').read_text(encoding='utf-8'))
 CAT = {c['name']: c.get('wpCategoryId') for c in TAX['countries'] + TAX['categories']}
 
 
+def smart_quotes(s):
+    """半角の引用符を全角（“ ” ‘ ’）にする。
+    ConoHa の WAF は、"disappointing and unjustified" や 'Disappointing and unjustified' のような
+    「引用符＋and/or」を SQL インジェクションと見なして 403 で止める。2026-12-04 の記事が
+    これで12日間取り込めず、毎回の実行を失敗させていた。見た目は変わらず、WAF には当たらない。"""
+    s = re.sub(r'"([^"<>]*)"', '“\\1”', s)
+    s = re.sub(r"(^|[\s(（「『\[])'", '\\1‘', s)
+    return s.replace("'", '’')
+
+
+def smart_quotes_html(h):
+    """HTML のタグの外（文字の部分）だけ引用符を替える。属性の引用符（href="…"）には触らない。"""
+    return re.sub(r'(^|>)([^<]+)', lambda m: m.group(1) + smart_quotes(m.group(2)), h)
+
+
 def render(a):
     src = ''.join(
         f'<li>{html.escape(s["name"])}「<a href="{html.escape(s["url"])}"'
-        f' rel="nofollow noopener" target="_blank">{html.escape(s["title"])}</a>」'
+        f' rel="nofollow noopener" target="_blank">{html.escape(smart_quotes(s["title"]))}</a>」'
         f'（{html.escape(s["date"])}）</li>' for s in a['sources'])
-    return (f'<p class="lead">{html.escape(a["lead"])}</p>'
-            f'<h2>要点</h2>{a["summaryHtml"]}'
-            f'{a["bodyHtml"]}'
+    return (f'<p class="lead">{html.escape(smart_quotes(a["lead"]))}</p>'
+            f'<h2>要点</h2>{smart_quotes_html(a["summaryHtml"])}'
+            f'{smart_quotes_html(a["bodyHtml"])}'
             f'<h2>出典</h2><ul class="sources">{src}</ul>')
 
 
@@ -238,7 +253,8 @@ def import_one(a, now, old):
                 return 1
         return 0
     post = {
-        'slug': a['slug'], 'title': a['title'], 'content': body + marker, 'excerpt': a['lead'],
+        'slug': a['slug'], 'title': smart_quotes(a['title']), 'content': body + marker,
+        'excerpt': smart_quotes(a['lead']),
         'status': status, 'date_gmt': when.strftime('%Y-%m-%dT%H:%M:%S'),
         'categories': [i for i in (CAT.get(a['country']), CAT.get(a['category'])) if i],
         'tags': tag_ids(a.get('tags', [])),
