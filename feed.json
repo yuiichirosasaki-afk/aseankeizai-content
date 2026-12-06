@@ -1,7 +1,54 @@
 {
-  "generatedAt": "2026-12-06T18:21:33+09:00",
+  "generatedAt": "2026-12-06T20:21:47+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-prabowo-five-smart-cities-java-50b-usd-groundbreaking-mar-2027",
+      "title": "インドネシア大統領、ジャワ島に新都市5つ 総額500億ドル 3都市は2027年3月に着工",
+      "country": "インドネシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "インドネシアのプラボウォ大統領は12月3日、バリ島で開いたNew Asia Forumで、5つの新都市（スマートシティ）を5年間で整備する構想を示した。総投資額は最大500億ドル（約8兆円）で、最初の3都市は2027年3月に着工する。",
+      "summaryHtml": "<ul><li>プラボウォ大統領は12月3日、バリ島ヌサドゥアで開いたNew Asia Forum 2026で、5つのスマートシティを整備する計画を発表した。</li><li>総投資額は最大500億ドル（約8兆円）。投資専門メディアのインベスタートラスト（InvestorTrust）は、1ドル＝1万8,438ルピアで約921.9兆ルピアと換算している。</li><li>各都市に低価格の住宅を10万〜30万戸設け、中所得層や高所得層も住む混合型にする。</li><li>最初の3都市は西ジャワ州のスバン（Subang）とワリニ（Walini）、中部ジャワ州のバタン（Batang）で、着工は2027年3月。</li><li>大統領は、スバン、チレボン、カルティジャティ一帯が製造業GDPの約70%を担うと述べた。</li></ul>",
+      "bodyHtml": "<h3>構想の骨子：5都市・5年・500億ドル</h3><p>インドネシア政府の内閣官房（Sekretariat Kabinet）の発表によると、プラボウォ・スビアント（Prabowo Subianto）大統領は12月3日（木）、バリ島ヌサドゥアで開いたNew Asia Forum 2026で、5つの新都市を整備する計画を明らかにした。目的は、住宅地を一体で整えることで国内の産業化を後押しすることだという。インドネシアのジャカルタ・ポスト（The Jakarta Post）は、総額500億ドルを今後5年間で投じる計画と伝えている。</p><p>各都市には低価格の住宅を10万〜30万戸設ける。ジャカルタ・ポストによると、大統領は中所得層や高所得層も入る混合型にすると説明した。インベスタートラストは、500億ドルを約921.9兆ルピア（1ドル＝1万8,438ルピア）と換算した。日本円では、1ドル＝約160円で約8兆円にあたる。ただし、資金を誰がどう負担するのか、官民の比率や外資の役割は、開いた3つの出典のいずれにも書かれていない。</p><h3>最初の3都市：スバン、ワリニ、バタン</h3><p>最初に着工するのは、西ジャワ州のスバンとワリニ、中部ジャワ州のバタンの3都市で、時期は2027年3月とされる。インベスタートラストによると、計画担当者は1月着工を提案したが、大統領が3月を「現実的」と判断した。</p><p>西ジャワ州の2都市は、スバンからチレボン、カルティジャティ（Kertajati）にかけての工業団地や製造業の集積を支える位置づけだ。大統領は、この一帯が製造業GDPの約70%を占めることになると述べた。これは大統領の発言であり、出典の側で数字を検証したわけではない。ハイテク産業のクラスター（集積）もこの地域に置く構想だ。バタンは、既存のバタン工業団地「インダストロポリス・バタン（Industropolis Batang）」を軸に開発する。ジャカルタ・ポストは大統領がすでに数百の工場が進出していると述べたと伝え、内閣官房の発表は今後数百の工場が建つと記しており、出典で表現が異なる。港と鉄道ターミナルが物流を支える。</p><h3>日系企業にとっての意味と注目点</h3><p>ジャワ島北部の工業団地に工場を置く日系企業にとって、新都市は、従業員の住宅や周辺の生活環境が整う可能性を意味する。一方、土地の取得、インフラの整備、進出企業への優遇措置など、具体的な条件は、開いた出典には書かれていない。</p><p>インベスタートラストによると、大統領は、中国のシンセン（深圳）のような都市を目指す考えを示し、中国の技術や資本を使う可能性にも触れた。川下産業は、本格的な生産と収益が出るまでに3〜5年かかるとも述べた。着工まで約3か月で、用地、資金、事業主体の詳細がいつ公表されるかが注目される。</p>",
+      "dataFigure": "500億ドル",
+      "dataLabel": "ジャワ島の新都市5つへの総投資額（最大）",
+      "dataSource": "インドネシア内閣官房、2026年12月3日",
+      "sources": [
+        {
+          "name": "インドネシア内閣官房（Setkab）",
+          "title": "President Prabowo Prepares Smart Cities Integrated with Industrial and Manufacturing Zones",
+          "url": "https://setkab.go.id/en/president-prabowo-prepares-smart-cities-integrated-with-industrial-and-manufacturing-zones/",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "InvestorTrust",
+          "title": "Prabowo Unveils $50 Billion Smart-City Push as Indonesia Targets Shenzhen-Style Hubs",
+          "url": "https://investortrust.id/market/124471/prabowo-unveils-50-billion-smart-city-push-as-indonesia-targets-shenzhen-style-hubs?page=english-edition",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Jakarta Post",
+          "title": "Prabowo pitches $50b SEZ-connected 'smart cities' in Java",
+          "url": "http://www.thejakartapost.com/business/2026/12/04/prabowo-pitches-50b-sez-connected-smart-cities-in-java",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "ジャワ島に新都市5つ 500億ドル構想",
+      "seoDescription": "プラボウォ大統領は12月3日、ジャワ島などに5つのスマートシティを整備する構想を発表。総額は最大500億ドルで、最初の3都市は2027年3月に着工する。",
+      "tags": [
+        "プラボウォ",
+        "スマートシティ",
+        "New Asia Forum",
+        "スバン",
+        "バタン",
+        "工業団地",
+        "インドネシア"
+      ],
+      "publishAt": "2026-12-06T20:55:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-prabowo-five-smart-cities-java-50b-usd-groundbreaking-mar-2027.png"
+    },
     {
       "slug": "malaysia-anwar-accepts-us-chip-rule-us-firms-akmal-investment-intact",
       "title": "マレーシア首相、米のチップ規則は米企業向けのみ受け入れ 経済相は投資意欲に影響なしと説明",
