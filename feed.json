@@ -1,7 +1,188 @@
 {
-  "generatedAt": "2026-12-07T14:27:31+09:00",
+  "generatedAt": "2026-12-07T20:26:35+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-bot-business-sentiment-nov-2026-47-6-three-month-outlook-52-7",
+      "title": "タイの11月企業景況感は47.6に上昇 50割れは11か月連続、3か月先見通しは52.7",
+      "country": "タイ",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "タイ中央銀行の企業景況感指数（BSI）は11月に47.6となり、10月の45.2から上昇した。ただし、好不況の分かれ目となる50を下回る状態は11か月連続である。3か月先の見通しは52.7で、11か月ぶりの高水準となった。",
+      "summaryHtml": "<ul><li>タイ中央銀行（BOT）の企業景況感指数（BSI）は、2026年11月に47.6となり、10月の45.2から上昇した。9月は48.1だった。</li><li>指数は50を下回る状態が11か月連続である。50は前月から変化なしを示し、50未満は悪化、50超は改善を意味する。</li><li>項目別では、業績が50.7（10月は47.5）、生産が51.0（47.9）、投資が52.2（51.3）、雇用が50.3（48.9）と50を超えた。受注は49.7（48.0）で50に届かなかった。</li><li>製造業は自動車が、非製造業はホテル・飲食、卸売、運輸が押し上げた。</li><li>3か月先の見通しは52.7で、10月の51.3から上昇し、11か月ぶりの高水準だった。</li></ul>",
+      "bodyHtml": "<h3>11月の数字と指数の読み方</h3><p>経済統計サイトのトレーディング・エコノミクス（Trading Economics）は、タイ中央銀行（Bank of Thailand）の統計として、2026年11月の企業景況感指数（BSI）が47.6だったと伝えた。10月の45.2から2.4ポイント上昇し、9月の48.1には届かなかった。指数が50を下回る月は11か月続いている。同行のページによると、BSIは毎月公表され、製造業、卸売業、サービス業の企業を調べる。調査票は調査月の第1週に配り、生産、受注、投資、生産コスト、雇用などの6項目を等しい比重で合成する。回答率は約60%で、月平均の回答は約500件とされる。50は前月から変化なし、50を超えれば改善、下回れば悪化を示す。</p><h3>項目別と業種別の動き</h3><p>トレーディング・エコノミクスによると、11月は6項目のうち、業績が50.7（10月は47.5）、生産が51.0（47.9）、投資が52.2（51.3）、雇用が50.3（48.9）と50を超えた。受注は49.7（48.0）で、改善したものの50に届かなかった。業種別では、製造業の指数が上昇し、自動車が主導した。背景として、洪水で失った生産の回復と、年末のモーターショー向けの需要が挙げられている。非製造業の指数も上昇し、ホテル・飲食、卸売、運輸が牽引した。</p><p>10月は、食品・飲料が洪水の被害やエルニーニョによる農産物の減産懸念で、運輸・貿易・倉庫も悪化していた。11月はその反動が出た面があるとみられる。3か月先の見通しは52.7で、10月の51.3から上昇し、11か月ぶりの高水準となった。</p><h3>日系企業にとっての意味と留意点</h3><p>タイで自動車や部品を生産する日系企業にとっては、自動車が11月の押し上げ役になったことは、生産の持ち直しを示す材料である。ただし、その背景には洪水後の生産回復や年末の展示会向け需要といった一時的な要因が含まれるとみられる。指数は50を下回る状態が続き、受注も50未満である。見通しの52.7は、先行きへの期待を示す数字であり、実際の受注や生産の改善が続くかは、12月以降の調査で確かめる必要がある。</p>",
+      "dataFigure": "47.6",
+      "dataLabel": "タイの企業景況感指数（BSI）、11月",
+      "dataSource": "タイ中央銀行（BOT）、2026年12月2日公表",
+      "chart": {
+        "bars": [
+          {
+            "label": "9月",
+            "value": 48.1,
+            "display": "48.1"
+          },
+          {
+            "label": "10月",
+            "value": 45.2,
+            "display": "45.2"
+          },
+          {
+            "label": "11月",
+            "value": 47.6,
+            "display": "47.6"
+          },
+          {
+            "label": "3か月先",
+            "value": 52.7,
+            "display": "52.7"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Trading Economics",
+          "title": "Thailand Business Confidence",
+          "url": "https://tradingeconomics.com/thailand/business-confidence",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "タイ中央銀行（Bank of Thailand）",
+          "title": "Report on Business Sentiment Index (BSI)",
+          "url": "https://www.bot.or.th/en/thai-economy/econ-publication/bsi-business-sentiment-index.html",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "タイの11月企業景況感47.6、50割れは11か月連続",
+      "seoDescription": "タイ中央銀行の企業景況感指数は11月に47.6へ上昇したが、50割れは11か月連続。自動車が製造業を主導し、3か月先の見通しは52.7と11か月ぶりの高水準になった。",
+      "tags": [
+        "タイ",
+        "タイ中央銀行",
+        "企業景況感指数",
+        "BSI",
+        "自動車",
+        "モーターショー",
+        "洪水"
+      ],
+      "publishAt": "2026-12-07T22:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bot-business-sentiment-nov-2026-47-6-three-month-outlook-52-7.png"
+    },
+    {
+      "slug": "indonesia-ojk-anti-scam-center-780706-reports-792397-accounts-frozen",
+      "title": "インドネシアOJK、詐欺通報78万件で79万口座を凍結 返還2,100億ルピア超、検知アプリも開発",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "インドネシア金融サービス庁（OJK）は、バリ島で開いた国際セミナーで市場行動の監督を強化する方針を示した。同庁のアンチスキャム・センターは2024年の開始以来、78万件超の通報を受け、79万2,397口座の凍結を実施した。",
+      "summaryHtml": "<ul><li>OJKは12月2〜4日、バリ島ヌサドゥアで国際金融消費者保護ネットワーク（FinCoNet）の年次総会と国際セミナーを主催した。</li><li>議長のフリデリカ・ウィダヤサリ・デウィ（Friderica Widyasari Dewi）氏は、詐欺を事前に見分けるアプリと、不正資金の流れを追う自動システムを開発中だと述べた。</li><li>インドネシア・アンチスキャム・センター（IASC）は、2024年の開始以来、78万706件超の通報を処理し、79万2,397口座の凍結を実施した。</li><li>遮断した不正資金は9,509.8億ルピア（約83億円）で、被害者への返還は2,108.9億ルピア（約18億円）超である。</li><li>IASCは21の省庁・機関と協力して設立された。</li></ul>",
+      "bodyHtml": "<h3>FinCoNet総会で示した方針</h3><p>OJKは12月2〜4日、バリ島ヌサドゥアで国際金融消費者保護ネットワーク（FinCoNet）の年次総会と国際セミナーを主催した。OJKの発表によると、OJKの主催は2016年のジャカルタ以来である。アンタラ（ANTARA）は、豪州、ブラジル、カナダ、フィリピン、南アフリカ、英国の規制当局や、世界の技術企業が参加したと伝えた。フリデリカ議長は「市場行動の監督は、単なるコンプライアンス検査を超えるものでなければならない」と述べた。OJKは、金融商品のライフサイクル全体に及ぶリスクベースの監督を強め、監督技術（SupTech、RegTech）、責任あるAIの管理、抑止力のある法執行で支えるとしている。</p><h3>詐欺対策の数字と新しい仕組み</h3><p>IASCは2024年の開始以来、78万706件超の通報を処理し、79万2,397口座の凍結を実施した。遮断した不正資金は9,509.8億ルピア（約83億円、1ルピア＝約0.0087円で換算）で、被害者に返された額は2,108.9億ルピア（約18億円）超である。IASCは21の省庁・機関と協力して設立された。OJKは、詐欺を事前に見分けるアプリの開発に加え、不正資金の流れを追って口座凍結と被害者への返還を早める自動システム「ナショナル・フロード・ポータル」の資金追跡機能を構築している。</p><p>OJKの消費者保護担当のディッキー・カルティコヨノ（Dicky Kartikoyono）氏は、保護の柱として、金融リテラシーの向上、商品ライフサイクル全体の市場行動の監督、苦情処理の一本化（消費者保護ポータルAPPK、PASTI作業部会、IASC）の3つを挙げた。FinCoNetのフランク・ロフランコ（Frank Lofranco）議長は、脅威は国境と分野を越えるため、単独の当局では対応できないと述べた。</p><h3>日系企業への影響と留意点</h3><p>日系の銀行、決済、EC、通信事業者にとっては、不審取引の検知や口座の凍結要請への対応、当局との連携が、今後さらに求められる場面が増える可能性がある。ただし、開発中の検知アプリと資金追跡システムの稼働時期や対象範囲は、今回の発表では示されていない。数字はIASC開始以降の累計であり、年ごとの内訳も示されていない。国境を越える資金の流れについては、日本を含む他国の当局との協力も論点になるとみられる。</p>",
+      "dataFigure": "79.2万口座",
+      "dataLabel": "IASCが凍結を実施した口座数（2024年の開始以降）",
+      "dataSource": "インドネシア金融サービス庁（OJK）、2026年12月4日",
+      "chart": {
+        "bars": [
+          {
+            "label": "通報件数",
+            "value": 78.07,
+            "display": "78.1万件"
+          },
+          {
+            "label": "凍結口座",
+            "value": 79.24,
+            "display": "79.2万件"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "インドネシア金融サービス庁（OJK）",
+          "title": "OJK dan FinCoNet Gelar Seminar Internasional: Peran Pengawasan Perilaku Pasar dalam Membangun Kepercayaan di SJK",
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-FinCoNet-Gelar-Seminar-Internasional-Peran-Pengawasan-Perilaku-Pasar-dalam-Membangun-Kepercayaan-di-SJK.aspx",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "InvestorTrust",
+          "title": "OJK dan FinCoNet Gelar Seminar Internasional di Bali, Pertemukan Regulator Global hingga Pelaku Industri",
+          "url": "https://investortrust.id/financial/124630/ojk-dan-finconet-gelar-seminar-internasional-di-bali-pertemukan-regulator-global-hingga-pelaku-industri",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "ANTARA News",
+          "title": "OJK strengthens market conduct oversight to combat cross-border scams",
+          "url": "https://en.antaranews.com/news/447871/ojk-strengthens-market-conduct-oversight-to-combat-cross-border-scams",
+          "date": "2026-12-06"
+        }
+      ],
+      "seoTitle": "OJK、詐欺通報78万件で79万口座を凍結",
+      "seoDescription": "インドネシア金融サービス庁（OJK）のアンチスキャム・センターは、2024年の開始以来78万件超の通報を処理し79万2,397口座を凍結した。検知アプリと資金追跡システムも開発中である。",
+      "tags": [
+        "インドネシア",
+        "OJK",
+        "金融サービス庁",
+        "アンチスキャム・センター",
+        "FinCoNet",
+        "詐欺対策",
+        "消費者保護"
+      ],
+      "publishAt": "2026-12-07T21:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-anti-scam-center-780706-reports-792397-accounts-frozen.png"
+    },
+    {
+      "slug": "indonesia-nataru-domestic-airfare-cut-11-13-percent-vat-rp722-billion",
+      "title": "インドネシア、年末年始の国内線運賃を11〜13%引き下げ 付加価値税7,220億ルピアを政府負担",
+      "country": "インドネシア",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "インドネシア観光省は、年末年始の国内線エコノミー運賃を下げるため、運輸省、空港会社、航空会社と費用分担を調整している。12月22日〜1月10日の搭乗分で運賃を11〜13%下げ、付加価値税の政府負担に7,220億ルピア（約63億円）を充てる。",
+      "summaryHtml": "<ul><li>インドネシア観光省は12月6日、年末年始の国内線エコノミー運賃を下げるため、運輸省、国有空港運営会社インジャーニー・エアポーツ（InJourney Airports）、航空会社と費用分担を調整していると明らかにした。</li><li>2026年12月22日〜2027年1月10日の搭乗分で、国内線運賃を11〜13%引き下げる。対象は10月20日以降に購入した航空券である。</li><li>国内線エコノミーの付加価値税の政府負担に7,220億ルピア（約63億円）を充てる。空港会社は旅客サービス料を50%割り引く。</li><li>商業列車と旅客船の基本運賃は30%割引で、フェリー旅客の港湾サービス料は全額免除となる。</li><li>運輸省は年末の国内移動を1億2,700万回と予測する。前年は1億1,000万回だった。</li></ul>",
+      "bodyHtml": "<h3>運賃を下げる仕組み</h3><p>インドネシア観光省の報道官ニア・ニスカヤ（Nia Niscaya）氏は12月6日（日）、国営通信アンタラ（ANTARA）に対し、2026年のクリスマスと2027年の年末年始に国内線エコノミー運賃を下げるため、関係者と調整して負担を均衡させる費用分担の仕組みをつくろうとしていると語った。関係者は運輸省、国有空港運営会社のインジャーニー・エアポーツ、航空会社である。アンタラによると、政府は運賃の費用構成の一部を調整し、12月22日から1月10日までの便で国内線運賃を11〜13%下げる。割引の対象は2026年10月20日以降に購入した航空券である。</p><p>財源の中心は付加価値税（VAT）の政府負担である。インドネシアの経済紙コンタン（Kontan）によると、運輸省の航空総局長ルクマン・F・ライサ（Lukman F. Laisa）氏は10月26日、国内の定期商業航空サービスのエコノミークラスを対象とする付加価値税の政府負担について、財務大臣規則が出たと説明した。予算は7,220億ルピア（約63億円、1ルピア＝約0.0087円で換算）で、購入期間は10月20日から2027年1月10日、搭乗期間は12月22日から1月10日とされた。</p><h3>空港、航空会社、鉄道、船の負担</h3><p>アンタラによると、インジャーニー・エアポーツは旅客サービス料（空港税）を50%割り引き、航空会社には着陸料と駐機料の優遇を出す。ガルーダ・インドネシア（Garuda Indonesia）、ライオン・エア（Lion Air）、ペリタ・エア（Pelita Air）の3社は、運賃の上限を守り、付加価値税と空港料金の優遇に合わせて価格を調整すると約束したという。刺激策は航空にとどまらず、商業列車と旅客船の基本運賃を30%割り引き、フェリー旅客の港湾サービス料を全額免除する内容も含む。</p><h3>需要の見通しと日系企業への影響</h3><p>運輸省のデータとして、年末の休暇期間の国内移動は1億2,700万回と予測され、前年の1億1,000万回から増える。コンタンによれば、同省は期間中の航空旅客を国内線・国際線あわせて約472万人と見込み、国内線は約1%増、国際線は約6%増の見通しである。観光省は12月の訪問外国人を147万〜157万人と見込み、2026年通年の目標1,620万人の達成に楽観的だと述べた。</p><p>日系企業にとっては、年末の出張や帰省に伴う国内移動と、運賃の動きが従業員の休暇計画に影響する可能性がある。観光・小売業では、運賃が下がる期間に地方への移動が増えれば、地方のホテルや店舗の需要を押し上げるとみられる。ただし、今回の数字は政府の見込みであり、費用分担の詳細は調整中と報じられている。割引の実際の効果は、航空会社が運賃にどこまで反映するかにかかる。</p>",
+      "dataFigure": "11〜13%",
+      "dataLabel": "国内線エコノミー運賃の引き下げ幅（12月22日〜1月10日搭乗分）",
+      "dataSource": "インドネシア観光省、アンタラ通信、2026年12月6日",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年",
+            "value": 110,
+            "display": "1.10億回"
+          },
+          {
+            "label": "今回予測",
+            "value": 127,
+            "display": "1.27億回"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ANTARA News",
+          "title": "Indonesia coordinates cost-sharing for holiday airfare cuts",
+          "url": "https://en.antaranews.com/news/447935/indonesia-coordinates-cost-sharing-for-holiday-airfare-cuts",
+          "date": "2026-12-06"
+        },
+        {
+          "name": "Kontan",
+          "title": "Pemerintah Gelontorkan Rp 722 Miliar untuk Diskon Tiket Pesawat Nataru 2026/2027",
+          "url": "https://industri.kontan.co.id/news/pemerintah-gelontorkan-rp-722-miliar-untuk-diskon-tiket-pesawat-nataru-20262027",
+          "date": "2026-10-27"
+        }
+      ],
+      "seoTitle": "インドネシア、年末年始の国内線運賃を11〜13%下げ",
+      "seoDescription": "インドネシア観光省は年末年始の国内線運賃を11〜13%下げるため費用分担を調整。付加価値税7,220億ルピアを政府が負担し、空港サービス料は50%割引となる。",
+      "tags": [
+        "インドネシア",
+        "国内線運賃",
+        "年末年始",
+        "付加価値税",
+        "ガルーダ・インドネシア",
+        "ライオン・エア",
+        "インジャーニー・エアポーツ"
+      ],
+      "publishAt": "2026-12-07T21:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-nataru-domestic-airfare-cut-11-13-percent-vat-rp722-billion.png"
+    },
     {
       "slug": "philippines-cebu-pacific-cebu-nagoya-shanghai-direct-flights-mcia-dec-1-2026",
       "title": "セブ空港に名古屋・上海の直行便 セブ・パシフィックが12月1日に就航、名古屋は週4往復",

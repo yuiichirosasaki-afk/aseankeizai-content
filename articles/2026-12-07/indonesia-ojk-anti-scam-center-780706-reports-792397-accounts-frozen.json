@@ -1,0 +1,61 @@
+{
+  "slug": "indonesia-ojk-anti-scam-center-780706-reports-792397-accounts-frozen",
+  "title": "インドネシアOJK、詐欺通報78万件で79万口座を凍結 返還2,100億ルピア超、検知アプリも開発",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "インドネシア金融サービス庁（OJK）は、バリ島で開いた国際セミナーで市場行動の監督を強化する方針を示した。同庁のアンチスキャム・センターは2024年の開始以来、78万件超の通報を受け、79万2,397口座の凍結を実施した。",
+  "summaryHtml": "<ul><li>OJKは12月2〜4日、バリ島ヌサドゥアで国際金融消費者保護ネットワーク（FinCoNet）の年次総会と国際セミナーを主催した。</li><li>議長のフリデリカ・ウィダヤサリ・デウィ（Friderica Widyasari Dewi）氏は、詐欺を事前に見分けるアプリと、不正資金の流れを追う自動システムを開発中だと述べた。</li><li>インドネシア・アンチスキャム・センター（IASC）は、2024年の開始以来、78万706件超の通報を処理し、79万2,397口座の凍結を実施した。</li><li>遮断した不正資金は9,509.8億ルピア（約83億円）で、被害者への返還は2,108.9億ルピア（約18億円）超である。</li><li>IASCは21の省庁・機関と協力して設立された。</li></ul>",
+  "bodyHtml": "<h3>FinCoNet総会で示した方針</h3><p>OJKは12月2〜4日、バリ島ヌサドゥアで国際金融消費者保護ネットワーク（FinCoNet）の年次総会と国際セミナーを主催した。OJKの発表によると、OJKの主催は2016年のジャカルタ以来である。アンタラ（ANTARA）は、豪州、ブラジル、カナダ、フィリピン、南アフリカ、英国の規制当局や、世界の技術企業が参加したと伝えた。フリデリカ議長は「市場行動の監督は、単なるコンプライアンス検査を超えるものでなければならない」と述べた。OJKは、金融商品のライフサイクル全体に及ぶリスクベースの監督を強め、監督技術（SupTech、RegTech）、責任あるAIの管理、抑止力のある法執行で支えるとしている。</p><h3>詐欺対策の数字と新しい仕組み</h3><p>IASCは2024年の開始以来、78万706件超の通報を処理し、79万2,397口座の凍結を実施した。遮断した不正資金は9,509.8億ルピア（約83億円、1ルピア＝約0.0087円で換算）で、被害者に返された額は2,108.9億ルピア（約18億円）超である。IASCは21の省庁・機関と協力して設立された。OJKは、詐欺を事前に見分けるアプリの開発に加え、不正資金の流れを追って口座凍結と被害者への返還を早める自動システム「ナショナル・フロード・ポータル」の資金追跡機能を構築している。</p><p>OJKの消費者保護担当のディッキー・カルティコヨノ（Dicky Kartikoyono）氏は、保護の柱として、金融リテラシーの向上、商品ライフサイクル全体の市場行動の監督、苦情処理の一本化（消費者保護ポータルAPPK、PASTI作業部会、IASC）の3つを挙げた。FinCoNetのフランク・ロフランコ（Frank Lofranco）議長は、脅威は国境と分野を越えるため、単独の当局では対応できないと述べた。</p><h3>日系企業への影響と留意点</h3><p>日系の銀行、決済、EC、通信事業者にとっては、不審取引の検知や口座の凍結要請への対応、当局との連携が、今後さらに求められる場面が増える可能性がある。ただし、開発中の検知アプリと資金追跡システムの稼働時期や対象範囲は、今回の発表では示されていない。数字はIASC開始以降の累計であり、年ごとの内訳も示されていない。国境を越える資金の流れについては、日本を含む他国の当局との協力も論点になるとみられる。</p>",
+  "dataFigure": "79.2万口座",
+  "dataLabel": "IASCが凍結を実施した口座数（2024年の開始以降）",
+  "dataSource": "インドネシア金融サービス庁（OJK）、2026年12月4日",
+  "chart": {
+    "bars": [
+      {
+        "label": "通報件数",
+        "value": 78.07,
+        "display": "78.1万件"
+      },
+      {
+        "label": "凍結口座",
+        "value": 79.24,
+        "display": "79.2万件"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "インドネシア金融サービス庁（OJK）",
+      "title": "OJK dan FinCoNet Gelar Seminar Internasional: Peran Pengawasan Perilaku Pasar dalam Membangun Kepercayaan di SJK",
+      "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-FinCoNet-Gelar-Seminar-Internasional-Peran-Pengawasan-Perilaku-Pasar-dalam-Membangun-Kepercayaan-di-SJK.aspx",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "InvestorTrust",
+      "title": "OJK dan FinCoNet Gelar Seminar Internasional di Bali, Pertemukan Regulator Global hingga Pelaku Industri",
+      "url": "https://investortrust.id/financial/124630/ojk-dan-finconet-gelar-seminar-internasional-di-bali-pertemukan-regulator-global-hingga-pelaku-industri",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "ANTARA News",
+      "title": "OJK strengthens market conduct oversight to combat cross-border scams",
+      "url": "https://en.antaranews.com/news/447871/ojk-strengthens-market-conduct-oversight-to-combat-cross-border-scams",
+      "date": "2026-12-06"
+    }
+  ],
+  "seoTitle": "OJK、詐欺通報78万件で79万口座を凍結",
+  "seoDescription": "インドネシア金融サービス庁（OJK）のアンチスキャム・センターは、2024年の開始以来78万件超の通報を処理し79万2,397口座を凍結した。検知アプリと資金追跡システムも開発中である。",
+  "tags": [
+    "インドネシア",
+    "OJK",
+    "金融サービス庁",
+    "アンチスキャム・センター",
+    "FinCoNet",
+    "詐欺対策",
+    "消費者保護"
+  ],
+  "publishAt": "2026-12-07T21:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-anti-scam-center-780706-reports-792397-accounts-frozen.png"
+}
