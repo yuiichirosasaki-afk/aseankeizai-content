@@ -1,0 +1,60 @@
+{
+  "slug": "philippines-cebu-pacific-cebu-nagoya-shanghai-direct-flights-mcia-dec-1-2026",
+  "title": "セブ空港に名古屋・上海の直行便 セブ・パシフィックが12月1日に就航、名古屋は週4往復",
+  "country": "フィリピン",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "フィリピンのセブ・パシフィックは12月1日、マクタン・セブ国際空港から名古屋と上海への直行便を就航させた。名古屋線は週4往復、上海線は週3往復で、セブから日本と中国へマニラを経由せずに行けるようになる。",
+  "summaryHtml": "<ul><li>セブ・パシフィックは12月1日、セブ（マクタン・セブ国際空港）〜名古屋線と、セブ〜上海線を就航させた。</li><li>運航は名古屋線が週4往復、上海線が週3往復である（フィリピン・スター）。</li><li>空港は2026年末までに国際線を17路線（記事は路線と都市の表記が混在）に広げた。</li><li>名古屋線の就航は、当初の11月19日予定から12日遅れた（トラベラーズ・トゥデイ）。</li><li>地元の空港当局と州知事は、マニラ経由が不要になり、観光、貿易、投資の支えになると歓迎した。</li></ul>",
+  "bodyHtml": "<h3>名古屋は週4往復、上海は週3往復</h3><p>フィリピン・スター（Philippine Star）は12月7日、マクタン・セブ国際空港（MCIA）が2026年末に名古屋と上海への直行便を加え、国際線の就航地を17に広げたと報じた。運航するのは国内最大手のセブ・パシフィック（Cebu Pacific）で、就航は12月1日である。ザ・フリーマン（The Freeman）の12月3日付の報道も、同日に両路線が始まったと伝えた。名古屋線は週4往復、上海線は週3往復で、ビサヤ地方やミンダナオ地方の旅客が、マニラを経由せずに日本と中国へ行けるようになる。記事の本文は「17路線」と「17都市」を併用しており、数え方は一致していない。</p><p>旅行情報サイトのトラベラーズ・トゥデイ（Travelers Today）は、複数の報道を引用し、名古屋線の運航日を火・木・土・日曜と伝えた。セブ発は午前2時35分で午前8時に着き、名古屋の中部国際空港発は午前9時で午後1時15分に着く（いずれも現地時間）。当初は11月19日の予定だったが、12日遅れて12月1日になったという。同サイトは二次的な報道に基づいており、ダイヤや機材は変更される可能性がある。名古屋は、セブ・パシフィックにとってセブ発の日本路線で、成田、大阪に次ぐ3つ目の就航地である。</p><h3>地元は直行便の拡大を歓迎</h3><p>MCIA運営当局（MCIAA）のジャレド・アレクサンダー・グラス（Jarred Alexander Gullas）総支配人兼CEOは、新路線により、これまでマニラ経由で上海や名古屋へ向かっていたセブの人々が直行できるようになると述べた。セブ州知事のパメラ・バリクアトロ（Pamela Baricuatro）氏は、乗り継ぎを伴う長旅に触れ、直行便の拡大が観光、貿易、投資、地場ビジネスを支えると語った。観光省中部ビサヤ地域局のゲレナ・アシス・ディンパス（Gelena Asis Dimpas）局長は、さらに多くの路線を呼び込むため協力を続けるよう呼びかけた。</p><h3>日系企業への示唆と留意点</h3><p>名古屋線は、中部地方に拠点を置く企業がセブへの出張や拠点の運営を考える際に、移動の選択肢を増やすとみられる。2026年1〜8月のMCIAの旅客数は約825万人で、これはトラベラーズ・トゥデイが引用したサンスター（SunStar）の報道による。路線の拡大は、この需要の取り込みを狙ったものと考えられる。一方、出典には搭乗率、座席数、運賃の記載がなく、需要が定着するかは見通せない。就航が当初の予定から12日遅れた経緯もあり、利用前には航空会社でダイヤを確認する必要がある。</p>",
+  "dataFigure": "週4往復",
+  "dataLabel": "セブ〜名古屋線の運航頻度（セブ・パシフィック）",
+  "dataSource": "フィリピン・スター、2026年12月7日",
+  "chart": {
+    "bars": [
+      {
+        "label": "名古屋",
+        "value": 4,
+        "display": "週4往復"
+      },
+      {
+        "label": "上海",
+        "value": 3,
+        "display": "週3往復"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "Cebu airport widens reach in East Asia",
+      "url": "https://www.philstar.com/business/2026/12/07/2575004/cebu-airport-widens-reach-east-asia",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "The Freeman（Philstar）",
+      "title": "MCIA launching new direct flights",
+      "url": "https://www.philstar.com/metro/2026/12/03/2574310/mcia-launching-new-direct-flights",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Travelers Today",
+      "title": "Cebu Pacific Opens Direct Nagoya-Cebu Flights, Giving Central Japan a Beach Route That Skips Manila",
+      "url": "https://www.travelerstoday.com/articles/61562/20261202/cebu-pacific-opens-direct-nagoya-cebu-flights-giving-central-japan-beach-route-that-skips-manila.htm",
+      "date": "2026-12-02"
+    }
+  ],
+  "seoTitle": "セブ〜名古屋線が就航 週4往復で直行",
+  "seoDescription": "セブ・パシフィックが12月1日、マクタン・セブ国際空港から名古屋と上海への直行便を就航。名古屋線は週4往復、上海線は週3往復で、マニラ経由が不要になる。",
+  "tags": [
+    "セブ・パシフィック",
+    "マクタン・セブ国際空港",
+    "名古屋",
+    "上海",
+    "直行便",
+    "MCIAA"
+  ],
+  "publishAt": "2026-12-07T15:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-cebu-pacific-cebu-nagoya-shanghai-direct-flights-mcia-dec-1-2026.png"
+}
