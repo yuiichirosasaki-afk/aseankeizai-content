@@ -1,0 +1,65 @@
+{
+  "slug": "philippines-bsp-revisit-inflation-target-nov-7-4-percent-dec-17-meeting",
+  "title": "フィリピン中銀、物価目標2〜4%の見直しへ 11月は7.4%、12月17日会合の利上げ観測は割れる",
+  "country": "フィリピン",
+  "category": "経済",
+  "articleType": "news",
+  "lead": "フィリピン中央銀行（BSP）のレモロナ総裁が、物価上昇率の目標（2〜4%）を見直す考えを示した。11月の物価上昇率は7.4%で、10月の7.8%から鈍化したが、12月17日の金融政策決定会合を前に追加利上げの見方は割れている。",
+  "summaryHtml": "<ul><li>BSPのエリ・レモロナ（Eli Remolona）総裁は、ボホール島パングラオで開かれた中央銀行シンポジウムで、物価目標を見直すかどうか検討すると述べた。</li><li>11月の消費者物価上昇率は7.4%で、10月の7.8%から低下した。変動の大きい項目を除くコア物価は5.4%で変わらなかった。</li><li>BSPは今年、累計125ベーシスポイント（bp）の利上げをしており、レモロナ氏は2022〜23年の累計450bpほどの引き締めは要らない可能性があると述べた。</li><li>エコノミストの見方は、12月に25bpの利上げを予想する向きと、据え置きを予想する向きに分かれている。</li></ul>",
+  "bodyHtml": "<h3>物価目標を見直す</h3><p>フィリピン・スター（The Philippine Star）によると、BSPのレモロナ総裁は、ボホール島パングラオ（Panglao）での第2回中央銀行シンポジウムで、現在の物価目標（2〜4%）を見直す必要があるかどうかを検討すると述べた。供給面の衝撃が続いていることが背景にある。副総裁のゼノ・アベノハ（Zeno Abenoja）氏は、BSPが衝撃の性質ごとに「犠牲率」（物価を下げる際に失われる成長の大きさ）の推計を持っていると説明し、景気の回復は2027年後半に明確になるとの見方を示した。その時期は、政府支出に大きく左右されるという。</p><p>物価は高止まりしている。11月の消費者物価上昇率は7.4%で、10月の7.8%から鈍った。コア物価は5.4%と横ばいで、1〜11月の平均は5.8%と、目標の上限を大きく上回る。11月の物価については12月4日付の既報でも伝えた。</p><h3>12月17日の会合をめぐる見方</h3><p>BSPは今年、累計125bpの利上げをした。レモロナ氏は、インフレ期待が以前よりうまく抑えられているため、2022〜23年のように累計450bp引き上げる必要はないかもしれないと述べた。フィリピン・スターは、12月17日の金融政策決定会合で引き締めを止める可能性は低いとも伝えている。</p><p>民間のエコノミストの予測は一致していない。フィリピン・スターが紹介した予測では、BPIのエミリオ・ネリ・ジュニア（Emilio Neri Jr.）氏は、物価は10月にピークをつけたとみて、12月に25bpの利上げを見込む。ノムラ（Nomura）は12月と2027年1〜3月期に0.25ポイントずつ引き上げ、政策金利を6%にすると予想する。一方、ドイチェ・バンク（Deutsche Bank）のジュンジエ・ホアン（Junjie Huang）氏は、12月は政策金利を5.5%に据え置き、利上げは2月になるとみる。物価が目標の範囲に戻る時期の見立ても割れる。チャイナバンク（Chinabank）は2027年4〜6月期に戻るとみるのに対し、BPIは同年7〜9月期まで目標を上回ると予想する。</p><h3>日系企業への影響と今後の注目点</h3><p>現地で資金を調達する日系企業にとって、政策金利の上昇は借り入れコストを押し上げる。物価が7%前後で推移すれば、賃金や原材料の調達コストの上昇も続くと考えられる。ただし、目標をどう見直すかは、今回の発言では示されていない。見直しが目標の引き上げを意味するのか、運用の枠組みの変更なのかは不明で、12月17日の会合と、その後の総裁の説明が注目される。</p>",
+  "dataFigure": "7.4%",
+  "dataLabel": "11月の消費者物価上昇率（前年比）",
+  "dataSource": "The Philippine Star、2026年12月7日",
+  "chart": {
+    "bars": [
+      {
+        "label": "10月",
+        "value": 7.8,
+        "display": "7.8%"
+      },
+      {
+        "label": "11月",
+        "value": 7.4,
+        "display": "7.4%"
+      },
+      {
+        "label": "コア",
+        "value": 5.4,
+        "display": "5.4%"
+      },
+      {
+        "label": "目標上限",
+        "value": 4,
+        "display": "4%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "BSP to revisit inflation target amid persistent price pressures",
+      "url": "https://www.philstar.com/business/2026/12/07/2575014/bsp-revisit-inflation-target-amid-persistent-price-pressures",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "Poll: Inflation likely past peak, but rate hikes still on the table",
+      "url": "https://www.philstar.com/business/2026/12/07/2575002/poll-inflation-likely-past-peak-rate-hikes-still-table",
+      "date": "2026-12-07"
+    }
+  ],
+  "seoTitle": "比中銀、物価目標2〜4%の見直しへ 11月7.4%",
+  "seoDescription": "フィリピン中銀のレモロナ総裁が物価目標2〜4%の見直しを示唆。11月の物価は7.4%に鈍化したが、12月17日会合の利上げ観測は割れている。",
+  "tags": [
+    "BSP",
+    "エリ・レモロナ",
+    "インフレ目標",
+    "フィリピン中央銀行",
+    "ゼノ・アベノハ",
+    "BPI",
+    "ノムラ"
+  ],
+  "publishAt": "2026-12-07T11:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-revisit-inflation-target-nov-7-4-percent-dec-17-meeting.png"
+}
