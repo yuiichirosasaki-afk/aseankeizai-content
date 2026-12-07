@@ -1,0 +1,48 @@
+{
+  "slug": "indonesia-icp-formula-revised-kepmen-451-new-blocks-aceh-wells",
+  "title": "インドネシア、原油価格ICPの算定式を改定 新規3鉱区とアチェの住民油井を追加",
+  "country": "インドネシア",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "インドネシアのエネルギー・鉱物資源省は、原油価格（ICP）の算定式を定めた大臣決定を改めた。新規3鉱区の原油とアチェ州の住民油井の算定式を追加し、サンパン・コンデンセートの式も変更した。主要6油種の式は変えていない。",
+  "summaryHtml": "<ul><li>バリル・ラハダリア（Bahlil Lahadalia）エネルギー・鉱物資源相は、大臣決定451.K/MG.03/MEM.M/2026に11月26日付で署名した。2026年11月1日分の価格の算定から適用される。</li><li>旧決定276.K/MG.03/MEM.M/2026は廃止された。</li><li>新規3鉱区（ゲンティン、サウス・ブタン、ウェイン）の暫定原油の算定式を新たに定めた。</li><li>アチェ州の住民油井の共同生産分は、アタカ原油に1バレル5.61ドル（約900円）を加える式とされた。</li><li>サンパン・コンデンセートは、MOPSナフサから1バレル15ドル（約2,400円）を引く式に変わった。</li></ul>",
+  "bodyHtml": "<h3>新規3鉱区とアチェの住民油井を算定式に追加</h3><p>CNBCインドネシア（CNBC Indonesia）、カタダタ（Katadata）、ブルームバーグ・テクノズ（Bloomberg Technoz）は12月7日、エネルギー・鉱物資源省（ESDM）が原油価格（ICP）の算定式を改めたと報じた。報道によると、バリル・ラハダリア大臣は2026年11月26日付で大臣決定451.K/MG.03/MEM.M/2026に署名し、11月1日分の価格の算定から適用する。旧決定276.K/MG.03/MEM.M/2026は廃止された。見直しの目的は、国家のエネルギー安全保障を支えるためと説明されている。</p><p>CNBCインドネシアとカタダタによると、新たに暫定原油として算定式が定められたのは次の4つである。ゲンティン鉱区のカスリ（Kasuri）原油はアタカ（Attaka）原油に1バレル0.37ドル（約59円）を加え、サウス・ブタン鉱区のベラト（Belato）原油はアタカから0.51ドル（約82円）を引く。ウェイン鉱区のタンピ（Tampi）原油は、主要油種のベリダ（Belida）と同じ価格とする。アチェ州ビルン県、東アチェ県、北アチェ県の住民油井の共同生産分は、メウセラヤASM（Meuseuraya ASM）として、アタカに5.61ドル（約900円）を加える。円換算は1ドル＝約160円で計算した。</p><h3>サンパン・コンデンセートは変更、主要6油種は据え置き</h3><p>恒久原油のうち、サンパン・コンデンセート（Sampang Condensate）は、MOPSナフサから1バレル15ドル（約2,400円）を引く式になった。理由は、国内向けの原油の市場の吸収状況が変わったためと説明された。旧式の数字は、開いた報道には載っていない。SLC、アタカ、ドゥリ、ベリダ、スニパ・コンデンセート、バニュ・ウリップの主要6油種は、引き続きダイテッド・ブレント（Dated Brent）に調整値を加減する方式で、今回の変更の対象外である。</p><h3>背景と留意点</h3><p>ICPは一般に、生産分与契約の精算や国の歳入の算定に使われる基準価格である。この説明は報道にはなく、一般的な理解に基づく。今回の改定は、新しく生産が始まる鉱区や小規模な住民油井を、価格を決める制度の中に入れる狙いがあるとみられる。新規3鉱区の生産量や運営会社は、開いた報道に出ていない。なお、3本の記事は大臣決定の本文に基づくものではなく、本稿もESDMの公式文書は確認していない。石油・ガスの権益や生産分与契約に関わる企業は、決定の本文で適用範囲を確かめる必要がある。</p>",
+  "dataFigure": "3鉱区",
+  "dataLabel": "ICPの算定式に新たに加わった新規鉱区の数（ほかにアチェ州の住民油井）",
+  "dataSource": "CNBCインドネシア、カタダタ、2026年12月7日",
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "Resmi Terbit! ESDM Ubah Formula Hitungan Harga Minyak Mentah RI (ICP)",
+      "url": "https://www.cnbcindonesia.com/news/20261207130917-4-791665/resmi-terbit-esdm-ubah-formula-hitungan-harga-minyak-mentah-ri--icp-",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Katadata",
+      "title": "ESDM Revisi Formula ICP, Tiga Blok Migas dan Sumur Rakyat Aceh Masuk Hitungan",
+      "url": "https://katadata.co.id/berita/energi/6b1697ab6b2f7/esdm-revisi-formula-icp-tiga-blok-migas-dan-sumur-rakyat-aceh-masuk-hitungan",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Bloomberg Technoz",
+      "title": "Formula ICP Baru: Sumur Rakyat di Aceh Masuk Skema Komersialisasi",
+      "url": "https://www.bloombergtechnoz.com/detail-news/129929/formula-icp-baru-sumur-rakyat-di-aceh-masuk-skema-komersialisasi",
+      "date": "2026-12-07"
+    }
+  ],
+  "seoTitle": "インドネシア、原油価格ICPの算定式を改定",
+  "seoDescription": "インドネシア政府が原油価格ICPの算定式を改定。新規3鉱区とアチェ州の住民油井を追加し、サンパン・コンデンセートの式も変更した。主要6油種は据え置き。",
+  "tags": [
+    "ICP",
+    "インドネシア原油価格",
+    "バリル・ラハダリア",
+    "ESDM",
+    "アタカ原油",
+    "サンパン・コンデンセート",
+    "アチェ州",
+    "大臣決定451"
+  ],
+  "publishAt": "2026-12-08T08:25:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-icp-formula-revised-kepmen-451-new-blocks-aceh-wells.png"
+}

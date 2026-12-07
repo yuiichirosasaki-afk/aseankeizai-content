@@ -1,0 +1,42 @@
+{
+  "slug": "indonesia-coal-dmo-2027-smelter-captive-power-excluded-esdm-tri-winarno",
+  "title": "インドネシア、2027年の石炭国内供給義務から製錬所の自家発電向けを除外へ 需要は2億トン未満",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "インドネシアのエネルギー・鉱物資源省は、2027年の石炭の国内供給義務（DMO）から、製錬所の自家発電用石炭火力向けの供給を外す方針を示した。優先3分野の需要は2億トン未満で、石炭の品位の食い違いが課題とされる。",
+  "summaryHtml": "<ul><li>エネルギー・鉱物資源省のトリ・ウィナルノ鉱物・石炭総局長は、製錬所向け石炭火力への供給をDMOの対象から外す方針を示した。</li><li>理由は、炭鉱会社がこの電力向けに市場価格で販売してきたためである。</li><li>2027年のDMO需要は、国有電力PLN向けの石炭火力、肥料、セメントの3分野で2億トン未満。うち石炭火力は約1億7,000万トンである。</li><li>PLN向けの価格上限は1トン70ドル（約1.1万円）で、肥料・セメント向けは90ドル（約1.4万円）と報じられた。</li><li>同局長は、全体の供給不足ではなく、石炭の熱量仕様の不一致が問題だと説明した。</li></ul>",
+  "bodyHtml": "<h3>製錬所向けをDMOの対象から外す</h3><p>カタダタ（Katadata）は12月1日、エネルギー・鉱物資源省（ESDM）のトリ・ウィナルノ（Tri Winarno）鉱物・石炭総局長の発言として、2027年のDMOの計算から、製錬所を支える自家発電用の石炭火力（PLTU）への供給を除く方針を伝えた。理由について同局長は、炭鉱会社が製錬所向けの石炭火力に売ってきた価格が、市場価格に沿っていたためと説明した。CNBCインドネシア（CNBC Indonesia）は12月7日、ニッケル製錬所を含む鉱物の精錬・製錬業が、DMOの価格の対象から外れる見通しだと続報した。製錬所はすでに、国内向けの基準価格である1トン70ドルの適用を受けていないとも書いている。適用の具体的な日付は記事にない。</p><h3>2027年の需要は2億トン未満、価格は用途で違う</h3><p>CNBCインドネシアによると、2027年のDMOの需要は、PLN向けの石炭火力、肥料、セメントの3分野で2億トン未満である。うち石炭火力は約1億7,000万トンを占める。カタダタは、PLN向けの価格を1トン最大70ドル（約1.1万円）、数量枠を1億7,000万トンとし、肥料・セメント向けは1トン90ドル（約1.4万円）と伝えた。肥料・セメントの価格はCNBCインドネシアの記事にはなく、出典間の確認が取れていない点に留意が必要である。円換算は1ドル＝約160円で計算した。</p><h3>課題は量より品位の食い違い</h3><p>国内の石炭生産は、低品位が約70%、中品位が約30%である。一方、PLNの需要は、4,200kcal/kgを超える中品位が約60%、低品位が約40%を占める。ジャワ島の発電所は中品位炭を必要とするため、総量が足りていても品位が合わない事態が起きる。同局長は、全体の供給不足を否定し、熱量仕様の不一致が問題だと説明した。</p><p>生産面では、2026年の改定後の生産計画（RKAB）の目標は7億トンである。2025年の実績は8億1,748万トンだった。炭鉱側は国内向けの基準価格の見直しを求めているが、ESDMは価格を変える決定をまだしていない。</p><h3>ニッケル製錬への影響は未確定</h3><p>製錬所向けがDMOの枠から外れれば、製錬所は自家発電用の石炭を市場価格で調達することになるとみられる。製錬事業のコストに影響する可能性があるが、記事にはその試算も、規則の詳しい内容もない。製錬事業や石炭の調達に関わる日系企業は、ESDMの正式な規則が出た時点で、適用範囲と開始時期を確認する必要がある。本稿は報道に基づき、ESDMの公式文書は確認していない。</p>",
+  "dataFigure": "2億トン未満",
+  "dataLabel": "2027年のDMO需要（PLN向け石炭火力、肥料、セメントの3分野の合計）",
+  "dataSource": "CNBCインドネシア、2026年12月7日",
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "Siap-siap, Smelter Cs Gak Akan Dapat Batu Bara Harga Patokan DMO",
+      "url": "https://www.cnbcindonesia.com/news/20261207101933-4-791596/siap-siap-smelter-cs-gak-akan-dapat-batu-bara-harga-patokan-dmo",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Katadata",
+      "title": "Kementerian ESDM Hapus Pasokan Batu Bara PLTU untuk Smelter di Hitungan DMO 2027",
+      "url": "https://katadata.co.id/berita/energi/6b0ebb745edec/kementerian-esdm-hapus-pasokan-batu-bara-pltu-untuk-smelter-di-hitungan-dmo-2027",
+      "date": "2026-12-01"
+    }
+  ],
+  "seoTitle": "石炭DMO、2027年は製錬所向けを除外へ",
+  "seoDescription": "インドネシアのエネルギー鉱物資源省は、2027年の石炭国内供給義務から製錬所の自家発電向けを外す方針。優先3分野の需要は2億トン未満で、品位の食い違いが課題。",
+  "tags": [
+    "石炭",
+    "DMO",
+    "トリ・ウィナルノ",
+    "ESDM",
+    "PLN",
+    "ニッケル製錬所",
+    "RKAB",
+    "国内供給義務"
+  ],
+  "publishAt": "2026-12-08T07:45:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-coal-dmo-2027-smelter-captive-power-excluded-esdm-tri-winarno.png"
+}
