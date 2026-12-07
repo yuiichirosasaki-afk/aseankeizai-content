@@ -1,0 +1,53 @@
+{
+  "slug": "vietnam-vietjet-ho-chi-minh-city-maldives-via-colombo-three-weekly-dec-5",
+  "title": "ベトジェット、ホーチミン市〜モルディブ線を就航 コロンボ経由で週3往復 ハノイ発は2027年2月",
+  "country": "ベトナム",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "ベトナムの民間航空会社ベトジェット（Vietjet）は12月5日、ホーチミン市とモルディブを結ぶ路線を就航させた。スリランカのコロンボを経由し、週3往復を運航する。2027年2月にはハノイ〜コロンボ線も始まる予定で、同社は南アジア方面の路線網を広げている。",
+  "summaryHtml": "<ul><li>ベトナム通信社（VNA）によると、ホーチミン市発のVJ1815便が12月5日午後にモルディブのヴェラナ国際空港に到着した。同日、VJ1816便が折り返した。</li><li>運航はコロンボ経由で週3往復。乗り継ぎ時間は約1〜1.5時間とVNAは伝えた。</li><li>航空路線専門メディアのエアルーツによると、機材はエアバスA320で、コロンボでの乗り継ぎは往路で1時間25分、復路で1時間。</li><li>ハノイ〜コロンボ線は2027年2月9日から週3便の計画。VNAはハノイ〜コロンボ〜モルディブの運航を2027年2月と伝えた。</li></ul>",
+  "bodyHtml": "<h3>ホーチミン市からコロンボ経由で週3往復</h3><p>ベトナム通信社（VNA）は12月7日、ベトジェットのホーチミン市〜モルディブ線の就航を伝えた。VJ1815便は12月5日午後、首都マレのヴェラナ国際空港に到着し、慣例の放水による歓迎を受けた。同日、VJ1816便がモルディブからホーチミン市へ出発した。VNAによると、これは同社にとってモルディブ初の定期便になる。</p><p>路線はスリランカのコロンボを経由して週3往復を運航し、乗り継ぎ時間は約1〜1.5時間とされる。コロンボとモルディブの区間は、単独でも予約できる。航空路線専門メディアのエアルーツ（AeroRoutes）が10月5日に伝えた計画では、機材はエアバスA320で、VJ1815便はホーチミン市を7時5分に出発し、コロンボに10時50分に着く。12時15分にコロンボを発ち、マレに13時10分に着く予定だった。復路のVJ1816便は、マレ14時10分発、コロンボ16時5分着、17時5分発で、ホーチミン市に23時50分に着く。時刻は出典に標準時が書かれていない。</p><h3>ハノイ発は2027年2月、コロンボ直行も運航</h3><p>エアルーツは12月2日、ベトジェットが2027年2月9日からハノイ〜コロンボ線を週3便で始める計画だと報じた。VJ1917便がハノイを6時30分に出て、コロンボに10時40分に着く。同媒体は、ホーチミン市〜コロンボ線について、モルディブ延伸便とは別に、週2便の直行便も運航していると記している。VNAは、ハノイ〜コロンボ〜モルディブの運航が2027年2月に始まると伝えており、北部からも同じ経路で行けるようになる見通しだ。</p><p>マレーシアの経済メディア、ビジネス・トゥデイは10月8日、同社がモルディブ線を12月5日に始め、週3往復で運航すると報じた。予約はこの時点で始まっていた。今回の就航は、それが予定どおり実行されたことになる。</p><h3>駐在員・出張者への影響と今後</h3><p>ベトナム在住の日本人にとっては、ホーチミン市から、乗り継ぎ1回でスリランカやモルディブに行ける選択肢が増える。ただし、週3便で、乗り継ぎ時間も短いため、遅延が出た場合の接続には注意が要る。運賃や座席数は、今回確認した出典に書かれていない。</p><p>VNAは、このほかにも新路線を「今後数週間で」始めると書いたが、具体的な路線の就航日は確認できていない。週3往復という頻度は、今後の需要によって変わる可能性がある。今後は、2月のハノイ発の運航が計画どおり始まるかが一つの目安になる。</p>",
+  "dataFigure": "週3往復",
+  "dataLabel": "ホーチミン市〜モルディブ線の運航頻度（コロンボ経由）",
+  "dataSource": "ベトナム通信社（VNA）、2026年12月7日",
+  "sources": [
+    {
+      "name": "VietnamPlus（VNA）",
+      "title": "Vietjet launches Ho Chi Minh City–Maldives route, opening up gateway to island paradise",
+      "url": "https://en.vietnamplus.vn/vietjet-launches-ho-chi-minh-citymaldives-route-opening-up-gateway-to-island-paradise-post356658.vnp",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "AeroRoutes",
+      "title": "VietJet Air Adds Maldives Service From Dec 2026",
+      "url": "https://www.aeroroutes.com/eng/261005-vjdec26mle",
+      "date": "2026-10-05"
+    },
+    {
+      "name": "AeroRoutes",
+      "title": "VietJet Air Adds Hanoi – Colombo in 1Q27",
+      "url": "https://www.aeroroutes.com/eng/261202-vj1q27hancmb",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "Business Today",
+      "title": "Vietjet Adds Maldives Route Via Colombo From Dec 5",
+      "url": "https://www.businesstoday.com.my/2026/10/08/vietjet-adds-maldives-route-via-colombo-from-dec-5/",
+      "date": "2026-10-08"
+    }
+  ],
+  "seoTitle": "ベトジェット、ホーチミン〜モルディブ線を就航",
+  "seoDescription": "ベトジェットが12月5日、ホーチミン市〜モルディブ線を就航。コロンボ経由で週3往復。ハノイ〜コロンボ線は2027年2月9日に開始予定。",
+  "tags": [
+    "ベトジェット",
+    "Vietjet",
+    "モルディブ",
+    "コロンボ",
+    "ホーチミン市",
+    "ハノイ",
+    "エアバスA320"
+  ],
+  "publishAt": "2026-12-07T13:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vietjet-ho-chi-minh-city-maldives-via-colombo-three-weekly-dec-5.png"
+}

@@ -1,7 +1,160 @@
 {
-  "generatedAt": "2026-12-07T11:17:25+09:00",
+  "generatedAt": "2026-12-07T12:21:51+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-vietjet-ho-chi-minh-city-maldives-via-colombo-three-weekly-dec-5",
+      "title": "ベトジェット、ホーチミン市〜モルディブ線を就航 コロンボ経由で週3往復 ハノイ発は2027年2月",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "ベトナムの民間航空会社ベトジェット（Vietjet）は12月5日、ホーチミン市とモルディブを結ぶ路線を就航させた。スリランカのコロンボを経由し、週3往復を運航する。2027年2月にはハノイ〜コロンボ線も始まる予定で、同社は南アジア方面の路線網を広げている。",
+      "summaryHtml": "<ul><li>ベトナム通信社（VNA）によると、ホーチミン市発のVJ1815便が12月5日午後にモルディブのヴェラナ国際空港に到着した。同日、VJ1816便が折り返した。</li><li>運航はコロンボ経由で週3往復。乗り継ぎ時間は約1〜1.5時間とVNAは伝えた。</li><li>航空路線専門メディアのエアルーツによると、機材はエアバスA320で、コロンボでの乗り継ぎは往路で1時間25分、復路で1時間。</li><li>ハノイ〜コロンボ線は2027年2月9日から週3便の計画。VNAはハノイ〜コロンボ〜モルディブの運航を2027年2月と伝えた。</li></ul>",
+      "bodyHtml": "<h3>ホーチミン市からコロンボ経由で週3往復</h3><p>ベトナム通信社（VNA）は12月7日、ベトジェットのホーチミン市〜モルディブ線の就航を伝えた。VJ1815便は12月5日午後、首都マレのヴェラナ国際空港に到着し、慣例の放水による歓迎を受けた。同日、VJ1816便がモルディブからホーチミン市へ出発した。VNAによると、これは同社にとってモルディブ初の定期便になる。</p><p>路線はスリランカのコロンボを経由して週3往復を運航し、乗り継ぎ時間は約1〜1.5時間とされる。コロンボとモルディブの区間は、単独でも予約できる。航空路線専門メディアのエアルーツ（AeroRoutes）が10月5日に伝えた計画では、機材はエアバスA320で、VJ1815便はホーチミン市を7時5分に出発し、コロンボに10時50分に着く。12時15分にコロンボを発ち、マレに13時10分に着く予定だった。復路のVJ1816便は、マレ14時10分発、コロンボ16時5分着、17時5分発で、ホーチミン市に23時50分に着く。時刻は出典に標準時が書かれていない。</p><h3>ハノイ発は2027年2月、コロンボ直行も運航</h3><p>エアルーツは12月2日、ベトジェットが2027年2月9日からハノイ〜コロンボ線を週3便で始める計画だと報じた。VJ1917便がハノイを6時30分に出て、コロンボに10時40分に着く。同媒体は、ホーチミン市〜コロンボ線について、モルディブ延伸便とは別に、週2便の直行便も運航していると記している。VNAは、ハノイ〜コロンボ〜モルディブの運航が2027年2月に始まると伝えており、北部からも同じ経路で行けるようになる見通しだ。</p><p>マレーシアの経済メディア、ビジネス・トゥデイは10月8日、同社がモルディブ線を12月5日に始め、週3往復で運航すると報じた。予約はこの時点で始まっていた。今回の就航は、それが予定どおり実行されたことになる。</p><h3>駐在員・出張者への影響と今後</h3><p>ベトナム在住の日本人にとっては、ホーチミン市から、乗り継ぎ1回でスリランカやモルディブに行ける選択肢が増える。ただし、週3便で、乗り継ぎ時間も短いため、遅延が出た場合の接続には注意が要る。運賃や座席数は、今回確認した出典に書かれていない。</p><p>VNAは、このほかにも新路線を「今後数週間で」始めると書いたが、具体的な路線の就航日は確認できていない。週3往復という頻度は、今後の需要によって変わる可能性がある。今後は、2月のハノイ発の運航が計画どおり始まるかが一つの目安になる。</p>",
+      "dataFigure": "週3往復",
+      "dataLabel": "ホーチミン市〜モルディブ線の運航頻度（コロンボ経由）",
+      "dataSource": "ベトナム通信社（VNA）、2026年12月7日",
+      "sources": [
+        {
+          "name": "VietnamPlus（VNA）",
+          "title": "Vietjet launches Ho Chi Minh City–Maldives route, opening up gateway to island paradise",
+          "url": "https://en.vietnamplus.vn/vietjet-launches-ho-chi-minh-citymaldives-route-opening-up-gateway-to-island-paradise-post356658.vnp",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "AeroRoutes",
+          "title": "VietJet Air Adds Maldives Service From Dec 2026",
+          "url": "https://www.aeroroutes.com/eng/261005-vjdec26mle",
+          "date": "2026-10-05"
+        },
+        {
+          "name": "AeroRoutes",
+          "title": "VietJet Air Adds Hanoi – Colombo in 1Q27",
+          "url": "https://www.aeroroutes.com/eng/261202-vj1q27hancmb",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "Business Today",
+          "title": "Vietjet Adds Maldives Route Via Colombo From Dec 5",
+          "url": "https://www.businesstoday.com.my/2026/10/08/vietjet-adds-maldives-route-via-colombo-from-dec-5/",
+          "date": "2026-10-08"
+        }
+      ],
+      "seoTitle": "ベトジェット、ホーチミン〜モルディブ線を就航",
+      "seoDescription": "ベトジェットが12月5日、ホーチミン市〜モルディブ線を就航。コロンボ経由で週3往復。ハノイ〜コロンボ線は2027年2月9日に開始予定。",
+      "tags": [
+        "ベトジェット",
+        "Vietjet",
+        "モルディブ",
+        "コロンボ",
+        "ホーチミン市",
+        "ハノイ",
+        "エアバスA320"
+      ],
+      "publishAt": "2026-12-07T13:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vietjet-ho-chi-minh-city-maldives-via-colombo-three-weekly-dec-5.png"
+    },
+    {
+      "slug": "malaysia-zahid-doha-forum-asean-gcc-energy-cooperation-hormuz-lng",
+      "title": "ザヒド副首相、ドーハでASEANと湾岸のエネルギー協力を提唱 LNG供給の5分の1がホルムズ経由",
+      "country": "マレーシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "マレーシアのアフマド・ザヒド・ハミディ副首相は12月6日、カタールのドーハ・フォーラムで、ASEANと湾岸協力会議（GCC）がエネルギー協力を強めるべきだと訴えた。混乱前は世界のLNG供給のほぼ5分の1がホルムズ海峡を通っていたと指摘し、貿易路の確保、早期の情報共有、新エネルギーへの共同投資の3点を挙げた。",
+      "summaryHtml": "<ul><li>ザヒド副首相は12月6日、第24回ドーハ・フォーラムの「混乱の時代のエネルギー安全保障」の分科会で発言した。</li><li>ASEANとGCCの協力策として、貿易路の確保、供給混乱時の早期の情報共有、新エネルギーへの共同投資の3点を挙げた。</li><li>混乱前は世界のLNG供給のほぼ5分の1がホルムズ海峡を通っていた。3〜10月の世界のLNG生産は、他地域の増産があっても前年同期より6%減った。</li><li>2026年にドーハで、ペトロナスとカタール・エナジーが、年最大200万トンを20年間供給する長期契約を結んだと紹介した。</li><li>マレーシアの再生可能エネルギーを、2050年に設備容量の70%とする目標も示した。</li></ul>",
+      "bodyHtml": "<h3>3つの協力策：貿易路、情報共有、共同投資</h3><p>ザヒド副首相（地方・地域開発相を兼務）は12月4日からカタールを訪れており、12月6日にドーハ・フォーラム2026の分科会「混乱の時代のエネルギー安全保障 〜世界市場の信頼を取り戻す〜」で発言した。出典により、冒頭のあいさつとも閉会の発言とも書かれている。マレーシアの通信社ベルナマ配信のマレーメールによると、ASEANとGCCは、貿易路を開いておくこと、供給が混乱したときに早く情報を共有すること、新しいエネルギー源に共同で投資することの3点で協力を強められると述べた。</p><p>副首相は、混乱が起きる前は世界の液化天然ガス（LNG）供給のほぼ5分の1がホルムズ海峡を通っていたと指摘した。3〜10月の世界のLNG生産は、湾岸以外の生産国が増産したにもかかわらず、前年同期より6%減った。各国は割高な代替調達を強いられ、企業の費用や家庭の電気料金が上がり、基礎的な公共サービスの予算も圧迫されたという。マレーシアは航行の自由と、外交による平和的な紛争解決を支持する立場を改めて示した。</p><h3>マレーシアは買い手であり売り手でもある</h3><p>副首相は、マレーシアがエネルギーの買い手と供給国の両方であり、国内の供給を確保しながら海外顧客への引き渡し約束も守る必要があると説明した。信頼は、供給側が出荷の遅れを早めに知らせ、双方が事前に対応策を決めておくことで築かれるとし、2026年にドーハで国営石油ペトロナスとカタール・エナジー（QatarEnergy）が結んだ初の長期LNG供給契約を例に挙げた。契約は年最大200万トンを20年間供給する内容だ。</p><p>域内の協力例としては、マレーシアとタイが40年以上前にタイ湾で進めた共同の資源開発を挙げた。ASEANの国境を越えた電力取引では、ラオスの水力発電がタイとマレーシアの送電網を通ってシンガポールに届いており、取引は第2段階に入り、200メガワットが対象になる。国内では、国家エネルギー転換ロードマップで、2050年までに再生可能エネルギーを設備容量の70%にする目標を掲げる。パーム油大手FGVは今年、バイオディーゼルの試験をプランテーションのトラクターや発電機に広げた。ディーゼルや肥料の値上がりで打撃を受ける農村にとって、燃料の選択肢と、パーム農家の新しい販路になりうるという。</p><h3>日系企業への影響と今後の注目点</h3><p>今回の発言は政策の方向性を示したもので、新たな協定や数値目標の発表ではない。ただ、マレーシアがLNGの供給国として長期契約の履行を重視し、湾岸諸国との関係を深めようとしていることは読み取れる。マレーシアで事業を営む日系の製造業にとっては、電力・燃料コストの変動が引き続き経営課題になるとみられる。エネルギー調達の多様化や省エネ投資の動きは、現地の取引先や自社の拠点の費用に影響する可能性がある。</p><p>副首相は、カタールの国防担当閣外相を兼ねるシェイク・サウド・ビン・アブドゥルラフマン・アール・サーニ副首相との会談も予定されていた。ベルナマによると、カタールとの2025年の二国間貿易額は33.7億リンギ（約1,300億円、1リンギ＝約38.8円で概算）だった。今後は、ASEANとGCCの間で、情報共有の仕組みや共同投資が具体的に動くかが焦点になる。</p>",
+      "dataFigure": "約5分の1",
+      "dataLabel": "ホルムズ海峡を通っていた世界のLNG供給の割合（混乱前）",
+      "dataSource": "ザヒド副首相のドーハ・フォーラムでの発言、2026年12月6日",
+      "sources": [
+        {
+          "name": "Malay Mail（Bernama配信）",
+          "title": "Strait of Hormuz disruptions underscore need for stronger Asean-Gulf energy ties, Zahid tells Doha Forum",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/06/strait-of-hormuz-disruptions-underscore-need-for-stronger-asean-gulf-energy-ties-zahid-tells-doha-forum/246224",
+          "date": "2026-12-06"
+        },
+        {
+          "name": "Bernama",
+          "title": "DPM Zahid To Undertake Four-day Working Visit To Qatar From Tomorrow",
+          "url": "https://bernama.com/en/news.php?id=2643474",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Business Today",
+          "title": "Malaysia, Qatar to explore new areas of cooperation during Ahmad Zahid visit",
+          "url": "https://www.businesstoday.com.my/2026/12/04/malaysia-qatar-to-explore-new-areas-of-cooperation-during-ahmad-zahid-visit/",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "ザヒド副首相、ドーハでASEANと湾岸の協力提唱",
+      "seoDescription": "マレーシアのザヒド副首相が12月6日のドーハ・フォーラムで、ASEANとGCCのエネルギー協力を提唱。LNGの5分の1がホルムズ海峡経由だったと指摘した。",
+      "tags": [
+        "ザヒド副首相",
+        "ドーハ・フォーラム",
+        "ホルムズ海峡",
+        "LNG",
+        "ペトロナス",
+        "カタール・エナジー",
+        "GCC"
+      ],
+      "publishAt": "2026-12-07T13:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-zahid-doha-forum-asean-gcc-energy-cooperation-hormuz-lng.png"
+    },
+    {
+      "slug": "malaysia-js-sez-master-plan-final-draft-agreed-launch-early-2027",
+      "title": "マレーシアとシンガポール、JS-SEZ基本計画の最終案で合意 公表は2027年初めの見通し",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "マレーシアのアクマル・ナスルラ経済相（Akmal Nasrullah Mohd Nasir）は12月6日、ジョホール・シンガポール経済特区（JS-SEZ）の基本計画の最終案でシンガポールと合意したと明らかにした。両国首相による公表は2027年初めの見通しで、日取りは両首脳の日程を見て決める。公表は2026年3月30日の予定だったが、延期が続いてきた。",
+      "summaryHtml": "<ul><li>経済相によると、最終案は12月5日の第13回マレーシア・シンガポール首脳会談（リトリート、ペラ州タンビン）で合意した。シンガポール側が草案への回答を終えたため。</li><li>基本計画は両国首相がジョホールで公表する。時期は「来年初め」で、外務省が首脳の日程に合わせて調整する。</li><li>経済相は、シンガポールのチー・ホンタット国家開発相と、共同の投資フォーラムを開くことでも一致したと述べた。</li><li>経済相は3月12日の時点で、公表を3月30日にジョホールバルで行うと説明していた。</li><li>ジョホール州のオンヌ・ハフィズ首席大臣は、二度目の延期が州への投資の勢いをそぐことに懸念を示していた。</li></ul>",
+      "bodyHtml": "<h3>最終案で合意、残るのは公表の日取り</h3><p>マレーシア経済省を率いるアクマル・ナスルラ経済相は12月6日、ジョホールバルで記者団に対し、JS-SEZ基本計画の最終案についてシンガポールと合意したと語った。マレーシアの通信社ベルナマ配信のマレーメールの記事によると、合意はペラ州タンビンで12月5日に開かれた第13回マレーシア・シンガポール首脳会談（リトリート）の場で成立した。シンガポール側が草案への回答を終えたことが前提だったという。</p><p>草案は、アクマル氏とシンガポールのチー・ホンタット（Chee Hong Tat）国家開発相が共同議長を務めるジョホール・シンガポール協力閣僚委員会の会合で、マレーシア側からシンガポール側に提出されていた。経済相は、残るのは両首脳の日取りを決めることだと述べた。公表は両国首相がジョホールで行い、日程は外務省が調整する。</p><p>経済相はこのほか、チー国家開発相との間で、JS-SEZの開発にシンガポールが全面的に協力していることを示すため、共同の投資フォーラムを開くことで一致したと説明した。2027年も連邦政府、ジョホール州、シンガポールが緊密に連携し、勢いを保つ考えだ。</p><h3>公表は2026年3月30日の予定だった</h3><p>基本計画の公表時期は、これまで何度も変わっている。ザ・スターの報道によると、経済相は2026年3月12日、基本計画と投資の青写真（ブループリント）について「3月30日にジョホールバルで公表することで合意した」と述べていた。青写真は一般向けの参考資料、基本計画は実施主体向けの参考資料と位置づけられている。その際、ジョホールの経済の姿を変え、2030年までにGDPを2,600億リンギ（約10兆円、1リンギ＝約38.8円で概算）とし、高技能の雇用を2万人超つくることを目標に挙げていた。</p><p>10月31日の同紙は、公表の場所を含む段取りを詰めている段階で、公表は両首相が立ち会う予定だと伝えた。ビジネス・トゥデイが11月27日付で報じた経済省の声明では、準備は最終段階にあり、2027年初めの公表を見込むとされたが、具体的な日付は示されなかった。マレーメールは、ジョホール州のオンヌ・ハフィズ・ガニ（Onn Hafiz Ghazi）首席大臣が、二度目となる延期を受けて、州への投資の勢いが鈍りかねないと懸念を示したと伝えている。</p><h3>日系企業への影響と今後</h3><p>JS-SEZ内で工場や物流拠点の設置を検討する日系企業にとって、基本計画は、対象分野や優遇策の方向性を確かめる材料になる。本紙が12月6日に報じたとおり、特区の承認投資額はすでに888.3億リンギに達しているが、計画の中身が公表されるまでは、新規案件の判断を待つ企業もあるとみられる。ただし、今回の出典には計画の具体的な内容は示されていない。</p><p>今後の注目点は、公表の日付が正式に発表されるかどうかと、共同の投資フォーラムの開催時期である。首相の日程次第で時期が動く可能性があり、2027年初めという見通しも確定ではない。</p>",
+      "dataFigure": "2027年初め",
+      "dataLabel": "JS-SEZ基本計画の公表の見通し（最終案は12月5日に合意）",
+      "dataSource": "マレーシア経済省のアクマル経済相、2026年12月6日",
+      "sources": [
+        {
+          "name": "Malay Mail（Bernama配信）",
+          "title": "Malaysia and Singapore agree on final JS-SEZ master plan draft, eye early 2027 launch, Akmal Nasrullah says",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/06/malaysia-and-singapore-agree-on-final-js-sez-master-plan-draft-eye-early-2027-launch-akmal-nasrullah-says/246171",
+          "date": "2026-12-06"
+        },
+        {
+          "name": "The Star",
+          "title": "Economy Ministry finalising JS-SEZ master plan for March 30 launch",
+          "url": "https://www.thestar.com.my/news/nation/2026/03/12/economy-ministry-finalising-js-sez-master-plan-for-march-30-launch",
+          "date": "2026-03-12"
+        },
+        {
+          "name": "The Star",
+          "title": "Launch arrangements for JS-SEZ master plan being finalised, says Akmal Nasrullah",
+          "url": "https://www.thestar.com.my/news/nation/2026/10/31/launch-arrangements-for-js-sez-master-plan-being-finalised-says-akmal-nasrullah",
+          "date": "2026-10-31"
+        },
+        {
+          "name": "Business Today",
+          "title": "Economic minister says JS-SEZ masterplan expected ready by early 2027",
+          "url": "https://www.businesstoday.com.my/2026/11/27/economic-minister-says-js-sez-masterplan-expected-ready-by-early-2027/",
+          "date": "2026-11-27"
+        }
+      ],
+      "seoTitle": "JS-SEZ基本計画の最終案で合意 公表は来年初め",
+      "seoDescription": "マレーシア経済相が12月6日、JS-SEZ基本計画の最終案でシンガポールと合意と発表。両首相が2027年初めに公表する見通し。3月30日予定から延期が続いた経緯を整理する。",
+      "tags": [
+        "JS-SEZ",
+        "アクマル・ナスルラ",
+        "ジョホール",
+        "マスタープラン",
+        "チー・ホンタット",
+        "オンヌ・ハフィズ",
+        "マレーシア・シンガポール首脳会談"
+      ],
+      "publishAt": "2026-12-07T13:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-js-sez-master-plan-final-draft-agreed-launch-early-2027.png"
+    },
     {
       "slug": "malaysia-petronas-dagangan-denies-extra-rm120-million-credit-airasia",
       "title": "ペトロナス・ダガンガン、エアアジアへの追加与信1.2億リンギを否定 ロイター報道に反論",
