@@ -1,0 +1,61 @@
+{
+  "slug": "thailand-ipo-review-70-100-days-sec-set-new-economy-reform",
+  "title": "タイ、IPOの審査を70〜100日に短縮へ 平均147日から 新経済企業は要件緩和",
+  "country": "タイ",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "タイの証券取引委員会（SEC）とタイ証券取引所（SET）は、新規上場（IPO）の審査と上場後の監督を見直している。審査期間の目標は70〜100日で、従来の平均147日から短縮する。SETとマイの上場は2025年の18件に対し、2026年は10件以内との見方が示されている。",
+  "summaryHtml": "<ul><li>SECとSETはIPOの審査と上場後の監督を見直している。審査期間の目標は70〜100日で、従来の平均は147日である。</li><li>新経済（New Economy）企業は時価総額の基準が低く、事業実績は1年で足りる。赤字段階の企業の戦略的株主のロックアップは3年でなく2年になる。</li><li>BOI・EEC支援企業の特別枠は、時価総額の要件が30億バーツ（約141億円）で、通常の50億バーツ（約235億円）より低い。2026年9月11日に施行された。</li><li>SETとマイの上場は2025年が18件で、取引所幹部は2026年を10件以内とみる。</li><li>報道元のタイ・ビジネス・ニュースは情報源を明示しておらず、SECとSETの公式資料は確認できていない。</li></ul>",
+  "bodyHtml": "<h3>審査を70〜100日に短縮、ロックアップは2年に</h3><p>タイ・ビジネス・ニュース（Thailand Business News）は12月8日、タイの証券取引委員会（SEC）とタイ証券取引所（SET）が、新規上場（IPO）の審査と上場後の監督を見直していると伝えた。審査期間の目標は70〜100日で、従来の平均147日から大きく縮める。赤字段階の企業については、戦略的株主の売却禁止期間（ロックアップ）を3年でなく2年とする。SECの2027〜2029年の戦略計画は、事前相談を取り入れた開示中心の制度へ移る方向だという。同サイトは記事の情報源を明示しておらず、本稿はSECとSETの公式資料を確認していない。</p><h3>新経済企業とBOI向けの特別枠</h3><p>新経済（New Economy）企業は、時価総額の基準が低く、事業の実績も1年で足りる。ザ・ネーション（The Nation）の9月5日付の記事によると、SETの改正上場規則は2026年9月11日に施行され、先端農業・食品、次世代自動車、デジタル・Eコマース、スマート電子、ロボット、ディープテックなど10分野を対象に「特別枠（Special Tracks）」を設けた。外国の認定取引所に上場済みの企業が、十分な流動性を保てば二次上場できる仕組みも強化された。タイ・ビジネス・ニュースによると、投資委員会（BOI）・東部経済回廊（EEC）の支援企業向けの特別枠では、SETの時価総額の要件が30億バーツ（約141億円）で、通常の50億バーツ（約235億円）を下回る。BOIとの三者覚書で、法人税の免除や上場費用の支援も加わる。円換算は1バーツ＝約4.7円で計算した。</p><h3>背景は上場数の減少と指数の偏り</h3><p>タイ・ビジネス・ニュースによると、SETとマイ（mai）の上場は2025年が18件で、取引所幹部は2026年を10件以内とみる。SETのアサデート・コンシリ（Asadej Kongsiri）社長は、銀行・エネルギー・石油化学が占める指数の構成を改める時期が来ていると述べたという。ザ・ネーションによると、同氏は過去30年、上場企業の顔ぶれがほとんど変わっていないと説明した。SET指数は11月末に1,470.67で引けた。このほか、デジタルプラットフォーム分野（TECHDP）が2027年3月1日に始まり、タイの就労許可を持つ外国人は非議決権預託証書（NVDR）でSET株に投資できるようになるという。</p><h3>日系企業への影響と今後の見通し</h3><p>日系企業にとっては、タイの現地法人や合弁会社が上場を検討する際の時間と条件が変わる可能性がある。BOI・EECの支援を受ける製造業やデジタル分野の企業は、特別枠の時価総額要件が低くなるため、SETを選びやすくなるとみられる。ただし、実際の運用はSETの通達や審査の実績が出てから確かめる必要がある。今回の報道には、新経済企業の時価総額の下限額など、数字が示されていない項目もある。上場数が減るなかで、審査の短縮が実際の上場の増加につながるかが注目される。</p>",
+  "dataFigure": "70〜100日",
+  "dataLabel": "SECとSETが目標とするIPOの審査期間（従来の平均は147日）",
+  "dataSource": "Thailand Business News、2026年12月8日",
+  "chart": {
+    "bars": [
+      {
+        "label": "従来平均",
+        "value": 147,
+        "display": "147日"
+      },
+      {
+        "label": "目標上限",
+        "value": 100,
+        "display": "100日"
+      },
+      {
+        "label": "目標下限",
+        "value": 70,
+        "display": "70日"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Thailand Business News",
+      "title": "Thailand Revamps IPO Framework to Attract High-Growth Companies",
+      "url": "https://www.thailand-business-news.com/news/344394-thailand-revamps-ipo-framework-to-attract-high-growth-companies",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "The Nation",
+      "title": "SET Eases IPO Rules to Attract New Economy and Overseas Listings",
+      "url": "https://www.nationthailand.com/business/40070683",
+      "date": "2026-09-05"
+    }
+  ],
+  "seoTitle": "タイ、IPO審査を70〜100日に短縮へ",
+  "seoDescription": "タイのSECとSETがIPOの審査期間の目標を70〜100日に設定。従来の平均147日から短縮し、新経済企業やBOI支援企業の上場要件も緩める。",
+  "tags": [
+    "SEC",
+    "SET",
+    "IPO",
+    "新経済",
+    "BOI",
+    "EEC",
+    "アサデート・コンシリ",
+    "ロックアップ"
+  ],
+  "publishAt": "2026-12-08T16:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-ipo-review-70-100-days-sec-set-new-economy-reform.png"
+}
