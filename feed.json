@@ -1,7 +1,74 @@
 {
-  "generatedAt": "2026-12-08T16:20:15+09:00",
+  "generatedAt": "2026-12-08T19:56:42+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-starmason-hcmc-data-centre-groundbreaking-480m-usd-sembcorp",
+      "title": "センブコープ系合弁、ホーチミン市で4.8億ドルのデータセンター着工 最大90MW、2029年稼働へ",
+      "country": "ベトナム",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "シンガポールのセンブコープ（Sembcorp）が49%を出資する合弁会社スターメイソン（StarMason）が12月3日、ホーチミン市のサイゴン・ハイテクパークでデータセンターを着工した。投資額は4.8億ドル（約768億円）で、IT負荷は最大90MW。まず60MWを2029年上期に稼働させる計画である。",
+      "summaryHtml": "<ul><li>合弁会社スターメイソン（StarMason）が12月3日（木）、ホーチミン市のサイゴン・ハイテクパーク（Saigon Hi-Tech Park）でデータセンターを着工した。</li><li>出資比率は、ベトナムのBBホールディング（BB Holding）が51%、センブコープ・デベロップメント（Sembcorp Development）が49%。後者はセンブコープ・インダストリーズ（Sembcorp Industries）の完全子会社である。</li><li>投資額は4.8億ドル（約768億円、1ドル＝160円で計算）。敷地は4.5ヘクタールで、IT負荷は最大90MW。まず60MW分を整え、2029年上期の稼働をめざす。</li><li>専用の110キロボルト変電所をホーチミン市の電力計画に盛り込んだ。顧客は特定されておらず、世界のデータセンター事業者や大手クラウド事業者（ハイパースケーラー）と協議中という。</li></ul>",
+      "bodyHtml": "<h3>着工の概要</h3><p>ロイター配信のDealStreetAsiaと、ビジネス・タイムズ（Business Times）の配信記事によると、スターメイソンは12月3日（木）にホーチミン市のサイゴン・ハイテクパークで着工式を行った。敷地は4.5ヘクタールで、計画上のIT負荷は最大90MW。当初は60MW分を整え、需要に応じて90MWまで増やす構成である。60MW分の稼働は2029年上期が目標とされる。</p><p>設計はアップタイム・インスティテュート（Uptime Institute）のティア3を基準とし、将来はティア4も視野に入れるという。通信事業者を問わず接続できる「キャリア中立」型で、顧客は特定されていない。報道によれば、世界のデータセンター事業者やハイパースケーラーと協議している。電力面では、専用の110キロボルト変電所がホーチミン市の電力インフラ計画に組み込まれ、電力を発電事業者から直接買う契約（直接PPA）も検討しているという。</p><h3>土地と許認可の経緯</h3><p>テックノード（TechNode）は9月11日、ホーチミン市人民委員会が同月上旬の声明で、4.5ヘクタールの土地リースを承認したと報じた。期間は2076年までである。同誌によれば、投資承認は3月に下りていた。スターメイソンは2025年11月に設立され、センブコープ・デベロップメントが後から49%を取得した。出資比率は、フォーチュン（Fortune）、DealStreetAsia、ビジネス・タイムズの3報道で、センブコープ側49%、BBホールディング側51%と一致している。</p><p>サイゴン・ハイテクパークについて同誌は、2026年初めに4件のハイテク案件で12億ドル超を集めたとも伝えている。今回の案件は、この集積に加わる大型投資である。</p><h3>規模の位置づけと今後の注目点</h3><p>フォーチュンは、ベトナムのデータセンター容量を約140MWと紹介している。今回の最大90MWとは測り方が異なる可能性があり、単純には比べられない。それでも、国内の既存容量に比べて大きな規模の計画といえる。AIやクラウドの利用が広がるなか、ベトナム国内に高水準の設備が増えれば、現地で業務システムを動かす日系企業にとっても選べる設備が広がるとみられる。</p><p>ただし、60MW分の稼働は2029年上期と先で、顧客も決まっていない。短期的に日系企業の利用環境が変わるわけではない。今後の注目点は、顧客の獲得状況、専用変電所と電力調達の具体化、そして60MW分が計画どおり稼働するかどうかである。本稿はDealStreetAsia、ビジネス・タイムズ、フォーチュン、テックノードの報道に基づき、会社の発表原文は確認していない。</p>",
+      "dataFigure": "4.8億ドル",
+      "dataLabel": "ホーチミン市で着工したデータセンターの投資額。最大90MW",
+      "dataSource": "DealStreetAsia（ロイター配信）、ビジネス・タイムズ、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "当初",
+            "value": 60,
+            "display": "60MW"
+          },
+          {
+            "label": "最大",
+            "value": 90,
+            "display": "90MW"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "DealStreetAsia",
+          "title": "Sembcorp-backed JV breaks ground on $480m Vietnam data centre project",
+          "url": "https://www.dealstreetasia.com/stories/sembcorp-backed-jv-breaks-ground-on-480m-vietnam-data-centre-project-503041/",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Business Times（Longbridge掲載）",
+          "title": "Sembcorp joint venture breaks ground on US$480 million hyperscale data centre in Vietnam",
+          "url": "https://longbridge.com/news/307559090",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Fortune",
+          "title": "Vietnam's data center ambitions take shape with a $480 million data center project backed by Sembcorp",
+          "url": "https://fortune.com/2026/12/04/vietnam-data-center-ai-ho-chi-minh-city/",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "TechNode",
+          "title": "Vietnam leases 4.5 hectares land to Singapore's Sembcorp joint venture for $480M data center",
+          "url": "https://technode.global/2026/09/11/vietnam-leases-4-5-hectares-land-to-singapores-sembcorp-joint-venture-for-480m-data-center/",
+          "date": "2026-09-11"
+        }
+      ],
+      "seoTitle": "ホーチミン市でDC着工 4.8億ドル、最大90MW",
+      "seoDescription": "センブコープ系の合弁スターメイソンが12月3日、ホーチミン市で4.8億ドルのデータセンターを着工。IT負荷は最大90MW、60MW分は2029年上期に稼働予定。",
+      "tags": [
+        "スターメイソン",
+        "センブコープ",
+        "BBホールディング",
+        "サイゴン・ハイテクパーク",
+        "データセンター",
+        "ホーチミン市",
+        "ハイパースケーラー"
+      ],
+      "publishAt": "2026-12-08T19:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-starmason-hcmc-data-centre-groundbreaking-480m-usd-sembcorp.png"
+    },
     {
       "slug": "indonesia-bi-consumer-confidence-nov-2026-119-7-saving-ratio-15-9-percent",
       "title": "インドネシアの11月消費者信頼感は119.7に小幅低下 貯蓄率15.9%、消費の比率は74.1%へ",
