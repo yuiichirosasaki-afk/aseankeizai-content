@@ -1,0 +1,62 @@
+{
+  "slug": "indonesia-ieu-cepa-ratification-letter-dpr-puan-r62-dec-8-2026",
+  "title": "インドネシア大統領、EUとのCEPA批准の書簡を国会へ 11月21日に署名済み",
+  "country": "インドネシア",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "インドネシアのプラボウォ（Prabowo Subianto）大統領が、欧州連合（EU）との包括的経済連携協定（IEU-CEPA）の批准に関する書簡を国会（DPR）に送っていたことが、12月8日の本会議で明らかになった。協定は11月21日にブリュッセルで署名されており、国内の批准手続きが動き出した。",
+  "summaryHtml": "<ul><li>12月8日の国会本会議で、プアン・マハラニ（Puan Maharani）議長が、大統領からの書簡（番号R62、11月30日付）を受領したと述べた。</li><li>IEU-CEPAと投資保護協定（IPA）は11月21日にブリュッセルで署名された。</li><li>内閣官房（Setkab）によると、EU向け輸出の関税品目の90.4%は発効初日から無税になり、8.37%は3〜15年かけて関税割当（TRQ）で段階的に下がる。</li><li>政府は2027年初めに協定を暫定適用する目標を掲げる。</li><li>EUの2025年9月の発表は、発効には欧州議会の同意とインドネシア側の批准が要るとしている。</li></ul>",
+  "bodyHtml": "<h3>国会に届いた書簡</h3><p>12月8日の国会本会議で、プアン・マハラニ議長は「大統領から番号R62、11月30日付の書簡を受け取った」と述べた。書簡は、IEU-CEPAの批准計画に関するものである。議長は、国会の議事規則（DPR規則2020年第1号）などの手続きに沿って対応する考えを示した。CNBCインドネシア（CNBC Indonesia）の報道では、委員会への付託や採決の日程は示されていない。</p><h3>協定の中身と、出典間の差</h3><p>内閣官房の11月22日の発表によると、協定は11月21日（土）に、EUの欧州委員会本部（ブリュッセル）で署名された。署名の前には、プラボウォ大統領と欧州委員会のフォンデアライエン（Ursula von der Leyen）委員長がビデオ会議を行った。交渉は10年以上に及んだ。</p><p>インドネシアの輸出品については、関税品目の90.4%が発効の初日から無税になり、別の8.37%は3〜15年かけて関税割当の仕組みで段階的に下がる。無税の例として、パーム油と派生品、繊維製品、革靴、スニーカーなどが挙がる。CNBCインドネシアは、二国間貿易の98%超が自由化の対象になると伝えた。</p><p>数字には食い違いもある。二国間の貿易額は、CNBCインドネシアが年約300億ドル（約4.8兆円）、内閣官房が約320億ドル（約5.1兆円）と書く。EUからインドネシアへの投資は、2021年から2026年の累計で148億ドル（約2.4兆円）で、電気自動車、再生可能エネルギー、電子分野が重点とされる。なお、円換算は1ドル＝約160円で行った。</p><p>EU側の資料もある。EUの外務機関（EEAS）が2025年9月23日に公表した交渉妥結の発表では、インドネシアはEU産品の関税品目の98.5%で関税を撤廃し、自動車の輸入関税50%も段階的に外す。</p><h3>今後の手続きと日系企業への影響</h3><p>EEASの発表は、署名後に欧州議会が同意し、インドネシアも批准すれば発効できるという順序を示す。発効や暫定適用の日付は、今回開いた出典のどれにも書かれていない。政府が掲げる「2027年初め」の暫定適用が実現するかは、国会審議の速度に左右されるとみられる。</p><p>日系企業にとっては、インドネシアで繊維、履物、パーム油関連の生産や輸出を手がける場合に、EU向けの関税負担が下がる可能性がある。一方、EU産の自動車や機械、食品との競争が国内で強まる面もある。いずれも協定の発効時期と段階的な引き下げの条件で変わるため、批准の進み方が注目される。</p>",
+  "dataFigure": "90.4%",
+  "dataLabel": "EU向け輸出で発効初日から無税になる関税品目の割合",
+  "dataSource": "インドネシア内閣官房、2026年11月22日",
+  "chart": {
+    "bars": [
+      {
+        "label": "発効初日",
+        "value": 90.4,
+        "display": "90.4%"
+      },
+      {
+        "label": "関税割当",
+        "value": 8.37,
+        "display": "8.37%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNBCインドネシア",
+      "title": "Prabowo Kirim Surat ke DPR, RI Selangkah Lagi Sahkan IEU-CEPA",
+      "url": "https://www.cnbcindonesia.com/news/20261208104754-4-791909/prabowo-kirim-surat-ke-dpr-ri-selangkah-lagi-sahkan-ieu-cepa",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "インドネシア内閣官房（Setkab）",
+      "title": "Indonesia, EU Sign IEU-CEPA, Cutting Export Tariffs to Zero",
+      "url": "https://setkab.go.id/en/indonesia-eu-sign-ieu-cepa-cutting-export-tariffs-to-zero/",
+      "date": "2026-11-22"
+    },
+    {
+      "name": "EEAS（EU外務機関）",
+      "title": "EU and Indonesia conclude negotiations on IEU CEPA",
+      "url": "https://www.eeas.europa.eu/delegations/indonesia/ieucepa-pressrelease_en",
+      "date": "2025-09-23"
+    }
+  ],
+  "seoTitle": "インドネシア、EU CEPA批准の書簡を国会へ",
+  "seoDescription": "プラボウォ大統領がIEU-CEPAの批准書簡を国会に送付。11月21日署名、EU向け輸出の90.4%が発効初日から無税。2027年初めの暫定適用が目標。",
+  "tags": [
+    "IEU-CEPA",
+    "プラボウォ",
+    "プアン・マハラニ",
+    "国会",
+    "投資保護協定",
+    "欧州連合",
+    "関税割当",
+    "批准"
+  ],
+  "publishAt": "2026-12-08T21:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ieu-cepa-ratification-letter-dpr-puan-r62-dec-8-2026.png"
+}

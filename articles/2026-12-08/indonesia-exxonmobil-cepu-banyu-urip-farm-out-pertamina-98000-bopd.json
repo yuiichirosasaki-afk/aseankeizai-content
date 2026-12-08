@@ -1,0 +1,61 @@
+{
+  "slug": "indonesia-exxonmobil-cepu-banyu-urip-farm-out-pertamina-98000-bopd",
+  "title": "エクソン、チェプ鉱区バニュ・ウリ油田の権益を全面譲渡へ 生産は日量9.8万バレル",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "インドネシアの上流事業を監督するSKKミガス（SKK Migas）のジョコ・シスワント（Djoko Siswanto）長官は12月8日、エクソンモービル系のEMCLが、チェプ鉱区バニュ・ウリ油田の参加権益をすべて譲渡する意向だと述べた。国営ペルタミナが優先権を持ち、関心を示している。",
+  "summaryHtml": "<ul><li>SKKミガスのジョコ長官が12月8日の書面で、エクソンモービル・チェプ（ExxonMobil Cepu Limited、EMCL）がバニュ・ウリ（Banyu Urip）油田の参加権益（PI）を全面的にファームアウトする意向だと述べた。</li><li>協業相手のペルタミナ（Pertamina）に優先権があり、関心を示している。ペルタミナとEMCLの権益は各45%である。</li><li>2026年は水と不純物を含むガスの随伴で自然減退が大きく、12月に日量9万8,000バレルまで下がった。前年のピークは18万バレルである。</li><li>最後の休止井の再稼働で日量1,400バレルを上積みし、10万バレルへの回復を見込む。</li></ul>",
+  "bodyHtml": "<h3>発表の内容</h3><p>ジョコ長官は12月8日（火）の書面で、EMCLがバニュ・ウリ油田の参加権益を「すべてファームアウトする意向」だと述べた。ファームアウトとは、鉱区の権益の一部または全部を他社に譲ることである。CNBCインドネシア（CNBC Indonesia）によると、ペルタミナ（Persero）は同油田でEMCLと組む相手で、EMCLの権益を取得する優先権を持ち、すでに関心を表明している。</p><p>両社の権益は、報道によれば各45%である。残る10%の保有者は、今回の出典には書かれていない。また、これは意向の段階にとどまり、譲渡の価格や時期、条件は示されていない。エクソンモービルとペルタミナのコメントも、報道には含まれていない。EMCLが撤退を考える理由も説明されておらず、報道が理由として挙げるのは生産の落ち込みである。</p><h3>生産の落ち込み</h3><p>ジョコ長官によると、2026年は自然減退が「かなり急」で、水と不純物を含むガスが多く産出されている。12月には、日量9万8,000バレル（bopd）まで下がった。前年のピークは18万バレルで、差は約8万2,000バレルである。</p><p>対策として、2026年の最後の休止井の再稼働が終わり、日量1,400バレルが加わった。長官は生産が10万バレルに戻ることを期待している。ただし、これは期待であり、現時点の生産は10万バレルを下回る。ペルタミナが提出した2027年の事業計画と予算（WP&B）も、減退を和らげる効果が見込まれるという。</p><h3>今後の焦点</h3><p>焦点は、ペルタミナが権益を取得するかどうか、取得する場合の条件、そして取得後に減退を止められるかである。国営企業の持ち分が増えれば、国内の原油供給でのペルタミナの役割が大きくなるとみられるが、これは出典にない見方である。</p><p>日系企業との関係は、今回の出典では触れられていない。ただ、インドネシアで原油や石油製品の取引、エンジニアリング、油田向けの機器を扱う企業にとって、主要油田の生産の動きは需要の見通しに影響しうる。権益の移転の手続きと、2027年の生産計画の公表が、次の注目点になる。</p>",
+  "dataFigure": "9.8万バレル",
+  "dataLabel": "2026年12月に記録したバニュ・ウリ油田の最低の日量生産（前年ピークは18万バレル）",
+  "dataSource": "SKKミガス、2026年12月8日（CNBCインドネシア報道）",
+  "chart": {
+    "bars": [
+      {
+        "label": "昨年ピーク",
+        "value": 180,
+        "display": "18万"
+      },
+      {
+        "label": "12月最低",
+        "value": 98,
+        "display": "9.8万"
+      },
+      {
+        "label": "回復目標",
+        "value": 100,
+        "display": "10万"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNBCインドネシア",
+      "title": "ExxonMobil Mau Cabut dari Blok Cepu RI, Bos SKK Migas Ungkap Alasannya",
+      "url": "https://www.cnbcindonesia.com/news/20261208105821-4-791913/exxonmobil-mau-cabut-dari-blok-cepu-ri-bos-skk-migas-ungkap-alasannya",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "CNBCインドネシア",
+      "title": "Exxon Bakal Cabut dari Blok Cepu, Ternyata Tinggal Segini Produksinya",
+      "url": "https://www.cnbcindonesia.com/news/20261208112406-4-791920/exxon-bakal-cabut-dari-blok-cepu-ternyata-tinggal-segini-produksinya",
+      "date": "2026-12-08"
+    }
+  ],
+  "seoTitle": "エクソン、バニュ・ウリ油田の権益を全面譲渡へ",
+  "seoDescription": "SKKミガス長官は、エクソン系EMCLがチェプ鉱区バニュ・ウリ油田の権益を全面譲渡する意向と述べた。ペルタミナに優先権。生産は日量9.8万バレルに低下。",
+  "tags": [
+    "エクソンモービル",
+    "ペルタミナ",
+    "SKKミガス",
+    "チェプ鉱区",
+    "バニュ・ウリ油田",
+    "ジョコ・シスワント",
+    "EMCL",
+    "ファームアウト"
+  ],
+  "publishAt": "2026-12-08T21:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-exxonmobil-cepu-banyu-urip-farm-out-pertamina-98000-bopd.png"
+}
