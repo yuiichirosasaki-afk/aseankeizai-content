@@ -4,11 +4,33 @@
 const C={navy:'#1F3A5F',deep:'#14253D',red:'#C8102E',gold:'#E9B44C',teal:'#3E8C8A',blue:'#2B6CA3',white:'#F7F4EE',gray:'#A6B1C4',lgray:'#C9D1DC',green:'#8DAE74',dgreen:'#7C9F64',purple:'#8A5BB8',brown:'#7D6A58'};
 const g=(x,y,s,inner,extra)=>`<g transform="translate(${x},${y}) scale(${s})"${extra||''}>${inner}</g>`;
 const label=t=>{const w=Math.round([...t].length*24.5+44);return `<g font-family="Noto Sans CJK JP,Noto Sans JP,Hiragino Kaku Gothic ProN,Hiragino Sans,Yu Gothic,Meiryo,sans-serif"><rect x="40" y="40" width="${w}" height="48" fill="${C.navy}"/><rect x="40" y="40" width="8" height="48" fill="${C.red}"/><text x="64" y="73" font-size="24" font-weight="700" fill="#FFFFFF">${t}</text></g>`;};
+function snapFlags(body){
+  // 地面（ground / floor）の y を集める。海と空は地面にしない。
+  const gy=[...body.matchAll(/<rect y="([\d.]+)" width="1200"[^>]*fill="([^"]+)"/g)]
+    .filter(m=>!/^url\(#(sea|sky|flood)\)$/.test(m[2])).map(m=>parseFloat(m[1]));
+  return body.replace(/<g transform="translate\(([-\d.]+),([-\d.]+)\) scale\(([\d.]+)\)"><path d="M-2 ([\d.]+) L-2 -4/g,
+    (all,x,y,sc,pole)=>{
+      const X=parseFloat(x),Y=parseFloat(y),S=parseFloat(sc)||1;
+      let out=all;
+      // 1) 旗竿を、その旗より下にある一番近い地面にそろえる
+      const below=gy.filter(v=>v>Y);
+      if(below.length){
+        const want=(Math.min(...below)-Y)/S;
+        if(Math.abs(want-parseFloat(pole))>1)
+          out=out.replace('M-2 '+pole+' L-2 -4','M-2 '+Math.round(want*100)/100+' L-2 -4');
+      }
+      // 2) 右端からはみ出す旗を内側に戻す
+      const maxX=1170-66*S;
+      if(X>maxX) out=out.replace('translate('+x+','+y+')','translate('+Math.round(maxX*100)/100+','+y+')');
+      return out;
+    });
+}
+
 function frame(o,body){
   const top=o.top||'#F7F1E6',bot=o.bot||'#EBDCC2';
   let s=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${top}"/><stop offset="1" stop-color="${bot}"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6F93B3"/><stop offset="1" stop-color="#3F6687"/></linearGradient><linearGradient id="flood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A88B62"/><stop offset="1" stop-color="#7E6646"/></linearGradient></defs><rect width="1200" height="630" fill="url(#sky)"/>`;
   if(o.sun)s+=`<circle cx="${o.sun[0]}" cy="${o.sun[1]}" r="${o.sun[2]*1.5}" fill="#E9B44C" opacity="0.15"/><circle cx="${o.sun[0]}" cy="${o.sun[1]}" r="${o.sun[2]}" fill="#E9B44C" opacity="0.9"/>`;
-  return s+body+label(o.label)+'</svg>';
+  return s+snapFlags(body)+label(o.label)+'</svg>';
 }
 const sea=(y,waves)=>`<rect y="${y}" width="1200" height="${630-y}" fill="url(#sea)"/>`+(waves?`<g stroke="#A9C3D9" stroke-width="3" stroke-linecap="round" opacity="0.7">${waves.map(w=>`<path d="M${w[0]} ${w[1]} h${w[2]}"/>`).join('')}</g>`:'');
 const ground=(y,col,y2)=>`<rect y="${y}" width="1200" height="${(y2||630)-y}" fill="${col||C.green}"/>`;
