@@ -1,7 +1,192 @@
 {
-  "generatedAt": "2026-12-09T08:24:48+09:00",
+  "generatedAt": "2026-12-09T10:28:36+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-mpa-usgbc-ethanol-marine-fuel-mou-2026-12-07",
+      "title": "シンガポール港湾庁、米穀物協議会とエタノール舶用燃料の覚書 安全基準と試験を検討",
+      "country": "シンガポール",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "シンガポール海事港湾庁（MPA）は12月7日、米国穀物・バイオ製品協議会（USGBC）と、米国産エタノールを舶用燃料として育てる覚書に署名した。事業性や安全基準、バンカリング試験を検討するが、数量や時期は示されていない。",
+      "summaryHtml": "<ul><li>MPAとUSGBCは12月7日、エタノールを舶用燃料として安全かつ持続可能に発展させる覚書（MOU）に署名した。</li><li>協力分野は、米国産エタノールの商業的な実現性、バンカリングの安全と基準、燃料品質、排出量の評価、認証と追跡、舶用エンジン向けの規格である。</li><li>米・シンガポール間の海運回廊などで、バンカリング試験や船舶での利用を探る。</li><li>供給量、試験の時期、価格などの数字は、MPAの発表には示されていない。</li></ul>",
+      "bodyHtml": "<h3>覚書の中身：実現性から安全基準まで</h3><p>シンガポール海事港湾庁（MPA）は12月7日、米国の穀物・バイオ製品の業界団体である米国穀物・バイオ製品協議会（U.S. Grains & BioProducts Council、USGBC）と、エタノールを舶用燃料として発展させる覚書（MOU）に署名したと発表した。署名したのは、MPAのアン・ウィー・ケオン（Ang Wee Keong）最高経営責任者と、USGBCのジェイ・ライナーズ（Jay Reiners）会長である。シンガポール運輸省のラウ・ブンピン（Lau Boon Ping）氏と、米農務省のミシェル・ベッケリング（Michelle Bekkering）氏が立ち会った。</p><p>MPAによると、協力の分野は大きく4つある。第1は、米国産エタノールがシンガポールで舶用燃料として商業的に成り立つかどうかの検討で、需要と供給網を含む。第2は、バンカリング（船への燃料供給）の安全と基準、燃料品質、ライフサイクルでの温室効果ガス排出の評価、持続可能性の認証、米国産エタノールの供給網の追跡に関する技術協力である。第3は、舶用エンジン向けのエタノール燃料の品質規格をめぐる技術・研究協力。第4は、米国とシンガポールを結ぶグリーン・デジタル海運回廊などを通じた、バンカリング試験や船舶での利用の検討である。</p><h3>数字はまだない：検討の初期段階</h3><p>MPAの発表には、供給量、試験の時期、価格などの数字は示されていない。MOUは協力の枠組みで、シンガポールでエタノールの供給が始まる時期は決まっていない。アン氏は、USGBCのようなパートナーと、より幅広い舶用燃料の選択肢を支える能力を築きたいと述べた。USGBCのライアン・ルグランド（Ryan LeGrand）最高経営責任者は、米国のエタノール業界がシンガポールという強いパートナーを得たことを歓迎した。</p><h3>背景と日系企業への見方</h3><p>米S&Pグローバルによると、デンマークの海運大手A.P.モラー・マースク（A.P. Moller-Maersk）は9月28日、米国で外航コンテナ船への商業ベースの船舶間エタノール供給を初めて実施したと発表した。使われたのは米国産トウモロコシ由来のエタノール100%だった。米国では実船への供給が始まった。</p><p>シンガポールの舶用燃料の供給は、日系の海運会社、商社、燃料供給会社にも関わる分野である。ただし、今回の出典からは、日系企業がこのMOUに関わるかどうかは分からない。エタノールを舶用燃料に使うには、規格、安全、排出量の算定ルールが整うことが前提になるとみられ、実用化の時期は現時点では読めない。今後は、MPAが基準づくりや試験の枠組みを公表するかが注目される。本稿はMPAの発表とS&Pグローバルの報道に基づく。</p>",
+      "dataFigure": "12月7日",
+      "dataLabel": "MPAとUSGBCがエタノール燃料のMOUに署名した日",
+      "dataSource": "シンガポール海事港湾庁（MPA）、2026年12月7日",
+      "sources": [
+        {
+          "name": "Maritime and Port Authority of Singapore",
+          "title": "MPA and U.S. Grains & BioProducts Council Sign MOU to Advance Development of US Ethanol as a Marine Fuel",
+          "url": "https://www.mpa.gov.sg/media-centre/details/mpa-and-us-grains-bioproducts-council-sign-mou-to-advance-development-of-us-ethanol-as-a-marine-fuel",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "S&P Global",
+          "title": "Maersk completes first US ethanol bunkering of deep-sea vessel",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/092926-maersk-completes-first-us-ethanol-bunkering-of-deep-sea-vessel",
+          "date": "2026-09-29"
+        }
+      ],
+      "seoTitle": "MPAと米USGBC、エタノール燃料のMOU",
+      "seoDescription": "シンガポール海事港湾庁は米国穀物・バイオ製品協議会と、エタノールを舶用燃料として育てる覚書に署名。事業性、安全基準、バンカリング試験を検討する。",
+      "tags": [
+        "MPA",
+        "シンガポール海事港湾庁",
+        "USGBC",
+        "エタノール",
+        "舶用燃料",
+        "バンカリング",
+        "マースク"
+      ],
+      "publishAt": "2026-12-09T11:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mpa-usgbc-ethanol-marine-fuel-mou-2026-12-07.png"
+    },
+    {
+      "slug": "philippines-erc-first-mid-merit-gas-auction-price-cap-p7-239-kwh",
+      "title": "比ERC、初のガス火力入札で上限価格を設定 新設の複合火力は最大7.239ペソ/kWh",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "フィリピンのエネルギー規制委員会（ERC）は、初の「中間負荷」天然ガス入札で、発電所の区分ごとに上限価格を決めた。新設の複合火力は1kWhあたり最大7.239ペソ（約18円）で、入札の対象は計3,840MWにのぼる。",
+      "summaryHtml": "<ul><li>ERCは、初の中間負荷ガス入札の上限価格（GAT）を区分ごとに設定した。最高は新設の複合火力（CCGT）で1kWhあたり7.239ペソ。</li><li>区分別の範囲は、既存CCGTが6.1977〜6.7451ペソ、新設の開放サイクル（OCGT）が4.5792〜4.6772ペソ、新設のガス往復動エンジンが6.5973〜6.6896ペソ。</li><li>対象容量は、ルソン島の既存1,900MW、ルソン島の新設1,000MW、ビサヤ地方の新設940MWの計3,840MW。</li><li>契約した容量は1日14時間の中間負荷時間帯に稼働する。供給期間は、ロット1が当初5年（10年延長の選択肢あり）、ロット2が15年。</li></ul>",
+      "bodyHtml": "<h3>区分ごとの上限価格</h3><p>フィリピン・スター紙は12月9日、ERCが直近の決議で、発電所の区分ごとに異なるガス入札上限価格（GAT、応札できる最高額）を採用したと報じた。範囲は、既存の複合火力（CCGT）が1kWhあたり6.1977〜6.7451ペソ、新設CCGTが7.1354〜7.239ペソ、新設の開放サイクル（OCGT）が4.5792〜4.6772ペソ、ガス往復動エンジンの新設設備が6.5973〜6.6896ペソである。円換算は1ペソ＝約2.5円で、新設CCGTの上限7.239ペソは約18円になる。なお同日のインクワイアラー紙は見出しで「7.293ペソ」としているが、本文を確認できなかった。ここでは、区分別の範囲の最大値と合う7.239ペソを採る。区分ごとに適用される地域は、スター紙の記事に書かれていない。</p><h3>入札の規模と契約期間</h3><p>対象は、ルソン島の既存ガス火力1,900MW（2つのロット）、ルソン島の新設1,000MW、ビサヤ地方の新設940MWで、足すと3,840MWになる。スター紙はエネルギー省（DOE）の目標を3,800MWと書くが、ロット別の数字を足した3,840MWは、DOEが9月に示した規模と一致する。マニラ・タイムズ紙の9月16日付の報道では、DOEのマリオ・マラシガン（Mario Marasigan）次官が、ルソン島の既存設備のうち1,400MWを今年中、500MWを2027年に稼働させ、ビサヤ地方の新設440MWを2028年、2031年にビサヤ500MWとルソン1,000MWを稼働させる計画だと説明していた。</p><p>契約した容量は、1日14時間の「中間負荷」時間帯に稼働する必要がある。中間負荷とは、常時動く基幹電源と、需要の山だけを支える電源の間を埋める役割で、DOEは再生可能エネルギーの出力が落ちたときに増やせる電源として位置づけている。スター紙によると、ロット1の落札者は当初5年の供給を約束でき、さらに10年延長できる選択肢がある。ロット2は15年の供給期間である。契約済みの容量は年内に系統の補強を始め、新設設備は2028〜2031年に稼働する見込みという。</p><h3>価格の決め方と今後</h3><p>Context.phによると、ERCは11月に入札の実施規則（GAIR）を承認した。GAT価格は、建設、資金調達、運転・保守、税、適正な利潤を含む上限で、これを超える応札は自動的に却下される。燃料費は別枠で、毎月の実績を公表されたベンチマークで頭打ちにして回収する。支払いは卸電力スポット市場（WESM）を通じ、実際に供給した電力に対してだけ行われる。ERCのフランシス・サトゥルニノ・フアン（Francis Saturnino Juan）委員長兼最高経営責任者も、発電所は実際に届けた電力にだけ支払いを受けると説明した。</p><p>応札者の名前は、今回の報道には出ていない。上限価格が事業の採算を左右するため、日系を含む発電・ガス関連企業にとっては、応札の可否を検討する段階とみられる。入札の日程や結果は出典に示されておらず、今後の公表が注目される。本稿は報道に基づき、ERCの決議文は確認していない。</p>",
+      "dataFigure": "7.239ペソ",
+      "dataLabel": "新設ガス複合火力（CCGT）の上限価格（1kWhあたり）",
+      "dataSource": "フィリピン・スター紙、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "既存CCGT",
+            "value": 6.7451,
+            "display": "6.7451ペソ"
+          },
+          {
+            "label": "新設CCGT",
+            "value": 7.239,
+            "display": "7.239ペソ"
+          },
+          {
+            "label": "新設OCGT",
+            "value": 4.6772,
+            "display": "4.6772ペソ"
+          },
+          {
+            "label": "ガスエンジン",
+            "value": 6.6896,
+            "display": "6.6896ペソ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Gas auction price cap set at over P7/kWh",
+          "url": "https://www.philstar.com/business/2026/12/09/2575464/gas-auction-price-cap-set-over-p7kwh",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Context.ph",
+          "title": "ERC approves mid-merit gas auction rules",
+          "url": "https://context.ph/2026/11/08/erc-approves-mid-merit-gas-auction-rules/",
+          "date": "2026-11-08"
+        },
+        {
+          "name": "The Manila Times（Newswav配信）",
+          "title": "DOE to auction 3,840 MW natural gas capacity",
+          "url": "https://newswav.com/article/doe-to-auction-3-840-mw-natural-gas-capacity-A2609_2tdnox",
+          "date": "2026-09-16"
+        }
+      ],
+      "seoTitle": "比ERC、ガス入札の上限は最大7.239ペソ",
+      "seoDescription": "フィリピンのERCは初の中間負荷ガス入札で区分別の上限価格を設定。新設の複合火力は1kWhあたり最大7.239ペソ（約18円）。対象は計3,840MW。",
+      "tags": [
+        "ERC",
+        "エネルギー規制委員会",
+        "DOE",
+        "中間負荷",
+        "ガス入札",
+        "CCGT",
+        "WESM",
+        "Francis Saturnino Juan"
+      ],
+      "publishAt": "2026-12-09T11:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-erc-first-mid-merit-gas-auction-price-cap-p7-239-kwh.png"
+    },
+    {
+      "slug": "malaysia-ihh-gleneagles-india-fortis-merger-stake-35-4-percent",
+      "title": "IHH、印フォーティスとグレンイーグルス・インディアを統合へ 持ち分は31.2%から35.4%に",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "マレーシアの病院大手IHHヘルスケアは12月7日、インド子会社グレンイーグルス・インディアの株式99.2%を印フォーティス・ヘルスケアに移し、新株を受け取る契約を結んだ。IHHのフォーティス持ち分は31.2%から約35.4%に上がる。",
+      "summaryHtml": "<ul><li>IHHは12月7日（月）に2本の最終契約を発表した。グレンイーグルス・インディア株式99.2%を印フォーティスに移して同社の新株を受け取り、あわせてフォーティスの第三者割当増資に資金を入れる。</li><li>IHHのフォーティス持ち分は31.2%から約35.4%になる。同社は長期目標を51%とし、今回を「第一歩」と位置づけている。</li><li>グレンイーグルス・インディアは6病院・約900床で、2026年3月期は税引き後で5.12億ルピーの赤字だった。</li><li>統合後は38病院・約6,500床で、インドの上場病院運営会社として病床数で4番目になる。</li><li>完了は2027年1〜3月期の見込みで、フォーティスの株主承認などが条件になる。</li></ul>",
+      "bodyHtml": "<h3>2本の最終契約で持ち分を引き上げ</h3><p>マレーシアのThe Star紙（StarBiz）は12月9日、IHHヘルスケア（IHH Healthcare Bhd）がインド事業の再編を提案したと報じた。IHHが12月7日（月）に発表したのは2本の最終契約である。1本目は、インド子会社のグレンイーグルス・インディア（Gleneagles Healthcare India）の株式99.2%を、印フォーティス・ヘルスケア（Fortis Healthcare）に移し、見返りにフォーティスの新株を受け取る取引。2本目は、第三者割当増資を通じたフォーティスへの資金注入である。この結果、IHHのフォーティス持ち分は31.2%から約35.4%に上がる。取引額や増資額は、同紙の記事には示されていない。</p><p>グレンイーグルス・インディアは6病院・約900の稼働病床を持つ。このうち5病院は、2025年7月からフォーティスが運営・保守の契約で運営している。同社の2026年3月期は、税引き後で5.12億ルピー（約2,300万リンギ、約8.9億円）の赤字だった。円換算は同紙が示したリンギ換算に、1リンギ＝約38.8円を掛けた概算である。統合後のグループは38病院・約6,500床となり、インドの上場病院運営会社として病床数で4番目になる。フォーティスは3〜5年で12,000床を目指しており、2025年3月期は6,667床だった。</p><h3>収益の見方と今後の手続き</h3><p>経営陣は、グレンイーグルス・インディアのEBITDA（利払い・税・償却前利益）率が、今後4〜6四半期で現在の1桁台から10%台半ばに上がり、その後はフォーティスの23%に近づくとみている。インド事業は、IHHの2026年1〜9月で売上高の15.3%、EBITDAの12.8%を占めた。TA Researchは今回の再編を「ほぼ織り込み済み」と評し、評価倍率（2027年が15.2倍、2028年3月期が13.7倍）を妥当とみる。CIMB Researchは業績予想を変えておらず、IHHの利益の増加分は、少数株主持ち分の減少でほぼ相殺されるとして、業績への影響は大きくないとみている。完了は2027年1〜3月期の見込みで、フォーティスの株主の承認などが条件になる。</p><h3>51%への道筋と残る論点</h3><p>IHHは9月、フォーティスの持ち分を2030年までに51%へ引き上げる計画を示していた。CIMBの試算では、必要な資金は今後4年で約58億リンギ（約2,250億円）で、グレンイーグルス・インディアとフォーティスの株式交換を使えば、さらに5〜6ポイントを上積みできるという。今回の取引は、その最初の段階にあたる。一方で、IHHは9月28日、2018年のフォーティス株取得は、公開の競争入札を経て規制当局の承認を得たものだと説明した。インド最高裁は9月25日、デリー高裁が命じた会計の調査（フォレンジック監査）に対するフォーティスの特別上告を処理しており、IHHは監査に全面協力する意向を示している。CIMBが紹介したIHH経営陣の説明では、日本の第一三共（Daiichi Sankyo）が旧経営陣に絡む仲裁判断の執行を求めており、最高裁の停止命令によって、IHHがさらに26%を対象に予定した義務的な公開買い付けは止まったとされる。</p><p>日本の製薬・医療関連企業にとって、インドの病院市場は需要の拡大が見込まれる市場である。ただ、今回の再編が日系企業の取引にどう影響するかは、出典からは分からない。本稿はThe Star紙などの報道に基づき、IHHの開示文書は確認していない。法的な手続きの行方と、フォーティスの株主総会の結果が、今後の注目点になる。</p>",
+      "dataFigure": "35.4%",
+      "dataLabel": "IHHのフォーティス持ち分（再編後の見込み、再編前は31.2%）",
+      "dataSource": "The Star（StarBiz）、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "再編前",
+            "value": 31.2,
+            "display": "31.2%"
+          },
+          {
+            "label": "再編後",
+            "value": 35.4,
+            "display": "約35.4%"
+          },
+          {
+            "label": "長期目標",
+            "value": 51,
+            "display": "51%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "IHH's India revamp to strengthen foothold",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/09/ihhs-india-revamp-to-strengthen-foothold",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Business Today Malaysia",
+          "title": "IHH plans to raise Fortis stake to 51% by 2030, sees RM5.8 billion capital injection",
+          "url": "https://www.businesstoday.com.my/2026/09/07/ihh-plans-to-raise-fortis-stake-to-51-by-2030-sees-rm5-8-billion-capital-injection/",
+          "date": "2026-09-07"
+        },
+        {
+          "name": "The Star",
+          "title": "IHH says Fortis stake acquired via transparent, widely public competitive bidding",
+          "url": "https://www.thestar.com.my/business/business-news/2026/09/28/ihh-says-fortis-stake-acquired-via-transparent-widely-public-competitive-bidding",
+          "date": "2026-09-28"
+        },
+        {
+          "name": "The Star",
+          "title": "IHH announces strategic tie-up between Fortis Healthcare and Gleneagles Healthcare",
+          "url": "https://www.thestar.com.my/business/business-news/2025/07/23/ihh-announces-strategic-tie-up-between-fortis-healthcare-and-gleneagles-healthcare",
+          "date": "2025-07-23"
+        }
+      ],
+      "seoTitle": "IHH、印フォーティス持ち分35.4%へ",
+      "seoDescription": "IHHヘルスケアはグレンイーグルス・インディア株99.2%を印フォーティスに移す契約を結んだ。持ち分は31.2%から約35.4%に。完了は2027年1〜3月期の見込み。",
+      "tags": [
+        "IHHヘルスケア",
+        "フォーティス・ヘルスケア",
+        "グレンイーグルス・インディア",
+        "IHH Healthcare",
+        "CIMB Research",
+        "TA Research",
+        "インド病院市場"
+      ],
+      "publishAt": "2026-12-09T11:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-ihh-gleneagles-india-fortis-merger-stake-35-4-percent.png"
+    },
     {
       "slug": "thailand-us-reciprocal-trade-agreement-signing-march-april-2027",
       "title": "タイ、対米互恵貿易協定の署名を2027年3〜4月と見込む 法務審査後に閣議へ",
