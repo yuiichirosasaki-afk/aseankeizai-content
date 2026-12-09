@@ -1,7 +1,424 @@
 {
-  "generatedAt": "2026-12-09T20:36:48+09:00",
+  "generatedAt": "2026-12-10T06:30:42+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-mida-zafrul-beyond-chip-assembly-ms-2822-industrial-park-rating",
+      "title": "MIDA会長、半導体は組み立てにとどまらず設計・先端実装へ 産業団地に星評価規格",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "マレーシア投資開発庁（MIDA）のトゥンク・ザフルル会長は12月9日、国家投資サミット2026の基調講演で、半導体の組み立て・検査にとどまらず、チップ設計や先端パッケージングへ価値を広げるべきだと述べた。産業団地を星の数で評価する規格MS 2822:2026の導入も明らかにした。",
+      "summaryHtml": "<ul><li>MIDAのトゥンク・ザフルル会長は、MIDA主催の2日間のサミット国家投資サミット（NIS）2026の基調講演で、3つの優先課題を示した。国内サプライチェーンの深化、産業の標準・インフラ・能力の強化、資金と人材へのアクセス改善である。</li><li>国際投資貿易産業省（MITI）とMIDAは、アンカー企業が地場の取引先を育てる方式を、自動車から電気・電子（E&amp;E）、医療機器、機械・設備、航空宇宙、先端製造へ広げている。</li><li>MIDA、マレーシア規格局、SIRIMは、産業団地を星の数で格付けするマレーシア規格MS 2822:2026を始める。</li><li>新インセンティブ枠組みは、投資の規模だけでなく、技術の導入、人材育成、国内企業との連携を評価する。</li></ul>",
+      "bodyHtml": "<h3>組み立ての先へ：価値を取りにいく分野</h3><p>通信社Bernama配信の記事（The Star、Malay Mail掲載）によると、MIDAのトゥンク・ダトゥク・スリ・ザフルル・トゥンク・アブドル・アジズ（Tengku Zafrul Tengku Abdul Aziz）会長は12月9日、国家投資サミット2026の基調講演に立った。テーマはマレーシアの投資の未来を動かすである。会長は、世界のデジタル・AIの需要拡大から、マレーシアがより多くの価値を得るには、半導体の組み立てと検査から先へ進む必要があると述べた。具体的な分野として、チップ設計と知的財産、先端パッケージング、AIサーバー、冷却・電源システム、精密部品、AIを使った製造を挙げた。組み立てで止まれば、マレーシアはAI経済の作業場にとどまるとも警告した。</p><h3>サプライチェーン、産業団地、人材</h3><p>MIDAの優先課題の1つ目は、国内サプライチェーンの深化である。MITIとMIDAは、アンカー企業が地場ベンダーを育てる取り組みを進めており、方式は自動車で始まり、E&amp;E、医療機器、機械・設備、航空宇宙、先端製造に広がった。会長は、価格競争力のある地場企業が多い一方、買い手が求めるトレーサビリティ、品質データ、工程の文書化がまだ十分でないと指摘した。2つ目の産業の標準・インフラでは、投資家は土地だけでなく、安定した電力と水、通信網、よく運営された産業団地を見ると述べた。この流れで、MIDA、マレーシア規格局、SIRIMが産業団地の星評価規格MS 2822:2026を始める。再生可能エネルギーやグリーン技術も、低炭素の生産を求める買い手のために育てる必要があるとした。</p><p>3つ目の資金と人材では、中小企業に銀行融資だけでなく、株式による資金調達や上場を勧めた。先端技術のサプライチェーンにいる中小企業を、政府系投資会社、プライベートエクイティ、ベンチャーキャピタルにつなぐ用意があるという。人材面では、MARA（人民信託評議会）と、多国籍企業と主要な国内企業の計8社が、求めるスキルを定め、MARAが訓練を合わせる。会長は、人材は輸出許可で奪われない唯一の強みだとの趣旨を述べた。</p><h3>インセンティブの転換と日系企業への見方</h3><p>会長は、MIDAの役割は投資を呼び込むだけではなくなったとして、新インセンティブ枠組みが、投資の規模や金額だけでなく、技術の導入、人材育成、国内企業との連携に報いる設計だと説明した。デジタル化については、導入した技術そのものより、顧客とデータを共有できることが重要だとし、工場でのAI活用が強みになり得るとした。記事に金額や投資の件数は出てこない。</p><p>マレーシアにE&amp;Eや医療機器、自動車の拠点を持つ日系企業にとっては、アンカー企業として地場ベンダーを育てる役割が期待される場面が増える可能性がある。産業団地の星評価は、進出先の選定の目安になるとみられる。一方、トレーサビリティや品質データの要求は、地場の取引先にも対応を求めることになる。これらの影響は本紙の推測であり、規格の詳しい基準や開始時期は今回の報道では示されていない。</p>",
+      "dataFigure": "MS 2822",
+      "dataLabel": "産業団地の星評価規格MS 2822:2026（MIDAなどが導入）",
+      "dataSource": "マレーシア投資開発庁、Bernama、2026年12月9日",
+      "sources": [
+        {
+          "name": "The Star（Bernama配信）",
+          "title": "Malaysia eyes greater digital, AI value through MIDA priorities - chairman",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/09/malaysia-eyes-greater-digital-ai-value-through-mida-priorities---chairman",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Malay Mail（Bernama配信）",
+          "title": "Malaysia shouldn't stop at assembling chips if it wants bigger AI rewards, says Tengku Zafrul",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/09/malaysia-shouldnt-stop-at-assembling-chips-if-it-wants-bigger-ai-rewards-says-tengku-zafrul/246539",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "MIDA会長、半導体は組み立てから設計・先端実装へ",
+      "seoDescription": "MIDAのザフルル会長は12月9日、国家投資サミットで、半導体の組み立て・検査から設計や先端パッケージングへ価値を広げるべきだと述べた。産業団地の星評価規格も導入する。",
+      "tags": [
+        "MIDA",
+        "トゥンク・ザフルル",
+        "国家投資サミット2026",
+        "MS 2822:2026",
+        "SIRIM",
+        "新インセンティブ枠組み",
+        "MARA",
+        "半導体"
+      ],
+      "publishAt": "2026-12-10T08:15:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-mida-zafrul-beyond-chip-assembly-ms-2822-industrial-park-rating.png"
+    },
+    {
+      "slug": "malaysia-sime-darby-drive29-core-net-profit-rm2-billion-fy2029",
+      "title": "サイム・ダービー、2029年6月期のコア純利益20億リンギ目標 新3か年計画DRIVE29",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "産業機械と自動車販売を柱とするマレーシアのサイム・ダービーは、新3か年計画「DRIVE29」で、2029年6月期にコア純利益20億リンギ（約770億円）、コアROE10%を目指す。2026年6月期は15.5億リンギ（約600億円）、ROE8%だった。アナリストは中国車との競争や豪鉱業の回復の遅れを慎重にみている。",
+      "summaryHtml": "<ul><li>サイム・ダービー（Sime Darby Bhd）は、新3か年計画DRIVE29で、2029年6月期にコア純利益20億リンギ、コア自己資本利益率（ROE）10%を目標とした。2026年6月期の基準は15.5億リンギ、ROE8%である。</li><li>2026年6月期の営業キャッシュフローは28億リンギ（約1,080億円）。設備投資は年10億リンギ未満で、高金利の借入の借り換えと、不動産や非中核資産の売却を進める。</li><li>産業機械部門は豪州の鉱業向けの回復に左右され、自動車部門は中国メーカーとの競争で利益率に圧力がかかる。</li><li>TA Researchは、2027年6月期のコア利益が前年比19.4%減、2028年6月期は0.9%増と予測した。</li></ul>",
+      "bodyHtml": "<h3>DRIVE29の目標と資金の使い道</h3><p>マレーシア紙The Star（12月9日付）によると、サイム・ダービーは企業投資家向け説明会（Corporate Investor Day）で新3か年計画DRIVE29を示した。2029年6月期（FY29）に、コア純利益を20億リンギ（約770億円）、コアROEを10%へ引き上げる。2026年6月期のコア純利益は15.5億リンギ（約600億円）で前年比32.6%増、報告ベースの純利益は17.6億リンギ（約680億円）で14.5%減だった。20億リンギに届くには3年で約4.5億リンギ（約175億円）の上積みが要り、時価総額も約164億リンギ（約6,330億円）から200億リンギ（約7,740億円）へ約4分の1増やす必要があるという。円換算は、1ドル＝約160円と4.1385リンギ（マレーシアのBernama報道、12月9日）から求めた1リンギ＝約38.7円を用いた。</p><p>資金面では、財務の健全化（デレバレッジ）の必要は限られるとして、高い金利の借入の借り換えに重心を移す。2026年6月期の営業キャッシュフローは28億リンギ（約1,080億円）で、設備投資は年10億リンギ（約390億円）未満の見通しである。2026年6月期の配当は1株14セン（約5.4円）、総額9.54億リンギ（約370億円）でコア純利益の62%に当たる。方針は、コア利益の少なくとも半分を配当に回すことだ。</p><h3>事業ごとの課題</h3><p>最大の利益源である産業機械部門のコア税引前利益は、2026年6月期に13.1億リンギ（約510億円）から12.5億リンギ（約480億円）へ減った。豪州の鉱山会社が整備を遅らせ、レンタル需要も弱かったためである。受注残は46.6億リンギ（約1,800億円）超で、豪州・ニュージーランド向けが15億リンギ（約580億円）を占める。キャタピラー（Caterpillar）製の非常用発電機はデータセンターにも売れており、顧客は5年または10年の保守契約を結ぶことが多いという。</p><p>自動車部門は中国で約10四半期の赤字が続く。同社は従業員を約2,500人から1,500人に減らし、ボルボ、ヒュンダイ、起亜から撤退してBMWに絞った。ジェフリ・サリム・デイビッドソン（Jeffri Salim Davidson）最高経営責任者（CEO）は、2027年6月期に中国事業が損益均衡に達するとみている。マレーシアでは、トヨタとペロドゥ（Perodua）を合わせた市場シェアが2026年6月期に53.7%だった。傘下のUMWは売上高158億リンギ（約6,110億円）、税引前利益9.45億リンギ（約366億円）で、ともに前年を下回った。同社はBYDとの提携を通じ、中国メーカーの域内での成長も取り込む。</p><h3>アナリストの見方と日系企業への影響</h3><p>CIMB Researchは、産業機械と自動車の両方で短期の逆風が続くとして、利益予想を据え置いた。評価が改まるには、産業機械のアフターマーケット収益の回復、自動車の利益率の安定、業務効率の改善が要るとの見方である。TA Researchは、2027年6月期のコア利益が19.4%減、2028年6月期は0.9%増にとどまると予測した。豪州の鉱業関連の支出の回復が遅いこと、自動車で競争が強まることを理由に挙げ、政府との税務紛争も注視するとしている。マレーシアでは、ペロドゥがハイブリッド車でトヨタのシェアを守る構図だとも指摘した。2026年の国内の新車販売は約80万台で前年並みだが、ジェフリ氏は2027年に鈍る可能性があるとみる。</p><p>トヨタ車の販売や日系の部品・設備メーカーとの取引を持つ日系企業にとっては、サイム・ダービーが利益率の回復を優先する方針は、販売価格や調達の条件に影響する可能性がある。中国メーカーの値引きが続けば、日本車の価格にも圧力がかかるとみられる。なお、本稿は特定の銘柄の売買を勧めるものではない。</p>",
+      "dataFigure": "20億リンギ",
+      "dataLabel": "サイム・ダービーの2029年6月期コア純利益目標（2026年6月期は15.5億リンギ）",
+      "dataSource": "サイム・ダービー、The Star、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年6月期",
+            "value": 15.5,
+            "display": "15.5億RM"
+          },
+          {
+            "label": "29年6月期",
+            "value": 20,
+            "display": "20億RM"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Sime Darby banks on DRIVE29 to boost returns",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/09/sime-darby-banks-on-drive29-to-boost-returns",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "The Star",
+          "title": "Beyond dividends – a profit push",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/02/beyond-dividends-a-profit-push",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "The Star",
+          "title": "Can Sime Darby recover?",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/02/can-sime-darby-recover",
+          "date": "2026-11-02"
+        },
+        {
+          "name": "Malay Mail（Bernama配信）",
+          "title": "Ringgit ticks up to 4.1385 versus US dollar as markets price in expected Fed rate cut",
+          "url": "https://www.malaymail.com/news/money/2026/12/09/ringgit-ticks-up-to-41385-versus-us-dollar-as-markets-price-in-expected-fed-rate-cut/246514",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "サイム・ダービー、29年6月期コア純利益20億RM目標",
+      "seoDescription": "サイム・ダービーは新3か年計画DRIVE29で、2029年6月期にコア純利益20億リンギ、ROE10%を目指す。中国車との競争と豪鉱業の回復の遅れが課題で、アナリストは慎重。",
+      "tags": [
+        "サイム・ダービー",
+        "Sime Darby",
+        "DRIVE29",
+        "UMW",
+        "ペロドゥ",
+        "BMW",
+        "BYD",
+        "ジェフリ・サリム・デイビッドソン"
+      ],
+      "publishAt": "2026-12-10T08:05:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-sime-darby-drive29-core-net-profit-rm2-billion-fy2029.png"
+    },
+    {
+      "slug": "singapore-startup-central-singapore-merges-ace-sg-sginnovate-april-2027",
+      "title": "シンガポール、起業支援のACE.SGとSGInnovateを統合 新組織が2027年4月始動",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "シンガポール政府は11月30日、起業家支援団体ACE.SGとSGInnovateの人材・コミュニティ部門を統合し、新組織Startup Central Singaporeを設けると発表した。2027年4月1日から段階的に移行し、2028年3月31日までに完了する。SGInnovateの投資部門は政府系のSG Growth Capitalに移る。",
+      "summaryHtml": "<ul><li>エネルギー・通商産業省、企業庁（EnterpriseSG）、経済開発庁（EDB）、国立研究財団（NRF）が11月30日に共同で発表した。</li><li>ACE.SG（Action Community for Entrepreneurship）とSGInnovateの人材・コミュニティ部門が統合し、民間主導の独立組織Startup Central Singaporeになる。</li><li>SGInnovateの投資チームは、EDBと企業庁の戦略投資の枠組みであるSG Growth Capitalに移る。Startup SG Equity制度の運用は、1つの運用会社に集約される。</li><li>移行は2027年4月1日から段階的に進み、2028年3月31日までに完了する。</li><li>発表は予算額を示していない。SGInnovateの職員は全員、新組織かSG Growth Capitalに配置換えとなる。</li></ul>",
+      "bodyHtml": "<h3>統合の中身と時期</h3><p>シンガポールの経済開発庁（EDB）が公表した発表文によると、新組織のStartup Central Singaporeは、企業庁（Enterprise Singapore）の支援を受けて設立される独立の産業主導型組織である。ACE.SGの創業者・エコシステムのネットワークと、SGInnovateのディープテック（先端技術）のコミュニティ、人材育成、産業界とのネットワークを一つにする。重点は、起業とスタートアップの成長、人材育成、エコシステムづくり、海外との連携の4分野とした。再編は2027年4月1日から段階的に進み、2028年3月31日までに終える。国立研究財団が所管する研究・イノベーション・企業2030計画（RIE2030）の下での再編である。</p><h3>投資機能はSG Growth Capitalへ</h3><p>SGInnovateの投資チームは、EDBと企業庁の戦略投資プラットフォームであるSG Growth Capitalに移る。DealStreetAsiaによると、同社にはすでにEDBIとSEEDS Capitalが入っている。これにより、政府がスタートアップに出資する制度Startup SG Equityの運用は、1つの運用会社の下に集約される。職員の扱いは、SGInnovateは全員が新組織かSG Growth Capitalへ配置換えとなり、ACE.SGの職員は新組織に移る。発表文には資金額の記載がなく、新たな予算が付くかどうかは出典から確かめられない。</p><h3>関係者の発言と日系企業への見方</h3><p>エネルギー・通商産業相のタン・シーレン（Tan See Leng）氏は、SGInnovateとACE.SGの補完的な強みを結びつける統合だと述べた。ACE.SGのサウラブ・バッタチャリヤ（Saurav Bhattacharyya）会長は、同団体が2003年からシンガポールの起業エコシステムを支えてきたと述べ、新組織がその役割を引き継ぐとした。SGInnovateのヨン・インイー（Yong Ying-I）会長は、過去10年に築いたディープテックでの実績を、新組織とSG Growth Capitalが継続できるとの見方を示した。SG Growth Capitalのチュー・ヘントン（Choo Heng Tong）最高経営責任者（CEO）は、投資チームの合流で同社の力が強まると述べた。</p><p>シンガポールでスタートアップとの協業や出資を探す日系企業にとっては、これまで複数に分かれていた政府系の窓口が整理される可能性がある。ただし、窓口がどう変わるかは移行が始まる2027年4月以降の運用次第で、本紙の推測の域を出ない。移行期間中は、既存のプログラムがどのように引き継がれるかが注目される。</p>",
+      "dataFigure": "2027年4月",
+      "dataLabel": "Startup Central Singaporeへの移行開始日（完了は2028年3月31日）",
+      "dataSource": "シンガポール経済開発庁、2026年11月30日",
+      "sources": [
+        {
+          "name": "シンガポール経済開発庁（EDB）",
+          "title": "Singapore strengthens startup ecosystem support to power next phase of innovation",
+          "url": "https://www.edb.gov.sg/en/corporate-news/singapore-strengthens-startup-ecosystem-support-to-power-next-phase-of-innovation",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "DealStreetAsia",
+          "title": "Singapore to merge ACE.SG with SGInnovate to form new startup body",
+          "url": "https://www.dealstreetasia.com/stories/singapore-to-merge-ace-sg-with-sginnovate-to-form-new-startup-body-502729",
+          "date": "2026-12-01"
+        }
+      ],
+      "seoTitle": "シンガポール、起業支援2団体を統合へ",
+      "seoDescription": "シンガポール政府は11月30日、ACE.SGとSGInnovateの人材・コミュニティ部門を統合し、新組織Startup Central Singaporeを設けると発表。2027年4月から段階移行する。",
+      "tags": [
+        "Startup Central Singapore",
+        "ACE.SG",
+        "SGInnovate",
+        "SG Growth Capital",
+        "企業庁",
+        "経済開発庁",
+        "タン・シーレン",
+        "スタートアップ"
+      ],
+      "publishAt": "2026-12-10T07:55:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-startup-central-singapore-merges-ace-sg-sginnovate-april-2027.png"
+    },
+    {
+      "slug": "thailand-scb-eic-raises-gdp-forecast-2-6-percent-2026-2-4-percent-2027",
+      "title": "SCB EIC、タイの2026年成長率を2.6%に上方修正 2027年は2.4% K字回復に警鐘",
+      "country": "タイ",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "サイアム商業銀行（SCB）の調査部門SCB EICは12月9日、タイのGDP成長率の予測を、2026年は2.2%から2.6%、2027年は2.1%から2.4%へ引き上げた。電子機器の輸出、AI関連投資、観光の緩やかな回復が理由だ。一方で米国の関税案やエルニーニョ、家計の弱さを懸念として挙げた。",
+      "summaryHtml": "<ul><li>SCB EICは12月9日、タイの成長率予測を2026年2.6%（従来2.2%）、2027年2.4%（従来2.1%）に引き上げた。</li><li>2027年は、民間投資が6.4%増、財の輸出額が12.8%増、外国人旅行者が2026年の3,160万人から3,340万人に増えると見込む。民間消費は2.4%増から1.9%増へ鈍る。</li><li>2027年の物価上昇率は平均1.6%で、第1四半期にタイ中銀の目標レンジ（1〜3%）を外れる可能性がある。政策金利は2027年を通じて1%で据え置くとみる。</li><li>懸念は、米国が提案する18%（最大25%）の関税案と、スーパー・エルニーニョによる干ばつである。関税案は発効していない。</li><li>回復は偏っており、中小企業の約3分の1が2023〜2025年に収支トントンか赤字だった。</li></ul>",
+      "bodyHtml": "<h3>予測の引き上げと2027年の見通し</h3><p>タイの英字紙The Nationによると、SCB EICのチーフエコノミストでサステナビリティ責任者のユンヨン・タイチャルーン（Yunyong Thaicharoen）氏は12月9日、タイ経済の予測を改定した。2026年の成長率は2.2%から2.6%へ、2027年は2.1%から2.4%へ上がる。SCB EICの前回の見通し（第3四半期版）の2.2%、2.1%という数字から、それぞれ引き上げた形だ。成長を支えるのは、電子機器の輸出、AI関連投資、観光の緩やかな回復とされる。</p><p>2027年の内訳は、民間投資が6.4%増、財の輸出額が12.8%増である。外国人旅行者は2026年の3,160万人から2027年に3,340万人へ増える。一方、民間消費の伸びは2026年の2.4%から1.9%へ鈍る。2027年の物価上昇率は平均1.6%で、第1四半期にはタイ中銀（Bank of Thailand）の目標レンジ（1〜3%）を外れる可能性があるとした。ブレント原油は2027年に平均85ドル（約1.4万円）と、2026年の約96ドル（約1.5万円）から下がる前提で（円換算は1ドル＝約160円）、政策金利は2027年を通じて1%に据え置かれるとみている。</p><h3>懸念材料とK字回復</h3><p>SCB EICが挙げた懸念は、米国が通商法301条に基づいて提案している関税案と、スーパー・エルニーニョによる干ばつである。関税案は対象のタイ製品に18%の上限を設け、25%に上がる可能性もあるが、提案段階で発効はしていない。ユンヨン氏は回復が不均一なK字型だと述べ、政府の給付金は生活費の負担を和らげたものの、景気を押し上げる効果は限られたと指摘した。支援は弱い層に絞り、使い残した資金は緩衝材として残すよう求めた。月収3万バーツ（約14万円、1バーツ＝約4.7円で算出）未満の世帯は支出のやりくりに苦しみ、中小企業の約3分の1が2023〜2025年に収支トントンか赤字だったという。新規の中小企業の約4分の1は3年目を迎えられなかった。</p><h3>輸出予測の差と日系企業への見方</h3><p>輸出の見方は機関によって差がある。タイ輸出業協議会（TNSC）は12月4日、2026年の輸出が21%以上伸びた後、2027年は6〜8%増にとどまるとの見通しを示した。2026年の高い比較基準（米国のAI関連機器やデータセンター機器の需要が押し上げた）を理由にしている。SCB EICの2027年の財輸出額12.8%増は、これより高い。両者は集計の対象や前提が異なるとみられ、差の理由は出典からは確かめられない。</p><p>日系の製造業にとっては、電子機器やデータセンター関連の投資・輸出が成長を支える構図は、部品や設備の需要につながるとみられる。一方、消費の鈍化と中小企業の苦境は、国内向けの消費財や、裾野の取引先の経営に影響する可能性がある。米国の関税案の扱いと、干ばつが農業や食品の物価に及ぼす影響が注目される。</p>",
+      "dataFigure": "2.4%",
+      "dataLabel": "SCB EICによるタイの2027年GDP成長率予測（従来2.1%）",
+      "dataSource": "SCB EIC、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年旧",
+            "value": 2.2,
+            "display": "2.2%"
+          },
+          {
+            "label": "26年新",
+            "value": 2.6,
+            "display": "2.6%"
+          },
+          {
+            "label": "27年旧",
+            "value": 2.1,
+            "display": "2.1%"
+          },
+          {
+            "label": "27年新",
+            "value": 2.4,
+            "display": "2.4%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "SCB EIC lifts Thai growth forecast to 2.4% for 2027 but flags three risks",
+          "url": "https://www.nationthailand.com/business/economy/40074447",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "SCB EIC",
+          "title": "Economic outlook / SCB EIC Monthly insight / Outlook quarter 3/2026",
+          "url": "https://www.scbeic.com/en/detail/product/outlook-q32026",
+          "date": "2026-09"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thai shippers cut 2027 export growth forecast to 6-8% after 2026 boom",
+          "url": "https://www.nationthailand.com/business/economy/40074274",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "SCB EIC、タイ2026年成長率を2.6%に上方修正",
+      "seoDescription": "SCB EICは12月9日、タイの成長率予測を2026年2.6%、2027年2.4%へ引き上げた。電子機器輸出とAI投資が支え。米関税案とエルニーニョ、家計の弱さを懸念に挙げた。",
+      "tags": [
+        "SCB EIC",
+        "サイアム商業銀行",
+        "タイ経済",
+        "GDP成長率",
+        "K字回復",
+        "通商法301条",
+        "エルニーニョ",
+        "タイ中央銀行"
+      ],
+      "publishAt": "2026-12-10T07:45:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-scb-eic-raises-gdp-forecast-2-6-percent-2026-2-4-percent-2027.png"
+    },
+    {
+      "slug": "philippines-adb-amro-cut-growth-forecast-2026-2-6-2-8-percent",
+      "title": "ADB・AMRO、フィリピンの2026年成長率を2.6〜2.8%に下方修正 物価高と投資低迷が重荷",
+      "country": "フィリピン",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "アジア開発銀行（ADB）とASEAN+3マクロ経済調査事務局（AMRO）が、フィリピンの2026年の成長率予測をそれぞれ2.6%、2.8%へ引き下げた。いずれも政府目標の3.5〜4.5%を下回る。7〜9月期のGDPは2.1%増と2021年以来の低さで、物価高と投資の低迷が重荷になっている。",
+      "summaryHtml": "<ul><li>ADBは12月9日のアジア開発見通し（12月版）で、フィリピンの2026年成長率を2.6%（従来3.3%）、2027年を4.7%（従来5.1%）に引き下げた。</li><li>AMROは年次報告で、2026年を2.8%（従来3.3%）、2027年を4.3%（従来4.6%）とした。</li><li>物価上昇率の予測は、ADBが2026年6.1%・2027年4.9%、AMROが2026年5.9%・2027年4.7%と、いずれも引き上げた。</li><li>7〜9月期の成長率は2.1%で2021年以来の低さ。1〜9月は2.5%、1〜11月の物価上昇率は平均5.8%で政府目標の2〜4%を上回る。</li><li>政府目標は2026年が3.5〜4.5%、2027年が5〜6%で、両機関の予測はいずれも下回る。</li></ul>",
+      "bodyHtml": "<h3>両機関の予測</h3><p>フィリピンの英字紙フィリピン・スター（Philippine Star）は12月10日、ADBとAMROがフィリピンの成長見通しを引き下げたと報じた。ADBは12月9日公表のアジア開発見通し（Asian Development Outlook）の12月版で、2026年の成長率を3.3%から2.6%へ、2027年を5.1%から4.7%へ下げた。2025年の4.4%を下回り、2026年の政府目標（3.5〜4.5%）にも届かない。AMROは2026年版の年次協議報告で、2026年を3.3%から2.8%へ、2027年を4.6%から4.3%へ引き下げた。ADBの見通しのページも、フィリピンは予想より弱く、2027年は4.7%と書いており、数字は一致する。</p><h3>物価高と投資の低迷</h3><p>ADBは下方修正の理由として、予想より弱い内需、高止まりする物価、低調な投資、天候による農業への打撃、厳しい金融環境、エルニーニョを挙げた。2026年の物価上昇率は従来の5.9%から6.1%へ、2027年は4.4%から4.9%へ引き上げた。AMROは、民間消費の弱さ、物価高、投資の低迷が2026年の重荷になるとみる。物価上昇率は2026年が5.6%から5.9%へ、2027年が平均4.6%から4.7%へ上がるとした。AMROは、公共投資の回復を急ぎ、物価高の二次的な波及を抑えるよう促している。</p><p>実績も弱い。7〜9月期のGDPは2.1%増と2021年以来の低さで、1〜9月は2.5%増にとどまる。1〜11月の物価上昇率は平均5.8%で、政府の目標レンジ（2〜4%）を上回った。2025年の物価上昇率は平均1.7%だった。</p><h3>回復の遅れと日系企業への見方</h3><p>ADBは、回復は従来の想定より遅れるとみる。2027年は、消費の増加、堅調な輸出、資本財の輸入、公共建設の緩やかな回復が成長を支えるとした。AMROも、下期の公共建設の回復と輸出の底堅さが一定の支えになるとしている。両機関の2027年予測は、ADBが4.7%、AMROが4.3%で、政府目標（5〜6%）を下回る点では共通する。</p><p>フィリピンで消費財や小売、サービスを手がける日系企業にとっては、販売数量の伸び悩みと、原材料・賃金コストの上昇が同時に起きる局面が続くとみられる。政府目標との差は大きく、公共投資の前倒しなど政策対応の有無が注目される。なお、記事はADBとAMROの職員名を挙げておらず、数字は各機関の公表資料に基づく報道による。</p>",
+      "dataFigure": "2.6%",
+      "dataLabel": "ADBによるフィリピンの2026年成長率予測（従来3.3%）",
+      "dataSource": "アジア開発銀行、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "ADB",
+            "value": 2.6,
+            "display": "2.6%"
+          },
+          {
+            "label": "AMRO",
+            "value": 2.8,
+            "display": "2.8%"
+          },
+          {
+            "label": "目標下限",
+            "value": 3.5,
+            "display": "3.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "フィリピン・スター",
+          "title": "ADB, AMRO slash Philippines growth outlook",
+          "url": "https://www.philstar.com/business/2026/12/10/2575734/adb-amro-slash-philippines-growth-outlook",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "アジア開発銀行",
+          "title": "Economic Forecasts: Asian Development Outlook December 2026",
+          "url": "https://www.adb.org/outlook/editions/december-2026",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Kontan（ロイター配信）",
+          "title": "ADB Naikkan Proyeksi Ekonomi Indonesia Jadi 5,4% pada 2026 dan 2027",
+          "url": "https://nasional.kontan.co.id/news/adb-naikkan-proyeksi-ekonomi-indonesia-jadi-54-pada-2026-dan-2027",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "ADB・AMRO、比の2026年成長率を下方修正",
+      "seoDescription": "ADBとAMROは、フィリピンの2026年成長率を2.6%、2.8%に引き下げた。政府目標の3.5〜4.5%を下回る。7〜9月期は2.1%増と2021年以来の低さで、物価高と投資低迷が重荷。",
+      "tags": [
+        "アジア開発銀行",
+        "AMRO",
+        "フィリピン経済",
+        "GDP成長率",
+        "インフレ",
+        "公共投資",
+        "フィリピン・スター"
+      ],
+      "publishAt": "2026-12-10T07:35:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-adb-amro-cut-growth-forecast-2026-2-6-2-8-percent.png"
+    },
+    {
+      "slug": "indonesia-adb-raises-growth-forecast-5-4-percent-2026-2027",
+      "title": "ADB、インドネシアの2026年成長率を5.4%に上方修正 2027年も5.4% 内需と製造業が支え",
+      "country": "インドネシア",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "アジア開発銀行（ADB）は12月9日、インドネシアの2026年の成長率予測を5.2%から5.4%に引き上げた。2027年も5.4%を見込む。堅調な内需、純輸出の下押しの縮小、製造業の生産が理由で、7〜9月期の実績は5.5%だった。物価上昇率は2026年3.3%、2027年3.0%とみる。",
+      "summaryHtml": "<ul><li>ADBは12月9日のアジア開発見通し（12月版）で、インドネシアの2026年成長率を5.4%（9月予測は5.2%）、2027年を5.4%とした。</li><li>引き上げの理由は、堅調な内需、純輸出の下押しの縮小、製造業の生産である。2027年は投資と、政府の優先プログラムへの支出が支えるとした。</li><li>2026年7〜9月期の成長率は前年同期比5.5%、1〜9月の累計も5.5%だった。</li><li>物価上昇率は2026年が3.3%（据え置き）、2027年が3.0%と予測した。</li><li>下振れ要因は、米国の通商政策の不確実性、為替の変動、物価圧力、エルニーニョによる食料・エネルギー価格の上昇、世界のエネルギー供給の不透明感である。</li></ul>",
+      "bodyHtml": "<h3>引き上げの中身</h3><p>ADBは12月9日に公表したアジア開発見通し（Asian Development Outlook）の12月版で、インドネシアの2026年のGDP成長率を5.4%とした。9月の予測は5.2%だった。経済紙Kontanによると、2026年の上方修正は、堅調な内需、純輸出による下押しの縮小、製造業の生産が支えとなった。2027年については、投資と、政府の優先プログラムへの支出が成長を支えるとみている。7〜9月期の成長率は前年同期比5.5%で、1〜9月の累計も5.5%だった。物価上昇率は2026年が3.3%で据え置き、2027年は3.0%と予測した。</p><h3>出典の食い違いと本紙の扱い</h3><p>今回の報道には、数字の食い違いが2点ある。1点目は2027年の扱いである。ロイター配信のKontan記事は、2026年と2027年のいずれも9月予測の5.2%から5.4%へ引き上げたと伝える。一方、同じKontanの別の記事は、2027年は5.4%で据え置きと書く。本紙は、3つの記事が共通して示す2027年の5.4%という水準だけを採り、9月予測との比較は断定しない。2点目は東南アジア途上国全体の予測である。2026年について、ある記事は5.1%、ほかの2本は5%と書いており、本紙は「約5%」と扱う。ADBの12月版のページは、東南アジア途上国を2026年・2027年とも5.0%としており、後者の数字と整合する。</p><h3>域内の比較とリスク</h3><p>同じ報道によると、ADBは域内の主な国について、マレーシアを2026年5.2%・2027年4.7%、ベトナムを9.0%・8.2%、フィリピンを2.6%・4.7%、タイを2.4%・2.2%と予測した。インドネシアの2027年の5.4%は、ベトナムを下回るが、マレーシア、フィリピン、タイを上回る。リスクとしてADBは、米国の通商政策の不確実性、為替の変動、物価圧力、エルニーニョによる食料・エネルギー価格の上昇、世界のエネルギー供給の不透明感を挙げた。ADBの見通しのページによれば、米国が提案している通商法301条に基づく関税案は、インドネシアを含む途上国アジアの8経済を対象にしている。提案であり、発効はしていない。</p><p>日系企業にとっては、内需が成長を支える構図は、自動車、消費財、小売などの国内向け事業に追い風になるとみられる。一方、エネルギー・食料価格の上昇や為替の変動は、輸入部材のコストに響く可能性がある。2027年に向けては、投資と政府支出がどこまで成長を支えるかが注目される。</p>",
+      "dataFigure": "5.4%",
+      "dataLabel": "ADBによるインドネシアの2026年GDP成長率予測（9月予測は5.2%）",
+      "dataSource": "アジア開発銀行、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "9月予測",
+            "value": 5.2,
+            "display": "5.2%"
+          },
+          {
+            "label": "12月予測",
+            "value": 5.4,
+            "display": "5.4%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan（ロイター配信）",
+          "title": "ADB Naikkan Proyeksi Ekonomi Indonesia Jadi 5,4% pada 2026 dan 2027",
+          "url": "https://nasional.kontan.co.id/news/adb-naikkan-proyeksi-ekonomi-indonesia-jadi-54-pada-2026-dan-2027",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Kontan",
+          "title": "ADB Revisi Naik Proyeksi Ekonomi Indonesia 2026 Jadi 5,4%, Ini Pendorongnya",
+          "url": "https://nasional.kontan.co.id/news/adb-revisi-naik-proyeksi-ekonomi-indonesia-2026-jadi-54-ini-pendorongnya",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "アジア開発銀行",
+          "title": "Economic Forecasts: Asian Development Outlook December 2026",
+          "url": "https://www.adb.org/outlook/editions/december-2026",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "ADB、インドネシア2026年成長率5.4%に",
+      "seoDescription": "ADBは12月9日、インドネシアの2026年成長率予測を5.2%から5.4%へ引き上げた。2027年も5.4%。内需と製造業が支え、物価上昇率は2026年3.3%、2027年3.0%とみる。",
+      "tags": [
+        "アジア開発銀行",
+        "アジア開発見通し",
+        "インドネシア経済",
+        "GDP成長率",
+        "エルニーニョ",
+        "通商法301条",
+        "Kontan"
+      ],
+      "publishAt": "2026-12-10T07:25:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-adb-raises-growth-forecast-5-4-percent-2026-2027.png"
+    },
+    {
+      "slug": "vietnam-world-bank-gdp-forecast-2026-9-2-percent-fastest-in-three-decades",
+      "title": "世界銀行、ベトナムの2026年成長率を9.2%と予測 約30年で最速 2027年は8.6%",
+      "country": "ベトナム",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "世界銀行は12月9日、ハノイで「ベトナム経済アップデート」を公表し、2026年のGDP成長率を9.2%と予測した。約30年で最も速い伸びで、2027年は8.6%、2028年は8.2%へ減速するとみる。輸出と外資に頼る成長から、国内企業が担う内需型の成長への転換を課題に挙げた。",
+      "summaryHtml": "<ul><li>世界銀行（World Bank）は12月9日、「ベトナム経済アップデート」の12月版（副題は「国内の成長エンジンを解き放つ」）を公表した。</li><li>2026年のGDP成長率は9.2%で、約30年で最も速い。2027年は8.6%、2028年は8.2%と見込む。</li><li>要因は、AI投資ブームの中で電子機器のサプライチェーンに占める位置、公共投資の増加、外国直接投資（FDI）、観光の回復である。</li><li>2026年1〜9月は外資系企業の輸出の伸びが国内企業の4倍だった。成長は輸入と信用への依存を強め、銀行の流動性に圧力がかかっていると指摘した。</li><li>投資と信用の量から生産性と配分へ政策を移し、銀行監督の強化、エネルギー・物流の制約の解消、資本市場の育成を提言した。</li></ul>",
+      "bodyHtml": "<h3>世銀が示した成長率と背景</h3><p>世界銀行は12月9日、ハノイで「ベトナム経済アップデート」2026年12月版を公表した。2026年のGDP成長率は9.2%と、従来の想定を上回る。世銀は約30年で最も速い伸びと位置づけた。ベトナム通信社（VNA）系のVietnamPlusによると、7〜9月期の成長率は10%近く、外国人旅行者は過去最高の約2,000万人に達し、コロナ禍前の水準を上回った。2027年は8.6%、2028年は8.2%へ減速する見通しで、世銀は供給面と資金面の制約が成長をより強く縛るようになるためと説明している。</p><h3>成長の中身とひずみ</h3><p>世銀が挙げた成長の要因は、AI投資ブームの中で電子機器の世界的なサプライチェーンに有利な位置を占めていること、公共投資の増加、堅調なFDI、観光の回復である。一方で、2026年1〜9月の輸出は、外資系企業が国内企業の4倍の速さで伸びた。新設の製造業企業の雇用や実質賃金の伸びは過去より鈍く、若者の失業率は上がり続けている。成長は輸入と信用への依存を強めており、物価上昇の広がり、貿易収支の悪化、銀行部門の流動性の逼迫も出ているという。リスクとしては、エネルギー価格の変動、世界的なAI投資の減速、貿易制限の強化、気候ショックを挙げた。</p><h3>ADBの予測との比較</h3><p>アジア開発銀行（ADB）は同じ12月9日の見通しで、ベトナムの2026年を9.0%（9月予測は7.8%）、2027年を8.2%と予測した。ロイター配信を伝えたインドネシアの経済紙Kontanの報道による。2026年は両者とも9%台で近いが、2027年は世銀（8.6%）のほうがADB（8.2%）より0.4ポイント高い。両者の予測の前提の違いは、今回開いた出典からは確かめられない。</p><h3>提言と日系企業への示唆</h3><p>世銀のマリアム・J・シャーマン（Mariam J. Sherman）ベトナム・カンボジア・ラオス担当局長は、成長の質は速さと同じくらい重要だと述べた。生産性の高い国内企業が、輸出とFDIに並ぶ国内主導の第2の成長エンジンになり得るとの見方も示した。提言は、投資と信用の量から生産性と配分へ政策の重心を移すこと、銀行監督の強化、エネルギーと物流の制約を和らげるインフラ整備、長期資金を担う資本市場の拡充、国内企業の中間層（missing middle）を育てる改革の実行である。</p><p>日系企業にとっては、現地調達や部品供給を担える国内企業の層が厚くなれば、調達先の選択肢が広がるとみられる。一方、銀行の流動性の逼迫や電力・物流の制約は、工場の運営コストや資金調達に響く可能性がある。ただし、世銀の報告は日系企業に直接触れておらず、この見方は本紙の推測である。成長率が8%台へ下がる2027年に、輸入と信用への依存がどこまで和らぐかが注目される。</p>",
+      "dataFigure": "9.2%",
+      "dataLabel": "世界銀行によるベトナムの2026年GDP成長率予測",
+      "dataSource": "世界銀行、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026年",
+            "value": 9.2,
+            "display": "9.2%"
+          },
+          {
+            "label": "2027年",
+            "value": 8.6,
+            "display": "8.6%"
+          },
+          {
+            "label": "2028年",
+            "value": 8.2,
+            "display": "8.2%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "世界銀行",
+          "title": "Viet Nam Set for Fastest Growth in Three Decades, Stronger Domestic Growth Engines Key to High-Income Future: WB",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/viet-nam-set-for-fastest-growth-in-three-decades-wb",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "VietnamPlus（VNA）",
+          "title": "Vietnam on track for fastest economic growth in three decades: WB",
+          "url": "https://en.vietnamplus.vn/vietnam-on-track-for-fastest-economic-growth-in-three-decades-wb-post356884.vnp",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Kontan（ロイター配信）",
+          "title": "ADB Proyeksikan Ekonomi Asia Tumbuh 5% pada 2027, Indonesia Lebih Kuat",
+          "url": "https://nasional.kontan.co.id/news/adb-proyeksikan-ekonomi-asia-tumbuh-5-pada-2027-indonesia-lebih-kuat",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "世銀、ベトナム2026年成長率9.2%と予測",
+      "seoDescription": "世界銀行は12月9日、ベトナムの2026年GDP成長率を9.2%と予測した。約30年で最速。2027年は8.6%、2028年は8.2%。外資頼みから国内企業主導への転換を課題に挙げた。",
+      "tags": [
+        "世界銀行",
+        "ベトナム経済アップデート",
+        "マリアム・シャーマン",
+        "GDP成長率",
+        "FDI",
+        "アジア開発銀行",
+        "ベトナム経済"
+      ],
+      "publishAt": "2026-12-10T07:15:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-world-bank-gdp-forecast-2026-9-2-percent-fastest-in-three-decades.png"
+    },
     {
       "slug": "vietnam-pm-vbf-2026-three-investment-shifts-quality-fdi-dec-9",
       "title": "ベトナム首相、外資に量から質へ3つの転換を提示 ビジネスフォーラムで表明",
