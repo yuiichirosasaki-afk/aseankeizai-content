@@ -1,0 +1,48 @@
+{
+  "slug": "singapore-dbs-physical-gold-token-launch-1-gram-dec-2026",
+  "title": "DBS、金1グラム単位のトークンを発売 価格は約160シンガポールドル",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "シンガポール最大手のDBS銀行（DBS Bank）は12月8日、実物の金で裏付けたフィジカル・ゴールド・トークン（PGT）の提供を始めた。1トークンは金1グラムに相当し、価格は同日時点で約160シンガポールドル（約2万円）。個人から機関投資家までを対象にする。",
+  "summaryHtml": "<ul><li>DBSは12月8日、PGTの提供開始を発表した。同行は「シンガポールの銀行で初めて、金をトークン化して提供する」と説明している。</li><li>1トークンは、DBSのシンガポール国内の専用金庫に保管する金1グラムが裏付けとなる。最低購入は1グラムで、以降は0.01グラム単位。</li><li>価格は12月8日時点で1グラム当たり約160シンガポールドル。</li><li>個人・富裕層・プライベートバンクの顧客はアプリで売買し、法人・機関投資家は担当者を通じて取引する。</li><li>DBSデジタル取引所（DDEx）への上場を予定する。1キログラムの延べ棒との引き換えは準備中で、詳細は後日とされた。</li></ul>",
+  "bodyHtml": "<h3>1グラムから買える実物裏付けのトークン</h3><p>DBS銀行が12月8日に公表した発表文によると、PGTは1トークンにつき金1グラムの裏付けを持つ。金はDBSがシンガポール国内に置く専用の金庫で保管される。購入は最低1グラムで、それ以降は0.01グラムの刻みで増やせる。価格は12月8日時点で1グラム約160シンガポールドルとされ、これを1シンガポールドル＝約124円（12月9日朝のリンギ相場と円相場から算出した目安）で換算すると、約2万円である。なお、報道サイトのキャプロアジア（Caproasia）は同じ価格を124ドル（160シンガポールドル）と併記しており、ドルは米ドルとみられるが、記事は通貨を明記していない。</p><p>売買の窓口は顧客層で分かれる。DBS・POSBの個人顧客はデジウェルス（digiWealth）、DBSトレジャーズや富裕層、プライベートバンクの顧客はインベスト（Invest）と呼ぶ各アプリを使う。法人と機関投資家は、担当の営業担当者を通じて売買する。今後はDBSデジタル取引所（DBS Digital Exchange、DDEx）に機関投資家向けに上場する計画があり、1,000トークン（金1キログラム）以上の単位で延べ棒に引き換える仕組みも準備中だという。引き換えの時期や条件は適切な時期に案内するとしており、現時点では確定していない。</p><h3>背景：紙の金から実物裏付けへ</h3><p>DBSによると、PGTは6月に発表した計画の続きである。8月には、シンガポール、香港、台湾の顧客向けに、実物の受け渡しを伴わないペーパーゴールドをデジタルバンキングアプリで始めた。富裕層の顧客の金への関心は前年比で3倍に高まったという。発表文は、世界の金需要が2025年に5,000トンを超え、金額で過去最高の5,550億米ドル（約89兆円）に達したことも背景に挙げている（円換算は1ドル＝約161円で計算）。</p><h3>日系企業・投資家への見方と注意点</h3><p>日系の金融機関や商社にとって、金を小口に分けて銀行口座の延長で扱える仕組みは、シンガポールの資産運用市場の競争条件を変える可能性がある。ただし、PGTの価格は金の相場に連動するため、元本が保証される商品ではない点は変わらない。また、延べ棒への引き換えやDDExでの流通は計画の段階で、利用者の使い勝手は今後の運用で決まるとみられる。本稿はDBSの発表と報道に基づく紹介であり、特定の商品の購入を勧めるものではない。</p>",
+  "dataFigure": "1グラム",
+  "dataLabel": "DBSの金トークン1個が裏付ける金の量（価格は約160シンガポールドル）",
+  "dataSource": "DBS銀行、2026年12月8日",
+  "sources": [
+    {
+      "name": "DBS Bank",
+      "title": "DBS launches tokenised physical gold for customers in Singapore, from as little as one gram",
+      "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "Caproasia",
+      "title": "Singapore Largest Bank DBS Launches Tokenised Physical Gold Token (PGT)",
+      "url": "https://www.caproasia.com/2026/12/09/singapore-largest-bank-dbs-launches-tokenised-physical-gold-token-pgt-for-dbs-retail-wealth-customers-to-buy-sell-each-physical-gold-token-pgt-backed-by-1-gram-of-physical-gold-held-in-dbs-va/",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Malay Mail（Bernama）",
+      "title": "Ringgit ticks up to 4.1385 versus US dollar as markets price in expected Fed rate cut",
+      "url": "https://www.malaymail.com/news/money/2026/12/09/ringgit-ticks-up-to-41385-versus-us-dollar-as-markets-price-in-expected-fed-rate-cut/246514",
+      "date": "2026-12-09"
+    }
+  ],
+  "seoTitle": "DBS、金1グラムのトークンを発売",
+  "seoDescription": "DBS銀行が12月8日、金1グラムに裏付けられたトークンPGTの提供を開始。1グラム約160シンガポールドル。個人から機関投資家まで対象で、DDEx上場も予定する。",
+  "tags": [
+    "DBS",
+    "DBS銀行",
+    "フィジカル・ゴールド・トークン",
+    "PGT",
+    "DBSデジタル取引所",
+    "DDEx",
+    "トークン化",
+    "金"
+  ],
+  "publishAt": "2026-12-09T20:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-dbs-physical-gold-token-launch-1-gram-dec-2026.png"
+}

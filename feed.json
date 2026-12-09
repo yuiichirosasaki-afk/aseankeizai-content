@@ -1,7 +1,182 @@
 {
-  "generatedAt": "2026-12-09T16:19:59+09:00",
+  "generatedAt": "2026-12-09T18:23:23+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-thaibev-kfc-franchise-sale-undecided-thapana-dec-2026",
+      "title": "タイ・ビバレッジ、KFC事業の売却は未決定 評価額は180億〜200億バーツ",
+      "country": "タイ",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "タイの酒類・飲料大手タイ・ビバレッジ（ThaiBev）のタパナ・シリワタナパクディCEOは12月8日、タイのKFCフランチャイズ事業を売却するかどうか決めていないと述べた。7月にはブルームバーグが売却を検討していると報じていた。事業の評価額は180億〜200億バーツ（約855億〜950億円）とされる。",
+      "summaryHtml": "<ul><li>タパナ・シリワタナパクディCEOは12月8日、KFC事業を売るかどうかは未決定と述べた。7月のブルームバーグの報道を受けた発言である。</li><li>ブルームバーグは7月17日、関係者の話として、同社がバンク・オブ・アメリカと買い手の関心を探っていると報じた。</li><li>ザ・ネーション（The Nation）によると、KFC事業の評価額は180億〜200億バーツである。</li><li>CEOは、約10年前に約250店・売上高約60億バーツだった事業が、いまは500店超・約100億バーツになったと説明した。</li><li>全面売却には非常に良い価格が必要で、提携先への一部売却も選択肢だという。</li></ul>",
+      "bodyHtml": "<h3>CEOはまだ決めていない</h3><p>タイの経済紙ザ・ネーションによると、タイ・ビバレッジのタパナ・シリワタナパクディ（Thapana Sirivadhanabhakdi）CEOは12月8日、KFCフランチャイズ事業の売却について、まだ決めていないと説明した。これは、ブルームバーグが7月17日に同社がKFCのタイ事業の売却を検討していると報じたことへの回答である。ブルームバーグの記事は、関係者の話として、同社がバンク・オブ・アメリカ（Bank of America）と買い手の関心を探っているとし、協議は続いているが取引に至らない可能性もあると伝えていた（有料記事のため、冒頭部分のみ確認した）。ザ・ネーションは、事業の評価額を180億〜200億バーツ（約855億〜950億円）と伝えている。円換算は、12月9日朝のリンギ相場と円相場から算出した1バーツ＝約4.75円を用いた。</p><p>CEOによると、約10年前の投資時は約250店で売上高が約60億バーツ（約285億円）だったが、いまは500店超、売上高は約100億バーツ（約475億円）に拡大した。全面売却には非常に良い価格が必要で、提携先への一部売却も選択肢という。CEOは「価格が悪ければ売る理由はない」と述べ、事業はなお利益を出していると強調した。同社の時価総額は約2,800億バーツ（約1.33兆円）である。</p><h3>8月の報道との違い</h3><p>ザ・ネーションは8月21日にも、同社が売却の手続きは始めていないが、銀行に事業の価値の算定を依頼したと報じている。同記事は、KFCのタイ事業を運営するQSA社（The QSR of Asia）が2017年に240店を114億バーツ（約541億円）で取得し、2026年3月31日時点で561店だったとしている。QSA社の2025年の売上高は112億バーツ超（約532億円）とされ、今回CEOが述べた約100億バーツとは数字が食い違う。集計の範囲や時点の違いとみられるが、どちらも理由は示されておらず、本稿では両方の数字を併記するにとどめる。</p><h3>日系企業への見方</h3><p>タイは日系を含む外食チェーンの競争が激しい市場で、フランチャイズ事業の売却や出資の動きは、同業の再編に影響しうる。ただし、今回はCEOが売却を否定も肯定もしていない段階で、買い手の名前や条件は出ていない。今後は、同社の決算発表や、提携先を探す動きが出るかどうかが注目される。本稿は報道に基づく紹介であり、特定の銘柄の売買を勧めるものではない。</p>",
+      "dataFigure": "500店超",
+      "dataLabel": "ThaiBev傘下のタイのKFCの店舗数（CEOの説明）",
+      "dataSource": "タパナCEO、The Nation、2026年12月8日",
+      "chart": {
+        "bars": [
+          {
+            "label": "約10年前",
+            "value": 6,
+            "display": "約60億バーツ"
+          },
+          {
+            "label": "現在",
+            "value": 10,
+            "display": "約100億バーツ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "ThaiBev clarifies position on possible KFC franchise sale in Thailand",
+          "url": "https://www.nationthailand.com/business/corporate/40074419",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "The Nation",
+          "title": "ThaiBev says no KFC sale process as bank assesses value",
+          "url": "https://www.nationthailand.com/business/corporate/40070060",
+          "date": "2026-08-21"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "ThaiBev Is Said to Consider Selling KFC Franchise Business",
+          "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/thaibev-is-said-to-consider-selling-kfc-franchise-business",
+          "date": "2026-07-17"
+        },
+        {
+          "name": "Malay Mail（Bernama）",
+          "title": "Ringgit ticks up to 4.1385 versus US dollar as markets price in expected Fed rate cut",
+          "url": "https://www.malaymail.com/news/money/2026/12/09/ringgit-ticks-up-to-41385-versus-us-dollar-as-markets-price-in-expected-fed-rate-cut/246514",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "タイ・ビバレッジ、KFC売却は未決定",
+      "seoDescription": "タイ・ビバレッジのタパナCEOは12月8日、KFCのタイ事業の売却は未決定と説明。評価額は180億〜200億バーツ。7月にブルームバーグが売却検討を報じていた。",
+      "tags": [
+        "タイ・ビバレッジ",
+        "ThaiBev",
+        "KFC",
+        "タパナ・シリワタナパクディ",
+        "QSA",
+        "フランチャイズ",
+        "バンク・オブ・アメリカ"
+      ],
+      "publishAt": "2026-12-09T20:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-thaibev-kfc-franchise-sale-undecided-thapana-dec-2026.png"
+    },
+    {
+      "slug": "indonesia-foreign-reserves-nov-2026-147-9-billion-dollars-5-2-months-imports",
+      "title": "インドネシアの外貨準備、11月末は1,479億ドル 輸入5.2か月分を確保",
+      "country": "インドネシア",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "インドネシア銀行（中央銀行）は12月7日、2026年11月末の外貨準備高が1,479億ドル（約23.8兆円）だったと発表した。10月末の1,468億ドルから約11億ドル増え、輸入の5.2か月分に当たる。国際的な目安の約3か月を上回る水準を保った。",
+      "summaryHtml": "<ul><li>インドネシア銀行は12月7日、11月末の外貨準備高を1,479億ドルと発表した。10月末は1,468億ドルだった。</li><li>輸入の5.2か月分、政府の対外債務の返済を含めると5.1か月分に当たる。国際的な充足の目安は約3か月とされる。</li><li>増加の主因は、政府のグローバル・スクーク（イスラム債）と国債の発行、税収やサービス収入である。</li><li>満期を迎えた政府の対外債務の返済と、ルピア安定化策による支出がある中での増加だった。</li></ul>",
+      "bodyHtml": "<h3>11月末の水準と中身</h3><p>インドネシア銀行（Bank Indonesia）が12月7日に公表した発表文（第28/264/DKom号）によると、11月末の外貨準備高は1,479億ドルで、10月末の1,468億ドルから増えた。増加幅は約11億ドル（約1,770億円）である。円換算は、12月9日朝のリンギ相場と円相場から算出した1ドル＝約161円を用いた。国営のアンタラ通信（Antara）も同じ数字を報じている。中央銀行は、この水準が輸入の5.2か月分、政府の対外債務の返済を含めると5.1か月分に当たり、国際的な充足の目安である約3か月分を上回ると説明した。</p><h3>増加の要因：外貨建て債の発行が下支え</h3><p>中央銀行によると、準備高が増えた主な要因は、政府によるグローバル・スクーク（イスラム債）と外貨建て国債の発行、そして税収とサービス収入である。一方で、満期を迎えた政府の対外債務の返済があり、中央銀行はルピア相場を安定させる政策も続けていた。発表文はこの背景を、世界の金融市場の不透明感が高いためと説明している。つまり、今回の増加は輸出などの外貨の稼ぎだけでなく、政府が外貨建ての資金を調達した影響が大きいとみられる。ただし、発表文は各要因の寄与額を示しておらず、どれがどれだけ効いたかは確かめられない。</p><h3>日系企業への見方と今後</h3><p>外貨準備は、為替が大きく動いたときに中央銀行が相場を支える原資になる。インドネシアで部品を輸入する日系の製造業や、ドル建ての債務を持つ企業にとっては、準備の厚さがルピア相場の急変に対する安心材料の一つになる。ただし、準備高は債券の発行や返済の時期によって月ごとに増減するため、1か月の増加だけで相場の見通しを判断するのは難しい。12月以降の発表では、政府の対外債務の返済日程と、中央銀行の介入の規模が準備高にどう表れるかが注目される。</p>",
+      "dataFigure": "1,479億ドル",
+      "dataLabel": "インドネシアの2026年11月末の外貨準備高（輸入5.2か月分）",
+      "dataSource": "インドネシア銀行、2026年12月7日",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月末",
+            "value": 146.8,
+            "display": "1,468億ドル"
+          },
+          {
+            "label": "11月末",
+            "value": 147.9,
+            "display": "1,479億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "インドネシア銀行",
+          "title": "Cadangan Devisa November 2026 Meningkat",
+          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826426.aspx",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "Antara",
+          "title": "BI: Cadev akhir November 2026 naik jadi 147,9 miliar dolar AS",
+          "url": "https://www.antaranews.com/berita/5903175/bi-cadev-akhir-november-2026-naik-jadi-1479-miliar-dolar-as",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "Malay Mail（Bernama）",
+          "title": "Ringgit ticks up to 4.1385 versus US dollar as markets price in expected Fed rate cut",
+          "url": "https://www.malaymail.com/news/money/2026/12/09/ringgit-ticks-up-to-41385-versus-us-dollar-as-markets-price-in-expected-fed-rate-cut/246514",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "インドネシア外貨準備 11月末1,479億ドル",
+      "seoDescription": "インドネシア銀行は11月末の外貨準備高を1,479億ドルと発表。10月末から約11億ドル増え、輸入5.2か月分。増加の主因は外貨建てスクークと国債の発行とした。",
+      "tags": [
+        "インドネシア銀行",
+        "外貨準備",
+        "グローバル・スクーク",
+        "ルピア",
+        "ラムダン・デニー・プラコソ",
+        "輸入月数"
+      ],
+      "publishAt": "2026-12-09T20:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-foreign-reserves-nov-2026-147-9-billion-dollars-5-2-months-imports.png"
+    },
+    {
+      "slug": "singapore-dbs-physical-gold-token-launch-1-gram-dec-2026",
+      "title": "DBS、金1グラム単位のトークンを発売 価格は約160シンガポールドル",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "シンガポール最大手のDBS銀行（DBS Bank）は12月8日、実物の金で裏付けたフィジカル・ゴールド・トークン（PGT）の提供を始めた。1トークンは金1グラムに相当し、価格は同日時点で約160シンガポールドル（約2万円）。個人から機関投資家までを対象にする。",
+      "summaryHtml": "<ul><li>DBSは12月8日、PGTの提供開始を発表した。同行は「シンガポールの銀行で初めて、金をトークン化して提供する」と説明している。</li><li>1トークンは、DBSのシンガポール国内の専用金庫に保管する金1グラムが裏付けとなる。最低購入は1グラムで、以降は0.01グラム単位。</li><li>価格は12月8日時点で1グラム当たり約160シンガポールドル。</li><li>個人・富裕層・プライベートバンクの顧客はアプリで売買し、法人・機関投資家は担当者を通じて取引する。</li><li>DBSデジタル取引所（DDEx）への上場を予定する。1キログラムの延べ棒との引き換えは準備中で、詳細は後日とされた。</li></ul>",
+      "bodyHtml": "<h3>1グラムから買える実物裏付けのトークン</h3><p>DBS銀行が12月8日に公表した発表文によると、PGTは1トークンにつき金1グラムの裏付けを持つ。金はDBSがシンガポール国内に置く専用の金庫で保管される。購入は最低1グラムで、それ以降は0.01グラムの刻みで増やせる。価格は12月8日時点で1グラム約160シンガポールドルとされ、これを1シンガポールドル＝約124円（12月9日朝のリンギ相場と円相場から算出した目安）で換算すると、約2万円である。なお、報道サイトのキャプロアジア（Caproasia）は同じ価格を124ドル（160シンガポールドル）と併記しており、ドルは米ドルとみられるが、記事は通貨を明記していない。</p><p>売買の窓口は顧客層で分かれる。DBS・POSBの個人顧客はデジウェルス（digiWealth）、DBSトレジャーズや富裕層、プライベートバンクの顧客はインベスト（Invest）と呼ぶ各アプリを使う。法人と機関投資家は、担当の営業担当者を通じて売買する。今後はDBSデジタル取引所（DBS Digital Exchange、DDEx）に機関投資家向けに上場する計画があり、1,000トークン（金1キログラム）以上の単位で延べ棒に引き換える仕組みも準備中だという。引き換えの時期や条件は適切な時期に案内するとしており、現時点では確定していない。</p><h3>背景：紙の金から実物裏付けへ</h3><p>DBSによると、PGTは6月に発表した計画の続きである。8月には、シンガポール、香港、台湾の顧客向けに、実物の受け渡しを伴わないペーパーゴールドをデジタルバンキングアプリで始めた。富裕層の顧客の金への関心は前年比で3倍に高まったという。発表文は、世界の金需要が2025年に5,000トンを超え、金額で過去最高の5,550億米ドル（約89兆円）に達したことも背景に挙げている（円換算は1ドル＝約161円で計算）。</p><h3>日系企業・投資家への見方と注意点</h3><p>日系の金融機関や商社にとって、金を小口に分けて銀行口座の延長で扱える仕組みは、シンガポールの資産運用市場の競争条件を変える可能性がある。ただし、PGTの価格は金の相場に連動するため、元本が保証される商品ではない点は変わらない。また、延べ棒への引き換えやDDExでの流通は計画の段階で、利用者の使い勝手は今後の運用で決まるとみられる。本稿はDBSの発表と報道に基づく紹介であり、特定の商品の購入を勧めるものではない。</p>",
+      "dataFigure": "1グラム",
+      "dataLabel": "DBSの金トークン1個が裏付ける金の量（価格は約160シンガポールドル）",
+      "dataSource": "DBS銀行、2026年12月8日",
+      "sources": [
+        {
+          "name": "DBS Bank",
+          "title": "DBS launches tokenised physical gold for customers in Singapore, from as little as one gram",
+          "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "Caproasia",
+          "title": "Singapore Largest Bank DBS Launches Tokenised Physical Gold Token (PGT)",
+          "url": "https://www.caproasia.com/2026/12/09/singapore-largest-bank-dbs-launches-tokenised-physical-gold-token-pgt-for-dbs-retail-wealth-customers-to-buy-sell-each-physical-gold-token-pgt-backed-by-1-gram-of-physical-gold-held-in-dbs-va/",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Malay Mail（Bernama）",
+          "title": "Ringgit ticks up to 4.1385 versus US dollar as markets price in expected Fed rate cut",
+          "url": "https://www.malaymail.com/news/money/2026/12/09/ringgit-ticks-up-to-41385-versus-us-dollar-as-markets-price-in-expected-fed-rate-cut/246514",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "DBS、金1グラムのトークンを発売",
+      "seoDescription": "DBS銀行が12月8日、金1グラムに裏付けられたトークンPGTの提供を開始。1グラム約160シンガポールドル。個人から機関投資家まで対象で、DDEx上場も予定する。",
+      "tags": [
+        "DBS",
+        "DBS銀行",
+        "フィジカル・ゴールド・トークン",
+        "PGT",
+        "DBSデジタル取引所",
+        "DDEx",
+        "トークン化",
+        "金"
+      ],
+      "publishAt": "2026-12-09T20:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-dbs-physical-gold-token-launch-1-gram-dec-2026.png"
+    },
     {
       "slug": "vietnam-online-friday-2026-dec-10-16-national-ecommerce-day-dec-12",
       "title": "ベトナム、12月10〜16日にオンラインフライデー 初の電子商取引デーは12日",

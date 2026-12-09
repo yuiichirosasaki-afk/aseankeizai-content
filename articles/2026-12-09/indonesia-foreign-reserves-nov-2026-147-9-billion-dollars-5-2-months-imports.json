@@ -1,0 +1,60 @@
+{
+  "slug": "indonesia-foreign-reserves-nov-2026-147-9-billion-dollars-5-2-months-imports",
+  "title": "インドネシアの外貨準備、11月末は1,479億ドル 輸入5.2か月分を確保",
+  "country": "インドネシア",
+  "category": "経済",
+  "articleType": "news",
+  "lead": "インドネシア銀行（中央銀行）は12月7日、2026年11月末の外貨準備高が1,479億ドル（約23.8兆円）だったと発表した。10月末の1,468億ドルから約11億ドル増え、輸入の5.2か月分に当たる。国際的な目安の約3か月を上回る水準を保った。",
+  "summaryHtml": "<ul><li>インドネシア銀行は12月7日、11月末の外貨準備高を1,479億ドルと発表した。10月末は1,468億ドルだった。</li><li>輸入の5.2か月分、政府の対外債務の返済を含めると5.1か月分に当たる。国際的な充足の目安は約3か月とされる。</li><li>増加の主因は、政府のグローバル・スクーク（イスラム債）と国債の発行、税収やサービス収入である。</li><li>満期を迎えた政府の対外債務の返済と、ルピア安定化策による支出がある中での増加だった。</li></ul>",
+  "bodyHtml": "<h3>11月末の水準と中身</h3><p>インドネシア銀行（Bank Indonesia）が12月7日に公表した発表文（第28/264/DKom号）によると、11月末の外貨準備高は1,479億ドルで、10月末の1,468億ドルから増えた。増加幅は約11億ドル（約1,770億円）である。円換算は、12月9日朝のリンギ相場と円相場から算出した1ドル＝約161円を用いた。国営のアンタラ通信（Antara）も同じ数字を報じている。中央銀行は、この水準が輸入の5.2か月分、政府の対外債務の返済を含めると5.1か月分に当たり、国際的な充足の目安である約3か月分を上回ると説明した。</p><h3>増加の要因：外貨建て債の発行が下支え</h3><p>中央銀行によると、準備高が増えた主な要因は、政府によるグローバル・スクーク（イスラム債）と外貨建て国債の発行、そして税収とサービス収入である。一方で、満期を迎えた政府の対外債務の返済があり、中央銀行はルピア相場を安定させる政策も続けていた。発表文はこの背景を、世界の金融市場の不透明感が高いためと説明している。つまり、今回の増加は輸出などの外貨の稼ぎだけでなく、政府が外貨建ての資金を調達した影響が大きいとみられる。ただし、発表文は各要因の寄与額を示しておらず、どれがどれだけ効いたかは確かめられない。</p><h3>日系企業への見方と今後</h3><p>外貨準備は、為替が大きく動いたときに中央銀行が相場を支える原資になる。インドネシアで部品を輸入する日系の製造業や、ドル建ての債務を持つ企業にとっては、準備の厚さがルピア相場の急変に対する安心材料の一つになる。ただし、準備高は債券の発行や返済の時期によって月ごとに増減するため、1か月の増加だけで相場の見通しを判断するのは難しい。12月以降の発表では、政府の対外債務の返済日程と、中央銀行の介入の規模が準備高にどう表れるかが注目される。</p>",
+  "dataFigure": "1,479億ドル",
+  "dataLabel": "インドネシアの2026年11月末の外貨準備高（輸入5.2か月分）",
+  "dataSource": "インドネシア銀行、2026年12月7日",
+  "chart": {
+    "bars": [
+      {
+        "label": "10月末",
+        "value": 146.8,
+        "display": "1,468億ドル"
+      },
+      {
+        "label": "11月末",
+        "value": 147.9,
+        "display": "1,479億ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "インドネシア銀行",
+      "title": "Cadangan Devisa November 2026 Meningkat",
+      "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826426.aspx",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Antara",
+      "title": "BI: Cadev akhir November 2026 naik jadi 147,9 miliar dolar AS",
+      "url": "https://www.antaranews.com/berita/5903175/bi-cadev-akhir-november-2026-naik-jadi-1479-miliar-dolar-as",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Malay Mail（Bernama）",
+      "title": "Ringgit ticks up to 4.1385 versus US dollar as markets price in expected Fed rate cut",
+      "url": "https://www.malaymail.com/news/money/2026/12/09/ringgit-ticks-up-to-41385-versus-us-dollar-as-markets-price-in-expected-fed-rate-cut/246514",
+      "date": "2026-12-09"
+    }
+  ],
+  "seoTitle": "インドネシア外貨準備 11月末1,479億ドル",
+  "seoDescription": "インドネシア銀行は11月末の外貨準備高を1,479億ドルと発表。10月末から約11億ドル増え、輸入5.2か月分。増加の主因は外貨建てスクークと国債の発行とした。",
+  "tags": [
+    "インドネシア銀行",
+    "外貨準備",
+    "グローバル・スクーク",
+    "ルピア",
+    "ラムダン・デニー・プラコソ",
+    "輸入月数"
+  ],
+  "publishAt": "2026-12-09T20:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-foreign-reserves-nov-2026-147-9-billion-dollars-5-2-months-imports.png"
+}
