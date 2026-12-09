@@ -1,0 +1,67 @@
+{
+  "slug": "malaysia-thailand-trade-jan-oct-2026-rm127-3-billion-anwar-bangkok-visit",
+  "title": "マレーシア・タイの貿易、1〜10月は29.8%増の1,273億リンギ アンワル首相が訪タイ",
+  "country": "マレーシア",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "マレーシアのアンワル首相が12月7〜8日にタイを公式訪問した。ジ・エッジによると、2026年1〜10月の両国の貿易額は前年同期比29.8%増の1,273億リンギ（約4.9兆円）で、2027年の目標をすでに超えた。貿易、投資、国境の接続性が議題となった。",
+  "summaryHtml": "<ul><li>アンワル首相は12月7日、アヌティン首相の招待でバンコクを訪れ、2日間の公式訪問を始めた。就任以来6度目のタイ訪問という。</li><li>ジョハリ投資・貿易・産業相は12月8日、タイ企業17社との円卓会合に出席した。</li><li>2026年1〜10月の二国間貿易は29.8%増の1,273億リンギで、2025年通年の1,185.7億リンギを上回った。</li><li>2027年に300億ドル（約4.8兆円）とする貿易目標は、すでに超えたと報じられている。</li><li>確認した報道には、署名された合意の内容は出ていない。</li></ul>",
+  "bodyHtml": "<h3>訪問の中身：企業との円卓会合も</h3><p>マレーシアのアンワル・イブラヒム（Anwar Ibrahim）首相は12月7日、タイのアヌティン・チャーンウィーラクン（Anutin Charnvirakul）首相の招待を受け、バンコクで2日間の公式訪問を始めた。マレーシアの通信社ブルナマ配信の記事によると、就任以来6度目のタイ訪問で、焦点は貿易、投資、国境の安全保障、接続性である。ジョハリ・アブドゥル・ガニ（Johari Abdul Ghani）投資・貿易・産業相は12月8日、タイ企業17社との円卓会合に出席した。ジ・エッジ（The Edge）によると、会合ではマレーシアへの投資拡大の機会のほか、タイへの投資を考えるマレーシア企業が提携先を探す機会も話し合われた。話し合われた5つの重点分野には、ハラール産業の育成と、タイの日用消費財（FMCG）のマレーシア市場への参入が含まれる。ジョハリ氏はエネルギーと電気・電子（E&amp;E）エンジニアリング（石油・ガス産業を含む）も、投資誘致の優先分野に挙げた。</p><h3>貿易は1年前より3割増</h3><p>ジ・エッジとザ・スター（The Star）によると、2026年1〜10月のマレーシアとタイの二国間貿易は、前年同期の980.9億リンギ（約3.8兆円）から29.8%増え、1,273億リンギとなった。2025年の通年は1,185.7億リンギ（約4.6兆円）で、タイはマレーシアにとって世界6位、ASEAN域内では2位の貿易相手国だった。今年は10か月で、すでに2025年通年を上回ったことになる。両国が掲げた「2027年に300億ドル（約4.8兆円、ジ・エッジは約1,200億リンギと説明）」の目標も、報道では超えたとされている。なお、円換算は1リンギ＝約38.8円、1ドル＝約160円で行った。</p><h3>国交70周年へ布石、合意内容は未確認</h3><p>在マレーシアのタイ大使は、今回の訪問を2027年の国交樹立70周年に向けた布石と位置づけた（ビジネス・トゥデイ、Business Today）。同紙によると、両国首脳は2023年4月以来9回会談し、陸上の国境は662キロメートルに及ぶ。7月のタイ首相の訪問時には、国境の税関施設を結ぶ新しい道路線形が示され、クランタン州とナラティワート県を結ぶ第2友好橋の建設や、鉄道接続の再開も進めているという。ジョハリ氏は、東海岸鉄道（ECRL）が物流の効率化と二国間貿易の促進に関わる主要事業の一つだと述べた。ただし、今回の訪問で署名された合意や、新たな数値目標は、確認した報道には出ていない。</p><h3>日系企業への見方</h3><p>タイとマレーシアの双方に工場や販売拠点を持つ日系の製造業や食品企業にとって、国境の物流や通関が改善されれば、陸路での部品・製品の移動の選択肢が広がる可能性があるとみられる。ただし、具体的な措置や時期は今回の報道では示されておらず、実際の効果は今後の発表を見る必要がある。注目されるのは、国境施設の整備や鉄道接続の再開の時期、ハラール分野での企業間の提携が具体化するかどうかである。</p>",
+  "dataFigure": "29.8%",
+  "dataLabel": "マレーシア・タイ貿易の1〜10月の前年同期比の伸び率",
+  "dataSource": "The Edge、The Star、2026年12月8日",
+  "chart": {
+    "bars": [
+      {
+        "label": "前年同期",
+        "value": 980.9,
+        "display": "980.9億"
+      },
+      {
+        "label": "今年1-10",
+        "value": 1273,
+        "display": "1,273億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Edge Malaysia",
+      "title": "Meeting with Thai companies focuses on investment, collaboration opportunities in Malaysia — Johari Ghani",
+      "url": "https://theedgemalaysia.com/node/828973",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "The Star",
+      "title": "Anwar arrives in Bangkok for two-day official visit to Thailand",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/07/anwar-arrives-in-bangkok-for-two-day-official-visit-to-thailand",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Malay Mail（Bernama）",
+      "title": "PM Anwar heads to Bangkok for two-day official visit, with trade and border security in focus",
+      "url": "https://malaymail.com/news/malaysia/2026/12/07/pm-anwar-heads-to-bangkok-for-two-day-official-visit-with-trade-and-border-security-in-focus/246375",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Business Today",
+      "title": "Anwar's Thailand visit to set stage for 70th diplomatic anniversary in 2027",
+      "url": "https://www.businesstoday.com.my/2026/12/04/anwars-thailand-visit-to-set-stage-for-70th-diplomatic-anniversary-in-2027/",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "マレーシア・タイ貿易29.8%増、アンワル首相訪タイ",
+  "seoDescription": "アンワル首相が12月7〜8日にタイを公式訪問。2026年1〜10月の両国貿易は29.8%増の1,273億リンギで、2027年の目標を超えた。企業17社との円卓会合も開かれた。",
+  "tags": [
+    "アンワル首相",
+    "アヌティン首相",
+    "ジョハリ・アブドゥル・ガニ",
+    "マレーシア・タイ貿易",
+    "ハラール",
+    "ECRL",
+    "国境接続性"
+  ],
+  "publishAt": "2026-12-09T21:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-thailand-trade-jan-oct-2026-rm127-3-billion-anwar-bangkok-visit.png"
+}
