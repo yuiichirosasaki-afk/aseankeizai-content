@@ -1,0 +1,43 @@
+{
+  "slug": "singapore-sgx-prediction-market-event-contracts-mas-approval-early-2027",
+  "title": "SGX、金融指標連動の予測市場を準備と報道 早ければ2027年初め、機関投資家向け",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "ブルームバーグの報道として伝えられたところでは、シンガポール取引所（SGX）は、金融指標に連動するはい・いいえ型のイベント契約を2027年にも上場する準備を進めている。金融管理局（MAS）の承認が必要で、対象は機関投資家が中心とされる。SGXとMASの発表は確認できていない。",
+  "summaryHtml": "<ul><li>ブルームバーグの報道を引いたInvesting.comの記事（12月8日付）によると、SGXは金融指標に連動する予測市場型の商品を、早ければ来年にも始める準備をしている。</li><li>証券先物法（Securities and Futures Act）に基づき、複数のはい・いいえ型のイベント契約を上場するため、MASの承認を求めているとされる。</li><li>契約の数や仕組みは協議中で、計画は変わる可能性がある。事情に詳しい1人の話として、対象は個人ではなく機関投資家だという。</li><li>本稿が開いた報道は、いずれもSGXやMASの発言を引いていない。確認できたのは報道の内容にとどまる。</li></ul>",
+  "bodyHtml": "<h3>報道の中身：機関投資家向けのはい・いいえ契約</h3><p>予測市場とは、ある出来事が起きるかどうかについて、はいかいいえかの契約を売買する市場である。Investing.comが12月8日（米太平洋時間）に配信した記事は、ブルームバーグが水曜日（12月9日）に報じた内容として、SGXが金融指標に連動する予測市場型の商品を、早ければ2027年にも上場する準備を進めていると伝えた。別の報道（TokenPost、12月8日付）も、2027年初めの開始を目指し、金融イベント契約を主に機関投資家向けに提供する構想だと書いている。開始時期の表現は来年にもと2027年初めで異なるが、いずれも2027年を指している。</p><p>報道によると、SGXは証券先物法に基づく複数の契約を上場するため、シンガポール金融管理局（Monetary Authority of Singapore、MAS）と承認について協議している。契約の数と構造は固まっておらず、計画が変わる可能性があるとも書かれている。機関投資家向けという点は、事情に詳しい1人の話として伝えられた。SGXもMASも、開いた報道の中でこの計画について語っていない。現時点では準備が報じられた段階であり、上場が決まったわけではない。</p><h3>背景：個人向け予測市場と、米国の取引所の動き</h3><p>同じ報道は、カルシ（Kalshi）やポリマーケット（Polymarket）といった個人向けの予測市場が、アジアの複数の市場で利用を制限されていると指摘している。一方、米国ではシカゴ・オプション取引所（Cboe）とナスダック（Nasdaq）が、S&amp;P 500とナスダック100に連動するバイナリー型のインデックスオプションを始めたとされる。SGXの構想が実現すれば、アジアで初めて、規制下の取引所が金融イベント契約を扱うことになると、TokenPostは書いている。ここでの設計は、個人が賭ける場ではなく、規制下の取引所で機関投資家が使う商品とみられる。ただし、これは報道からの読み取りであり、SGXの説明ではない。</p><h3>日系企業への影響と今後の注目点</h3><p>シンガポールに財務拠点を置く日系の金融機関や商社にとって、金利や為替、経済指標の発表といったイベントのリスクを、標準化された取引所の契約で管理する手段が増える可能性がある。ただし、契約の設計も、清算の仕組みも、MASの承認の可否も未定である。企業が使えるのは、承認と上場のあとの話になる。</p><p>当面注目されるのは、MASが承認にあたり投資家保護の面でどのような条件を課すか、対象となる金融指標が何か、取引に参加できるのが銀行や証券会社に限られるのか、の3点である。いずれも報道では明らかになっていない。SGXかMASの正式な発表を待って判断する必要がある。なお、本稿は特定の商品の売買を勧めるものではない。</p>",
+  "dataFigure": "2027年初め",
+  "dataLabel": "SGXが予測市場型の商品の開始を目指す時期（報道ベース）",
+  "dataSource": "ブルームバーグ報道を引いたInvesting.com、2026年12月8日（米太平洋時間）",
+  "sources": [
+    {
+      "name": "Investing.com（Yahoo Finance配信）",
+      "title": "SGX plans Asia-first regulated prediction market, Bloomberg reports",
+      "url": "https://finance.yahoo.com/markets/options/articles/sgx-plans-asia-first-regulated-031141421.html",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "TokenPost",
+      "title": "Singapore Exchange Pursues Prediction-Market Launch for Early 2027",
+      "url": "https://www.tokenpost.com/news/business/71525",
+      "date": "2026-12-08"
+    }
+  ],
+  "seoTitle": "SGX、予測市場の上場を準備と報道",
+  "seoDescription": "ブルームバーグの報道によると、シンガポール取引所（SGX）は金融指標連動のイベント契約を2027年にも上場する準備を進める。MASの承認が必要で、機関投資家向けとされる。",
+  "tags": [
+    "SGX",
+    "シンガポール取引所",
+    "予測市場",
+    "イベント契約",
+    "MAS",
+    "Kalshi",
+    "Polymarket",
+    "Cboe",
+    "Nasdaq"
+  ],
+  "publishAt": "2026-12-09T17:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sgx-prediction-market-event-contracts-mas-approval-early-2027.png"
+}
