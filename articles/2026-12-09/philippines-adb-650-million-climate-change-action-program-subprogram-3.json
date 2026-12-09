@@ -1,0 +1,55 @@
+{
+  "slug": "philippines-adb-650-million-climate-change-action-program-subprogram-3",
+  "title": "ADB、フィリピンに6.5億ドルの政策融資を承認 気候変動対策プログラムの第3期",
+  "country": "フィリピン",
+  "category": "経済",
+  "articleType": "news",
+  "lead": "アジア開発銀行（ADB）は12月7日、フィリピン向けに6億5,000万ドル（約1,040億円）の政策ベース融資を承認した。気候変動対策プログラムの第3期にあたり、政府の制度や投資の枠組みに気候対策を組み込む改革を支える。",
+  "summaryHtml": "<ul><li>ADBは12月7日、フィリピン向けの政策ベース融資6億5,000万ドルを承認した。</li><li>融資は気候変動対策プログラム（Climate Change Action Program、CCAP）の第3期にあたる。</li><li>農業、環境・天然資源、エネルギー、運輸の各省で、気候変動関連の歳出の比率は2020年の14%から2026年の38%に上がったとADBは説明している。</li><li>2026年の国が決定する貢献（NDC）は、2025〜2035年に排出を75%削減または回避する目標で、国際支援に大きく頼るとされる。</li></ul>",
+  "bodyHtml": "<h3>CCAP第3期に6億5,000万ドル</h3><p>ADBは12月7日、マニラで、フィリピン向けに6億5,000万ドル（約1,040億円）の政策ベース融資を承認したと発表した。円換算は1ドル＝160円で計算した。政策ベース融資は、特定の事業ではなく、政府が進める改革の達成を条件に予算を支える形の融資である。今回は、気候変動対策プログラム（CCAP）の第3期（Subprogram 3）にあたる。ADBは、政府の制度、分野別の政策、投資の枠組み全体に気候対策を組み込み、広げることを目指すと説明している。フィリピン通信社（PNA）も12月8日、同じ内容を報じた。</p><h3>気候関連の歳出は14%から38%に</h3><p>ADBによると、農業、環境・天然資源、エネルギー、運輸の各省で、気候変動関連の歳出の比率は2020年の14%から2026年には38%に上がった。比率の分母の詳細は、確認できた資料には示されていない。2026年のNDCは、2025〜2035年に経済全体で温室効果ガスの排出を75%削減または回避する目標を掲げる。ADBはこの目標を、主に国際的な支援を受けて進めるものと位置づけている。国家適応計画は2023〜2050年を対象とし、PNAによると、気候情報サービスの対象は約680万人の農業・漁業従事者である。</p><p>ADBのフィリピン国別代表、アンドリュー・ジェフリーズ（Andrew Jeffries）氏は、フィリピンは自然災害と気候変動のリスクに特にさらされていると述べ、改革の勢いを維持し、制度として定着させる狙いを示した。</p><h3>日系企業への影響と今後の見通し</h3><p>融資そのものは政府の予算を支えるもので、日系企業が直接受け取る資金ではない。ただし、気候関連の歳出の比率が高まれば、再生可能エネルギー、防災インフラ、農業関連の公共調達や制度整備が進み、事業機会や規制の変化につながる可能性がある。一方、NDCの達成は国際支援に左右されるため、実際の事業の規模やスケジュールは、各省の予算執行と制度整備の進み方によるとみられる。今後は、第3期の改革項目の達成状況と、各省の歳出の使い方が注目される。本稿はADBの発表とPNAの報道に基づく。</p>",
+  "dataFigure": "6.5億ドル",
+  "dataLabel": "ADBが2026年12月7日に承認したフィリピン向け政策融資",
+  "dataSource": "アジア開発銀行（ADB）、2026年12月7日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2020年",
+        "value": 14,
+        "display": "14%"
+      },
+      {
+        "label": "2026年",
+        "value": 38,
+        "display": "38%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Asian Development Bank",
+      "title": "ADB Approves $650 Million Loan to Advance Resilience in the Philippines",
+      "url": "https://www.adb.org/news/adb-approves-650-million-loan-advance-resilience-philippines",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Philippine News Agency",
+      "title": "ADB OKs $650-M loan to advance PH resilience, sustainable dev't",
+      "url": "https://www.pna.gov.ph/article/adb-oks-650-m-loan-to-advance-ph-resilience-sustainable-devt",
+      "date": "2026-12-08"
+    }
+  ],
+  "seoTitle": "ADB、比に6.5億ドルの気候対策融資を承認",
+  "seoDescription": "ADBは12月7日、フィリピン向けに6億5,000万ドルの政策ベース融資を承認。気候変動対策プログラム第3期で、気候関連の歳出比率は14%から38%に上昇。",
+  "tags": [
+    "ADB",
+    "アジア開発銀行",
+    "フィリピン",
+    "気候変動対策プログラム",
+    "アンドリュー・ジェフリーズ",
+    "NDC",
+    "政策ベース融資"
+  ],
+  "publishAt": "2026-12-09T14:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-adb-650-million-climate-change-action-program-subprogram-3.png"
+}
