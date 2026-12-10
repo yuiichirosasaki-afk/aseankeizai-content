@@ -1,7 +1,282 @@
 {
-  "generatedAt": "2026-12-10T22:25:14+09:00",
+  "generatedAt": "2026-12-11T06:30:35+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-platform-fee-cut-shopee-tiktok-lazada-dec-2026-may-2027",
+      "title": "タイ、EC3社の出店手数料を6か月引き下げ 12月から実施、対象は約120万事業者",
+      "country": "タイ",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "タイ商務省は、ショッピー、ティックトックショップ、ラザダの3社が出店者の手数料を2027年5月末まで年初の水準に戻す措置を進めており、スパチー副首相兼商務相が12月10日に改めて説明した。対象は約120万事業者で、節約見込みは19億3,000万バーツ（約91億円）である。",
+      "summaryHtml": "<ul><li>商務省は10月28日、ショッピー（Shopee）、ティックトックショップ（TikTok Shop）、ラザダ（Lazada）と合意した。出店者の手数料（GP）を2027年の年初の水準に戻す期間は、2026年12月1日から2027年5月31日の6か月間である。</li><li>対象は約120万事業者で、内訳は年間売上180万バーツ以下の個人事業者約102万人と、同350万バーツ以下の法人約18万社。EC事業者としての登録が条件である。</li><li>節約見込みは合計19億3,000万バーツ。最大の削減率は、ショッピー33.3%、ティックトックショップ35%、ラザダ42.9%と伝えられた。</li><li>12月10日、スパチー・スタムパン（Suphajee Suthumpun）副首相兼商務相は、物価と中小企業を支える施策を改めて説明した。</li><li>別途、競争委員会の管轄で、6つのプラットフォームの手数料引き上げは2027年2月27日まで凍結されている。</li></ul>",
+      "bodyHtml": "<h3>措置の中身</h3><p>Nation Thailandによると、商務省は10月28日、ショッピー、ティックトックショップ、ラザダの3社と協定を結び、中小事業者が支払う販売手数料（GP）を、年初（1月1日）時点の料率に戻すと発表した。期間は2026年12月1日から2027年5月31日までの6か月で、対象はEC事業者としての登録を済ませた約120万事業者である。内訳は、年間売上180万バーツ（約850万円、1バーツ＝約4.7円）以下の個人事業者約102万人と、同350万バーツ（約1,650万円）以下の法人約18万社である。節約の見込みは合計19億3,000万バーツで、約91億円にあたる。内国貿易局長は、手数料が3回引き上げられたことへの苦情を受けた短期措置だと説明した。</p><h3>料率の見方</h3><p>同紙は、新しい料率を、ショッピーが8.03〜13.91%（現在の最高19.26%）、ティックトックショップが11.24〜17.66%（同21.94%）、ラザダが7.50〜11.60%（同17.50%）と伝えた。最大削減率はショッピー33.3%、ティックトックショップ35%、ラザダ42.9%とされる。ただし最高料率どうしを比べると、削減幅は約28%、約20%、約34%で、報じられた最大削減率と一致しない。カテゴリーごとに削減幅が異なるとみられるが、出典からは確かめられない。出店者がどの区分でいくら下がるかは、各社の料率表で確認する必要がある。</p><h3>12月10日の説明と背景</h3><p>タイ国営通信（NNT）の12月10日の報道（パタヤ・メール配信）によると、スパチー副首相兼商務相は、地政学的な緊張、米国の関税、自然災害の中で、消費者、農家、中小企業を支える戦略を確認した。手数料については、商務省がタイ貿易競争委員会（TCCT）や3社と協議し、2026年12月から2027年5月まで年初の水準に戻すとした。米、キャッサバ、トウモロコシでは、販売価格の利幅が黒字に戻ったと説明し、米の輸出先をアフリカに広げる方針も示した。いずれも具体的な金額は記事にない。背景として、Nationは、競争委員会の下で6つのプラットフォームが2026年8月27日から2027年2月27日まで手数料の引き上げを凍結していると伝えている。法律事務所の解説（Kaohoon International、11月16日）によれば、今回の合意は内国貿易局を通じた交渉で、競争法に基づく命令ではない。プラットフォーム経済法の草案は電子取引庁（ETDA）などが検討中だが、未施行である。</p><h3>日系企業への見方</h3><p>対象は売上規模の小さい事業者が中心で、大企業や、売上が基準を超える日系の現地法人は対象外になる可能性が高いとみられる。一方、タイで日本製品を販売する小規模な輸入業者や、日系企業から商品を仕入れる中小の出店者にとっては、販促費に回せる余力が増える材料になる。ただし、凍結は2027年2月27日、引き下げは同年5月31日で期限が異なり、その後の料率や、法制化の中身は今回の報道に示されていない。</p>",
+      "dataFigure": "19.3億バーツ",
+      "dataLabel": "6か月の手数料引き下げによる出店者の節約見込み額",
+      "dataSource": "Nation Thailand（商務省発表）、2026年10月28日",
+      "chart": {
+        "bars": [
+          {
+            "label": "Shopee",
+            "value": 33.3,
+            "display": "33.3%"
+          },
+          {
+            "label": "TikTok",
+            "value": 35,
+            "display": "35%"
+          },
+          {
+            "label": "Lazada",
+            "value": 42.9,
+            "display": "42.9%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Pattaya Mail（NNT配信）",
+          "title": "Thai Commerce Minister sets out economic measures to ease costs and support businesses",
+          "url": "https://www.pattayamail.com/thailandnews/thai-commerce-minister-sets-out-economic-measures-to-ease-costs-and-support-businesses-574496",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Nation Thailand",
+          "title": "Thai Commerce Ministry joins 3 e-commerce platforms to cut SME fees",
+          "url": "https://www.nationthailand.com/business/economy/40072839",
+          "date": "2026-10-28"
+        },
+        {
+          "name": "Kaohoon International",
+          "title": "Thailand Moves from GP Fee Relief to a Revived Platform Economy Act",
+          "url": "https://www.kaohooninternational.com/?p=594799",
+          "date": "2026-11-16"
+        }
+      ],
+      "seoTitle": "タイ、EC3社の出店手数料を6か月引き下げ",
+      "seoDescription": "タイ商務省はショッピー、ティックトックショップ、ラザダの手数料を2027年5月末まで年初の水準に。対象は約120万事業者、節約見込みは19.3億バーツ。",
+      "tags": [
+        "タイ商務省",
+        "スパチー・スタムパン",
+        "Shopee",
+        "TikTok Shop",
+        "Lazada",
+        "プラットフォーム手数料",
+        "TCCT",
+        "中小企業"
+      ],
+      "publishAt": "2026-12-11T08:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-platform-fee-cut-shopee-tiktok-lazada-dec-2026-may-2027.png"
+    },
+    {
+      "slug": "indonesia-subsidized-fuel-price-frozen-to-dec-31-2026-2027-price-undecided",
+      "title": "インドネシア、補助金付き燃料は12月末まで据え置き 2027年の価格は未定",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "インドネシアのバリル・ラハダリア氏は、プラボウォ大統領との会談後、補助金付き燃料の価格を12月31日まで上げないと述べたと、12月10日付で伝えられた。年末年始の在庫は標準を上回る。2027年初めの価格は担当局長が「大臣が発表する」と答え、方針は示されていない。",
+      "summaryHtml": "<ul><li>CNBCインドネシアは12月10日、バリル・ラハダリア（Bahlil Lahadalia）氏が大統領府でプラボウォ（Prabowo Subianto）大統領と会談した後、補助金付き燃料（BBM）は2026年12月31日まで値上げしないと述べたと報じた。</li><li>産業用などの非補助金燃料は、市場価格に従う。</li><li>年末年始の供給では、燃料在庫が全国平均で標準の20日分を上回り、LPG（液化石油ガス）は30日分を上回るという。</li><li>2027年初めの補助金付き燃料の価格について、エネルギー・鉱物資源省（ESDM）の石油ガス総局長ラオデ・スライマン（Laode Sulaeman）氏は「大臣が発表する」と答えた。</li><li>2026年のエネルギー補助金の負担は、ESDM副大臣の説明で約800兆ルピア（約6兆9,600億円）に膨らむ見通し。2027年の予算配分は261.5兆ルピアである。</li></ul>",
+      "bodyHtml": "<h3>発言の中身</h3><p>CNBCインドネシアは12月10日、バリル氏が大統領との会談後に大統領府（Istana Negara）で記者団に語った内容を伝えた。補助金付き燃料の価格は2026年12月31日まで上げない。産業用などの非補助金燃料は市場価格に従う。年末年始の需要期に備え、燃料の在庫は全国平均で標準の20日分を上回り、LPGは30日分を上回るという。同紙は発言日を「9日、火曜」と記しているが、2026年12月9日は水曜日にあたり、曜日と日付が合わない。報道の掲載は12月10日朝である。バリル氏は11月7日にも、世界の原油価格がどうなっても、補助金付き燃料の価格は12月31日まで変えないと述べたとKontan（Kompas.com配信）が伝えており、今回は同じ方針の再確認とみられる。</p><h3>2027年の価格と補助金の規模</h3><p>新しい点は、2027年の扱いが依然として決まっていないことだ。同じCNBCの記事によると、ESDM石油ガス総局長のスライマン氏は、2027年初めの価格を問われ、大臣が発表すると答えるにとどめた。背景には補助金の膨らみがある。Katadataは12月3日、ESDMのユリオット・タンジュン（Yuliot Tanjung）副大臣が12月2日、世界の燃料価格の上昇による補助金負担を約800兆ルピア（約6兆9,600億円、1ルピア＝約0.0087円）と説明し、2026年の国家予算（APBN）総額の23〜24%にあたると伝えた。予算の原油価格（ICP）の想定は1バレル70ドル、1〜11月の平均は105ドルという。2026年のエネルギー補助金の予算配分は約338兆ルピア（約2兆9,400億円）とされ、実際の負担との差は大きい。</p><h3>出典間の違いと2027年の予算</h3><p>数字は出典で食い違う。InvestorTrustが10月20日に伝えたバリル氏の発言では、1〜10月のICP平均は91〜92ドル、補助金の需要は730兆〜750兆ルピア、予算の想定は約500兆ルピアだった。Katadataは予算配分を約338兆ルピアとしており、予算の想定額が500兆と338兆で分かれる。補償の扱いなど前提が異なるとみられるが、出典からは確かめられない。2027年については、Katadataが、政府と国会が2027年度予算法で、燃料とLPG（3キログラム入り）の補助金配分を261.5兆ルピア（約2兆2,750億円）で合意したと伝えた。提案額の272.94兆ルピアから11.44兆ルピア（約995億円）減っており、2026年の約800兆ルピアという負担見通しの約3分の1にとどまる。</p><h3>日系企業への見方</h3><p>非補助金燃料は市場価格に連動するため、工場や物流を持つ日系企業の燃料費は原油価格の動きを受ける。一方、補助金付き燃料の価格は家計や中小事業者の物価に直結する。2027年初めに価格が調整されれば、物価と個人消費への影響が出るとみられるが、今回の報道に具体的な時期や幅はない。予算配分と実際の負担の開きをどう埋めるかが、今後の注目点になる。</p>",
+      "dataFigure": "800兆ルピア",
+      "dataLabel": "2026年のエネルギー補助金負担の見通し（ESDM副大臣の説明）",
+      "dataSource": "Katadata、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26配分",
+            "value": 338,
+            "display": "338兆"
+          },
+          {
+            "label": "26見通し",
+            "value": 800,
+            "display": "800兆"
+          },
+          {
+            "label": "27配分",
+            "value": 261.5,
+            "display": "261.5兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Harga BBM Subsidi Tak Naik Sampai 31 Desember 2026, Gimana 2027?",
+          "url": "https://www.cnbcindonesia.com/news/20261210075724-4-792773/harga-bbm-subsidi-tak-naik-sampai-31-desember-2026-gimana-2027",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Katadata",
+          "title": "Subsidi Energi Bengkak Rp800 Triliun, Anggaran Pembangunan Tertekan",
+          "url": "https://katadata.co.id/amp/berita/energi/6b10e5ebe9893/subsidi-energi-bengkak-rp800-triliun-anggaran-pembangunan-tertekan",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Kontan",
+          "title": "Bahlil Pastikan Harga BBM Subsidi Tak Naik hingga 31 Desember 2026",
+          "url": "https://industri.kontan.co.id/news/bahlil-pastikan-harga-bbm-subsidi-tak-naik-hingga-31-desember-2026",
+          "date": "2026-11-07"
+        },
+        {
+          "name": "InvestorTrust",
+          "title": "Bahlil Akui Secara Teori BBM Harusnya Naik, tapi Prabowo Beri Satu Syarat",
+          "url": "https://investortrust.id/national/119952/bahlil-akui-secara-teori-bbm-harusnya-naik-tapi-prabowo-beri-satu-syarat",
+          "date": "2026-10-20"
+        }
+      ],
+      "seoTitle": "インドネシア、補助燃料は12月末まで据え置き",
+      "seoDescription": "インドネシアのバリル氏は補助金付き燃料を12月31日まで値上げしないと表明。2027年初めの価格は未定で、2026年の補助金負担は約800兆ルピアに膨らむ見通し。",
+      "tags": [
+        "バリル・ラハダリア",
+        "プラボウォ",
+        "補助金付き燃料",
+        "BBM",
+        "LPG",
+        "ESDM",
+        "エネルギー補助金",
+        "2027年度予算"
+      ],
+      "publishAt": "2026-12-11T07:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-subsidized-fuel-price-frozen-to-dec-31-2026-2027-price-undecided.png"
+    },
+    {
+      "slug": "philippines-meralco-900mw-baseload-bids-atimonan-one-p4-7633-kwh-dec-2026",
+      "title": "メラルコの900MW入札、最安は1kWh=4.7633ペソ 2031年供給開始の15年契約",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "フィリピン最大の配電会社メラルコ（Manila Electric Co.）は12月9日、900MWの基幹電源の入札で最安の提示を確認した。首位は600MWを1kWh当たり4.7633ペソ（約11.9円）で提示したアティモナン・ワン・エナジー。供給は2031年に始まる15年契約で、規制当局の承認が必要である。",
+      "summaryHtml": "<ul><li>メラルコは12月9日の競争的選定（CSP）で、24時間供給の基幹電源900MWの最良入札者を決めた。結果は12月10日に公表された。</li><li>最安はアティモナン・ワン・エナジー（Atimonan One Energy、A1E）の600MWで、1kWh当たり4.7633ペソ。次点はマリベレス・パワー・ジェン（Mariveles Power Gen、MPGC）で約5.26ペソ。当初の450MWを300MWに減らして必要量を満たす。</li><li>11社が関心を示し、6社が応札した。提示容量は合計2,200MWで、必要量の2倍を超える。</li><li>価格は付加価値税（VAT）と上限付きの送電線使用料を含み、全社がメラルコの上限価格を下回った。</li><li>15年の電力供給契約（PSA）で、600MWは2031年2月26日、追加の300MWは2032年2月26日から供給する。エネルギー規制委員会（ERC）の承認が条件である。</li></ul>",
+      "bodyHtml": "<h3>入札の結果</h3><p>Power Philippinesとコンテキスト・ピーエイチ（Context.ph）によると、メラルコは900MWの基幹電源について、12月9日に競争的選定（CSP）の入札を開いた。最安の提示はA1Eの1kWh当たり4.7633ペソで、容量は600MWである。次点のMPGCは約5.26ペソで、当初の450MWを300MWに減らし、不足分を埋める。残る4社の提示は、リマイ・パワー（Limay Power）が5.4849ペソ（150MW）、GNパワー・マリベレス・エナジーセンター（GNPower Mariveles Energy Center）が5.5701ペソ（400MW）、マシンロック・パワー（Masinloc Power）が5.6458ペソ（300MW）、エナジー・デベロップメント（Energy Development Corporation）が5.7180ペソ（300MW）だった。最安と最高の差は約0.95ペソで、1ペソ＝約2.5円で換算すると、4.7633ペソは約11.9円、5.7180ペソは約14.3円にあたる。</p><h3>数字の確認</h3><p>応札した6社の提示容量は、A1Eが600MW、MPGCが当初の450MW、ほかの4社が150MW、400MW、300MW、300MWで、合計は2,200MWになる。必要量900MWの2.4倍余りである。A1Eの600MWとMPGCの300MWを加重平均すると約4.93ペソ（約12.3円）になるが、これは筆者の試算で、最終契約の価格ではない。入札参加者の価格はVATと上限付きの送電線使用料を含み、すべての提示が上限価格を下回ったと、2つの出典は一致して伝えている。</p><h3>契約までの手続きと注意点</h3><p>今後は、資格の事後審査、メラルコ取締役会への提言、落札通知の発出を経て、最終契約にエネルギー規制委員会（ERC）の承認が必要になる。入札・授与委員会（BAC-PSA）のローレンス・S・フェルナンデス（Lawrence S. Fernandez）委員長が結果を説明した。入札はメラルコのユーチューブで生中継され、消費者団体と比競争委員会（PCC）の代表が立ち会ったと、コンテキストは伝えている。電源の種類や燃料は、今回の2つの報道では示されていない。</p><h3>日系企業への影響と見通し</h3><p>メラルコはマニラ首都圏を中心に供給しており、調達コストは最終的に電気料金に反映される。今回の供給は2031年開始のため、足元の料金への影響は小さいとみられるが、長期の調達コストを抑える材料として注目される。フィリピンに工場や拠点を持つ日系企業にとっては、電力料金の見通しを立てる際の参考になる。ただしERCの審査で価格や条件が変わる可能性があり、承認の時期も今回の報道では示されていない。</p>",
+      "dataFigure": "4.7633ペソ",
+      "dataLabel": "メラルコ900MW入札の最安提示（1kWh当たり、600MW分）",
+      "dataSource": "Power Philippines、2026年12月10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "A1E",
+            "value": 4.7633,
+            "display": "4.76ペソ"
+          },
+          {
+            "label": "MPGC",
+            "value": 5.2574,
+            "display": "5.26ペソ"
+          },
+          {
+            "label": "Limay",
+            "value": 5.4849,
+            "display": "5.48ペソ"
+          },
+          {
+            "label": "GNP",
+            "value": 5.5701,
+            "display": "5.57ペソ"
+          },
+          {
+            "label": "MPC",
+            "value": 5.6458,
+            "display": "5.65ペソ"
+          },
+          {
+            "label": "EDC",
+            "value": 5.718,
+            "display": "5.72ペソ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Power Philippines",
+          "title": "Atimonan One, Mariveles Power Gen submit best bids for Meralco's 900-MW baseload requirement",
+          "url": "https://powerphilippines.com/atimonan-one-mariveles-power-gen-submit-best-bids-for-meralcos-900-mw-baseload-requirement/",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Context.ph",
+          "title": "Meralco secures low-cost bids for 900-MW baseload power supply",
+          "url": "https://context.ph/2026/12/10/meralco-secures-low-cost-bids-for-900-mw-baseload-power-supply/",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Power Philippines",
+          "title": "Meralco opens bidding for 900-MW baseload supply starting 2031",
+          "url": "https://powerphilippines.com/meralco-opens-bidding-for-900-mw-baseload-supply-starting-2031/",
+          "date": "2026-09-29"
+        }
+      ],
+      "seoTitle": "メラルコ900MW入札、最安4.7633ペソ",
+      "seoDescription": "メラルコは12月9日の入札で900MWの基幹電源の最良入札者を決定。最安は1kWh=4.7633ペソで、2031年開始の15年契約。ERCの承認が条件。",
+      "tags": [
+        "メラルコ",
+        "Meralco",
+        "アティモナン・ワン・エナジー",
+        "マリベレス・パワー・ジェン",
+        "基幹電源",
+        "電力供給契約",
+        "ERC"
+      ],
+      "publishAt": "2026-12-11T07:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-meralco-900mw-baseload-bids-atimonan-one-p4-7633-kwh-dec-2026.png"
+    },
+    {
+      "slug": "vietnam-hcmc-japanese-investment-2350-projects-15-5-billion-usd-dec-2026",
+      "title": "日本企業のホーチミン市投資は2,350件超、登録資本155億ドル超 市が4分野で誘致",
+      "country": "ベトナム",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "ホーチミン市人民委員会のグエン・コン・ビン副委員長は12月10日、日本企業の同市での投資案件が2,350件超、登録資本が155億ドル（約2兆4,800億円）超に上ると明らかにした。日系の会合で、半導体、AI、クリーンエネルギー、国際金融センターの4分野への投資を呼びかけた。",
+      "summaryHtml": "<ul><li>12月10日、ホーチミン市で「2026 Japan Business Roundtable」が開かれた。同市投資貿易振興センター（ITPC）と在ホーチミン日本商工会議所（JCCH）の共催である。</li><li>ホーチミン市人民委員会のグエン・コン・ビン（Nguyen Cong Vinh）副委員長は、日本企業の投資案件が2,350件超、登録資本の総額が155億ドル超と述べた。</li><li>市が重点的に誘致するのは、半導体、人工知能（AI）、クリーンエネルギー、国際金融センターの4分野である。</li><li>日系企業側は、認可手続きの迅速化、法律の一貫した解釈と執行、税関・税務手続きの透明性向上を求めた。付加価値税（VAT）の還付では、仕入先が登録住所で営業していなかった時期の請求書の扱いが課題に挙がった。</li><li>同市は今年、二桁の経済成長を目標にしている。</li></ul>",
+      "bodyHtml": "<h3>会合の概要</h3><p>VietnamPlus（ベトナム通信社配信）、VietNamNet、Nhan Dan（ニャンザン）電子版の報道によると、「2026 Japan Business Roundtable」は12月10日にホーチミン市で開かれ、市の関係部局と日系企業が事業環境を話し合った。会合は市投資貿易振興センター（ITPC）と、在ホーチミン日本商工会議所（JCCH）が共催した。Nhan Danによれば、この円卓会議は2002年から毎年開かれている。冒頭であいさつしたビン副委員長が、日本企業の累計とみられる投資実績を示した。投資案件は2,350件超、登録資本の総額は155億ドル超である。在ホーチミン日本総領事のオノ・マスオ（Ono Masuo）氏は、対話の枠組みを評価し、高度技術、デジタル変革、グリーン移行を軸に協力を続ける考えを示した。</p><h3>数字をどう読むか</h3><p>155億ドルを2,350件で割ると、1件あたり約660万ドル（約10億6,000万円、1ドル＝約160円）になる。これは筆者の単純計算で、大型の工場やインフラ案件と、小規模なサービス業の案件が混ざった平均にすぎない。また、出典の表現は「登録資本」であり、実際に投じられた額とは限らない。ホーチミン市は今年、二桁の経済成長を目標にしており、Nhan Danは、10月1日に施行された2026年都市開発法や、2025〜2050年の都市マスタープランにも会合で言及があったと伝えた。VnEconomyの英語版は、マスタープランの対象面積を約6,772.59平方キロメートル、行政単位を168、2050年の人口を2,700万人超としている。ただし同記事は機械翻訳版で、数字は原文での確認が望ましい。</p><h3>日系企業が求めたこと</h3><p>JCCHのKume Kunihide会長は、事業環境の安定性と予見可能性が重要だと述べた。要望は、認可手続きの迅速化、法律の一貫した解釈と執行、税関・税務手続きの透明性向上である。個別の課題として、VAT還付で、仕入先が登録住所で営業していなかった時期に発行した請求書の扱いが挙がった。VnEconomyによると、JCCHの会員企業は1,084社で、会合に先立ち集めた23件の質問・提案は17の部署に送られ、書面で回答があった。なお同団体の名称は、VietNamNetとNhan Danが日本商工会議所、VnEconomyが「Japan Business Association in Ho Chi Minh City」と書いており、表記が分かれる。</p><h3>今後の見通し</h3><p>ホーチミン市が挙げた4分野は、日系企業が関心を持つ半導体やクリーンエネルギーと重なる。一方で、記事は具体的な新規案件や優遇策の金額を示しておらず、今回の会合が個別の投資決定につながるかは明らかでない。日系企業にとっては、VAT還付や認可の運用といった実務上の課題について、市が書面で回答する枠組みが続くかどうかが、当面の注目点になるとみられる。</p>",
+      "dataFigure": "155億ドル超",
+      "dataLabel": "日本企業のホーチミン市での登録資本総額（投資案件は2,350件超）",
+      "dataSource": "VietnamPlus、VietNamNet、2026年12月10日",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Japanese businesses invest more than 15.5 billion USD in Ho Chi Minh City",
+          "url": "https://en.vietnamplus.vn/japanese-businesses-invest-more-than-155-billion-usd-in-ho-chi-minh-city-post356981.vnp",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "VietNamNet",
+          "title": "Japanese businesses invest more than 15.5 billion USD in Ho Chi Minh City",
+          "url": "https://vietnamnet.vn/en/japanese-businesses-invest-more-than-15-5-billion-usd-in-ho-chi-minh-city-2584048.html",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Nhan Dan",
+          "title": "Ho Chi Minh City calls for Japanese investment in four key sectors",
+          "url": "https://en.nhandan.vn/ho-chi-minh-city-calls-for-japanese-investment-in-four-key-sectors-post170211.html",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "VnEconomy",
+          "title": "HCM City calls for Japanese investment in four key sectors",
+          "url": "https://en.vneconomy.vn/hcm-city-calls-for-japanese-investment-in-four-key-sectors.htm",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "日本企業のホーチミン投資155億ドル超",
+      "seoDescription": "ホーチミン市は12月10日、日本企業の投資が2,350件超、登録資本155億ドル超と発表。半導体、AI、クリーンエネルギー、国際金融センターの4分野で誘致を進める。",
+      "tags": [
+        "ホーチミン市",
+        "日本企業",
+        "Japan Business Roundtable",
+        "JCCH",
+        "ITPC",
+        "グエン・コン・ビン",
+        "VAT還付",
+        "都市開発法"
+      ],
+      "publishAt": "2026-12-11T07:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hcmc-japanese-investment-2350-projects-15-5-billion-usd-dec-2026.png"
+    },
     {
       "slug": "vietnam-fdi-jan-nov-2026-58-11-billion-disbursed-26-8-billion-japan-6th",
       "title": "ベトナムの外国投資、1〜11月は581億ドル 新規認可で日本は17.4億ドルの6位",

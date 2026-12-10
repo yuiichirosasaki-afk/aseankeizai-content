@@ -1,0 +1,81 @@
+{
+  "slug": "philippines-meralco-900mw-baseload-bids-atimonan-one-p4-7633-kwh-dec-2026",
+  "title": "メラルコの900MW入札、最安は1kWh=4.7633ペソ 2031年供給開始の15年契約",
+  "country": "フィリピン",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "フィリピン最大の配電会社メラルコ（Manila Electric Co.）は12月9日、900MWの基幹電源の入札で最安の提示を確認した。首位は600MWを1kWh当たり4.7633ペソ（約11.9円）で提示したアティモナン・ワン・エナジー。供給は2031年に始まる15年契約で、規制当局の承認が必要である。",
+  "summaryHtml": "<ul><li>メラルコは12月9日の競争的選定（CSP）で、24時間供給の基幹電源900MWの最良入札者を決めた。結果は12月10日に公表された。</li><li>最安はアティモナン・ワン・エナジー（Atimonan One Energy、A1E）の600MWで、1kWh当たり4.7633ペソ。次点はマリベレス・パワー・ジェン（Mariveles Power Gen、MPGC）で約5.26ペソ。当初の450MWを300MWに減らして必要量を満たす。</li><li>11社が関心を示し、6社が応札した。提示容量は合計2,200MWで、必要量の2倍を超える。</li><li>価格は付加価値税（VAT）と上限付きの送電線使用料を含み、全社がメラルコの上限価格を下回った。</li><li>15年の電力供給契約（PSA）で、600MWは2031年2月26日、追加の300MWは2032年2月26日から供給する。エネルギー規制委員会（ERC）の承認が条件である。</li></ul>",
+  "bodyHtml": "<h3>入札の結果</h3><p>Power Philippinesとコンテキスト・ピーエイチ（Context.ph）によると、メラルコは900MWの基幹電源について、12月9日に競争的選定（CSP）の入札を開いた。最安の提示はA1Eの1kWh当たり4.7633ペソで、容量は600MWである。次点のMPGCは約5.26ペソで、当初の450MWを300MWに減らし、不足分を埋める。残る4社の提示は、リマイ・パワー（Limay Power）が5.4849ペソ（150MW）、GNパワー・マリベレス・エナジーセンター（GNPower Mariveles Energy Center）が5.5701ペソ（400MW）、マシンロック・パワー（Masinloc Power）が5.6458ペソ（300MW）、エナジー・デベロップメント（Energy Development Corporation）が5.7180ペソ（300MW）だった。最安と最高の差は約0.95ペソで、1ペソ＝約2.5円で換算すると、4.7633ペソは約11.9円、5.7180ペソは約14.3円にあたる。</p><h3>数字の確認</h3><p>応札した6社の提示容量は、A1Eが600MW、MPGCが当初の450MW、ほかの4社が150MW、400MW、300MW、300MWで、合計は2,200MWになる。必要量900MWの2.4倍余りである。A1Eの600MWとMPGCの300MWを加重平均すると約4.93ペソ（約12.3円）になるが、これは筆者の試算で、最終契約の価格ではない。入札参加者の価格はVATと上限付きの送電線使用料を含み、すべての提示が上限価格を下回ったと、2つの出典は一致して伝えている。</p><h3>契約までの手続きと注意点</h3><p>今後は、資格の事後審査、メラルコ取締役会への提言、落札通知の発出を経て、最終契約にエネルギー規制委員会（ERC）の承認が必要になる。入札・授与委員会（BAC-PSA）のローレンス・S・フェルナンデス（Lawrence S. Fernandez）委員長が結果を説明した。入札はメラルコのユーチューブで生中継され、消費者団体と比競争委員会（PCC）の代表が立ち会ったと、コンテキストは伝えている。電源の種類や燃料は、今回の2つの報道では示されていない。</p><h3>日系企業への影響と見通し</h3><p>メラルコはマニラ首都圏を中心に供給しており、調達コストは最終的に電気料金に反映される。今回の供給は2031年開始のため、足元の料金への影響は小さいとみられるが、長期の調達コストを抑える材料として注目される。フィリピンに工場や拠点を持つ日系企業にとっては、電力料金の見通しを立てる際の参考になる。ただしERCの審査で価格や条件が変わる可能性があり、承認の時期も今回の報道では示されていない。</p>",
+  "dataFigure": "4.7633ペソ",
+  "dataLabel": "メラルコ900MW入札の最安提示（1kWh当たり、600MW分）",
+  "dataSource": "Power Philippines、2026年12月10日",
+  "chart": {
+    "bars": [
+      {
+        "label": "A1E",
+        "value": 4.7633,
+        "display": "4.76ペソ"
+      },
+      {
+        "label": "MPGC",
+        "value": 5.2574,
+        "display": "5.26ペソ"
+      },
+      {
+        "label": "Limay",
+        "value": 5.4849,
+        "display": "5.48ペソ"
+      },
+      {
+        "label": "GNP",
+        "value": 5.5701,
+        "display": "5.57ペソ"
+      },
+      {
+        "label": "MPC",
+        "value": 5.6458,
+        "display": "5.65ペソ"
+      },
+      {
+        "label": "EDC",
+        "value": 5.718,
+        "display": "5.72ペソ"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Power Philippines",
+      "title": "Atimonan One, Mariveles Power Gen submit best bids for Meralco's 900-MW baseload requirement",
+      "url": "https://powerphilippines.com/atimonan-one-mariveles-power-gen-submit-best-bids-for-meralcos-900-mw-baseload-requirement/",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Context.ph",
+      "title": "Meralco secures low-cost bids for 900-MW baseload power supply",
+      "url": "https://context.ph/2026/12/10/meralco-secures-low-cost-bids-for-900-mw-baseload-power-supply/",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Power Philippines",
+      "title": "Meralco opens bidding for 900-MW baseload supply starting 2031",
+      "url": "https://powerphilippines.com/meralco-opens-bidding-for-900-mw-baseload-supply-starting-2031/",
+      "date": "2026-09-29"
+    }
+  ],
+  "seoTitle": "メラルコ900MW入札、最安4.7633ペソ",
+  "seoDescription": "メラルコは12月9日の入札で900MWの基幹電源の最良入札者を決定。最安は1kWh=4.7633ペソで、2031年開始の15年契約。ERCの承認が条件。",
+  "tags": [
+    "メラルコ",
+    "Meralco",
+    "アティモナン・ワン・エナジー",
+    "マリベレス・パワー・ジェン",
+    "基幹電源",
+    "電力供給契約",
+    "ERC"
+  ],
+  "publishAt": "2026-12-11T07:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-meralco-900mw-baseload-bids-atimonan-one-p4-7633-kwh-dec-2026.png"
+}

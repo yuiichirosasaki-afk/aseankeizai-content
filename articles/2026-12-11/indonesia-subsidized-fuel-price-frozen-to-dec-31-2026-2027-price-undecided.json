@@ -1,0 +1,73 @@
+{
+  "slug": "indonesia-subsidized-fuel-price-frozen-to-dec-31-2026-2027-price-undecided",
+  "title": "インドネシア、補助金付き燃料は12月末まで据え置き 2027年の価格は未定",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "インドネシアのバリル・ラハダリア氏は、プラボウォ大統領との会談後、補助金付き燃料の価格を12月31日まで上げないと述べたと、12月10日付で伝えられた。年末年始の在庫は標準を上回る。2027年初めの価格は担当局長が「大臣が発表する」と答え、方針は示されていない。",
+  "summaryHtml": "<ul><li>CNBCインドネシアは12月10日、バリル・ラハダリア（Bahlil Lahadalia）氏が大統領府でプラボウォ（Prabowo Subianto）大統領と会談した後、補助金付き燃料（BBM）は2026年12月31日まで値上げしないと述べたと報じた。</li><li>産業用などの非補助金燃料は、市場価格に従う。</li><li>年末年始の供給では、燃料在庫が全国平均で標準の20日分を上回り、LPG（液化石油ガス）は30日分を上回るという。</li><li>2027年初めの補助金付き燃料の価格について、エネルギー・鉱物資源省（ESDM）の石油ガス総局長ラオデ・スライマン（Laode Sulaeman）氏は「大臣が発表する」と答えた。</li><li>2026年のエネルギー補助金の負担は、ESDM副大臣の説明で約800兆ルピア（約6兆9,600億円）に膨らむ見通し。2027年の予算配分は261.5兆ルピアである。</li></ul>",
+  "bodyHtml": "<h3>発言の中身</h3><p>CNBCインドネシアは12月10日、バリル氏が大統領との会談後に大統領府（Istana Negara）で記者団に語った内容を伝えた。補助金付き燃料の価格は2026年12月31日まで上げない。産業用などの非補助金燃料は市場価格に従う。年末年始の需要期に備え、燃料の在庫は全国平均で標準の20日分を上回り、LPGは30日分を上回るという。同紙は発言日を「9日、火曜」と記しているが、2026年12月9日は水曜日にあたり、曜日と日付が合わない。報道の掲載は12月10日朝である。バリル氏は11月7日にも、世界の原油価格がどうなっても、補助金付き燃料の価格は12月31日まで変えないと述べたとKontan（Kompas.com配信）が伝えており、今回は同じ方針の再確認とみられる。</p><h3>2027年の価格と補助金の規模</h3><p>新しい点は、2027年の扱いが依然として決まっていないことだ。同じCNBCの記事によると、ESDM石油ガス総局長のスライマン氏は、2027年初めの価格を問われ、大臣が発表すると答えるにとどめた。背景には補助金の膨らみがある。Katadataは12月3日、ESDMのユリオット・タンジュン（Yuliot Tanjung）副大臣が12月2日、世界の燃料価格の上昇による補助金負担を約800兆ルピア（約6兆9,600億円、1ルピア＝約0.0087円）と説明し、2026年の国家予算（APBN）総額の23〜24%にあたると伝えた。予算の原油価格（ICP）の想定は1バレル70ドル、1〜11月の平均は105ドルという。2026年のエネルギー補助金の予算配分は約338兆ルピア（約2兆9,400億円）とされ、実際の負担との差は大きい。</p><h3>出典間の違いと2027年の予算</h3><p>数字は出典で食い違う。InvestorTrustが10月20日に伝えたバリル氏の発言では、1〜10月のICP平均は91〜92ドル、補助金の需要は730兆〜750兆ルピア、予算の想定は約500兆ルピアだった。Katadataは予算配分を約338兆ルピアとしており、予算の想定額が500兆と338兆で分かれる。補償の扱いなど前提が異なるとみられるが、出典からは確かめられない。2027年については、Katadataが、政府と国会が2027年度予算法で、燃料とLPG（3キログラム入り）の補助金配分を261.5兆ルピア（約2兆2,750億円）で合意したと伝えた。提案額の272.94兆ルピアから11.44兆ルピア（約995億円）減っており、2026年の約800兆ルピアという負担見通しの約3分の1にとどまる。</p><h3>日系企業への見方</h3><p>非補助金燃料は市場価格に連動するため、工場や物流を持つ日系企業の燃料費は原油価格の動きを受ける。一方、補助金付き燃料の価格は家計や中小事業者の物価に直結する。2027年初めに価格が調整されれば、物価と個人消費への影響が出るとみられるが、今回の報道に具体的な時期や幅はない。予算配分と実際の負担の開きをどう埋めるかが、今後の注目点になる。</p>",
+  "dataFigure": "800兆ルピア",
+  "dataLabel": "2026年のエネルギー補助金負担の見通し（ESDM副大臣の説明）",
+  "dataSource": "Katadata、2026年12月3日",
+  "chart": {
+    "bars": [
+      {
+        "label": "26配分",
+        "value": 338,
+        "display": "338兆"
+      },
+      {
+        "label": "26見通し",
+        "value": 800,
+        "display": "800兆"
+      },
+      {
+        "label": "27配分",
+        "value": 261.5,
+        "display": "261.5兆"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "Harga BBM Subsidi Tak Naik Sampai 31 Desember 2026, Gimana 2027?",
+      "url": "https://www.cnbcindonesia.com/news/20261210075724-4-792773/harga-bbm-subsidi-tak-naik-sampai-31-desember-2026-gimana-2027",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Katadata",
+      "title": "Subsidi Energi Bengkak Rp800 Triliun, Anggaran Pembangunan Tertekan",
+      "url": "https://katadata.co.id/amp/berita/energi/6b10e5ebe9893/subsidi-energi-bengkak-rp800-triliun-anggaran-pembangunan-tertekan",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Kontan",
+      "title": "Bahlil Pastikan Harga BBM Subsidi Tak Naik hingga 31 Desember 2026",
+      "url": "https://industri.kontan.co.id/news/bahlil-pastikan-harga-bbm-subsidi-tak-naik-hingga-31-desember-2026",
+      "date": "2026-11-07"
+    },
+    {
+      "name": "InvestorTrust",
+      "title": "Bahlil Akui Secara Teori BBM Harusnya Naik, tapi Prabowo Beri Satu Syarat",
+      "url": "https://investortrust.id/national/119952/bahlil-akui-secara-teori-bbm-harusnya-naik-tapi-prabowo-beri-satu-syarat",
+      "date": "2026-10-20"
+    }
+  ],
+  "seoTitle": "インドネシア、補助燃料は12月末まで据え置き",
+  "seoDescription": "インドネシアのバリル氏は補助金付き燃料を12月31日まで値上げしないと表明。2027年初めの価格は未定で、2026年の補助金負担は約800兆ルピアに膨らむ見通し。",
+  "tags": [
+    "バリル・ラハダリア",
+    "プラボウォ",
+    "補助金付き燃料",
+    "BBM",
+    "LPG",
+    "ESDM",
+    "エネルギー補助金",
+    "2027年度予算"
+  ],
+  "publishAt": "2026-12-11T07:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-subsidized-fuel-price-frozen-to-dec-31-2026-2027-price-undecided.png"
+}
