@@ -1,7 +1,192 @@
 {
-  "generatedAt": "2026-12-10T18:18:58+09:00",
+  "generatedAt": "2026-12-10T20:34:02+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-world-bank-agrifood-40-percent-jobs-30-percent-gdp-subsidy-reform",
+      "title": "世界銀行、インドネシアの食料システムは就業の4割・GDPの3割と分析 補助金の見直しを提言",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "articleType": "analysis",
+      "lead": "世界銀行は12月8日公表のインドネシア経済見通し（IEP）で、農業と食品加工・流通などを合わせた食料システムが就業者の約4割、GDPの約3割を占めると分析した。生産性の低い農業の仕事が多く、補助金や貿易の見直しなどの改革で2045年までに約280万人分のより良い仕事が生まれると試算する。",
+      "summaryHtml": "<ul><li>世界銀行のIEP 2026年12月版は、食料システムで約6,400万人が働き、就業者の4割超、GDPの約3割（2023年）を占めると記した。</li><li>内訳は農場が就業3,900万人・GDP比12.5%、農場の外（加工・物流・商取引など）が就業2,500万人・GDP比17.5%。</li><li>農場の外は食料システムの付加価値の58%を生む一方、雇用は38%にとどまる。</li><li>報告書は、示した改革で2045年までに約280万人分のより良い仕事が生まれると試算する。増えるのは主に所得で、雇用の純増は少ない。</li></ul>",
+      "bodyHtml": "<h3>農場の外が付加価値の6割近くを生む</h3><p>世界銀行（World Bank）のIEP 2026年12月版は、副題を Growing Better（よりよい成長）とし、生産性を軸にした成長と雇用に向けて食料システムを整える特集である。報告書によると、食料システムは農業だけでなく、加工、物流、商取引、外食を含む。就業者は約6,400万人（2023年）で、うち農場が3,900万人、農場の外が2,500万人である。GDPに占める比率は農場が12.5%、農場の外が17.5%で、合わせて約30%となる。農場の外は付加価値の58%を生む一方、雇用の比率は38%にとどまる。農場の外の1人当たり付加価値は、すでに経済全体の平均を上回っている。</p><h3>低い生産性と、収入の差</h3><p>農業の成長率は2011〜23年に年3.0%と、その前の10年の3.5%から下がった。生産性の伸びの鈍化が理由とされる。農業の働き手の51.5%は不完全就業で、全就業者の30.8%を大きく上回る。農業の仕事のほぼ9割は非正規である。作物による差も大きく、2024年の1ヘクタール当たりの純収入は、コメがエシャロットの約6分の1、唐辛子の約9分の1だった。作物をすべて販売する農家は、自家消費だけの農家のおよそ2倍を稼ぐという。研究費は年400万ドル（約6億4,000万円、2021〜25年）と、2016〜20年の2,200万ドル（約35億円）から減った。</p><h3>補助金と貿易の見直しが焦点</h3><p>公的な支援は、2021〜25年の平均でGDPの約0.8%で、その約6割が生産者向けである。予算の支援の71%は投入財補助金が占める。OECDの区分で、生産者向け支援のうち市場をゆがめる性格のものは約96%とされるが、報告書の要旨は98%と書き、本文と要旨で数字が分かれる。本紙はほぼ全てと扱う。報告書は改革を3つの柱に整理した。基盤となるインフラと制度、事業環境の整備（輸入ライセンスや数量割当の見直しを含む）、民間資金と商業的な連携である。報告書が示す改革により、2045年までに約280万人分のより良い仕事を生むと試算するが、要旨は、その効果の約95%が雇用の純増ではなく所得の増加で表れるとする。世界銀行のカロリン・ターク（Carolyn Turk）氏はインドネシアには強い土台があると述べ、デビッド・ナイト（David Knight）氏は農家と企業、市場の結びつきを強めれば、食料経済の中に価値が残りやすくなると説明した。</p><h3>日系企業への見方</h3><p>出典は日系企業への影響に触れていない。ただし、食品加工、冷蔵・冷凍の物流、農業機械、食品流通は農場の外に当たる分野で、日系の食品・物流企業が事業を持つ分野と重なる。輸入の数量割当が関税などに置き換われば、飼料や食品原料の調達環境が変わる可能性がある、とみられる。補助金の見直しと貿易ルールの変更がどの順で具体化するかが、今後の注目点である。</p>",
+      "dataFigure": "約6,400万人",
+      "dataLabel": "食料システムで働く人（就業者の4割超、2023年）",
+      "dataSource": "世界銀行 インドネシア経済見通し 2026年12月版、2026年12月8日",
+      "chart": {
+        "bars": [
+          {
+            "label": "農場",
+            "value": 39,
+            "display": "3,900万人"
+          },
+          {
+            "label": "農場の外",
+            "value": 25,
+            "display": "2,500万人"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "World Bank",
+          "title": "Indonesia Can Sustain Economic Resilience through Higher Productivity and Better Jobs",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/12/08/indonesia-can-sustain-economic-resilience-through-higher-productivity-and-better-j",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "World Bank",
+          "title": "Indonesia Economic Prospects, December 2026: Growing Better",
+          "url": "https://documents1.worldbank.org/curated/en/099120726162538641/pdf/P518903-1d03942a-19e5-43ac-a8e8-764bb0afeb09.pdf",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "世銀、インドネシア食料システムは就業の4割",
+      "seoDescription": "世界銀行のIEP 2026年12月版は、食料システムが就業者の約4割、GDPの約3割を占めると分析。補助金と貿易の見直しで2045年までに約280万人分の仕事を試算。",
+      "tags": [
+        "世界銀行",
+        "インドネシア経済見通し",
+        "食料システム",
+        "農業",
+        "補助金改革",
+        "カロリン・ターク"
+      ],
+      "publishAt": "2026-12-10T21:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-world-bank-agrifood-40-percent-jobs-30-percent-gdp-subsidy-reform.png"
+    },
+    {
+      "slug": "indonesia-world-bank-iep-dec-2026-growth-5-3-percent-middle-class-16-6-percent",
+      "title": "世界銀行、インドネシアの2026年成長率を5.3%と予測 中間層の比率は16.6%に低下",
+      "country": "インドネシア",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "世界銀行は12月8日、インドネシア経済見通し（IEP）の2026年12月版を公表した。7〜9月期の成長率は前年同期比5.5%だが、雇用が増えても中間層に当たる所得の人の比率は16.6%に下がった。2027年の財政赤字は予算目標2.4%を上回る2.7%と見込む。",
+      "summaryHtml": "<ul><li>世界銀行は12月8日、インドネシア経済見通し（IEP）の2026年12月版を公表した。2026年7〜9月期の実質GDP成長率は前年同期比5.5%だった。</li><li>成長率の見通しは2026年5.3%、2027年5.2%、2028年5.3%（報告書の表）。物価上昇率は2028年に3.4%へ上がる見通しで、11月は3.0%と中央銀行の目標幅の上限に近い。</li><li>中央政府の財政赤字は2026年が対GDP比2.8%、2027年が2.7%。政府の2027年予算目標は2.4%で、地方への移転支出の増加と歳入の弱さが差の理由とされる。</li><li>就業者は2025年2月から2026年2月に190万人増えたが、中間層に当たる所得の人の比率は2025年に16.6%へ0.5ポイント下がった。</li></ul>",
+      "bodyHtml": "<h3>成長は5%台前半、政府と投資が支える</h3><p>世界銀行（World Bank）のIEP 2026年12月版は、7〜9月期の実質GDP成長率を前年同期比5.5%と記した。見通しは2026年が5.3%、2027年が5.2%、2028年が5.3%で、要旨は2026〜27年の平均を5.2%と書く。報告書は、成長が政府の支援に傾いていると評価する。7〜9月期の政府消費は前年同期比15.1%増、国有銀行の融資は23.8%増だった。一方、輸出の伸びは7〜9月期に3.3%へ鈍り、2025年の7.0%を下回った。経常収支は7〜9月期に対GDP比1.2%の赤字となり、投資に伴う輸入の増加で2028年には2.2%の赤字に広がると見込む。</p><h3>財政赤字は予算目標を上回る見通し</h3><p>中央政府の財政赤字は、2026年10月末時点で対GDP比1.5%と、前年同期より約0.5ポイント小さい。ただし報告書は、この改善の一部は一時的だとみる。中央銀行による利払い負担の分担や国有銀行の融資に頼っているためである。通年では2026年が2.8%、2027年が2.7%を見込み、政府の2027年予算目標2.4%との差は、地方への移転支出の増加と歳入のやや弱い見通しによる。歳入に対する利払いの比率は、2019年の14.1%から2028年には19.3%へ上がる。物価は11月に前年同月比3.0%（食料は5.1%）で、中央銀行の目標幅2.5%±1ポイントの上限に近づいた。報告書は、財政と金融政策を調整する枠組み、肥料とエネルギーの補助金の見直し、付加価値税（VAT）の課税ベースの拡大を提言している。</p><h3>雇用は増えても、中間層に届く仕事は少ない</h3><p>就業者は2025年2月から2026年2月に190万人増え、失業率は4.7%に下がった。ただし、働く時間が足りない不完全就業は33%で、コロナ前の約30%を上回る。非正規の比率は59.4%で変わっていない。大卒の就業者でも、月250万ルピア（約2万4,000円）の中間層の仕事の水準を超えるのは55%にとどまる。ジャカルタ・ポスト（The Jakarta Post）は、大卒者の失業と家計の物価不安が強まったと報告書が指摘したと伝える。中間層に当たる所得の比率は2025年に16.6%で、前年より0.5ポイント下がった。ジャカルタ・ポストと報告書の要旨はこれを中間層の所得を得る労働者の比率と書くが、報告書の本文は人口の比率と書いており、出典で表現が分かれる。本紙は数字の16.6%だけを採る。一方、1日4.20ドル（約670円）の貧困ラインを下回る人の比率は、2025年に4.2ポイント下がって16.4%となった。2026年は13.3%に下がる見通しである。</p><h3>日系企業への見方と下振れリスク</h3><p>報告書は下振れ要因に、中東のエネルギー価格への圧力、世界的な金融引き締め、強いエルニーニョ現象を挙げる。強いエルニーニョが起きれば、2027年の成長率を0.13ポイント押し下げる計算という。出典は日系企業への影響に触れていない。ただし、中間層に当たる所得の人の比率が下がれば、家電、自動車、日用品など内需に頼る事業の拡大ペースに影響する可能性がある、とみられる。補助金や税制の見直しがいつ具体化するかが、今後の注目点である。</p>",
+      "dataFigure": "16.6%",
+      "dataLabel": "中間層に当たる所得の人の比率（2025年、前年から0.5ポイント低下）",
+      "dataSource": "世界銀行 インドネシア経済見通し 2026年12月版、2026年12月8日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年",
+            "value": 2.8,
+            "display": "2.8%"
+          },
+          {
+            "label": "27年予算",
+            "value": 2.4,
+            "display": "2.4%"
+          },
+          {
+            "label": "27年WB",
+            "value": 2.7,
+            "display": "2.7%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "World Bank",
+          "title": "Indonesia Can Sustain Economic Resilience through Higher Productivity and Better Jobs",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/12/08/indonesia-can-sustain-economic-resilience-through-higher-productivity-and-better-j",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "World Bank",
+          "title": "Indonesia Economic Prospects, December 2026: Growing Better",
+          "url": "https://documents1.worldbank.org/curated/en/099120726162538641/pdf/P518903-1d03942a-19e5-43ac-a8e8-764bb0afeb09.pdf",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "The Jakarta Post",
+          "title": "Indonesia struggles creating jobs to expand middle class: World Bank",
+          "url": "https://www.thejakartapost.com/business/2026/12/09/indonesia-struggles-creating-jobs-to-expand-middle-class-world-bank",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "世銀、インドネシア2026年成長率5.3%と予測",
+      "seoDescription": "世界銀行のIEP 2026年12月版。7〜9月期は5.5%成長、2027年の財政赤字は2.7%で予算目標を上回る見通し。中間層の比率は16.6%に低下。",
+      "tags": [
+        "世界銀行",
+        "インドネシア経済見通し",
+        "IEP",
+        "中間層",
+        "財政赤字",
+        "消費者物価"
+      ],
+      "publishAt": "2026-12-10T21:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-world-bank-iep-dec-2026-growth-5-3-percent-middle-class-16-6-percent.png"
+    },
+    {
+      "slug": "thailand-eagle-hills-ten-bangkok-170-billion-baht-chit-lom-groundbreaking-2027",
+      "title": "UAEのイーグル・ヒルズ、バンコク中心部に1,700億バーツの複合開発 2027年着工目標",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "UAEの不動産開発大手イーグル・ヒルズ（Eagle Hills）は12月9日、バンコクのチットロム駅近くで総投資額1,700億バーツ（約8,000億円）の複合開発「TEN Bangkok」を2027年に着工する目標を明らかにした。アルマーニ・ホテルの東南アジア初進出を含む。",
+      "summaryHtml": "<ul><li>イーグル・ヒルズの創業者モハメド・アラバー（Mohamed Alabbar）会長は12月9日、バンコクでの記者会見で、TEN Bangkokの総投資額が約1,700億バーツ（約50億ドル）だと述べた（The Nation）。</li><li>用地はチットロム駅近くの約25ライ（約4万㎡）で、王室財産管理局（Crown Property Bureau）から最長90年の更新可能な借地とする。契約は12月中に結ぶ予定という。</li><li>住宅、ホテル、商業施設、健康・長寿施設を整える。アルマーニ・ホテルは東南アジア初である。</li><li>着工は1年以内（2027年）、全体の完成は4〜5年後を見込む。建物の高さは未確定で、当局の規制に左右される。</li></ul>",
+      "bodyHtml": "<h3>バンコク中心部で最大級の民間開発</h3><p>The Nationによると、イーグル・ヒルズの創業者兼会長のモハメド・アラバー氏は12月9日、バンコクで記者会見を開いた。同社のTEN Bangkokは、プルンチット通り沿い、BTSチットロム駅近くの約25ライ14平方ワー（4万56㎡）の用地に建てる。投資額は約1,700億バーツ（約50億ドル、約8,000億円）で、自己資本と銀行借り入れで賄う。Thailand Business Newsは、これに事前販売も加わると伝える。同紙の12月9日付の記事によれば、タイの主な開発の規模は、ワン・バンコク（One Bangkok）が約1,200億バーツ（約5,640億円）、デュシット・セントラルパーク（Dusit Central Park）が約460億バーツ（約2,160億円）であり、これらを上回る。投資額は当初の約1,600億バーツから引き上げられたとも伝えられた。</p><h3>用地、構成、スケジュール</h3><p>用地はタイ王室財産管理局が持ち、同局から最長90年、更新可能な借地とする。アラバー氏が説明した。正式な契約は12月中に結ぶ予定である。The Nationによると、構成は高級住宅、ブランド住宅、ペントハウス、アルマーニ・ホテルの東南アジア初進出、高級商業施設と飲食、健康・長寿の施設である。着工は1年以内、一部の開業は約3年後、全体の完成は規制当局の承認しだいで4〜5年後を見込む。常勤の直接雇用は約5,000人、年間の来訪者は300万〜500万人と見込む。パートナーにはタイのPACE Development（ペース・デベロップメント）の名が挙がるが、出資比率は未定という。</p><h3>出典で分かれる点と、今後の焦点</h3><p>出典の記述は2点で分かれる。1点目は建物の数である。The Nationは単数の「タワー」と書き、高さは確定していないとする。Thailand Business Newsは、小売の基壇の上に2棟を建て、延べ床面積を48万〜50万㎡とし、1棟目にアルマーニ・ホテルと住宅を入れると書く。2点目はパートナーで、The NationはPACEを挙げるが、Thailand Business Newsは名を挙げない。本紙は、両紙が共通して示す投資額、用地、借地の枠組みを中心に伝える。いずれもアラバー氏が会見で語った内容に基づく。高さについて同氏はできるだけ高くしたい考えを示したが、最終的な高さはタイ当局の規制で決まるとされ、承認の有無は出典に書かれていない。</p><p>日系企業への影響は、出典に書かれていない。ただし、バンコク中心部の高級住宅、オフィス、商業施設の供給が増えれば、周辺の賃料や投資判断に影響する可能性がある、とみられる。Thailand Business Newsは、CBREの数字として市内のオフィス稼働率が80%弱、中心部の商業施設の空室率が4%未満だと伝える。借地契約の締結と、高さに関する当局の判断が、今後の注目点である。</p>",
+      "dataFigure": "1,700億バーツ",
+      "dataLabel": "TEN Bangkokの総投資額（約8,000億円、約50億ドル）",
+      "dataSource": "イーグル・ヒルズのモハメド・アラバー会長、The Nation、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "TEN",
+            "value": 1700,
+            "display": "1,700億"
+          },
+          {
+            "label": "ワン",
+            "value": 1200,
+            "display": "1,200億"
+          },
+          {
+            "label": "デュシット",
+            "value": 460,
+            "display": "460億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Eagle Hills Targets 2027 Ground-Breaking for 170bn-baht TEN Bangkok Landmark",
+          "url": "https://www.nationthailand.com/business/property/40074456",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Thailand Business News",
+          "title": "Eagle Hills Unveils 170 Billion Baht Ten Bangkok Project at Chit Lom",
+          "url": "https://www.thailand-business-news.com/news/344758-eagle-hills-unveils-170-billion-baht-ten-bangkok-project-at-chit-lom",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Thailand Business News",
+          "title": "Thai Government Releases Comprehensive Details on the 170 Billion Baht \"TEN Bangkok\" Megaproject",
+          "url": "https://www.thailand-business-news.com/news/344921-thai-government-releases-comprehensive-details-on-the-170-billion-baht-ten-bangkok-megaproject",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "イーグル・ヒルズ、バンコクに1,700億バーツ開発",
+      "seoDescription": "UAEのイーグル・ヒルズがバンコクのチットロム駅近くで総投資1,700億バーツのTEN Bangkokを2027年に着工目標。アルマーニ・ホテルが東南アジア初進出。",
+      "tags": [
+        "イーグル・ヒルズ",
+        "Eagle Hills",
+        "TEN Bangkok",
+        "モハメド・アラバー",
+        "王室財産管理局",
+        "PACE Development",
+        "アルマーニ・ホテル"
+      ],
+      "publishAt": "2026-12-10T21:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-eagle-hills-ten-bangkok-170-billion-baht-chit-lom-groundbreaking-2027.png"
+    },
     {
       "slug": "vietnam-world-bank-group-cpf-fy2027-2032-board-dec-8-high-income-2045",
       "title": "世界銀行グループ、ベトナム向け新枠組みを理事会で協議 2045年の高所得国入りを支援",
