@@ -1,0 +1,61 @@
+{
+  "slug": "vietnam-viettel-opens-two-ai-data-centres-60mw-total-141-5mw",
+  "title": "ベトナムのViettel、AI向けデータセンター2か所を開業 総容量は141.5MWに",
+  "country": "ベトナム",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "ベトナム国防省系の通信大手ヴィエッテル（Viettel）は12月8日、ハノイとホーチミン市でAI向けデータセンター2か所を開業した。合計60MWが加わり、同社の運営拠点は17か所、総電力容量は141.5MWになった。2030年に350MWを目指す。",
+  "summaryHtml": "<ul><li>開業したのは、ハノイのアンカイン（An Khanh）とホーチミン市のホアンホアタム（Hoang Hoa Tham）の2か所。2025年8月19日に着工した。</li><li>この2か所で合計60MWが加わり、Viettelの運営拠点は17か所（ハノイ7、ダナン4、ホーチミン市6）、延べ11万2,000平方メートル、総電力容量141.5MWとなった。ベトナム全体の容量の約4割にあたる。</li><li>AI向けゾーンのラック密度は最大60kWで、ベトナムの一般的な水準の約15倍とされる。両施設はUptime InstituteのTier III設計認証を取得した。</li><li>企業はクラウドを通じ、NVIDIAのH200、B200、B300のGPUを借りられる。</li><li>目標は2030年に20拠点、350MW（現在の2.5倍）である。</li></ul>",
+  "bodyHtml": "<h3>開業の概要</h3><p>VietnamPlus（ベトナム通信社配信）によると、Viettelは12月8日、ハノイのアンカインとホーチミン市のホアンホアタムで、AIに特化したデータセンター2か所の開業式を開いた。建設は2025年8月19日に始まり、1年余りで完成した。2か所で合計60MWの容量が加わり、Viettelの運営拠点は17か所（ハノイ7、ダナン4、ホーチミン市6）になった。延べ面積は11万2,000平方メートル、総電力容量は141.5MWで、ベトナム全体のデータセンター容量のほぼ4割を占める。</p><p>AIゾーンのラック密度は最大60kWで、ベトナムで一般的な水準の約15倍とされる。アンカインの水冷システムは総容量9,600冷凍トンで、電源障害時も運用を続けられる設計だ。監視システムはViettelの技術者が開発し、外国製プラットフォームへの依存を減らす。企業はクラウド経由でNVIDIAのH200、B200、B300のGPUを借りられ、大学や研究機関、スタートアップにも手ごろな計算基盤を提供する方針という。開業式では、Viettel SolutionsとGreenNodeが協力協定に署名し、GreenNodeの計算基盤向けに2MW超の電力容量を確保した。従来の協力案件の10倍以上の規模である。</p><h3>数字の整理と出典間の違い</h3><p>同じ施設について、出典の数字には違いがある。The Investorは2025年8月、アンカインのデータセンター単独の設計容量が60MW、投資額が17兆5,000億ドン（6億6,490万ドル、約1,064億円、1ドル＝約160円）で、第1期は2026年第2四半期に稼働予定と報じた。今回のVietnamPlusは、2か所を合わせて60MWが加わると書いている。2025年の計画段階の数字と今回の開業時の数字で、集計の単位が異なるとみられるが、出典からは確かめられない。</p><p>国全体の数字としては、VietNamNetが12月4日、通信当局の局長の発言として、国内のAIデータセンターは10か所、データセンター総数は42か所で設計容量は合計約373MW、すべてベトナム企業が所有していると報じた。Viettelの141.5MWを373MWで割ると約38%になり、VietnamPlusの約4割という説明とおおむね合う。ただし、前者は同社の総電力容量、後者は国全体の設計容量で、指標は同じではない。</p><h3>日系企業への見方と今後</h3><p>ViettelはAIをグループの第5の戦略的柱に位置づけ、政治局決議57号（科学技術・イノベーション・デジタル変革）の実施に資すると説明している。2030年には20拠点、合計350MWと、現在の2.5倍に広げる計画だ。GPUのクラウド貸し出しや、AI推論基盤の拡充、運用での再生可能エネルギー比率の引き上げも挙げた。</p><p>ベトナムに進出する日系企業にとっては、国内でAI計算資源を借りられる選択肢が増えることになる。データを国外に出さずに処理したい場面では、国内拠点の増加が助けになるとみられる。一方、利用料金やGPUの割り当て条件、日系企業が契約できる範囲は、今回の報道では示されていない。電力の安定供給も、今後の注目点である。</p>",
+  "dataFigure": "141.5MW",
+  "dataLabel": "Viettelが運営するデータセンター17か所の総電力容量",
+  "dataSource": "VietnamPlus（ベトナム通信社配信）、2026年12月9日",
+  "chart": {
+    "bars": [
+      {
+        "label": "現在",
+        "value": 141.5,
+        "display": "141.5MW"
+      },
+      {
+        "label": "2030年",
+        "value": 350,
+        "display": "350MW"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VietnamPlus",
+      "title": "Viettel opens AI data centres in Hanoi, Ho Chi Minh City",
+      "url": "https://en.vietnamplus.vn/viettel-opens-ai-data-centres-in-hanoi-ho-chi-minh-city-post356832.vnp",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "The Investor",
+      "title": "Vietnam's tech giant Viettel invests $1 bln in data, R&D centers",
+      "url": "https://theinvestor.vn/vietnams-tech-giant-viettel-invests-1-bln-in-data-rd-centers-d16726.html",
+      "date": "2025-08-20"
+    },
+    {
+      "name": "VietNamNet",
+      "title": "Vietnam now has 10 AI data centres",
+      "url": "https://vietnamnet.vn/en/vietnam-now-has-10-ai-data-centres-2581807.html",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "Viettel、AI向けデータセンター2か所を開業",
+  "seoDescription": "ベトナムのViettelは12月8日、ハノイとホーチミン市でAI向けデータセンター2か所を開業。運営拠点は17か所、総容量141.5MW。2030年に350MWを目指す。",
+  "tags": [
+    "Viettel",
+    "ヴィエッテル",
+    "データセンター",
+    "GreenNode",
+    "NVIDIA",
+    "政治局決議57号",
+    "ホーチミン市"
+  ],
+  "publishAt": "2026-12-10T11:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-viettel-opens-two-ai-data-centres-60mw-total-141-5mw.png"
+}
