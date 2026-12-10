@@ -1,7 +1,269 @@
 {
-  "generatedAt": "2026-12-10T14:25:47+09:00",
+  "generatedAt": "2026-12-10T16:25:54+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-aboitizpower-13mw-standalone-bess-cebu-44-7mwh-visayas",
+      "title": "アボイティス・パワー、セブ島で13MWの蓄電池を稼働 容量44.7MWh、ビサヤ系統を補強",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "フィリピンの電力大手アボイティス・パワー（AboitizPower）は、セブ島ラプラプ市で出力13メガワット（MW）の単独型蓄電池を稼働させたと発表した。容量は44.7メガワット時（MWh）で、送電系統の予備力として、ルソン島などからの電力融通に頼るビサヤ地方を支える。",
+      "summaryHtml": "<ul><li>アボイティス・パワーは、子会社イースト・アジア・ユーティリティーズ（East Asia Utilities Corp.、EAUC）を通じ、セブ島ラプラプ市に13MWの単独型蓄電池システム（BESS）を稼働させた（Inquirer、12月10日）。</li><li>容量は44.7MWhで、系統の予備力（コンティンジェンシー・リザーブ）13MWを供給できる。InsiderPHによると、稼働は12月2日で、フィリピン送電会社（NGCP）が13MW以上を契約している。</li><li>当初はディーゼル発電機を支える併設型として設計され、2026年5月に系統向けの単独型へ設計を変えた。10月に一部運転を始め、11月に商業運転の許可を得た（InsiderPH）。</li><li>エネルギー省（DOE）は、2026年末までにビサヤ地方で250MWの蓄電池を稼働させる目標を持ち、今回の施設はその一部である。</li><li>投資額は出典に書かれていない。同社の1〜9月期の純利益は13%増の262億ペソ（約655億円）だった。</li></ul>",
+      "bodyHtml": "<h3>13MWの単独型、予備力として系統に接続</h3><p>Philippine Daily Inquirerによると、アボイティス・パワーは12月9日の声明で、セブ島ラプラプ市の13MW単独型蓄電池を稼働させたと発表した。蓄電容量は44.7MWhで、系統の予備力13MWを供給できる。フィリピンのニュースサイトInsiderPH（12月3日付）は、稼働日を12月2日とし、容量を44.725MWhと記す。数字は一致しており、発表日と報道日の違いと考えられる。施設はNGCPの送電系統に接続し、ビサヤ地方全域に電力を供給できる。ビサヤ地方は、ルソン島とミンダナオ島からの融通への依存が大きい。</p><p>InsiderPHによると、この施設は当初、既存のディーゼル発電機を支える併設型として設計された。2026年5月に設計を改め、系統の容量を増やす単独型にした。同年10月に一部の単独運転を始め、11月に商業運転の許可を得た。Inquirerは、この変更でEAUCがディーゼル火力に頼らず系統へ電力を送れるようになったと伝える。EAUCは1998年から市場で事業を続けている。</p><h3>2025年の発表との違い</h3><p>アボイティス・パワーは2025年7月16日付の発表で、マクタン経済特区に30MWの併設型BESSを建設し、2026年上期に稼働させる計画を示していた。今回の13MWの単独型がこの案件と同じ施設か、その一部かは、出典のどれも説明していない。出力も30MWと13MWで異なる。投資額も、今回の出典には出ていない。エネルギー規制委員会（ERC）の承認についても、InsiderPHは、DOEのビサヤ担当責任者が、他の案件の一部がERCの承認を含む手続き中だと述べたと書くのみで、この施設の承認は確認できない。</p><h3>DOEの目標と今後の焦点</h3><p>InsiderPHによると、DOEは2026年末までに、ビサヤ地方で250MWの蓄電池を稼働させる目標を掲げ、今回の施設はその一部である。13MWは目標の約5%に当たる（本紙計算）。一部の案件は2027年第1四半期に始まる可能性があり、セブ島では60MWのナガ蓄電池計画（30MWずつ2期、第1期は2027年）が控える。DOEは、約束を守らない事業者に説明を求める命令を出す可能性があるとも述べた。</p><p>アボイティス・パワーの1〜9月期の純利益は、前年同期の233億ペソ（約583億円）から13%増の262億ペソ（約655億円）だった。ペソの円換算は、1ドル＝160円、1ドル＝約64ペソから、1ペソ＝約2.5円とした。ビサヤ地方に工場や物流拠点、小売店を置く日系企業にとっては、電力の安定度が操業に関わる。蓄電池の拡大は、停電や電力不足への備えとして意味を持つとみられるが、実際の効果は今後の運用実績で判断する必要がある。</p>",
+      "dataFigure": "44.7MWh",
+      "dataLabel": "アボイティス・パワーがセブ島に稼働させた単独型蓄電池の容量（出力13MW）",
+      "dataSource": "Philippine Daily Inquirer、2026年12月10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "年末目標",
+            "value": 250,
+            "display": "250MW"
+          },
+          {
+            "label": "今回分",
+            "value": 13,
+            "display": "13MW"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "Aboitiz Power activates 13-MW storage asset in Cebu",
+          "url": "https://business.inquirer.net/625608/aboitiz-power-activates-13-mw-storage-asset-in-cebu",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "InsiderPH",
+          "title": "AboitizPower switches on 13-MW battery system to boost Visayas grid",
+          "url": "https://insiderph.com/aboitizpower-switches-on-13-mw-battery-system-to-boost-visayas-grid",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "アボイティス・パワー",
+          "title": "AboitizPower to construct 30-MW BESS project in Mactan Economic Zone",
+          "url": "https://aboitizpower.com/news/bess/aboitizpower-to-construct-30-mw-bess-project-in-mactan-economic-zone",
+          "date": "2025-07-16"
+        }
+      ],
+      "seoTitle": "アボイティス、セブ島で13MW蓄電池が稼働",
+      "seoDescription": "アボイティス・パワーはセブ島で出力13MW・容量44.7MWhの単独型蓄電池を稼働。ビサヤ地方の予備力を補強。DOEは年末までに250MWを目標とする。",
+      "tags": [
+        "アボイティス・パワー",
+        "AboitizPower",
+        "蓄電池",
+        "BESS",
+        "セブ島",
+        "ビサヤ",
+        "エネルギー省",
+        "NGCP"
+      ],
+      "publishAt": "2026-12-10T17:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-aboitizpower-13mw-standalone-bess-cebu-44-7mwh-visayas.png"
+    },
+    {
+      "slug": "philippines-pagcor-land-casino-licensing-five-tiers-1-billion-dollar-dec-2026",
+      "title": "比ゲーム公社、陸上カジノの免許を5段階に 最上位は投資10億ドル・床面積25万㎡以上",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "フィリピン娯楽ゲーム公社（PAGCOR）は12月9日、陸上カジノの新しい免許の枠組みを公表した。プロジェクトを規模と立地で5段階に分け、最低投資額と最低床面積を定めた。最上位のプラチナは10億ドル（約1,600億円）以上である。",
+      "summaryHtml": "<ul><li>PAGCORは陸上カジノ免許の新しい枠組みを公表した。免許は規模・立地・事業の形で5区分に分かれる。</li><li>最低投資額は、プラチナ10億ドル、チタン4億ドル、ゴールド3億ドル、シルバー2億ドル、カジノホテル5,000万ドルである。</li><li>最低床面積は、プラチナ25万平方メートル、チタン10万、ゴールド7万5,000、シルバー5万、カジノホテル1万2,500平方メートルである。</li><li>投資の実行、開発の期限、施設の最低基準、財務保証にも規定がある。免許更新を求める既存の事業者にも適用される。</li><li>区分ごとの免許料や有効期間は定めがあるとされるが、報道には金額・年数が出ていない。適用日も書かれていない。</li></ul>",
+      "bodyHtml": "<h3>5区分の中身</h3><p>Philippine Daily Inquirer、Philippine Star、GMA Newsによると、PAGCORのアレハンドロ・テンコ（Alejandro Tengco）会長兼最高経営責任者（CEO）の下で公表された陸上カジノ免許の枠組み（Licensing Framework for Licensed Land-Based Casinos）は、案件を規模、立地、事業の種類で分類する。最上位のプラチナは、パラニャーケ市のエンターテインメント・シティ以外の主要都市に置く大規模な統合型リゾートで、最低投資額は10億ドル、床面積は25万平方メートル以上である。チタンは同じく同地区以外の中上位規模のリゾートで4億ドル・10万平方メートル以上、ゴールドはメトロマニラ以外の中規模リゾートで3億ドル・7万5,000平方メートル以上を求める。</p><p>シルバーは、経済特区や自由港区内の小規模リゾートで、2億ドル・5万平方メートル以上である。最も小さいカジノホテルは、メトロマニラ以外に建てるホテルとカジノの案件で、5,000万ドル・1万2,500平方メートル以上である。円換算は1ドル＝160円で本紙が行うと、プラチナは約1,600億円、チタンは約640億円、ゴールドは約480億円、シルバーは約320億円、カジノホテルは約80億円に当たる。</p><h3>出典で食い違う点と、書かれていない点</h3><p>カジノホテルの位置づけは、報道で表現が分かれる。InquirerとPhilstarは規模を縮めた統合型リゾートのモデルとし、GMA Newsは統合型リゾートではない開発向けとする。投資額と床面積は3紙で一致している。公表日も、GMAは9日、PhilstarとInquirerは10日付である。PhilstarはPAGCORの声明、GMAはニュースリリースを根拠としている。</p><p>3紙とも、区分ごとの免許料や有効期間に対応する定めがあるとしながら、金額や年数は書いていない。適用開始日も触れていない。Inquirerは、免許更新を求める既存の事業者も対象になるとする。新規の申請者がどう扱われるかは、各紙の記述からははっきりしない。テンコ会長は、免許制度は産業の変化に合わせて進化させる必要があるとの趣旨を述べ、制度を国際基準に合わせると説明した。</p><h3>日系企業への見方</h3><p>フィリピンで統合型リゾートやホテル、商業施設の開発、建設、設備の納入、運営受託に関わる日系企業にとって、投資額と床面積の下限は、案件の規模を考える目安になる。特に、メトロマニラ以外では、カジノホテルの5,000万ドルから、プラチナの10億ドルまで、事業の入口の高さが大きく異なる。ただし、免許料や有効期間、既存の事業者に移行期間があるかどうかは不明で、事業性の判断には、PAGCORの正式な文書が必要である。今後は、細則と適用日の公表が注目される。</p>",
+      "dataFigure": "10億ドル",
+      "dataLabel": "最上位の「プラチナ」免許に求められる最低投資額（約1,600億円）",
+      "dataSource": "PAGCOR、陸上カジノ免許の枠組み、2026年12月9日公表",
+      "chart": {
+        "bars": [
+          {
+            "label": "プラチナ",
+            "value": 1000,
+            "display": "10億ドル"
+          },
+          {
+            "label": "チタン",
+            "value": 400,
+            "display": "4億ドル"
+          },
+          {
+            "label": "ゴールド",
+            "value": 300,
+            "display": "3億ドル"
+          },
+          {
+            "label": "シルバー",
+            "value": 200,
+            "display": "2億ドル"
+          },
+          {
+            "label": "カジノH",
+            "value": 50,
+            "display": "5,000万ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "Pagcor reforms land-based casino licensing",
+          "url": "https://business.inquirer.net/625592/pagcor-reforms-land-based-casino-licensing",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "PAGCOR issues new licensing system for land-based casinos",
+          "url": "https://www.philstar.com/business/2026/12/10/2575737/pagcor-issues-new-licensing-system-land-based-casinos",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "GMA News",
+          "title": "PAGCOR issues new licensing rules for land-based casinos",
+          "url": "https://www.gmanetwork.com/news/money/companies/1012089/pagcor-issues-new-licensing-rules-for-land-based-casinos/story/",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "比PAGCOR、陸上カジノ免許を5段階に",
+      "seoDescription": "フィリピン娯楽ゲーム公社は陸上カジノの免許枠組みを公表。最低投資額はプラチナ10億ドルからカジノホテル5,000万ドルまで5区分。免許料や適用日は未公表。",
+      "tags": [
+        "PAGCOR",
+        "陸上カジノ",
+        "統合型リゾート",
+        "アレハンドロ・テンコ",
+        "免許制度",
+        "エンターテインメント・シティ"
+      ],
+      "publishAt": "2026-12-10T17:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pagcor-land-casino-licensing-five-tiers-1-billion-dollar-dec-2026.png"
+    },
+    {
+      "slug": "indonesia-coal-rkab-2027-quota-650-700-million-tons-miners-apply-1-4-billion",
+      "title": "インドネシア、2027年の石炭生産枠は最大7億トン 鉱山側の申請は計14億トン",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "インドネシアのエネルギー・鉱物資源省（ESDM）は、2027年の石炭の生産枠を6億5,000万〜7億トン程度に抑える方針を示した。鉱山会社が事業計画（RKAB）で申請した量は計14億トンに上る。世界の石炭市場の需給を保つ狙いがある。",
+      "summaryHtml": "<ul><li>ESDMのトリ・ウィナルノ（Tri Winarno）鉱物・石炭総局長は12月9日、2027年のRKAB（作業計画・予算）で鉱山会社が申請した石炭生産量が計14億トンに達したと明らかにした（Bisnis.com）。</li><li>同氏は、2027年の承認量を約6億5,000万トン、多くて7億トンにとどめる見通しを示した。世界市場の均衡を保つためとしており、最終決定ではない。</li><li>2026年の生産量は7億トンを下回る見通しという。2025年は8億1,700万トンだった。</li><li>12月1日には、ニッケル鉱石の2027年枠を2億2,500万〜2億5,000万トンとし、2026年の2億6,000万〜2億7,000万トンから減らす方針が伝えられた（Bloomberg Technoz）。</li></ul>",
+      "bodyHtml": "<h3>14億トンの申請に対し、枠は半分程度</h3><p>Bisnis.comによると、トリ・ウィナルノ氏は12月9日、西ジャワ州カラワンで開かれたCATL・アンタム・IBCの電池事業の式典で、2027年のRKABで鉱山会社が申請した石炭生産量は「合計14億トン」に達し、非常に大きいと述べた。ESDMは2027年の枠を約6億5,000万トン、最大でも7億トンにとどめる考えで、承認の見通しとして語られている。申請量に対し、枠は半分前後にとどまる計算になる（本紙計算）。RKABは、鉱山会社が毎年提出し、政府が承認する生産・販売計画である。</p><p>下流化・エネルギー担当調整相兼エネルギー・鉱物資源相のバリル・ラハダリア（Bahlil Lahadalia）氏は、11月2日の鉱物・石炭関連の展示会（Minerba Convex 2026）で、生産は需給を見ながら抑え、価格を守る考えを示したとBisnis.comは書く。同氏によると、世界で取引される石炭は年約13億トンで、インドネシアの2025年の貢献は5億4,000万トンだった。</p><h3>出典で数字が分かれる点</h3><p>2026年の水準は、報道で表記が分かれる。Bisnis.comは、同氏が12月1日に「7億トン未満になるかもしれない」と述べたと伝える。Katadataは11月6日付で、2026年の枠を7億トンをやや上回るとし、別に9月の発言として年間生産を7億2,000万トン（月6,000万トン×12）と見込む。この見通しは、7月までの生産4億2,300万トン（輸出2億7,000万トン、国内1億1,380万トン、在庫3,951万トン）が基になっている。Bloomberg Technozは12月1日付で、2026年枠を約7億トンとした。7億を枠とするか生産量とするかも、出典で一致しない。Metro TVは11月6日付で、同氏が2027年の具体的な数字を示さなかったと伝えており、2027年の数字が出たのは12月1日以降である。</p><h3>ニッケルも減枠、今後の焦点</h3><p>Bloomberg Technozによると、トリ氏は12月1日、2027年の石炭は7億トンを超えず、ニッケル鉱石は2億2,500万〜2億5,000万トンになると述べた。2026年は石炭が約7億トン、ニッケル鉱石が2億6,000万〜2億7,000万トンで、枠は現在の実績に対し「相対的に一定」になるという。石炭は横ばい、ニッケルは減る方向である。ニッケル鉱石の枠の削減方針は、11月17日の本紙記事でも伝えた。</p><p>日本の商社や電力会社などで、インドネシア炭の調達や関連事業にかかわる企業は少なくない。ただし、今回の出典は日本向けの影響に触れていない。枠が7億トン前後となれば、鉱山会社への配分は申請量を大きく下回るとみられるが、企業ごとの配分や、国内供給義務（DMO）の扱いは出典に書かれていない。ESDMがいつ正式に承認し、各社に何トンを割り当てるかが、今後の焦点である。</p>",
+      "dataFigure": "最大7億トン",
+      "dataLabel": "ESDMが示した2027年の石炭生産枠（RKAB）の見通しの上限。鉱山側の申請は計14億トン",
+      "dataSource": "ESDMのトリ・ウィナルノ鉱物・石炭総局長、Bisnis.com、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年生産",
+            "value": 817,
+            "display": "8.17億t"
+          },
+          {
+            "label": "27年申請",
+            "value": 1400,
+            "display": "14億t"
+          },
+          {
+            "label": "27年枠上限",
+            "value": 700,
+            "display": "7億t"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Pengajuan Produksi Batu Bara Tembus 1,4 Miliar Ton, Kuota 2027 Dibatasi",
+          "url": "https://ekonomi.bisnis.com/read/20261209/44/2028237/pengajuan-produksi-batu-bara-tembus-14-miliar-ton-kuota-2027-dibatasi",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Bloomberg Technoz",
+          "title": "RKAB 2027: Batu Bara Tak Lebih 700 Juta Ton, Nikel 250 Juta Ton",
+          "url": "https://www.bloombergtechnoz.com/detail-news/129427/rkab-2027-batu-bara-tak-lebih-700-juta-ton-nikel-250-juta-ton",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Katadata",
+          "title": "ESDM Masih Evaluasi RKBA Batu Bara 2027, Usulan Penambang Terlalu Tinggi",
+          "url": "https://katadata.co.id/berita/energi/6aedad0d0c4dc/esdm-masih-evaluasi-rkba-batu-bara-2027-usulan-penambang-terlalu-tinggi",
+          "date": "2026-11-06"
+        },
+        {
+          "name": "Metro TV",
+          "title": "ESDM Evaluasi Kebutuhan Produksi Batu Bara dalam RKAB 2027",
+          "url": "https://www.metrotvnews.com/read/kewCWx0l-esdm-evaluasi-kebutuhan-produksi-batu-bara-dalam-rkab-2027",
+          "date": "2026-11-06"
+        }
+      ],
+      "seoTitle": "インドネシア、2027年の石炭枠は最大7億トン",
+      "seoDescription": "インドネシアのESDMは2027年の石炭生産枠を6.5億〜7億トン程度にとどめる方針。鉱山会社のRKAB申請は計14億トン。2026年は7億トン未満の見通し。",
+      "tags": [
+        "ESDM",
+        "RKAB",
+        "石炭",
+        "トリ・ウィナルノ",
+        "バリル・ラハダリア",
+        "ニッケル鉱石",
+        "Bisnis.com"
+      ],
+      "publishAt": "2026-12-10T17:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-coal-rkab-2027-quota-650-700-million-tons-miners-apply-1-4-billion.png"
+    },
+    {
+      "slug": "singapore-toppan-ast-fc-bga-substrate-new-line-phase2-fiscal-2028",
+      "title": "TOPPAN、シンガポールのFC-BGA基板工場に新ライン追加 第2期は2028年度中に開始",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "TOPPANは12月8日、シンガポールの先端半導体パッケージ基板（FC-BGA）工場に、先端品を量産する新ラインを加えると発表した。工場は同社初の海外拠点で、9月に開所式を開いた。生成AI向けの需要に応え、供給力を高める狙いである。",
+      "summaryHtml": "<ul><li>TOPPANは12月8日、シンガポールのFC-BGA基板工場に、先端品を量産するための新ラインを追加すると発表した。工場は同社と米ブロードコム（Broadcom）の合弁会社、アドバンスト・サブストレート・テクノロジーズ（Advanced Substrate Technologies、AST）が運営する。</li><li>同じ発表は、第1期の稼働開始を2026年12月、第2期の稼働開始を2028年度中としている。新ライン単体の稼働時期、生産能力、投資額は書かれていない。</li><li>工場は2026年9月29日に開所した。シンガポール経済開発庁（EDB）が掲載したAST発表によると、予定より3か月早く、2024年3月の着工から約2年半で立ち上がった。</li><li>ASTは開所時点で、高度な技術者・技能者を200人超採用した（EDB掲載の発表）。TOPPANの9月30日の発表では、従業員は9月末で315人である。</li><li>TOPPANは半導体パッケージの生産能力を、2031年度までに2025年度比で2.75倍以上へ広げる目標を掲げる。</li></ul>",
+      "bodyHtml": "<h3>発表の中身：先端品向けに新ラインを追加</h3><p>TOPPAN（本社・東京）は12月8日付の発表で、シンガポールにあるFC-BGA基板（フリップチップ・ボール・グリッド・アレイ基板、半導体チップを載せてサーバーなどの基板につなぐ部品）の工場に、先端品の量産に向けた新ラインを加えると明らかにした。対象は、生成AIや機械学習、大型ネットワークスイッチに欠かせない、大型で層数の多い基板である。工場の所在地は、ジュロン・レイク地区に近いペサワット・ドライブ（Pesawat Drive）9番地で、運営はAST（Advanced Substrate Technologies Pte. Ltd.）である。EDBに掲載されたAST発表では、ASTはTOPPAN Holdingsとブロードコムの合弁会社とされている。</p><p>発表は、シンガポール経済開発庁（EDB）とブロードコムの支援を受けたと記す。一方で、新ラインの投資額、生産能力、新ライン自体の稼働開始日は、発表に書かれていない。会社概要の表では、第1期の稼働開始が2026年12月、第2期が2028年度とされ、本文には「第2期は2028年度中に始める」とある。新ラインと第2期の関係は、発表から読み取れない。</p><h3>9月に開所、予定より3か月早い</h3><p>この工場は、TOPPANが9月30日に発表した、同社初の海外FC-BGA生産拠点である。開所式は9月29日に開かれ、ガン・キムヨン（Gan Kim Yong）副首相兼貿易産業相らが出席した。EDBが掲載したAST発表によると、着工は2024年3月で、ブロードコムの幹部は予定より3か月早く稼働したと述べた。同発表は、ブロードコムがTOPPANにとってFC-BGAの最大の顧客で、工場の立ち上げを支援したとしている。EE Times Japanも同じ日付で、工場の開所と、200人超の技術者・技能者を採用したことを伝えた。</p><p>TOPPANは9月の発表で、生成AIやデータセンターの需要拡大、基板の大型化と多層化に加え、生産拠点を分けて事業継続のリスクを下げる狙いを挙げた。これまで主力は新潟工場だった。12月8日の発表は、半導体パッケージの生産能力を2031年度までに2025年度比で2.75倍以上にする目標を示す。9月の発表にはFC-BGA事業の能力を2027年度末までに2022年度比で2.5倍以上にする目標もあり、基準年と対象が異なるため、単純に比べられない。</p><h3>数字の食い違いと不明点</h3><p>工場の面積は、出典によって数字が異なる。9月30日の発表とEDB掲載の発表は、延べ面積を約9万5,000平方メートルとしている。12月8日の発表は、第1期の土地を約7万平方メートル、全体の面積を約16万3,000〜19万8,000平方メートル（第2期は約9万3,000〜12万8,000平方メートル）とする。数え方が違うとみられるが、出典から確認できないため、いずれも出典の表記のまま記した。従業員数も、9月末で315人（9月30日の発表）と、技術者・技能者200人超（EDB掲載の発表）があり、後者は技術系の人員のみを指すとみられる。</p><h3>日系企業への見方</h3><p>日本の半導体基板メーカーが海外に量産拠点を構え、AI向け需要に応える動きが、シンガポールで具体化した形である。基板の材料や製造装置、検査、物流を手がける日系企業にとっては、東南アジアに需要が生まれる可能性があるが、投資額や調達方針は発表に書かれておらず、現時点では判断できない。第2期の時期が2028年度とされることから、設備の導入や人員の増強は数年かけて進むとみられる。今後は、新ラインの稼働時期と生産能力、第2期の投資判断が注目点となる。</p>",
+      "dataFigure": "2.75倍",
+      "dataLabel": "TOPPANが2031年度までに目指す半導体パッケージの生産能力（2025年度比、以上）",
+      "dataSource": "TOPPAN発表、2026年12月8日",
+      "sources": [
+        {
+          "name": "TOPPAN Holdings",
+          "title": "TOPPAN to Add New Line at Singapore FC-BGA Substrate Plant for Mass Production of Advanced Products",
+          "url": "https://www.holdings.toppan.com/en/news/2026/12/newsrelease261208_1.html",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "TOPPAN Holdings",
+          "title": "TOPPAN Establishes FC-BGA Substrate Production Site in Singapore",
+          "url": "https://www.holdings.toppan.com/en/news/2026/09/newsrelease260930_1.html",
+          "date": "2026-09-30"
+        },
+        {
+          "name": "シンガポール経済開発庁（EDB）",
+          "title": "AST completes Singapore's first high-end FC-BGA substrate facility to meet growing AI chip demand",
+          "url": "https://www.edb.gov.sg/en/news-and-insights/ast-completes-singapore-first-high-end-fc-bga-substrate-facility-to-meet-growing-ai-chip-demand",
+          "date": "2026-09-29"
+        },
+        {
+          "name": "EE Times Japan",
+          "title": "TOPPANとBroadcom合弁、シンガポールFC-BGA基板工場：供給不足緩和に「大きく貢献」",
+          "url": "https://eetimes.itmedia.co.jp/ee/spv/2609/30/news065.html",
+          "date": "2026-09-30"
+        }
+      ],
+      "seoTitle": "TOPPAN、星のFC-BGA工場に新ライン追加",
+      "seoDescription": "TOPPANは12月8日、シンガポールのFC-BGA基板工場に先端品の新ラインを追加すると発表。第1期は12月、第2期は2028年度中に稼働。投資額は非公表。",
+      "tags": [
+        "TOPPAN",
+        "FC-BGA",
+        "Advanced Substrate Technologies",
+        "ブロードコム",
+        "シンガポール経済開発庁",
+        "半導体パッケージ基板",
+        "ジュロン・レイク地区"
+      ],
+      "publishAt": "2026-12-10T17:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-toppan-ast-fc-bga-substrate-new-line-phase2-fiscal-2028.png"
+    },
     {
       "slug": "thailand-chinese-tourists-2026-4-8-million-miss-5-million-target-atta",
       "title": "タイの中国人客、2026年は480万人止まりの見通し 目標500万人に届かずベトナムが上回る",

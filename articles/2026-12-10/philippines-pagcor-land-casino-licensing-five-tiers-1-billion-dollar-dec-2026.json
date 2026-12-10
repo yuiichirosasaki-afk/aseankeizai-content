@@ -1,0 +1,75 @@
+{
+  "slug": "philippines-pagcor-land-casino-licensing-five-tiers-1-billion-dollar-dec-2026",
+  "title": "比ゲーム公社、陸上カジノの免許を5段階に 最上位は投資10億ドル・床面積25万㎡以上",
+  "country": "フィリピン",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "フィリピン娯楽ゲーム公社（PAGCOR）は12月9日、陸上カジノの新しい免許の枠組みを公表した。プロジェクトを規模と立地で5段階に分け、最低投資額と最低床面積を定めた。最上位のプラチナは10億ドル（約1,600億円）以上である。",
+  "summaryHtml": "<ul><li>PAGCORは陸上カジノ免許の新しい枠組みを公表した。免許は規模・立地・事業の形で5区分に分かれる。</li><li>最低投資額は、プラチナ10億ドル、チタン4億ドル、ゴールド3億ドル、シルバー2億ドル、カジノホテル5,000万ドルである。</li><li>最低床面積は、プラチナ25万平方メートル、チタン10万、ゴールド7万5,000、シルバー5万、カジノホテル1万2,500平方メートルである。</li><li>投資の実行、開発の期限、施設の最低基準、財務保証にも規定がある。免許更新を求める既存の事業者にも適用される。</li><li>区分ごとの免許料や有効期間は定めがあるとされるが、報道には金額・年数が出ていない。適用日も書かれていない。</li></ul>",
+  "bodyHtml": "<h3>5区分の中身</h3><p>Philippine Daily Inquirer、Philippine Star、GMA Newsによると、PAGCORのアレハンドロ・テンコ（Alejandro Tengco）会長兼最高経営責任者（CEO）の下で公表された陸上カジノ免許の枠組み（Licensing Framework for Licensed Land-Based Casinos）は、案件を規模、立地、事業の種類で分類する。最上位のプラチナは、パラニャーケ市のエンターテインメント・シティ以外の主要都市に置く大規模な統合型リゾートで、最低投資額は10億ドル、床面積は25万平方メートル以上である。チタンは同じく同地区以外の中上位規模のリゾートで4億ドル・10万平方メートル以上、ゴールドはメトロマニラ以外の中規模リゾートで3億ドル・7万5,000平方メートル以上を求める。</p><p>シルバーは、経済特区や自由港区内の小規模リゾートで、2億ドル・5万平方メートル以上である。最も小さいカジノホテルは、メトロマニラ以外に建てるホテルとカジノの案件で、5,000万ドル・1万2,500平方メートル以上である。円換算は1ドル＝160円で本紙が行うと、プラチナは約1,600億円、チタンは約640億円、ゴールドは約480億円、シルバーは約320億円、カジノホテルは約80億円に当たる。</p><h3>出典で食い違う点と、書かれていない点</h3><p>カジノホテルの位置づけは、報道で表現が分かれる。InquirerとPhilstarは規模を縮めた統合型リゾートのモデルとし、GMA Newsは統合型リゾートではない開発向けとする。投資額と床面積は3紙で一致している。公表日も、GMAは9日、PhilstarとInquirerは10日付である。PhilstarはPAGCORの声明、GMAはニュースリリースを根拠としている。</p><p>3紙とも、区分ごとの免許料や有効期間に対応する定めがあるとしながら、金額や年数は書いていない。適用開始日も触れていない。Inquirerは、免許更新を求める既存の事業者も対象になるとする。新規の申請者がどう扱われるかは、各紙の記述からははっきりしない。テンコ会長は、免許制度は産業の変化に合わせて進化させる必要があるとの趣旨を述べ、制度を国際基準に合わせると説明した。</p><h3>日系企業への見方</h3><p>フィリピンで統合型リゾートやホテル、商業施設の開発、建設、設備の納入、運営受託に関わる日系企業にとって、投資額と床面積の下限は、案件の規模を考える目安になる。特に、メトロマニラ以外では、カジノホテルの5,000万ドルから、プラチナの10億ドルまで、事業の入口の高さが大きく異なる。ただし、免許料や有効期間、既存の事業者に移行期間があるかどうかは不明で、事業性の判断には、PAGCORの正式な文書が必要である。今後は、細則と適用日の公表が注目される。</p>",
+  "dataFigure": "10億ドル",
+  "dataLabel": "最上位の「プラチナ」免許に求められる最低投資額（約1,600億円）",
+  "dataSource": "PAGCOR、陸上カジノ免許の枠組み、2026年12月9日公表",
+  "chart": {
+    "bars": [
+      {
+        "label": "プラチナ",
+        "value": 1000,
+        "display": "10億ドル"
+      },
+      {
+        "label": "チタン",
+        "value": 400,
+        "display": "4億ドル"
+      },
+      {
+        "label": "ゴールド",
+        "value": 300,
+        "display": "3億ドル"
+      },
+      {
+        "label": "シルバー",
+        "value": 200,
+        "display": "2億ドル"
+      },
+      {
+        "label": "カジノH",
+        "value": 50,
+        "display": "5,000万ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philippine Daily Inquirer",
+      "title": "Pagcor reforms land-based casino licensing",
+      "url": "https://business.inquirer.net/625592/pagcor-reforms-land-based-casino-licensing",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "PAGCOR issues new licensing system for land-based casinos",
+      "url": "https://www.philstar.com/business/2026/12/10/2575737/pagcor-issues-new-licensing-system-land-based-casinos",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "GMA News",
+      "title": "PAGCOR issues new licensing rules for land-based casinos",
+      "url": "https://www.gmanetwork.com/news/money/companies/1012089/pagcor-issues-new-licensing-rules-for-land-based-casinos/story/",
+      "date": "2026-12-09"
+    }
+  ],
+  "seoTitle": "比PAGCOR、陸上カジノ免許を5段階に",
+  "seoDescription": "フィリピン娯楽ゲーム公社は陸上カジノの免許枠組みを公表。最低投資額はプラチナ10億ドルからカジノホテル5,000万ドルまで5区分。免許料や適用日は未公表。",
+  "tags": [
+    "PAGCOR",
+    "陸上カジノ",
+    "統合型リゾート",
+    "アレハンドロ・テンコ",
+    "免許制度",
+    "エンターテインメント・シティ"
+  ],
+  "publishAt": "2026-12-10T17:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pagcor-land-casino-licensing-five-tiers-1-billion-dollar-dec-2026.png"
+}

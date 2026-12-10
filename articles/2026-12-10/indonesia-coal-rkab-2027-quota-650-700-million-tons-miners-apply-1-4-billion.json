@@ -1,0 +1,72 @@
+{
+  "slug": "indonesia-coal-rkab-2027-quota-650-700-million-tons-miners-apply-1-4-billion",
+  "title": "インドネシア、2027年の石炭生産枠は最大7億トン 鉱山側の申請は計14億トン",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "インドネシアのエネルギー・鉱物資源省（ESDM）は、2027年の石炭の生産枠を6億5,000万〜7億トン程度に抑える方針を示した。鉱山会社が事業計画（RKAB）で申請した量は計14億トンに上る。世界の石炭市場の需給を保つ狙いがある。",
+  "summaryHtml": "<ul><li>ESDMのトリ・ウィナルノ（Tri Winarno）鉱物・石炭総局長は12月9日、2027年のRKAB（作業計画・予算）で鉱山会社が申請した石炭生産量が計14億トンに達したと明らかにした（Bisnis.com）。</li><li>同氏は、2027年の承認量を約6億5,000万トン、多くて7億トンにとどめる見通しを示した。世界市場の均衡を保つためとしており、最終決定ではない。</li><li>2026年の生産量は7億トンを下回る見通しという。2025年は8億1,700万トンだった。</li><li>12月1日には、ニッケル鉱石の2027年枠を2億2,500万〜2億5,000万トンとし、2026年の2億6,000万〜2億7,000万トンから減らす方針が伝えられた（Bloomberg Technoz）。</li></ul>",
+  "bodyHtml": "<h3>14億トンの申請に対し、枠は半分程度</h3><p>Bisnis.comによると、トリ・ウィナルノ氏は12月9日、西ジャワ州カラワンで開かれたCATL・アンタム・IBCの電池事業の式典で、2027年のRKABで鉱山会社が申請した石炭生産量は「合計14億トン」に達し、非常に大きいと述べた。ESDMは2027年の枠を約6億5,000万トン、最大でも7億トンにとどめる考えで、承認の見通しとして語られている。申請量に対し、枠は半分前後にとどまる計算になる（本紙計算）。RKABは、鉱山会社が毎年提出し、政府が承認する生産・販売計画である。</p><p>下流化・エネルギー担当調整相兼エネルギー・鉱物資源相のバリル・ラハダリア（Bahlil Lahadalia）氏は、11月2日の鉱物・石炭関連の展示会（Minerba Convex 2026）で、生産は需給を見ながら抑え、価格を守る考えを示したとBisnis.comは書く。同氏によると、世界で取引される石炭は年約13億トンで、インドネシアの2025年の貢献は5億4,000万トンだった。</p><h3>出典で数字が分かれる点</h3><p>2026年の水準は、報道で表記が分かれる。Bisnis.comは、同氏が12月1日に「7億トン未満になるかもしれない」と述べたと伝える。Katadataは11月6日付で、2026年の枠を7億トンをやや上回るとし、別に9月の発言として年間生産を7億2,000万トン（月6,000万トン×12）と見込む。この見通しは、7月までの生産4億2,300万トン（輸出2億7,000万トン、国内1億1,380万トン、在庫3,951万トン）が基になっている。Bloomberg Technozは12月1日付で、2026年枠を約7億トンとした。7億を枠とするか生産量とするかも、出典で一致しない。Metro TVは11月6日付で、同氏が2027年の具体的な数字を示さなかったと伝えており、2027年の数字が出たのは12月1日以降である。</p><h3>ニッケルも減枠、今後の焦点</h3><p>Bloomberg Technozによると、トリ氏は12月1日、2027年の石炭は7億トンを超えず、ニッケル鉱石は2億2,500万〜2億5,000万トンになると述べた。2026年は石炭が約7億トン、ニッケル鉱石が2億6,000万〜2億7,000万トンで、枠は現在の実績に対し「相対的に一定」になるという。石炭は横ばい、ニッケルは減る方向である。ニッケル鉱石の枠の削減方針は、11月17日の本紙記事でも伝えた。</p><p>日本の商社や電力会社などで、インドネシア炭の調達や関連事業にかかわる企業は少なくない。ただし、今回の出典は日本向けの影響に触れていない。枠が7億トン前後となれば、鉱山会社への配分は申請量を大きく下回るとみられるが、企業ごとの配分や、国内供給義務（DMO）の扱いは出典に書かれていない。ESDMがいつ正式に承認し、各社に何トンを割り当てるかが、今後の焦点である。</p>",
+  "dataFigure": "最大7億トン",
+  "dataLabel": "ESDMが示した2027年の石炭生産枠（RKAB）の見通しの上限。鉱山側の申請は計14億トン",
+  "dataSource": "ESDMのトリ・ウィナルノ鉱物・石炭総局長、Bisnis.com、2026年12月9日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年生産",
+        "value": 817,
+        "display": "8.17億t"
+      },
+      {
+        "label": "27年申請",
+        "value": 1400,
+        "display": "14億t"
+      },
+      {
+        "label": "27年枠上限",
+        "value": 700,
+        "display": "7億t"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Bisnis.com",
+      "title": "Pengajuan Produksi Batu Bara Tembus 1,4 Miliar Ton, Kuota 2027 Dibatasi",
+      "url": "https://ekonomi.bisnis.com/read/20261209/44/2028237/pengajuan-produksi-batu-bara-tembus-14-miliar-ton-kuota-2027-dibatasi",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Bloomberg Technoz",
+      "title": "RKAB 2027: Batu Bara Tak Lebih 700 Juta Ton, Nikel 250 Juta Ton",
+      "url": "https://www.bloombergtechnoz.com/detail-news/129427/rkab-2027-batu-bara-tak-lebih-700-juta-ton-nikel-250-juta-ton",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Katadata",
+      "title": "ESDM Masih Evaluasi RKBA Batu Bara 2027, Usulan Penambang Terlalu Tinggi",
+      "url": "https://katadata.co.id/berita/energi/6aedad0d0c4dc/esdm-masih-evaluasi-rkba-batu-bara-2027-usulan-penambang-terlalu-tinggi",
+      "date": "2026-11-06"
+    },
+    {
+      "name": "Metro TV",
+      "title": "ESDM Evaluasi Kebutuhan Produksi Batu Bara dalam RKAB 2027",
+      "url": "https://www.metrotvnews.com/read/kewCWx0l-esdm-evaluasi-kebutuhan-produksi-batu-bara-dalam-rkab-2027",
+      "date": "2026-11-06"
+    }
+  ],
+  "seoTitle": "インドネシア、2027年の石炭枠は最大7億トン",
+  "seoDescription": "インドネシアのESDMは2027年の石炭生産枠を6.5億〜7億トン程度にとどめる方針。鉱山会社のRKAB申請は計14億トン。2026年は7億トン未満の見通し。",
+  "tags": [
+    "ESDM",
+    "RKAB",
+    "石炭",
+    "トリ・ウィナルノ",
+    "バリル・ラハダリア",
+    "ニッケル鉱石",
+    "Bisnis.com"
+  ],
+  "publishAt": "2026-12-10T17:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-coal-rkab-2027-quota-650-700-million-tons-miners-apply-1-4-billion.png"
+}

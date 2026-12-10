@@ -1,0 +1,62 @@
+{
+  "slug": "philippines-aboitizpower-13mw-standalone-bess-cebu-44-7mwh-visayas",
+  "title": "アボイティス・パワー、セブ島で13MWの蓄電池を稼働 容量44.7MWh、ビサヤ系統を補強",
+  "country": "フィリピン",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "フィリピンの電力大手アボイティス・パワー（AboitizPower）は、セブ島ラプラプ市で出力13メガワット（MW）の単独型蓄電池を稼働させたと発表した。容量は44.7メガワット時（MWh）で、送電系統の予備力として、ルソン島などからの電力融通に頼るビサヤ地方を支える。",
+  "summaryHtml": "<ul><li>アボイティス・パワーは、子会社イースト・アジア・ユーティリティーズ（East Asia Utilities Corp.、EAUC）を通じ、セブ島ラプラプ市に13MWの単独型蓄電池システム（BESS）を稼働させた（Inquirer、12月10日）。</li><li>容量は44.7MWhで、系統の予備力（コンティンジェンシー・リザーブ）13MWを供給できる。InsiderPHによると、稼働は12月2日で、フィリピン送電会社（NGCP）が13MW以上を契約している。</li><li>当初はディーゼル発電機を支える併設型として設計され、2026年5月に系統向けの単独型へ設計を変えた。10月に一部運転を始め、11月に商業運転の許可を得た（InsiderPH）。</li><li>エネルギー省（DOE）は、2026年末までにビサヤ地方で250MWの蓄電池を稼働させる目標を持ち、今回の施設はその一部である。</li><li>投資額は出典に書かれていない。同社の1〜9月期の純利益は13%増の262億ペソ（約655億円）だった。</li></ul>",
+  "bodyHtml": "<h3>13MWの単独型、予備力として系統に接続</h3><p>Philippine Daily Inquirerによると、アボイティス・パワーは12月9日の声明で、セブ島ラプラプ市の13MW単独型蓄電池を稼働させたと発表した。蓄電容量は44.7MWhで、系統の予備力13MWを供給できる。フィリピンのニュースサイトInsiderPH（12月3日付）は、稼働日を12月2日とし、容量を44.725MWhと記す。数字は一致しており、発表日と報道日の違いと考えられる。施設はNGCPの送電系統に接続し、ビサヤ地方全域に電力を供給できる。ビサヤ地方は、ルソン島とミンダナオ島からの融通への依存が大きい。</p><p>InsiderPHによると、この施設は当初、既存のディーゼル発電機を支える併設型として設計された。2026年5月に設計を改め、系統の容量を増やす単独型にした。同年10月に一部の単独運転を始め、11月に商業運転の許可を得た。Inquirerは、この変更でEAUCがディーゼル火力に頼らず系統へ電力を送れるようになったと伝える。EAUCは1998年から市場で事業を続けている。</p><h3>2025年の発表との違い</h3><p>アボイティス・パワーは2025年7月16日付の発表で、マクタン経済特区に30MWの併設型BESSを建設し、2026年上期に稼働させる計画を示していた。今回の13MWの単独型がこの案件と同じ施設か、その一部かは、出典のどれも説明していない。出力も30MWと13MWで異なる。投資額も、今回の出典には出ていない。エネルギー規制委員会（ERC）の承認についても、InsiderPHは、DOEのビサヤ担当責任者が、他の案件の一部がERCの承認を含む手続き中だと述べたと書くのみで、この施設の承認は確認できない。</p><h3>DOEの目標と今後の焦点</h3><p>InsiderPHによると、DOEは2026年末までに、ビサヤ地方で250MWの蓄電池を稼働させる目標を掲げ、今回の施設はその一部である。13MWは目標の約5%に当たる（本紙計算）。一部の案件は2027年第1四半期に始まる可能性があり、セブ島では60MWのナガ蓄電池計画（30MWずつ2期、第1期は2027年）が控える。DOEは、約束を守らない事業者に説明を求める命令を出す可能性があるとも述べた。</p><p>アボイティス・パワーの1〜9月期の純利益は、前年同期の233億ペソ（約583億円）から13%増の262億ペソ（約655億円）だった。ペソの円換算は、1ドル＝160円、1ドル＝約64ペソから、1ペソ＝約2.5円とした。ビサヤ地方に工場や物流拠点、小売店を置く日系企業にとっては、電力の安定度が操業に関わる。蓄電池の拡大は、停電や電力不足への備えとして意味を持つとみられるが、実際の効果は今後の運用実績で判断する必要がある。</p>",
+  "dataFigure": "44.7MWh",
+  "dataLabel": "アボイティス・パワーがセブ島に稼働させた単独型蓄電池の容量（出力13MW）",
+  "dataSource": "Philippine Daily Inquirer、2026年12月10日",
+  "chart": {
+    "bars": [
+      {
+        "label": "年末目標",
+        "value": 250,
+        "display": "250MW"
+      },
+      {
+        "label": "今回分",
+        "value": 13,
+        "display": "13MW"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philippine Daily Inquirer",
+      "title": "Aboitiz Power activates 13-MW storage asset in Cebu",
+      "url": "https://business.inquirer.net/625608/aboitiz-power-activates-13-mw-storage-asset-in-cebu",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "InsiderPH",
+      "title": "AboitizPower switches on 13-MW battery system to boost Visayas grid",
+      "url": "https://insiderph.com/aboitizpower-switches-on-13-mw-battery-system-to-boost-visayas-grid",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "アボイティス・パワー",
+      "title": "AboitizPower to construct 30-MW BESS project in Mactan Economic Zone",
+      "url": "https://aboitizpower.com/news/bess/aboitizpower-to-construct-30-mw-bess-project-in-mactan-economic-zone",
+      "date": "2025-07-16"
+    }
+  ],
+  "seoTitle": "アボイティス、セブ島で13MW蓄電池が稼働",
+  "seoDescription": "アボイティス・パワーはセブ島で出力13MW・容量44.7MWhの単独型蓄電池を稼働。ビサヤ地方の予備力を補強。DOEは年末までに250MWを目標とする。",
+  "tags": [
+    "アボイティス・パワー",
+    "AboitizPower",
+    "蓄電池",
+    "BESS",
+    "セブ島",
+    "ビサヤ",
+    "エネルギー省",
+    "NGCP"
+  ],
+  "publishAt": "2026-12-10T17:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-aboitizpower-13mw-standalone-bess-cebu-44-7mwh-visayas.png"
+}
