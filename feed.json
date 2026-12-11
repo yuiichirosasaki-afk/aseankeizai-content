@@ -1,7 +1,184 @@
 {
-  "generatedAt": "2026-12-11T12:28:44+09:00",
+  "generatedAt": "2026-12-11T14:25:13+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-dlt-gps-foreign-commercial-vehicles-from-1-jan-2027-laos-reciprocity",
+      "title": "タイ陸運局、外国籍の商用車にGPS装着を義務化 2027年1月1日から、ラオスには相互主義",
+      "country": "タイ",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "タイのピパット運輸相は、国境を越えて入る外国籍トラックへの管理を強める方針を示した。陸運局（DLT）の通達で、一部の外国籍商用車に2027年1月1日からGPS追跡装置を義務づける。ラオスの扱いが対等でなければ、国境での積み替えも検討する。",
+      "summaryHtml": "<ul><li>陸運局（DLT）が通達を出し、特定の外国籍商用車に2027年1月1日からGPS追跡装置の装着を義務づける。</li><li>タイ国内の運送車両と同じ基準を適用し、DLTは税関、道路局、警察と連携して取り締まる。</li><li>検討中の策として、ナンバープレートのAI確認と、外国籍トラックの走行経路の限定がある。</li><li>ラオスについては、タイの事業者がラオスで対等に運行できるよう調整する。実現しなければ、タイ側の国境に貨物の積み替え区域を設けることを検討する。</li><li>大メコン圏の越境輸送協定のアーリーハーベストは、初期段階を3年でなく1年延長する交渉をする。</li></ul>",
+      "bodyHtml": "<h3>GPS義務化の中身</h3><p>The Nation（タイ）によると、DLTは通達を出し、特定の外国籍商用車に2027年1月1日からGPS追跡装置の装着を求める。9月23日の同紙の記事では、対象は貨物と旅客を運ぶ外国籍の商用車で、タイの運送車両と同じ基準を使うとされていた。DLTのソラポン・パイトゥンポン局長は、国際運送協定の順守などが目的だと述べたと伝えられた。12月10日の記事は対象の車種を特定の車両と書くにとどまり、車種や国境ごとの区分は示していない。罰則や手数料も記事には出ていない。目的として、運送権の重複利用、名義貸しの会社、外国事業者による無許可の国内貨物輸送の防止が挙げられている。</p><h3>ラオスとの相互主義と協定の期限</h3><p>ピパット・ラーチャキットプラカーン副首相兼運輸相は、11月27日にタイ陸運連盟と会談した後、措置を説明した。検討中の策は、ナンバープレートのAIによる確認と、外国籍トラックの走行経路の限定である。ラオスの車については、タイの事業者が二国間協定の下でラオスに入って運行できるよう調整し、できなければ、ラオスから来るトラック向けに、タイ側の国境に貨物の積み替え区域を設けることを検討する。</p><p>大メコン圏（GMS）越境運送円滑化協定のアーリーハーベストは、現行の取り決めが2026年12月31日に切れる。タイは当初案の3年でなく、初期段階の1年延長を交渉する方針で、国家越境運送円滑化委員会が11月20日に了承した。政府は、国際協定の下での公正な競争を確保し、タイ企業が不利にならないようにする考えを示している。</p><h3>物流費と日系企業への見方</h3><p>国家経済社会開発評議会（NESDC）の「タイ物流報告2024」では、2025年の物流費はGDPの13.4〜13.8%と見込まれ、ほぼ横ばいである。2024年の輸送費の内訳は、陸上貨物が42.8%、水上貨物が23.8%、輸送関連サービスが16.7%、その他が16.7%だった。国連アジア太平洋経済社会委員会（ESCAP）は、ASEANの物流費をGDPの13〜14%程度とする。地域の道路網は約20万キロ延び、国際道路貨物の量はほぼ倍増したという。</p><p>タイを拠点に周辺国へ陸送する日系の製造・物流企業は、自社便や委託先の車両が外国籍の場合、2027年1月1日以降の装着要件と対象車種を早めに確認する必要がある。走行経路の限定が決まれば、輸送日数や費用に影響するとみられる。ただし、対象車種、実施の細目、検討中の策の決定時期は記事に示されておらず、DLTの通達の原文での確認が望ましい。</p>",
+      "dataFigure": "2027年1月1日",
+      "dataLabel": "外国籍商用車へのGPS装着義務の開始日",
+      "dataSource": "The Nation、2026年12月10日",
+      "sources": [
+        {
+          "name": "The Nation（タイ）",
+          "title": "Thailand tightens controls on foreign trucks to protect local hauliers",
+          "url": "https://www.nationthailand.com/news/asean/40074490",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "The Nation（タイ）",
+          "title": "Thailand to mandate GPS for foreign commercial vehicles in 2027",
+          "url": "https://www.nationthailand.com/news/policy/40071366",
+          "date": "2026-09-23"
+        }
+      ],
+      "seoTitle": "タイ、外国籍トラックにGPS義務化",
+      "seoDescription": "タイ陸運局は特定の外国籍商用車に2027年1月1日からGPS追跡装置を義務づける。ラオスとは相互主義を求め、国境での積み替えも検討する。",
+      "tags": [
+        "タイ陸運局",
+        "DLT",
+        "ピパット・ラーチャキットプラカーン",
+        "GPS",
+        "ラオス",
+        "GMS越境運送協定",
+        "国境物流"
+      ],
+      "publishAt": "2026-12-11T15:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-dlt-gps-foreign-commercial-vehicles-from-1-jan-2027-laos-reciprocity.png"
+    },
+    {
+      "slug": "singapore-ev-phev-differentiated-licence-plate-dark-blue-from-1-march-2027",
+      "title": "シンガポール、EV・PHEVに紺地のナンバー 2027年3月1日登録分から、既存車は1年で交換",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "シンガポールの陸運庁（LTA）と民間防衛隊（SCDF）は12月10日、EVとプラグインハイブリッド車（PHEV）の専用ナンバーの最終デザインを発表した。紺地に白文字で、2027年3月1日以降の登録車に義務づける。既存車は2028年2月29日までに交換する。",
+      "summaryHtml": "<ul><li>LTAとSCDFは12月10日、EVとPHEVの専用ナンバーを紺地に白文字とする最終デザインを発表した。</li><li>2027年3月1日以降に登録するEV・PHEVは、販売店が納車前に専用ナンバーかEV識別ステッカーを付ける。</li><li>2027年3月1日より前に登録した車は、2028年2月29日までに交換する。公共サービス車両の所有者には、政府が一度限り80シンガポールドル（約1万円）を支払う。</li><li>2028年3月1日から、路上の取り締まりや定期検査で確認する。違反は最大1,000シンガポールドル（約12.5万円）の罰金か最長3か月の禁錮、または両方。</li><li>目的は、事故や火災のとき、救急隊や市民がEVを素早く見分けられるようにすることである。</li></ul>",
+      "bodyHtml": "<h3>発表の内容</h3><p>LTAとSCDFは12月10日の共同発表で、EVとPHEVに付ける専用ナンバーのデザインを確定したと明らかにした。登録文字は白、地は濃い青（紺）である。関係者との複数回の協議と、オーナーを対象とした意見調査を経て決めた。発表は、EVやPHEVは事故や火災のとき電池による固有の危険があるため、救急隊や市民が素早く識別し、安全な距離を保てるようにするという理由を挙げている。電動バイクには、現時点では専用ナンバーを付けない。通貨は1シンガポールドル＝約125円で換算した。</p><h3>切り替えの期限と罰則</h3><p>2027年3月1日以降に登録するEVとPHEVは、専用ナンバーの装着が必要になる。販売店は納車の前に、専用ナンバーか、該当する場合はEV識別ステッカーを付ける。2027年3月1日より前に登録した車の所有者は、2028年2月29日までの1年間に交換する。この間にナンバー番号を変えた場合は、新しい番号を専用ナンバーに表示し、変更から3暦日以内か2028年2月29日のどちらか早い日までに装着する。2028年3月1日からは、路上での取り締まりや定期検査で実物を確認する。違反した場合、初犯で最大1,000シンガポールドルの罰金か最長3か月の禁錮、または両方が科され得る。</p><p>費用について、一般の所有者の交換費用は発表に示されていない。公共サービス車両（バス、タクシー、配車サービス車など）のEV・PHEVで2027年3月1日より前に登録した車の所有者には、政府が一度限り80シンガポールドルを支払う。LTAは、看板業者の一覧を公式サイトのOneMotoringに載せる予定で、所有者は任意の業者も選べる。</p><h3>決定までの経緯と見方</h3><p>LTAとSCDFは2026年3月に、緑色の3案について販売店、看板業者、一般のドライバーから意見を聞いた。9月24日には、所有者向けの意見調査（9月25日〜10月9日）を始め、緑の原案1つと青系の新案2つの計3案から選ぶ形にした。今回の最終案は青系である。当時の調査の結果や得票数は、今回の発表では確認できていない。</p><p>日系の自動車メーカーや販売会社にとっては、納車前の装着手順や、既存のEV・PHEV顧客への案内が実務上の課題になるとみられる。PHEVも対象に含まれる点は、取り扱い車種の多い販売会社に関わる。一方、出典は国内のEV・PHEVの登録台数を示しておらず、交換の対象台数は分からない。今後は、LTAが公表する業者一覧と、交換費用の実勢が注目される。</p>",
+      "dataFigure": "2027年3月1日",
+      "dataLabel": "EV・PHEVの専用ナンバーが新車で義務化される日",
+      "dataSource": "シンガポール陸運庁（LTA）、2026年12月10日",
+      "sources": [
+        {
+          "name": "シンガポール陸運庁（LTA）・民間防衛隊（SCDF）",
+          "title": "Finalised Design for Differentiated Licence Plate for Electric Vehicles",
+          "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/finalised-design-differentiated-licence-plate-ev.html",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "シンガポール陸運庁（LTA）・民間防衛隊（SCDF）",
+          "title": "Launch of Online Poll on Differentiated Licence Plates for Electric Vehicles",
+          "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/9/news-releases/online-poll-differentiated-licence-plates-evs.html",
+          "date": "2026-09-24"
+        },
+        {
+          "name": "シンガポール運輸省（MOT）",
+          "title": "Update on stakeholder engagement, design finalisation and implementation timeline for EV and PHEV differentiated licence plates",
+          "url": "https://www.mot.gov.sg/news-resources/newsroom/update-on-stakeholder-engagement--design-finalisation-and-implementation-timeline-for-electric-and-plug-in-hybrid-vehicle-differentiated-licence-plates/",
+          "date": "2026-09-10"
+        }
+      ],
+      "seoTitle": "シンガポール、EV専用ナンバーは紺地",
+      "seoDescription": "LTAとSCDFはEV・PHEVの専用ナンバーを紺地に白文字と決定。2027年3月1日以降の登録車に義務化し、既存車は2028年2月29日までに交換する。",
+      "tags": [
+        "LTA",
+        "SCDF",
+        "EV",
+        "PHEV",
+        "専用ナンバー",
+        "OneMotoring",
+        "シンガポール陸運庁"
+      ],
+      "publishAt": "2026-12-11T15:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-ev-phev-differentiated-licence-plate-dark-blue-from-1-march-2027.png"
+    },
+    {
+      "slug": "indonesia-ojk-capital-market-reform-white-paper-four-pillars",
+      "title": "OJK、資本市場改革の白書を準備 4本柱で10か月の成果と今後の計画を整理",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "インドネシアの金融サービス庁（OJK）は12月10日、資本市場改革の白書を準備していると明らかにした。世界銀行グループとアジア開発銀行（ADB）が支援し、公表時期は示されていない。改革の成果と今後の計画を、4本柱で整理する内容である。",
+      "summaryHtml": "<ul><li>OJKのエディ・マニンド・ハラハップ副コミッショナーは12月10日、インドネシア証券取引所（IDX）での記者会見で、白書を準備中と述べた。</li><li>世界銀行グループとADBの支援を受け、アナリストや関係機関の意見も入れる。OJKのサイトで公表し、投資家にも配る予定。</li><li>内容は、構造的な課題、過去10か月の改革の成果、今後の改革日程の3部で構成する。</li><li>改革の4本柱は、株主構成の透明性と浮動株、市場の公正と価格形成、監視・摘発・抑止、ガバナンスと投資家の信頼である。</li><li>公表日と、白書に載る工程表の期日は、出典に示されていない。</li></ul>",
+      "bodyHtml": "<h3>白書の位置づけ</h3><p>国営通信Antaraによると、OJKのエディ・マニンド・ハラハップ（Eddy Manindo Harahap）副コミッショナー（資本市場の投資運用・証券機関の免許・監督担当）は、12月10日にIDXで開かれた記者会見で、資本市場改革の白書（White Paper）を準備していると述べた。これまでの改革の成果と今後の計画を、より包括的で新しい形で示すことが狙いである。世界銀行グループとADBが支援し、アナリストや関係機関の意見も取り入れる。OJKのサイトに載せて投資家に配る。ハラハップ氏は、内容を随時更新する「living document」とする方針を示し、あらゆる関係者の意見を歓迎すると述べた。</p><h3>構成と4本柱</h3><p>白書は大きく3つを扱う。関係者が共同で取り組むべき構造的な課題、過去10か月の改革の主な成果、今後の改革日程である。章立ては、第1〜2章が背景と根本原因の診断、第3〜4章が4本柱ごとの政策と進捗および摘発の事例、第5〜7章が残る課題と今後の計画、工程表、第8章と付録が進捗の測り方と裏付け資料とされる。</p><p>4本柱の1つ目は、株主構成の透明性と浮動株の確保である。2つ目は、市場の公正と価格形成で、高集中保有株（HSC）の扱いや市場へのアクセスを含む。3つ目は、監視、検査、法執行による抑止の強化。4つ目は、取引所の非相互会社化（デミュチュアリゼーション）、政策の一貫性、市場参加者との対話を含むガバナンスと投資家の信頼である。</p><h3>これまでの流れと見通し</h3><p>OJKは2026年2月にIDXなどと共同で、資本市場の健全性を高める改革の加速を発表した。この共同発表の題名は、MSCIの指摘への対応を掲げている。OJKは10月21日の発表でも、浮動株の最低比率を段階的に15%へ引き上げる方針や、1%超の株主の開示、HSC銘柄の公表といった措置を挙げている。当媒体は12月5日にも、HSC銘柄の更新やIDXの国内上場に関するOJKの発言を報じた。今回の白書は、これらの個別措置を1冊にまとめ、海外投資家に説明しやすくする位置づけとみられる。</p><p>日系の投資家や運用会社にとっては、インドネシア株の売買ルールや、株主情報の開示、市場の指数上の扱いに関わる論点が整理される可能性がある。ただし、公表日や工程表の期日は明らかになっておらず、数値目標の有無も出典からは分からない。白書の公表と、そこに載る期日の確認が、今後の焦点である。</p>",
+      "dataFigure": "4本柱",
+      "dataLabel": "OJKが白書で整理する資本市場改革の柱の数",
+      "dataSource": "Antara、2026年12月10日",
+      "sources": [
+        {
+          "name": "Antara",
+          "title": "OJK to publish roadmap for Indonesia's capital market reforms",
+          "url": "https://en.antaranews.com/news/449183/ojk-to-publish-roadmap-for-indonesias-capital-market-reforms",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "インドネシア金融サービス庁（OJK）",
+          "title": "OJK Reaffirms Commitment to Capital Market Reform and Strengthening Global Investor Confidence",
+          "url": "https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers/Pages/OJK-Reaffirms-Commitment-to-Capital-Market-Reform-and-Strengthening-Global-Investor-Confidence.aspx",
+          "date": "2026-10-21"
+        },
+        {
+          "name": "インドネシア金融サービス庁（OJK）",
+          "title": "OJK, IDX, and KSEI Accelerate Capital Market Integrity Reforms and Follow up on MSCI Feedback",
+          "url": "https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers/Pages/OJK-IDX-and-KSEI-Accelerate-Capital-Market-Integrity-Reforms-and-Follow-up-on-MSCI-Feedback.aspx",
+          "date": "2026-02-10"
+        }
+      ],
+      "seoTitle": "OJK、資本市場改革の白書を準備",
+      "seoDescription": "インドネシア金融サービス庁（OJK）は資本市場改革の白書を準備中と発表。世銀とADBが支援し、4本柱で成果と今後の計画を整理する。公表日は未定。",
+      "tags": [
+        "OJK",
+        "インドネシア金融サービス庁",
+        "Eddy Manindo Harahap",
+        "IDX",
+        "資本市場改革",
+        "世界銀行",
+        "ADB",
+        "浮動株"
+      ],
+      "publishAt": "2026-12-11T15:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-capital-market-reform-white-paper-four-pillars.png"
+    },
+    {
+      "slug": "vietnam-tourism-2027-targets-28-29-million-visitors-revenue-46-8-billion-dollars",
+      "title": "ベトナム、2027年の訪越客は2,800万〜2,900万人が目標 観光収入は約468億ドル超",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "ベトナム文化・スポーツ・観光省は、2027年の訪越外国人を2,800万〜2,900万人とする目標を示した。観光収入は1,230兆ドン超（約468億ドル、約7.5兆円）を見込む。2026年の1〜11月は約2,160万人で、年間目標は2,500万人である。",
+      "summaryHtml": "<ul><li>文化・スポーツ・観光省は2027年の目標として、訪越外国人2,800万〜2,900万人、国内旅行者1億5,500万人を示した。</li><li>観光収入は1,230兆ドン（約468億ドル、約7.5兆円）超を見込む。文化産業の付加価値は年12%以上の伸びを目指す。</li><li>2026年1〜11月の訪越外国人は約2,160万人で12.6%増。年間目標は2,500万人。</li><li>2030年には訪越外国人4,500万〜5,000万人、観光収入800億〜900億ドル（約12.8兆〜14.4兆円）を掲げる。</li><li>2027年は活動の数より、体験の質と収益性、ブランド価値に軸を移す。夜間観光と国際会議（MICE）を重点商品とする。</li></ul>",
+      "bodyHtml": "<h3>2027年の目標の中身</h3><p>ベトナム通信社（VNA）の報道によると、文化・スポーツ・観光省のグエン・フイ・ズン（Nguyen Huy Dung）次官が2027年の目標を報告した。訪越外国人は2,800万〜2,900万人、国内旅行者は1億5,500万人、観光収入は1,230兆ドン超とされる。出典はこの収入を約468億ドルと換算している。当媒体は1ドル＝160円で約7.5兆円とした。文化産業の付加価値は年12%以上の成長を目標とする。</p><p>2026年の実績との差を見ると、1〜11月の訪越外国人は約2,160万人で、前年同期比12.6%増だった。政府の12月2日の定例会議を伝えたVietnamPlusは約2,155万人とし、端数はわずかに異なるが、水準は同じである。2026年の年間目標2,500万人に対し、2027年の目標下限2,800万人は12%増、上限2,900万人は16%増にあたる（当媒体の試算）。</p><h3>2030年に向けた数字と重点</h3><p>2030年の目標は、訪越外国人が年4,500万〜5,000万人、国内旅行者が約1億6,000万人、観光収入が800億〜900億ドル（約12.8兆〜14.4兆円）である。観光の直接の寄与はGDPの10〜12%、文化産業は7%を目指す。雇用は直接230万人、間接350万人、客室は150万室超、国家観光地域は20か所とされる。</p><p>2027年の方針は、活動や観光地の数から、体験の質、商業性、ブランド価値、安定した収入へ軸を移すことである。重点商品には夜間観光とMICEが挙がり、デジタルではAIとビッグデータの活用が優先される。2026〜2035年の観光振興・宣伝計画や、観光向けのビッグデータ基盤も進める。ファム・ティ・タイン・チャ（Pham Thi Thanh Tra）副首相は、12月7日の文化産業・観光の会議で、観光を主力経済部門と位置づける党政治局の決議26号などの実施を求め、2027年のAPEC首脳会議を観光の弾みにするよう呼びかけた。</p><h3>日系企業にとっての見方</h3><p>目標どおり訪問客が増えれば、航空、ホテル、旅行、小売、決済など日系企業が関わる分野で需要が広がる可能性がある。夜間観光やMICEの重点化は、会議・展示会やイベントを手がける企業にも関係するとみられる。ただし、今回の数字は政府の目標であり、実績を保証するものではない。出典は訪問客の国別内訳や、査証（ビザ）政策の変更を示していないため、日本からの訪問客への影響は読み取れない。今後は、年末の2026年実績と、2027年の予算・計画の具体策が注目される。</p>",
+      "dataFigure": "468億ドル超",
+      "dataLabel": "2027年の観光収入の目標（1,230兆ドン超）",
+      "dataSource": "ベトナム通信社（VNA）、2026年12月10日",
+      "sources": [
+        {
+          "name": "VnExpress International（VNA配信）",
+          "title": "Vietnam eyes 29 million international visitors next year",
+          "url": "https://e.vnexpress.net/news/travel/vietnam-eyes-29-million-international-visitors-next-year-5154557.html",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Cabinet meeting pushes December sprint, with double-digit growth in sight for 2027",
+          "url": "https://en.vietnamplus.vn/cabinet-meeting-pushes-december-sprint-with-double-digit-growth-in-sight-for-2027-post356428.vnp",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "ベトナム、2027年の訪越客2,900万人目標",
+      "seoDescription": "ベトナム文化・スポーツ・観光省は2027年の訪越外国人を2,800万〜2,900万人、観光収入を1,230兆ドン超とする目標を提示。2026年1〜11月は約2,160万人。",
+      "tags": [
+        "ベトナム文化・スポーツ・観光省",
+        "Nguyen Huy Dung",
+        "Pham Thi Thanh Tra",
+        "訪越外国人",
+        "MICE",
+        "夜間観光",
+        "APEC 2027"
+      ],
+      "publishAt": "2026-12-11T15:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-tourism-2027-targets-28-29-million-visitors-revenue-46-8-billion-dollars.png"
+    },
     {
       "slug": "malaysia-tnb-jati-tinggi-rm69-49-million-contract-terminated-privasia-claim",
       "title": "TNB発注先2社が開示 Jati Tinggi JVは送電工事を解除、Privasiaは裁定請求",

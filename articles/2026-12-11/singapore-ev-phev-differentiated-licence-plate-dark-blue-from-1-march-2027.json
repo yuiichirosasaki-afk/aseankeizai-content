@@ -1,0 +1,47 @@
+{
+  "slug": "singapore-ev-phev-differentiated-licence-plate-dark-blue-from-1-march-2027",
+  "title": "シンガポール、EV・PHEVに紺地のナンバー 2027年3月1日登録分から、既存車は1年で交換",
+  "country": "シンガポール",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "シンガポールの陸運庁（LTA）と民間防衛隊（SCDF）は12月10日、EVとプラグインハイブリッド車（PHEV）の専用ナンバーの最終デザインを発表した。紺地に白文字で、2027年3月1日以降の登録車に義務づける。既存車は2028年2月29日までに交換する。",
+  "summaryHtml": "<ul><li>LTAとSCDFは12月10日、EVとPHEVの専用ナンバーを紺地に白文字とする最終デザインを発表した。</li><li>2027年3月1日以降に登録するEV・PHEVは、販売店が納車前に専用ナンバーかEV識別ステッカーを付ける。</li><li>2027年3月1日より前に登録した車は、2028年2月29日までに交換する。公共サービス車両の所有者には、政府が一度限り80シンガポールドル（約1万円）を支払う。</li><li>2028年3月1日から、路上の取り締まりや定期検査で確認する。違反は最大1,000シンガポールドル（約12.5万円）の罰金か最長3か月の禁錮、または両方。</li><li>目的は、事故や火災のとき、救急隊や市民がEVを素早く見分けられるようにすることである。</li></ul>",
+  "bodyHtml": "<h3>発表の内容</h3><p>LTAとSCDFは12月10日の共同発表で、EVとPHEVに付ける専用ナンバーのデザインを確定したと明らかにした。登録文字は白、地は濃い青（紺）である。関係者との複数回の協議と、オーナーを対象とした意見調査を経て決めた。発表は、EVやPHEVは事故や火災のとき電池による固有の危険があるため、救急隊や市民が素早く識別し、安全な距離を保てるようにするという理由を挙げている。電動バイクには、現時点では専用ナンバーを付けない。通貨は1シンガポールドル＝約125円で換算した。</p><h3>切り替えの期限と罰則</h3><p>2027年3月1日以降に登録するEVとPHEVは、専用ナンバーの装着が必要になる。販売店は納車の前に、専用ナンバーか、該当する場合はEV識別ステッカーを付ける。2027年3月1日より前に登録した車の所有者は、2028年2月29日までの1年間に交換する。この間にナンバー番号を変えた場合は、新しい番号を専用ナンバーに表示し、変更から3暦日以内か2028年2月29日のどちらか早い日までに装着する。2028年3月1日からは、路上での取り締まりや定期検査で実物を確認する。違反した場合、初犯で最大1,000シンガポールドルの罰金か最長3か月の禁錮、または両方が科され得る。</p><p>費用について、一般の所有者の交換費用は発表に示されていない。公共サービス車両（バス、タクシー、配車サービス車など）のEV・PHEVで2027年3月1日より前に登録した車の所有者には、政府が一度限り80シンガポールドルを支払う。LTAは、看板業者の一覧を公式サイトのOneMotoringに載せる予定で、所有者は任意の業者も選べる。</p><h3>決定までの経緯と見方</h3><p>LTAとSCDFは2026年3月に、緑色の3案について販売店、看板業者、一般のドライバーから意見を聞いた。9月24日には、所有者向けの意見調査（9月25日〜10月9日）を始め、緑の原案1つと青系の新案2つの計3案から選ぶ形にした。今回の最終案は青系である。当時の調査の結果や得票数は、今回の発表では確認できていない。</p><p>日系の自動車メーカーや販売会社にとっては、納車前の装着手順や、既存のEV・PHEV顧客への案内が実務上の課題になるとみられる。PHEVも対象に含まれる点は、取り扱い車種の多い販売会社に関わる。一方、出典は国内のEV・PHEVの登録台数を示しておらず、交換の対象台数は分からない。今後は、LTAが公表する業者一覧と、交換費用の実勢が注目される。</p>",
+  "dataFigure": "2027年3月1日",
+  "dataLabel": "EV・PHEVの専用ナンバーが新車で義務化される日",
+  "dataSource": "シンガポール陸運庁（LTA）、2026年12月10日",
+  "sources": [
+    {
+      "name": "シンガポール陸運庁（LTA）・民間防衛隊（SCDF）",
+      "title": "Finalised Design for Differentiated Licence Plate for Electric Vehicles",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/finalised-design-differentiated-licence-plate-ev.html",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "シンガポール陸運庁（LTA）・民間防衛隊（SCDF）",
+      "title": "Launch of Online Poll on Differentiated Licence Plates for Electric Vehicles",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/9/news-releases/online-poll-differentiated-licence-plates-evs.html",
+      "date": "2026-09-24"
+    },
+    {
+      "name": "シンガポール運輸省（MOT）",
+      "title": "Update on stakeholder engagement, design finalisation and implementation timeline for EV and PHEV differentiated licence plates",
+      "url": "https://www.mot.gov.sg/news-resources/newsroom/update-on-stakeholder-engagement--design-finalisation-and-implementation-timeline-for-electric-and-plug-in-hybrid-vehicle-differentiated-licence-plates/",
+      "date": "2026-09-10"
+    }
+  ],
+  "seoTitle": "シンガポール、EV専用ナンバーは紺地",
+  "seoDescription": "LTAとSCDFはEV・PHEVの専用ナンバーを紺地に白文字と決定。2027年3月1日以降の登録車に義務化し、既存車は2028年2月29日までに交換する。",
+  "tags": [
+    "LTA",
+    "SCDF",
+    "EV",
+    "PHEV",
+    "専用ナンバー",
+    "OneMotoring",
+    "シンガポール陸運庁"
+  ],
+  "publishAt": "2026-12-11T15:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-ev-phev-differentiated-licence-plate-dark-blue-from-1-march-2027.png"
+}
