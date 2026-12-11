@@ -1,0 +1,48 @@
+{
+  "slug": "singapore-edb-oct-dec-2026-highlights-micron-airwallex-anthropic",
+  "title": "シンガポールEDB、10〜12月の企業ニュースを公表 マイクロンやAirwallexが拡張",
+  "country": "シンガポール",
+  "category": "企業・産業",
+  "articleType": "analysis",
+  "lead": "シンガポール経済開発庁（EDB）は日本語サイトで、2026年10〜12月の主な企業ニュースを公表した。マイクロンの約70億米ドルの先端パッケージング施設やAirwallexの20億Sドル超の投資など、半導体、AI、金融の拡張が並ぶ。",
+  "summaryHtml": "<ul><li>EDBは12月7日付（12月8日更新）の日本語ページで、10〜12月の企業ニュースを整理した。個別項目の日付は記載がない。</li><li>マイクロンは、HBM向け先端パッケージング施設に初の製造装置を搬入した。予定総投資額は約70億米ドル（約1兆1,200億円）で、NAND拠点とあわせ約3,000人の新規雇用を見込む。</li><li>Airwallexは今後5年間で20億Sドル超（約2,478億円、EDB換算）を投資し、従業員を約750人から1,000人超に増やす。</li><li>アンソロピックはアジア太平洋で5拠点目となるオフィスを開き、政府と覚書を結んだ。ミストラルAIはアジア太平洋本部を置く。</li><li>エネルギー貿易産業省は2026年の成長率見通しを約6%に引き上げた。</li></ul>",
+  "bodyHtml": "<h3>半導体と製造業の拡張</h3><p>EDBが日本語サイトに掲載した10〜12月のハイライトによると、米マイクロン（Micron）は、高帯域メモリー（HBM）向けの先端パッケージング施設に初の製造装置を搬入した。施設は2025年1月に着工しており、予定総投資額は約70億米ドル（EDBの換算で約1兆1,200億円）である。2028年後半に生産を始める予定のNAND拠点とあわせ、2施設で約3,000人の新規雇用を見込む。米KLAは、Building 22Bの第2期を開所した。操業区域は約19,500平方メートルで、約1,000人の新規雇用を計画し、国内の従業員は2,200人超（うち9割が現地採用）となる。日本の中外製薬は、シンガポールで「Chugai Pharmabody Research」の新研究施設を開いた。</p><h3>AI・金融の拠点づくり</h3><p>AI分野では、グーグルが国家AIパートナーシップのもとで、シンガポール国立大学（NUS）、南洋理工大学（NTU）と連携する新しい研究拠点を設けた。アンソロピック（Anthropic）は、アジア太平洋で5拠点目となるシンガポールのオフィスを開き、政府との覚書を結んだ。政府技術庁（GovTech）では1,500人超の技術者が同社のコーディング支援ツールを使っているという。仏ミストラルAIはアジア太平洋本部を置き、国防科学機構（DSO）などとモデルの調整で連携する。金融では、マスターカードがアジア太平洋40市場超を担当する拠点を開いた。豪州発のAirwallexは、今後5年間でシンガポールに20億Sドル超（約2,478億円）を投じ、2026年上期の収益と取引総額はいずれも前年同期比90%増だった。</p><h3>背景にある成長率の上方修正</h3><p>エネルギー貿易産業省（METI）は11月24日、2026年のGDP成長率見通しを従来の4.5〜5.5%から約6%に引き上げ、2027年は2.5〜4.5%とした。BritChamによると、7〜9月期は前年同期比6.1%増で、製造業が8.5%増、卸売業が14.5%増だった。引き上げの主因は、AI関連の生産・輸出とデータセンター建設である。MoneySmartによれば、企業庁は7〜9月期の非石油国内輸出が45.8%増で、2026年通年の見通しを30〜32%増に上げた。</p><p>日系企業にとっては、半導体や素材、金融・ITの拠点がシンガポールに集まる流れは、取引や人材確保の機会であると同時に、オフィスや人件費の競合が強まる要因でもある。ASEANのデジタル経済枠組み協定（DEFA）は実質合意に達し、2026年中の最終妥結と署名がめざされている。ただし、EDBのページの各項目は日付が不明で、投資額や雇用数は計画値である点には注意が必要だ。</p>",
+  "dataFigure": "約70億ドル",
+  "dataLabel": "マイクロンのシンガポールHBM先端パッケージング施設の予定総投資額（米ドル）",
+  "dataSource": "シンガポール経済開発庁（EDB）、2026年12月7日",
+  "sources": [
+    {
+      "name": "シンガポール経済開発庁（EDB）",
+      "title": "10〜12月のニュースハイライト",
+      "url": "https://www.edb.gov.sg/ja/newsroom/news-library/business-news-highlights-oct-dec-2026.html",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "BritCham Singapore",
+      "title": "Singapore hikes 2026 GDP growth forecast to around 6%, sees 2.5% to 4.5% growth in 2027",
+      "url": "https://www.britcham.org.sg/news/singapore-hikes-2026-gdp-growth-forecast-around-6-sees-25-45-growth-2027",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "MoneySmart",
+      "title": "What's Happening This Week? Top Finance News in Singapore (Issue #98)",
+      "url": "https://blog.moneysmart.sg/trends/finance-news-singapore-issue-98/",
+      "date": "2026-11-26"
+    }
+  ],
+  "seoTitle": "EDB、10〜12月の企業ニュースを公表",
+  "seoDescription": "シンガポールEDBが10〜12月の企業ニュースを公表。マイクロンの約70億米ドルの施設、Airwallexの20億Sドル超の投資、AI拠点の開設が並ぶ。",
+  "tags": [
+    "EDB",
+    "マイクロン",
+    "Airwallex",
+    "アンソロピック",
+    "ミストラルAI",
+    "KLA",
+    "シンガポール投資",
+    "半導体"
+  ],
+  "publishAt": "2026-12-12T11:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-edb-oct-dec-2026-highlights-micron-airwallex-anthropic.png"
+}
