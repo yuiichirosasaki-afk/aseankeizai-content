@@ -1,0 +1,42 @@
+{
+  "slug": "singapore-sea-ai-data-centre-jurong-island-s1-2-billion-edb-mou",
+  "title": "シー、シンガポールにAIデータセンター 10年で12億Sドル超、EDBと覚書を締結",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "lead": "Shopeeなどを運営するシー（Sea Limited）は12月10日、シンガポール経済開発庁（EDB）と覚書を結び、同国初のAI向けデータセンターを設計・開発すると発表した。投資は今後10年で12億Sドル超（約1,460億円）で、稼働は2029年までの見通しである。",
+  "summaryHtml": "<ul><li>シーは12月10日、EDBと覚書（memorandum of intent）を結び、シンガポールでAI向けデータセンターを設計・開発すると発表した（CNA）。</li><li>投資額は今後10年で12億Sドル超（約1,460億円。The Tech Capitalは約9.26億ドルと換算）。</li><li>The Tech Capitalによると、場所はジュロン島に整備予定のデータセンターパークで、容量は40MW。シーが自社で設計・開発する初のデータセンターという。</li><li>CNAによると、稼働は2029年までの見通しで、エンジニアや技術者など90人超の新規雇用を見込む。</li></ul>",
+  "bodyHtml": "<h3>覚書の中身</h3><p>CNAの記事（12月10日、ニュースサイトのheadtopicsが転載）によると、シーはこの日、EDBと覚書（memorandum of intent）を結んだ。シンガポールで初となるAI向けデータセンターを設計・開発するもので、投資額は今後10年で12億Sドル超（1Sドル＝約122円で約1,460億円）にのぼる。稼働は2029年までに始まる見通しで、エンジニア、専門人材、技術者、プロジェクトマネージャーなど90人超の新規雇用を生むとしている。同社の会長兼CEO、フォレスト・リー（Forrest Li）氏は、このデータセンターが消費者向けAIアプリケーションを支え、消費者や小規模事業者の暮らしに役立つと述べた。</p><p>The Tech Capital（同日付）は、金額を12億Sドル（約9.26億ドル）とし、場所は「ジュロン島データセンターパーク（建設予定）」、容量は40MWと伝えた。シーが自社で設計・開発する初のデータセンターという位置づけである。ただし同誌の記事は後半が有料で、全文は確認できていない。容量と場所はこの1誌の報道に基づき、2029年の稼働時期と雇用数はCNAの報道に基づく。両者の表現は異なるが、金額（12億Sドル）と「初」の拠点である点は一致している。</p><h3>シーの事業と背景</h3><p>CNAによると、シーはGarena、Shopee、Moneeを展開し、各市場の40を超えるデータセンターで事業を支えている。今回の拠点は、AIを使った自社サービスの処理を担う計算基盤を、自前で設計して持つ動きと位置づけられる。ただ、既存の40超の拠点との役割分担や、搭載する半導体の調達先、電力の調達方法は、確認できた範囲の報道には書かれていない。</p><h3>日系企業への影響と注目点</h3><p>政府機関のEDBが覚書の相手となった点は目を引くが、立地や電力の確保でどのような支援があるのかは、確認できた報道には書かれていない。データセンターの建設・電気設備・冷却・保守に関わる日系企業にとっては、今後の発注や入札の動きが注目される。覚書は最終的な契約ではなく、規制当局の許認可や着工時期は今後の確認事項である。</p>",
+  "dataFigure": "12億Sドル超",
+  "dataLabel": "シーがシンガポールのAIデータセンターに今後10年で投じる額",
+  "dataSource": "CNA（headtopics転載）、The Tech Capital、2026年12月10日",
+  "sources": [
+    {
+      "name": "CNA（headtopics転載）",
+      "title": "Sea to Invest S$1.2 Billion in AI Data Centre in Singapore",
+      "url": "https://sg.headtopics.com/news/sea-to-invest-s-1-2-billion-in-ai-data-centre-in-singapore-90622455",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "The Tech Capital",
+      "title": "Shopee's parent Sea plans $926 million Singapore AI data centre",
+      "url": "https://thetechcapital.com/shopees-parent-sea-plans-926-million-singapore-ai-data-centre/",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "シー、星にAIデータセンター 12億Sドル超",
+  "seoDescription": "シー（Sea）はEDBと覚書を結び、シンガポール初のAIデータセンターに今後10年で12億Sドル超を投じる。稼働は2029年までの見通し。",
+  "tags": [
+    "シー",
+    "Sea Limited",
+    "Shopee",
+    "Garena",
+    "EDB",
+    "ジュロン島",
+    "データセンター",
+    "AI"
+  ],
+  "publishAt": "2026-12-11T17:40:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sea-ai-data-centre-jurong-island-s1-2-billion-edb-mou.png"
+}

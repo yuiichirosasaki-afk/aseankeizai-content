@@ -1,0 +1,71 @@
+{
+  "slug": "thailand-fta-exports-jan-sep-2026-us70-5-billion-utilisation-80-35-percent",
+  "title": "タイの1〜9月FTA特恵輸出は705億ドル、3.8%増 利用率は80.35%に低下",
+  "country": "タイ",
+  "category": "貿易・物流",
+  "lead": "タイ商務省外国貿易局のアラダー局長は12月9日、2026年1〜9月に自由貿易協定（FTA）の特恵関税を使った輸出が前年同期比3.79%増の705億1,000万ドル（約11.3兆円）だったと発表した。利用率は80.35%で、前年同期から1.19ポイント下がった。",
+  "summaryHtml": "<ul><li>1〜9月のFTA特恵関税を使った輸出は、705億1,000万ドル（約11.3兆円、2.39兆バーツ）で前年同期比3.79%増（The Nation）。</li><li>対象輸出に占める利用率は80.35%で、前年同期の81.54%から1.19ポイント低下した。</li><li>ASEAN域内（ATIGA）と中国との協定（ACFTA）の合計は447億6,000万ドルで、特恵輸出の63.48%を占める。</li><li>日タイ経済連携協定（JTEPA）は58億3,221万ドル（約9,330億円）で利用率は84.86%。</li><li>2027年1月1日に、タイ・ブータンFTAと欧州自由貿易連合（EFTA）とのFTAが発効する。</li></ul>",
+  "bodyHtml": "<h3>協定別の利用状況</h3><p>The Nation（12月9日付）によると、商務省外国貿易局（DFT）のアラダー・フアントン（Arada Fuangtong）局長は、1〜9月にFTAの特恵関税を適用して輸出された額が705億1,000万ドル（1ドル＝約160円で約11.3兆円、2.39兆バーツ）だったと明らかにした。前年同期比は3.79%増である。特恵を使える輸出（対象輸出）の金額に占める利用率は80.35%で、前年同期の81.54%から1.19ポイント下がった。協定別の上位5つは、ASEAN物品貿易協定（ATIGA）が238億72万ドル（利用率66.89%）、ASEAN・中国FTA（ACFTA）が209億5,730万ドル（94.81%）、ASEAN・インドFTA（AIFTA）が78億8,314万ドル（76.50%）、JTEPAが58億3,221万ドル（84.86%）、タイ・オーストラリアFTA（TAFTA）が47億322万ドル（59.52%）だった。</p><h3>前年同期との比較</h3><p>The Nationが2025年12月22日に伝えた前年同期の数字（1〜9月の679億3,101万ドル）と比べると、ACFTAは196億5,311万ドルから約6.6%増え、JTEPAは51億7,176万ドルから約12.8%、TAFTAは41億2,565万ドルから約14.0%増えた。一方、ATIGAは240億186万ドルからわずかに（約0.8%）減った。利用率はATIGAが69.68%から66.89%へ、ACFTAが96.68%から94.81%へ下がり、JTEPAは83.57%から84.86%へ、AIFTAは73.77%から76.50%へ、TAFTAは55.99%から59.52%へ上がった。全体の利用率が下がった背景は、出典が説明していない。ATIGAとACFTAの利用率の低下が、全体の押し下げに影響した可能性がある。</p><h3>品目と今後</h3><p>特恵関税を使った輸出の上位品目は、生鮮ドリアン、貨物輸送用の自動車、合成ゴムと天然ゴムの混合物、貴金属の宝飾品、銅くずの順だった。局長は、2027年1月1日にタイ・ブータンFTAと、スイス、ノルウェー、アイスランド、リヒテンシュタインからなる欧州自由貿易連合（EFTA）とのFTAが発効すると述べ、中小企業が原産地規則を理解できるよう支援している。タイで生産・輸出する日系企業にとっては、日タイ協定とASEAN域内協定のどちらを使うかが、関税負担だけでなく書類対応にも関わる。</p>",
+  "dataFigure": "705億ドル",
+  "dataLabel": "2026年1〜9月にFTA特恵関税を使ったタイの輸出額（前年同期比3.79%増）",
+  "dataSource": "The Nation、タイ商務省外国貿易局、2026年12月9日",
+  "chart": {
+    "bars": [
+      {
+        "label": "ACFTA",
+        "value": 94.81,
+        "display": "94.81%"
+      },
+      {
+        "label": "JTEPA",
+        "value": 84.86,
+        "display": "84.86%"
+      },
+      {
+        "label": "AIFTA",
+        "value": 76.5,
+        "display": "76.50%"
+      },
+      {
+        "label": "ATIGA",
+        "value": 66.89,
+        "display": "66.89%"
+      },
+      {
+        "label": "TAFTA",
+        "value": 59.52,
+        "display": "59.52%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Nation",
+      "title": "Thai exports under FTAs hit US$70.5bn in first nine months",
+      "url": "https://www.nationthailand.com/business/trade/40074439",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "The Nation",
+      "title": "Thai FTA export use tops US$67.9bn in 9 months, led by ASEAN and China deals",
+      "url": "https://www.nationthailand.com/news/general/40060144",
+      "date": "2025-12-22"
+    }
+  ],
+  "seoTitle": "タイのFTA特恵輸出705億ドル 利用率は低下",
+  "seoDescription": "タイの2026年1〜9月のFTA特恵輸出は705億ドルで3.79%増。利用率は80.35%と1.19ポイント低下。日タイEPAは84.86%。2027年にEFTAなどが発効。",
+  "tags": [
+    "タイ",
+    "FTA",
+    "JTEPA",
+    "ACFTA",
+    "ATIGA",
+    "外国貿易局",
+    "EFTA",
+    "原産地規則"
+  ],
+  "publishAt": "2026-12-11T18:10:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-fta-exports-jan-sep-2026-us70-5-billion-utilisation-80-35-percent.png"
+}

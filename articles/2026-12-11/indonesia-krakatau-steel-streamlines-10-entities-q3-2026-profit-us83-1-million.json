@@ -1,0 +1,62 @@
+{
+  "slug": "indonesia-krakatau-steel-streamlines-10-entities-q3-2026-profit-us83-1-million",
+  "title": "クラカタウ・スチール、傘下10社を整理 1〜9月の純利益8,310万ドル、債務減額益が寄与",
+  "country": "インドネシア",
+  "category": "企業・産業",
+  "lead": "インドネシア国営のクラカタウ・スチール（PT Krakatau Steel）は12月10日、2026年中に子会社・関連会社10社を整理していると明らかにした。1〜9月の売上高は前年同期比30%増の9億1,980万ドル（約1,470億円）で、純利益は同246%増の8,310万ドルである。",
+  "summaryHtml": "<ul><li>ウィルゴ・ザイナル（Willgo Zainar）社長は12月10日、2026年中に子会社・孫会社・関連会社の計10社を整理していると述べた（Bisnis.com）。</li><li>1〜9月の連結売上高は9億1,980万ドル（約1,470億円）で、前年同期の7億610万ドルから30%増。販売量は87万7,700トンで18%増。</li><li>同期間の純利益は8,310万ドル（約133億円）で、前年同期の2,404万ドルから246%増。1億2,800万ドル（約205億円）の債務減額益が営業外で寄与した。</li><li>同社は鉄鋼、産業インフラ、エネルギー、工業団地の分野で、国内外の戦略パートナーを探している。</li></ul>",
+  "bodyHtml": "<h3>整理の中身と狙い</h3><p>Bisnis.com（12月10日付）によると、ウィルゴ・ザイナル社長は同日の業績説明で、子会社、孫会社、関連会社の計10社を2026年中の整理の対象にしていると述べた。国営企業の再編の流れに沿い、ダナンタラ（Danantara Indonesia）と国営企業庁（BP BUMN）の方針に従ったものという。同社長は、各社の戦略的な役割を明確にし、より健全で競争力のある事業の組み合わせをつくることが目的だと説明した。あわせて、上流・下流の鉄鋼、付加価値の高い鋼材、産業インフラ、エネルギー、工業団地の各分野で、国内外の戦略パートナーを探しているとした。提携は資金面だけでなく、技術移転、市場へのアクセス、能力の強化も狙うという。どの10社を対象とするかは、確認できた記事には書かれていない。</p><h3>1〜9月の業績</h3><p>同記事によると、1〜9月の連結売上高は9億1,980万ドル（1ドル＝約160円で約1,470億円）で、前年同期（7億610万ドル）から30%増えた。鋼材の販売量は87万7,700トンと、前年同期の74万3,800トンから18%増えた。期間利益（純利益）は8,310万ドル（約133億円）で、前年同期の2,404万ドルから246%増えた。ただし、この利益には1億2,800万ドル（約205億円）の債務の減額益が含まれ、同紙はこれを営業外の要因としている。Kontanの報道（11月28日付）では、純利益は1〜3月が460万ドル、1〜6月が630万ドルで、7〜9月に利益が大きく積み上がった計算になる。減額益をどの期に計上したかは、確認できた記事には書かれていない。このため、本業の改善と債務整理の効果は分けて見る必要がある。Kontanは、ダナンタラが運転資金を支えたことで、原料の供給と設備の稼働率が改善したと伝えている。</p><h3>出典間の数字の違い</h3><p>増益率は出典で異なる。BisnisとKontanは純利益8,310万ドル（246%増）とするが、Databoks（12月1日付）は親会社の所有者に帰属する利益を8,125万ドルとし、前年同期の2,218万ドルから266.37%増としている。算定の対象が異なるとみられるが、出典はこの違いを説明していない。本稿は前者の数字を使う。</p><h3>見通し</h3><p>鉄鋼の輸入や現地調達に関わる日系企業にとっては、整理後の事業構成と、どの分野で外部の資本・技術を受け入れるかが注目される。提携先や売却先は公表されておらず、実際の整理の進み方は今後の発表を待つ必要がある。</p>",
+  "dataFigure": "10社",
+  "dataLabel": "2026年中に整理するクラカタウ・スチールの子会社・関連会社",
+  "dataSource": "Bisnis.com、2026年12月10日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年1〜9",
+        "value": 706.1,
+        "display": "7.06億ドル"
+      },
+      {
+        "label": "26年1〜9",
+        "value": 919.8,
+        "display": "9.20億ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Bisnis.com",
+      "title": "Krakatau Steel (KRAS) Rampingkan 10 Entitas Bisnis Sepanjang 2026",
+      "url": "https://market.bisnis.com/read/20261210/192/2028559/krakatau-steel-kras-rampingkan-10-entitas-bisnis-sepanjang-2026",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Kontan",
+      "title": "Krakatau Steel (KRAS) Cetak Laba Bersih US$ 83,1 Juta per Kuartal III-2026",
+      "url": "https://investasi.kontan.co.id/news/krakatau-steel-kras-cetak-laba-bersih-us-831-juta-per-kuartal-iii-2026",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Databoks Katadata",
+      "title": "Krakatau Steel (KRAS) Profit Soars 266% in Q3 2026, Highest in the Last 5 Years",
+      "url": "https://databoks.katadata.co.id/en/market/statistics/6b0cecdf0ce70/krakatau-steel-kras-profit-soars-266-in-q3-2026-highest-in-the-last-5-years",
+      "date": "2026-12-01"
+    }
+  ],
+  "seoTitle": "クラカタウ・スチール、傘下10社を整理",
+  "seoDescription": "インドネシア国営鉄鋼のクラカタウ・スチールは2026年中に10社を整理。1〜9月の売上高は30%増の9億1,980万ドル、純利益は8,310万ドル。",
+  "tags": [
+    "クラカタウ・スチール",
+    "Krakatau Steel",
+    "Willgo Zainar",
+    "Danantara",
+    "BP BUMN",
+    "国営企業再編",
+    "鉄鋼",
+    "KRAS"
+  ],
+  "publishAt": "2026-12-11T18:00:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-krakatau-steel-streamlines-10-entities-q3-2026-profit-us83-1-million.png"
+}

@@ -1,7 +1,284 @@
 {
-  "generatedAt": "2026-12-11T14:25:13+09:00",
+  "generatedAt": "2026-12-11T16:28:54+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-industry-minister-import-duty-govt-share-soybean-raw-materials",
+      "title": "インドネシア産業相、輸入原料の関税を政府が一部負担する案 大豆高で浮上、規模は未定",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "lead": "インドネシアのムハンマド・サルムジ産業相は、輸入原料にかかる関税の一部を政府が負担する案を財務省に正式に提案する考えを示した。ルピア安で大豆価格が上がった豆腐・テンペ業界の訴えが発端だが、10日時点で提案も負担額も未定である。",
+      "summaryHtml": "<ul><li>サルムジ産業相は6〜7日、輸入原料の関税の一部を政府が負担する案を、近く正式に提案する意向を示した（Kontan、industry.co.id）。</li><li>発端は、ドル高ルピア安による大豆価格の上昇。豆腐・テンペの業者団体が操業停止を予定していた（Kontan、RMOL）。</li><li>10日には、対象を国内で生産していない、または生産が非常に限られる原料とし、業界と協議した後に財務省へ諮ると説明した（JournalArta）。</li><li>10日時点で正式な提出はなく、負担額の試算もない。関税率も明らかにされていない。</li><li>ルピアは10日16時32分時点で1ドル＝1万8,365ルピア（JournalArta）。</li></ul>",
+      "bodyHtml": "<h3>提案の経緯</h3><p>Kontan（12月7日付）によると、サルムジ産業相は6日、記者団に対し、輸入原料の関税、とくにテンペ向けの大豆について、正式に提案する考えを示した。industry.co.idは同じ発言を7日付で伝えており、出典によって発言日は6日と7日に分かれる。RMOL（8日付）は、産業相が中部ジョグジャカルタで、関税の一部を政府が負担する形を挙げ、購入者には所得の高くない層が多いと述べたと伝えた。いずれの報道でも、関税の引き下げ幅や政府の負担率は示されていない。産業相は、ドルが原料に与える影響を担当部局と近く協議するとも述べた。</p><h3>背景：ルピア安と業界の反応</h3><p>Kontanによると、大豆価格の上昇を受けて、ジャカルタ特別州と西ジャワ州の豆腐・テンペの業者は、12月8〜10日の3日間、生産を止める予定だった。RMOLは、ジャカルタの業者団体の停止予定日を14〜16日、西ジャワ州を8〜10日と伝えており、停止日程は出典で食い違う。ルピアは、JournalArta（10日付）によると、10日16時32分時点で1ドル＝1万8,365ルピア（1ルピア＝約0.0087円で、1ドル約160円）だった。経営者団体アピンド（Apindo）のシンタ・カムダニ（Shinta Kamdani）会長は、原材料が製造コストの平均80%を占め、輸入の原料・補助材料が産業の必要量の70%に達すると述べている。この数字は同会長の発言であり、独自には確認できていない。</p><h3>対象の絞り込みと今後</h3><p>JournalArtaによると、サルムジ産業相は10日、この制度の対象を、国内でまだ生産されていない、または生産が非常に限られている原料と説明した。産業界と協議したうえで財務省に諮る段取りだが、10日時点で正式な提出はなく、補助の規模も試算していない。大豆以外のどの原料が対象になるかは、確認できた記事には書かれていない。インドネシアで食品や素材を製造する日系企業は、輸入原料の関税負担が変わる可能性があるため、対象品目と実施時期の詳細を見極める必要がある。制度化には財務省の判断が必要で、財政負担をどう扱うかも焦点になるとみられる。</p>",
+      "dataFigure": "18,365ルピア",
+      "dataLabel": "10日16時32分時点のルピア相場（1ドル当たり）",
+      "dataSource": "JournalArta、2026年12月10日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Harga Kedelai Mencekik, Kemenperin Kaji Bea Masuk Impor Ditanggung Pemerintah",
+          "url": "https://industri.kontan.co.id/news/harga-kedelai-mencekik-kemenperin-kaji-bea-masuk-impor-ditanggung-pemerintah",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "industry.co.id",
+          "title": "Menperin Usul Bea Masuk Kedelai Ditanggung Pemerintah",
+          "url": "https://www.industry.co.id/read/160433/menperin-usul-bea-masuk-kedelai-ditanggung-pemerintah",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "RMOL",
+          "title": "Industri Tahu Tempe Tercekik, Kemenperin Usul Bea Impor Kedelai Ditanggung Pemerintah",
+          "url": "https://rmol.id/read/2026/12/08/731066/industri-tahu-tempe-tercekik-kemenperin-usul-bea-impor-kedelai-ditanggung-pemerintah",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "JournalArta",
+          "title": "Rupiah menguat tipis ke Rp18.365 saat Menperin kaji subsidi bea masuk",
+          "url": "https://journalarta.com/news/2026/12/10/rupiah-menguat-tipis-ke-rp18-365-saat-menperin-kaji-subsidi-bea-masuk/",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "産業相、輸入原料の関税を政府負担する案",
+      "seoDescription": "インドネシアのサルムジ産業相は、ルピア安で高騰する大豆など輸入原料の関税の一部を政府が負担する案を提案する意向。10日時点で規模は未定。",
+      "tags": [
+        "サルムジ産業相",
+        "Muhammad Sarmuji",
+        "大豆",
+        "テンペ",
+        "輸入関税",
+        "アピンド",
+        "ルピア",
+        "インドネシア産業省"
+      ],
+      "publishAt": "2026-12-11T18:20:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-industry-minister-import-duty-govt-share-soybean-raw-materials.png"
+    },
+    {
+      "slug": "thailand-fta-exports-jan-sep-2026-us70-5-billion-utilisation-80-35-percent",
+      "title": "タイの1〜9月FTA特恵輸出は705億ドル、3.8%増 利用率は80.35%に低下",
+      "country": "タイ",
+      "category": "貿易・物流",
+      "lead": "タイ商務省外国貿易局のアラダー局長は12月9日、2026年1〜9月に自由貿易協定（FTA）の特恵関税を使った輸出が前年同期比3.79%増の705億1,000万ドル（約11.3兆円）だったと発表した。利用率は80.35%で、前年同期から1.19ポイント下がった。",
+      "summaryHtml": "<ul><li>1〜9月のFTA特恵関税を使った輸出は、705億1,000万ドル（約11.3兆円、2.39兆バーツ）で前年同期比3.79%増（The Nation）。</li><li>対象輸出に占める利用率は80.35%で、前年同期の81.54%から1.19ポイント低下した。</li><li>ASEAN域内（ATIGA）と中国との協定（ACFTA）の合計は447億6,000万ドルで、特恵輸出の63.48%を占める。</li><li>日タイ経済連携協定（JTEPA）は58億3,221万ドル（約9,330億円）で利用率は84.86%。</li><li>2027年1月1日に、タイ・ブータンFTAと欧州自由貿易連合（EFTA）とのFTAが発効する。</li></ul>",
+      "bodyHtml": "<h3>協定別の利用状況</h3><p>The Nation（12月9日付）によると、商務省外国貿易局（DFT）のアラダー・フアントン（Arada Fuangtong）局長は、1〜9月にFTAの特恵関税を適用して輸出された額が705億1,000万ドル（1ドル＝約160円で約11.3兆円、2.39兆バーツ）だったと明らかにした。前年同期比は3.79%増である。特恵を使える輸出（対象輸出）の金額に占める利用率は80.35%で、前年同期の81.54%から1.19ポイント下がった。協定別の上位5つは、ASEAN物品貿易協定（ATIGA）が238億72万ドル（利用率66.89%）、ASEAN・中国FTA（ACFTA）が209億5,730万ドル（94.81%）、ASEAN・インドFTA（AIFTA）が78億8,314万ドル（76.50%）、JTEPAが58億3,221万ドル（84.86%）、タイ・オーストラリアFTA（TAFTA）が47億322万ドル（59.52%）だった。</p><h3>前年同期との比較</h3><p>The Nationが2025年12月22日に伝えた前年同期の数字（1〜9月の679億3,101万ドル）と比べると、ACFTAは196億5,311万ドルから約6.6%増え、JTEPAは51億7,176万ドルから約12.8%、TAFTAは41億2,565万ドルから約14.0%増えた。一方、ATIGAは240億186万ドルからわずかに（約0.8%）減った。利用率はATIGAが69.68%から66.89%へ、ACFTAが96.68%から94.81%へ下がり、JTEPAは83.57%から84.86%へ、AIFTAは73.77%から76.50%へ、TAFTAは55.99%から59.52%へ上がった。全体の利用率が下がった背景は、出典が説明していない。ATIGAとACFTAの利用率の低下が、全体の押し下げに影響した可能性がある。</p><h3>品目と今後</h3><p>特恵関税を使った輸出の上位品目は、生鮮ドリアン、貨物輸送用の自動車、合成ゴムと天然ゴムの混合物、貴金属の宝飾品、銅くずの順だった。局長は、2027年1月1日にタイ・ブータンFTAと、スイス、ノルウェー、アイスランド、リヒテンシュタインからなる欧州自由貿易連合（EFTA）とのFTAが発効すると述べ、中小企業が原産地規則を理解できるよう支援している。タイで生産・輸出する日系企業にとっては、日タイ協定とASEAN域内協定のどちらを使うかが、関税負担だけでなく書類対応にも関わる。</p>",
+      "dataFigure": "705億ドル",
+      "dataLabel": "2026年1〜9月にFTA特恵関税を使ったタイの輸出額（前年同期比3.79%増）",
+      "dataSource": "The Nation、タイ商務省外国貿易局、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "ACFTA",
+            "value": 94.81,
+            "display": "94.81%"
+          },
+          {
+            "label": "JTEPA",
+            "value": 84.86,
+            "display": "84.86%"
+          },
+          {
+            "label": "AIFTA",
+            "value": 76.5,
+            "display": "76.50%"
+          },
+          {
+            "label": "ATIGA",
+            "value": 66.89,
+            "display": "66.89%"
+          },
+          {
+            "label": "TAFTA",
+            "value": 59.52,
+            "display": "59.52%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thai exports under FTAs hit US$70.5bn in first nine months",
+          "url": "https://www.nationthailand.com/business/trade/40074439",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thai FTA export use tops US$67.9bn in 9 months, led by ASEAN and China deals",
+          "url": "https://www.nationthailand.com/news/general/40060144",
+          "date": "2025-12-22"
+        }
+      ],
+      "seoTitle": "タイのFTA特恵輸出705億ドル 利用率は低下",
+      "seoDescription": "タイの2026年1〜9月のFTA特恵輸出は705億ドルで3.79%増。利用率は80.35%と1.19ポイント低下。日タイEPAは84.86%。2027年にEFTAなどが発効。",
+      "tags": [
+        "タイ",
+        "FTA",
+        "JTEPA",
+        "ACFTA",
+        "ATIGA",
+        "外国貿易局",
+        "EFTA",
+        "原産地規則"
+      ],
+      "publishAt": "2026-12-11T18:10:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-fta-exports-jan-sep-2026-us70-5-billion-utilisation-80-35-percent.png"
+    },
+    {
+      "slug": "indonesia-krakatau-steel-streamlines-10-entities-q3-2026-profit-us83-1-million",
+      "title": "クラカタウ・スチール、傘下10社を整理 1〜9月の純利益8,310万ドル、債務減額益が寄与",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "lead": "インドネシア国営のクラカタウ・スチール（PT Krakatau Steel）は12月10日、2026年中に子会社・関連会社10社を整理していると明らかにした。1〜9月の売上高は前年同期比30%増の9億1,980万ドル（約1,470億円）で、純利益は同246%増の8,310万ドルである。",
+      "summaryHtml": "<ul><li>ウィルゴ・ザイナル（Willgo Zainar）社長は12月10日、2026年中に子会社・孫会社・関連会社の計10社を整理していると述べた（Bisnis.com）。</li><li>1〜9月の連結売上高は9億1,980万ドル（約1,470億円）で、前年同期の7億610万ドルから30%増。販売量は87万7,700トンで18%増。</li><li>同期間の純利益は8,310万ドル（約133億円）で、前年同期の2,404万ドルから246%増。1億2,800万ドル（約205億円）の債務減額益が営業外で寄与した。</li><li>同社は鉄鋼、産業インフラ、エネルギー、工業団地の分野で、国内外の戦略パートナーを探している。</li></ul>",
+      "bodyHtml": "<h3>整理の中身と狙い</h3><p>Bisnis.com（12月10日付）によると、ウィルゴ・ザイナル社長は同日の業績説明で、子会社、孫会社、関連会社の計10社を2026年中の整理の対象にしていると述べた。国営企業の再編の流れに沿い、ダナンタラ（Danantara Indonesia）と国営企業庁（BP BUMN）の方針に従ったものという。同社長は、各社の戦略的な役割を明確にし、より健全で競争力のある事業の組み合わせをつくることが目的だと説明した。あわせて、上流・下流の鉄鋼、付加価値の高い鋼材、産業インフラ、エネルギー、工業団地の各分野で、国内外の戦略パートナーを探しているとした。提携は資金面だけでなく、技術移転、市場へのアクセス、能力の強化も狙うという。どの10社を対象とするかは、確認できた記事には書かれていない。</p><h3>1〜9月の業績</h3><p>同記事によると、1〜9月の連結売上高は9億1,980万ドル（1ドル＝約160円で約1,470億円）で、前年同期（7億610万ドル）から30%増えた。鋼材の販売量は87万7,700トンと、前年同期の74万3,800トンから18%増えた。期間利益（純利益）は8,310万ドル（約133億円）で、前年同期の2,404万ドルから246%増えた。ただし、この利益には1億2,800万ドル（約205億円）の債務の減額益が含まれ、同紙はこれを営業外の要因としている。Kontanの報道（11月28日付）では、純利益は1〜3月が460万ドル、1〜6月が630万ドルで、7〜9月に利益が大きく積み上がった計算になる。減額益をどの期に計上したかは、確認できた記事には書かれていない。このため、本業の改善と債務整理の効果は分けて見る必要がある。Kontanは、ダナンタラが運転資金を支えたことで、原料の供給と設備の稼働率が改善したと伝えている。</p><h3>出典間の数字の違い</h3><p>増益率は出典で異なる。BisnisとKontanは純利益8,310万ドル（246%増）とするが、Databoks（12月1日付）は親会社の所有者に帰属する利益を8,125万ドルとし、前年同期の2,218万ドルから266.37%増としている。算定の対象が異なるとみられるが、出典はこの違いを説明していない。本稿は前者の数字を使う。</p><h3>見通し</h3><p>鉄鋼の輸入や現地調達に関わる日系企業にとっては、整理後の事業構成と、どの分野で外部の資本・技術を受け入れるかが注目される。提携先や売却先は公表されておらず、実際の整理の進み方は今後の発表を待つ必要がある。</p>",
+      "dataFigure": "10社",
+      "dataLabel": "2026年中に整理するクラカタウ・スチールの子会社・関連会社",
+      "dataSource": "Bisnis.com、2026年12月10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年1〜9",
+            "value": 706.1,
+            "display": "7.06億ドル"
+          },
+          {
+            "label": "26年1〜9",
+            "value": 919.8,
+            "display": "9.20億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Krakatau Steel (KRAS) Rampingkan 10 Entitas Bisnis Sepanjang 2026",
+          "url": "https://market.bisnis.com/read/20261210/192/2028559/krakatau-steel-kras-rampingkan-10-entitas-bisnis-sepanjang-2026",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Kontan",
+          "title": "Krakatau Steel (KRAS) Cetak Laba Bersih US$ 83,1 Juta per Kuartal III-2026",
+          "url": "https://investasi.kontan.co.id/news/krakatau-steel-kras-cetak-laba-bersih-us-831-juta-per-kuartal-iii-2026",
+          "date": "2026-11-28"
+        },
+        {
+          "name": "Databoks Katadata",
+          "title": "Krakatau Steel (KRAS) Profit Soars 266% in Q3 2026, Highest in the Last 5 Years",
+          "url": "https://databoks.katadata.co.id/en/market/statistics/6b0cecdf0ce70/krakatau-steel-kras-profit-soars-266-in-q3-2026-highest-in-the-last-5-years",
+          "date": "2026-12-01"
+        }
+      ],
+      "seoTitle": "クラカタウ・スチール、傘下10社を整理",
+      "seoDescription": "インドネシア国営鉄鋼のクラカタウ・スチールは2026年中に10社を整理。1〜9月の売上高は30%増の9億1,980万ドル、純利益は8,310万ドル。",
+      "tags": [
+        "クラカタウ・スチール",
+        "Krakatau Steel",
+        "Willgo Zainar",
+        "Danantara",
+        "BP BUMN",
+        "国営企業再編",
+        "鉄鋼",
+        "KRAS"
+      ],
+      "publishAt": "2026-12-11T18:00:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-krakatau-steel-streamlines-10-entities-q3-2026-profit-us83-1-million.png"
+    },
+    {
+      "slug": "vietnam-acv-sues-bamboo-airways-vnd2-936-trillion-debt-last-flight-nov-6",
+      "title": "ベトナム空港運営ACV、バンブー航空を提訴 債権2.9兆ドン超、運航は11月6日が最後",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "lead": "ベトナム空港総公社（ACV）は、バンブー航空（Bamboo Airways）に2兆9,360億ドン超（約180億円）の債務の支払いを求めて提訴した。現地報道によると、同社は11月6日を最後に運航の記録がなく、ACVは同社への債権をほぼ全額、引当済みとしている。",
+      "summaryHtml": "<ul><li>ACV（Airports Corporation of Vietnam）は、バンブー航空に2兆9,360億ドン超（約1.13億ドル）と遅延利息の支払いを求めて提訴した（Tuoi Tre、CafeF）。</li><li>金額は11月13日までの暫定計算で、利息は11月14日から。金額はACVの請求であり、裁判所の判断ではない。</li><li>ACVの7〜9月期報告では、同社への債権は9月末で2兆7,210億ドン超。ほぼ全額を引当済み。</li><li>国が株式の95.4%を持つACVの国有資本を代表する財務省は、債権回収に注力するよう指示した（Viettimes）。</li><li>バンブー航空の最後の運航記録は11月6日（マカオ発ダナン行き）。12月3日にマイ・ディン・トアン氏が代行CEOに就いた。</li></ul>",
+      "bodyHtml": "<h3>提訴の内容と手続き</h3><p>Tuoi Tre（12月9日付）によると、ACVはバンブー航空に対し、2兆9,360億ドン超（約1.13億ドル、1ドル＝約160円で約180億円）の未払い債務と遅延利息の支払いを求める訴えを起こした。債務額は11月13日時点の暫定計算で、利息は翌14日から計算する。同紙は、ザライ省の第1地区人民裁判所の担当者が訴状の受理を確認したと伝えた。裁判所は12月1日付の通知で、ACVに対し受領後30日以内に、関係当事者や請求の根拠、利息の計算方法を補正・追加するよう求めたという。CafeFはTuoi Treを引いて同趣旨を伝え、Viettimesは、ACVの国有資本を代表する財務省が提訴に先立ち会合を開き、債権回収に注力するようACVに指示したと報じた。2兆9,360億ドンはACV側の主張であり、判決ではない。</p><h3>ACVの債権とバンブー航空の現状</h3><p>ACVの2026年7〜9月期の連結報告によると、バンブー航空向けの債権は9月30日時点で2兆7,210億ドン超（約1.05億ドル、約168億円）で、ほぼ全額を引当済みである。CafeFによると、同社の債権はACVの不良債権（合計3兆8,360億ドン超、約238億円）の約71%を占め、年初から990億ドン超（約6.1億円）増えた。Viettimesは、ACVが財務諸表の注記で回収可能額をゼロと見積もっていると伝えた。運航の面では、飛行追跡データを引いたTuoi Treが、最後の記録はエアバスA321によるマカオ発ダナン行き（11月6日）で、12月8日時点で新たな記録はないと伝えている。CafeFによると、同社は民間航空局（CAAV）が11月25日に公表した冬季の国内線運航計画にも載っていない。この運航状況は、いずれも報道機関による確認で、同社自身の発表ではない。</p><p>CafeFは、ザライ省建設局が11月29日付の報告で、同社が11月16日時点で794人の従業員に46億ドン超（約2.9億円）の賃金を未払いとしていると報じたことも伝えた。同社は12月からキーニョン発マカオ行きのチャーター便を計画し、未払い賃金を2026年中に解消する方針という。12月3日にはマイ・ディン・トアン氏が代行CEOに就き、辞任したチュオン・フオン・タイン氏の後任となった。</p><h3>今後の見通し</h3><p>訴訟は、裁判所が求めた補正の期限（受領後30日）に向けて進むとみられる。国が株式の95.4%を持つACVにとって、債権の回収可能性は財務に直結する。国内線や出張でベトナムの航空輸送に頼る日系企業は、同社の運航再開の有無よりも、他社の路線・座席供給や空港収入への影響を注視することになる。ただし、これらは現時点の報道から言えることの範囲にとどまる。</p>",
+      "dataFigure": "2.936兆ドン",
+      "dataLabel": "ACVがバンブー航空に求める債務額（利息別、約1.13億ドル）",
+      "dataSource": "Tuoi Tre、CafeF、Viettimes、2026年12月9日",
+      "sources": [
+        {
+          "name": "Tuoi Tre News",
+          "title": "Bamboo Airways sued by Vietnam's airport operator ACV over $113mn debt",
+          "url": "https://news.tuoitre.vn/bamboo-airways-sued-by-airport-operator-acv-over-debt-of-over-113mn-103261209221344175.htm",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "CafeF",
+          "title": "Bamboo Airways bị đòi nợ gần 3.000 tỷ đồng",
+          "url": "https://cafef.vn/bamboo-airways-bi-doi-no-so-tien-hon-2721-ty-dong-188261209122557049.chn",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Viettimes",
+          "title": "ACV khởi kiện Bamboo Airways, đòi khoản nợ hàng nghìn tỷ đồng",
+          "url": "https://viettimes.vn/acv-khoi-kien-bamboo-airways-doi-khoan-no-hang-nghin-ty-dong-post209365.html",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "ACV、バンブー航空を提訴 債務2.9兆ドン超",
+      "seoDescription": "ベトナム空港総公社ACVは、バンブー航空に2兆9,360億ドン超の支払いを求め提訴。同社は11月6日を最後に運航記録がなく、債権はほぼ全額を引当済み。",
+      "tags": [
+        "ACV",
+        "バンブー航空",
+        "Bamboo Airways",
+        "ベトナム",
+        "ザライ省",
+        "財務省",
+        "航空",
+        "民間航空局"
+      ],
+      "publishAt": "2026-12-11T17:50:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-acv-sues-bamboo-airways-vnd2-936-trillion-debt-last-flight-nov-6.png"
+    },
+    {
+      "slug": "singapore-sea-ai-data-centre-jurong-island-s1-2-billion-edb-mou",
+      "title": "シー、シンガポールにAIデータセンター 10年で12億Sドル超、EDBと覚書を締結",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "lead": "Shopeeなどを運営するシー（Sea Limited）は12月10日、シンガポール経済開発庁（EDB）と覚書を結び、同国初のAI向けデータセンターを設計・開発すると発表した。投資は今後10年で12億Sドル超（約1,460億円）で、稼働は2029年までの見通しである。",
+      "summaryHtml": "<ul><li>シーは12月10日、EDBと覚書（memorandum of intent）を結び、シンガポールでAI向けデータセンターを設計・開発すると発表した（CNA）。</li><li>投資額は今後10年で12億Sドル超（約1,460億円。The Tech Capitalは約9.26億ドルと換算）。</li><li>The Tech Capitalによると、場所はジュロン島に整備予定のデータセンターパークで、容量は40MW。シーが自社で設計・開発する初のデータセンターという。</li><li>CNAによると、稼働は2029年までの見通しで、エンジニアや技術者など90人超の新規雇用を見込む。</li></ul>",
+      "bodyHtml": "<h3>覚書の中身</h3><p>CNAの記事（12月10日、ニュースサイトのheadtopicsが転載）によると、シーはこの日、EDBと覚書（memorandum of intent）を結んだ。シンガポールで初となるAI向けデータセンターを設計・開発するもので、投資額は今後10年で12億Sドル超（1Sドル＝約122円で約1,460億円）にのぼる。稼働は2029年までに始まる見通しで、エンジニア、専門人材、技術者、プロジェクトマネージャーなど90人超の新規雇用を生むとしている。同社の会長兼CEO、フォレスト・リー（Forrest Li）氏は、このデータセンターが消費者向けAIアプリケーションを支え、消費者や小規模事業者の暮らしに役立つと述べた。</p><p>The Tech Capital（同日付）は、金額を12億Sドル（約9.26億ドル）とし、場所は「ジュロン島データセンターパーク（建設予定）」、容量は40MWと伝えた。シーが自社で設計・開発する初のデータセンターという位置づけである。ただし同誌の記事は後半が有料で、全文は確認できていない。容量と場所はこの1誌の報道に基づき、2029年の稼働時期と雇用数はCNAの報道に基づく。両者の表現は異なるが、金額（12億Sドル）と「初」の拠点である点は一致している。</p><h3>シーの事業と背景</h3><p>CNAによると、シーはGarena、Shopee、Moneeを展開し、各市場の40を超えるデータセンターで事業を支えている。今回の拠点は、AIを使った自社サービスの処理を担う計算基盤を、自前で設計して持つ動きと位置づけられる。ただ、既存の40超の拠点との役割分担や、搭載する半導体の調達先、電力の調達方法は、確認できた範囲の報道には書かれていない。</p><h3>日系企業への影響と注目点</h3><p>政府機関のEDBが覚書の相手となった点は目を引くが、立地や電力の確保でどのような支援があるのかは、確認できた報道には書かれていない。データセンターの建設・電気設備・冷却・保守に関わる日系企業にとっては、今後の発注や入札の動きが注目される。覚書は最終的な契約ではなく、規制当局の許認可や着工時期は今後の確認事項である。</p>",
+      "dataFigure": "12億Sドル超",
+      "dataLabel": "シーがシンガポールのAIデータセンターに今後10年で投じる額",
+      "dataSource": "CNA（headtopics転載）、The Tech Capital、2026年12月10日",
+      "sources": [
+        {
+          "name": "CNA（headtopics転載）",
+          "title": "Sea to Invest S$1.2 Billion in AI Data Centre in Singapore",
+          "url": "https://sg.headtopics.com/news/sea-to-invest-s-1-2-billion-in-ai-data-centre-in-singapore-90622455",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "The Tech Capital",
+          "title": "Shopee's parent Sea plans $926 million Singapore AI data centre",
+          "url": "https://thetechcapital.com/shopees-parent-sea-plans-926-million-singapore-ai-data-centre/",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "シー、星にAIデータセンター 12億Sドル超",
+      "seoDescription": "シー（Sea）はEDBと覚書を結び、シンガポール初のAIデータセンターに今後10年で12億Sドル超を投じる。稼働は2029年までの見通し。",
+      "tags": [
+        "シー",
+        "Sea Limited",
+        "Shopee",
+        "Garena",
+        "EDB",
+        "ジュロン島",
+        "データセンター",
+        "AI"
+      ],
+      "publishAt": "2026-12-11T17:40:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sea-ai-data-centre-jurong-island-s1-2-billion-edb-mou.png"
+    },
     {
       "slug": "thailand-dlt-gps-foreign-commercial-vehicles-from-1-jan-2027-laos-reciprocity",
       "title": "タイ陸運局、外国籍の商用車にGPS装着を義務化 2027年1月1日から、ラオスには相互主義",
