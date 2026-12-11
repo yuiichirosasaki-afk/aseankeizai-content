@@ -1,0 +1,78 @@
+{
+  "slug": "singapore-adb-raises-2026-growth-forecast-6-percent-2027-4-percent",
+  "title": "ADB、シンガポールの2026年成長率を6%に上方修正 2027年は4%、AI需要が支え",
+  "country": "シンガポール",
+  "category": "経済",
+  "lead": "Malay Mailは12月10日、アジア開発銀行（ADB）がシンガポールの2026年の成長率予測を5%から6%に、2027年を3%から4%に引き上げたと伝えた。上半期の力強い成長とAI関連需要が理由である。シンガポール政府自身の見通しも、2026年は約6%に引き上げられている。",
+  "summaryHtml": "<ul><li>Malay Mailによると、ADBはシンガポールの2026年の成長率予測を6%（従来5%）、2027年を4%（従来3%）に上方修正した。</li><li>理由は、上半期の想定を上回る成長とAI関連需要の持続。7〜9月期のGDPは前年同期比6.1%増（4〜6月期は6.4%に上方修正）。</li><li>インフレ率は2026年が2%（9月予測は2.2%）、2027年は1.9%で据え置き。</li><li>懸念は、エネルギーコストの上昇と金融引き締めが投資と消費の重荷になること。2027年はAI関連活動の鈍化で減速する。</li><li>政府の見通し（EDBの10〜12月ハイライト）は、2026年が約6%、2027年が2.5〜4.5%。</li></ul>",
+  "bodyHtml": "<h3>上方修正の中身</h3><p>Malay Mail（12月10日付）によると、ADBは12月版のアジア経済見通しで、シンガポールの2026年の成長率を5%から6%に、2027年を3%から4%に引き上げた。上半期の成長が想定を上回ったこと、AI関連の需要が続いていることが理由である。7〜9月期のGDPは前年同期比6.1%増で、4〜6月期は6.4%に上方修正された。インフレ率は、コアインフレが想定より弱いことから、2026年は9月予測の2.2%から2%に引き下げ、2027年は1.9%で据え置いた。懸念材料は、エネルギーコストの上昇と金融引き締めが投資と消費に重荷になることで、2027年はAI関連の活動が鈍って成長が減速する一方、建設とサービスは堅調とみる。</p><h3>政府の見通しとの比較、出典の注意点</h3><p>シンガポール経済開発庁（EDB）の日本語版「10〜12月のニュースハイライト」（12月7日付）によると、政府は2026年のGDP成長率見通しを従来の4.5〜5.5%から約6%に引き上げ、2027年は2.5〜4.5%と予測する。ADBの4%は、政府の2027年見通しの幅の上寄りにある。10月1日に貿易産業省（MTI）は「エネルギー貿易産業省（METI）」に改称された。注意点として、ADBの見通しの公式トップページには、シンガポールのGDPやインフレの予測値が掲載されておらず、6%、4%、2%、1.9%の数字はMalay Mailの報道に基づく。ADBは、AI関連ハードウェアの輸出がGDP比で約44%に近づいていると指摘する。公表日は、ADBのページが12月10日、新華社が12月9日付で、食い違う。開発途上の東南アジア全体は、2026年、2027年とも5.0%に引き上げられた。</p><h3>日系企業への見方</h3><p>シンガポールの成長はAIと半導体関連の需要に支えられており、地域統括拠点や研究拠点を置く日系企業にとって、人材や賃料、エネルギーコストの上昇圧力にも関わる。2027年に向けては、AI関連の需要が鈍化した場合の影響と、金融引き締めの行方が注目される。ADBの数字は報道を通じたもので、ADBの本文表での確認が必要である。</p>",
+  "dataFigure": "6%",
+  "dataLabel": "ADBによるシンガポールの2026年成長率予測（従来5%）",
+  "dataSource": "Malay Mail（ADB見通し）、2026年12月10日",
+  "chart": {
+    "bars": [
+      {
+        "label": "26年旧",
+        "value": 5,
+        "display": "5%"
+      },
+      {
+        "label": "26年新",
+        "value": 6,
+        "display": "6%"
+      },
+      {
+        "label": "27年旧",
+        "value": 3,
+        "display": "3%"
+      },
+      {
+        "label": "27年新",
+        "value": 4,
+        "display": "4%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "ADB raises Singapore growth forecast to 6pc for 2026, 4pc for 2027",
+      "url": "https://www.malaymail.com/news/singapore/2026/12/10/adb-raises-singapore-growth-forecast-to-6pc-for-2026-4pc-for-2027/246733",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "アジア開発銀行",
+      "title": "Asian Development Outlook（最新版の概要）",
+      "url": "https://www.adb.org/outlook",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Xinhua",
+      "title": "ADB 東南アジア・アジア太平洋の見通し",
+      "url": "https://english.news.cn/20261209/73808ce650d54bd0974af0f2546a1a2d/c.html",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "シンガポール経済開発庁（EDB）",
+      "title": "10〜12月のニュースハイライト",
+      "url": "https://www.edb.gov.sg/ja/newsroom/news-library/business-news-highlights-oct-dec-2026.html",
+      "date": "2026-12-07"
+    }
+  ],
+  "seoTitle": "ADB、シンガポール成長率を6%に上方修正",
+  "seoDescription": "ADBはシンガポールの2026年成長率予測を5%から6%、2027年を3%から4%に引き上げたとMalay Mailが報道。政府の見通しも2026年は約6%。",
+  "tags": [
+    "アジア開発銀行",
+    "ADB",
+    "シンガポール",
+    "GDP成長率",
+    "AI関連需要",
+    "EDB",
+    "METI",
+    "インフレ率"
+  ],
+  "publishAt": "2026-12-11T12:50:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-adb-raises-2026-growth-forecast-6-percent-2027-4-percent.png"
+}

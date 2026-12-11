@@ -1,0 +1,42 @@
+{
+  "slug": "singapore-changi-airport-group-passenger-data-breach-1-7-million-dec-2026",
+  "title": "チャンギ空港グループ、旅客約170万人分の予約・パスポート情報が流出と発表",
+  "country": "シンガポール",
+  "category": "観光・航空",
+  "lead": "シンガポールのチャンギ空港グループ（Changi Airport Group、CAG）は12月10日、クラウド上の支援システムへの不正アクセスで、予約に紐づく個人データが持ち出されたと発表した。初期確認で影響は約170万人で、パスポート情報を含む。カードや口座の情報は含まれないと説明している。",
+  "summaryHtml": "<ul><li>CAGは、クラウド型の環境への不正アクセスを12月6日に検知し、12月10日に公表したと報じられた。</li><li>初期確認で、フライト予約に関する個人データが約170万人分流出した。パスポート情報を含む。</li><li>CAGは、クレジットカードや銀行口座の情報は流出しておらず、空港の重要システムにも影響はないと説明している。</li><li>対応として、影響を受けたシステムの隔離、当局への報告、社内チームと外部専門家による調査を挙げた。</li><li>攻撃者、侵入の方法、データが悪用されたかどうかは、報道では示されていない。</li></ul>",
+  "bodyHtml": "<h3>CAGの発表の内容</h3><p>AsiaOneなどの報道によると、CAGはクラウドコンピューティング環境の一つで不正アクセスを12月6日に検知した。この環境は空港の支援システムを載せており、そこから持ち出されたのは、フライトの予約に関連する個人データである。初期確認の段階で影響を受けた旅客は約170万人にのぼり、パスポート情報が含まれる。CAGは、クレジットカードと銀行口座の情報は流出していないと説明した。また、空港の重要なシステムに影響はなく、運航や旅客の移動にも支障はないとしている。報道によれば、Reutersも同日に報じた。いずれの報道も、CAGの声明を引いたものである。CAG自身の声明ページは今回確認できておらず、以下は報道を通じた内容である。</p><h3>CAGの対応と旅客への呼びかけ</h3><p>CAGは、影響を受けたシステムを隔離し、当局に報告したうえで、社内のチームと外部の専門家が調査を進めているという。旅客に対しては、航空会社、空港運営者、政府機関を名乗る不審なメール、電話、メッセージに注意するよう呼びかけ、謝罪した。パスポート情報を含む予約データは、なりすましやフィッシングメールに悪用される恐れがあるため、こうした注意喚起は実務上重要になる。一方で、出典からは、攻撃者や動機、侵入の方法、170万人という数字が今後変わるのか、データが公開や売買に使われたのか、パスポート番号などどの項目が含まれるのか、対象期間はいつか、といった点は分からない。Travel PR Newsは声明の日付を「12月12日」と書いているが、他の報道と合わず、誤記とみられるため採らなかった。</p><h3>日本からの渡航者・駐在員への見方</h3><p>チャンギ空港は東南アジアの乗り継ぎ拠点で、日本から出張や赴任で利用するビジネスパーソンも多い。ただし、出典には日本人旅客が含まれるかどうかの記述はない。今後、CAGや航空会社から個別の連絡があった場合は、案内の真偽を公式の窓口で確かめる必要がある。企業の総務・出張管理の担当者は、社員の予約データの扱いと、不審な連絡への社内の周知を見直す契機になるとみられる。被害の範囲や原因が明らかになるにつれ、シンガポール当局の対応や、空港関連の委託先を含むクラウド管理のあり方が注目される。</p>",
+  "dataFigure": "約170万人",
+  "dataLabel": "個人データが流出した旅客数（初期確認）",
+  "dataSource": "チャンギ空港グループの発表（AsiaOne報道）、2026年12月10日",
+  "sources": [
+    {
+      "name": "AsiaOne",
+      "title": "About 1.7 million passengers' passport data exposed in Changi Airport cybersecurity incident",
+      "url": "https://www.asiaone.com/singapore/changi-airport-cybersecurity-incident-passenger-data",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Travel PR News",
+      "title": "Changi Airport investigates theft of passport and booking data affecting about 1.7 million passengers",
+      "url": "https://travelprnews.com/article/changi-airport-investigates-theft-of-passport-and-booking-data-affecting-about-1-7-million-passengers",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "チャンギ空港、旅客約170万人分の情報流出",
+  "seoDescription": "チャンギ空港グループは12月10日、クラウド上の不正アクセスで旅客約170万人分の予約・パスポート情報が流出したと発表。カード情報は含まれないと説明。",
+  "tags": [
+    "チャンギ空港グループ",
+    "Changi Airport Group",
+    "CAG",
+    "サイバー攻撃",
+    "個人データ",
+    "パスポート情報",
+    "シンガポール",
+    "クラウド"
+  ],
+  "publishAt": "2026-12-11T11:30:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-changi-airport-group-passenger-data-breach-1-7-million-dec-2026.png"
+}

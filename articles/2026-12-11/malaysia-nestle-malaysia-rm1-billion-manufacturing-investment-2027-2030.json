@@ -1,0 +1,67 @@
+{
+  "slug": "malaysia-nestle-malaysia-rm1-billion-manufacturing-investment-2027-2030",
+  "title": "ネスレ・マレーシア、2027〜30年に10億リンギ超の工場投資 クチンに新生産能力",
+  "country": "マレーシア",
+  "category": "企業・産業",
+  "lead": "ネスレ・マレーシア（Nestlé (Malaysia) Bhd）は12月10日、2027〜2030年の4年間で10億リンギ超（約388億円）を製造設備の近代化と能力増強、脱炭素に投じる計画を発表した。サラワク州クチンに新たな生産能力を設け、シャーアラムとヌグリ・スンビラン州の工場も刷新する。",
+  "summaryHtml": "<ul><li>ネスレ・マレーシアは12月10日、2027〜2030年に10億リンギ超（約388億円、1リンギ＝約38.8円）を製造分野に投資すると発表した。</li><li>前の4年間（2022〜2024年）は10億リンギ、2025〜2026年の移行期は2億5,000万リンギ（約97億円）だった。</li><li>サラワク州クチンに、東マレーシア向けの生産とオセアニア向け輸出を支える新たな生産能力を設ける。</li><li>セランゴール州シャーアラムのバトゥティガ工場と、ヌグリ・スンビラン州チェンボン工場を近代化する。</li><li>マレーシアは同グループ最大のハラール製造拠点で、地元サプライヤーにも波及するとCEOは述べた。</li></ul>",
+  "bodyHtml": "<h3>投資の中身</h3><p>The Starによると、ネスレ・マレーシアは12月10日、2027〜2030年の新しい4年の周期で、10億リンギ超を投じる計画を明らかにした。新技術による操業の近代化、能力増強や革新の選定案件、自動化、省エネ、環境の改善、インフラの更新による効率化と脱炭素が目的である。The Edgeも同じ金額を伝え、2025年と2026年は移行期として2億5,000万リンギだとしている。2022〜2024年の10億リンギは前の周期の投資で、今回の計画とは別の数字である。場所は3つ挙げられた。サラワク州クチンには、東マレーシア向けの生産と、オセアニアへの輸出を支える新たな生産能力を設ける。セランゴール州シャーアラムのバトゥティガ工場は、同紙が「東南アジア最大のマギー工場」と表記し、ヌグリ・スンビラン州のチェンボン工場は「世界最大のミロ工場」と表記して、その近代化を進める。</p><h3>発言と位置づけ</h3><p>ネスレ本社のアジア・オセアニア・アフリカ地域担当のレミー・エジェル（Remy Ejel）氏は、マレーシアが重要な戦略市場であり続けると述べた。マレーシアのCEOのフアン・アラノルス（Juan Aranols）氏は、同国が同グループ最大のハラール製造拠点であり、地元のサプライヤー網、中小企業も含めて波及効果があると説明した。Comunicaffe Internationalが転載したネスレ本社発のリリースでも、金額は10億リンギと表記され、輸出先は50か国超、マレーシアでの事業は約115年とされる。ただしこのリリースは工場名を挙げておらず、工場名の表記はThe Starの記事に基づく。</p><h3>日系企業への見方</h3><p>ネスレは日系企業ではないが、食品、包装、機械、物流の分野で日系のサプライヤーや取引先を持つ企業にとって、設備更新の需要は商機になりうる（これは出典にない推測である）。省エネや自動化の投資は、同国で食品や消費財を生産する他社にとっても参考になるとみられる。具体的な発注先や時期、設備の内容は発表に含まれていないため、続報が注目される。</p>",
+  "dataFigure": "10億リンギ超",
+  "dataLabel": "2027〜2030年の製造設備投資の計画額",
+  "dataSource": "The Star、2026年12月10日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2022〜24",
+        "value": 10,
+        "display": "10億"
+      },
+      {
+        "label": "2025〜26",
+        "value": 2.5,
+        "display": "2.5億"
+      },
+      {
+        "label": "2027〜30",
+        "value": 10,
+        "display": "10億超"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Nestle Malaysia to invest RM1bil on manufacturing upgrades over four years",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/10/nestle-malaysia-to-invest-rm1bil-on-manufacturing-upgrades",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "AirAsia, Nestlé, Zetrix, Chin Hin, Pos Malaysia… 企業ニュースまとめ",
+      "url": "https://theedgemalaysia.com/node/829285",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Comunicaffe International",
+      "title": "Nestlé to invest over CHF 200 million in Malaysia to accelerate growth and modernize operations",
+      "url": "https://www.comunicaffe.com/nestle-to-invest-over-chf-200-million-in-malaysia-to-accelerate-growth-and-modernize-operations/",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "ネスレ・マレーシア、10億リンギ超の工場投資",
+  "seoDescription": "ネスレ・マレーシアは2027〜2030年に10億リンギ超を製造設備に投資。クチンに新生産能力、シャーアラムとチェンボンの工場も刷新する。",
+  "tags": [
+    "ネスレ・マレーシア",
+    "Nestlé Malaysia",
+    "マギー",
+    "ミロ",
+    "ハラール",
+    "クチン",
+    "チェンボン",
+    "設備投資"
+  ],
+  "publishAt": "2026-12-11T12:00:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-nestle-malaysia-rm1-billion-manufacturing-investment-2027-2030.png"
+}

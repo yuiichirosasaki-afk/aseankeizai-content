@@ -1,0 +1,67 @@
+{
+  "slug": "indonesia-prabowo-285-billion-dollar-investment-commitments-three-weeks-apec-naf",
+  "title": "プラボウォ大統領、3週間で2,850億ドルの投資コミットと発言 APECとバリの会議の合計",
+  "country": "インドネシア",
+  "category": "経済",
+  "lead": "インドネシアのプラボウォ大統領は12月9日、EV電池工場の開所式で、約3週間で約2,850億ドル（約45.6兆円）の投資コミットを得たと述べた。APEC（深圳）で915億ドル、バリのNew Asia Forumで1,940億ドルという内訳である。実行額ではなく、意向表明の合計とみられる。",
+  "summaryHtml": "<ul><li>プラボウォ大統領は12月9日、約3週間で約2,850億ドル（約45.6兆円）の投資コミットを得たと述べた。Antaraは本文で2,850億〜3,000億ドルとも書く。</li><li>内訳は、APEC首脳会議（中国・深圳）が915億ドル（約14.6兆円）、バリのNew Asia Forum（NAF）が1,940億ドル（約31.0兆円）。</li><li>CNBCインドネシアによると、NAFの数字は閉幕前の数日で1,290億ドルから1,940億ドルに上がった。主催者の当初の想定は約300億ドルだった。</li><li>大統領は、下流化（資源の国内加工）の産業化に約6,140億ドル（約98.2兆円）、最大7,000億ドルが必要とも述べたとAntaraは伝える。</li><li>NAFで、ダナンタラの運用会社は取引所IDCXの19機関、Stonepeak、アゼルバイジャン国家石油基金と覚書に署名した。金額は開示されていない。</li></ul>",
+  "bodyHtml": "<h3>発言の内容</h3><p>Antaraによると、プラボウォ大統領は12月9日、約3週間で約2,850億ドルの投資コミットメントを得たと述べた。記事の冒頭では2,850億〜3,000億ドルと書かれ、後段では約2,850億ドルとある。CNBCインドネシアは2,850億ドル（約3,000億ドル）と伝えた。内訳は、中国・深圳で開かれたAPECで915億ドル、バリのNew Asia Forum（NAF）で1,940億ドルである。発言の場は、EV電池工場の開所式と、ハルマヘラ島の高圧酸浸出（HPAL）製錬所の起工式で、どちらも国有企業PT ANTAM、インドネシア電池公社（IBC）、中国のCATLのコンソーシアムの事業である。大統領は、これはインドネシア共和国の歴史でも例のないことだと述べ、国家投資ファンドのダナンタラ（Danantara）を、コミットを具体化する中核の手段と位置づけた（CNBCインドネシア）。</p><h3>数字の読み方</h3><p>この数字は、投資の実行額ではなく、コミットメント（意向表明）である。CNBCインドネシアによると、NAFの数字は主催者の当初の想定が約300億ドルだったが、閉幕前の数日で1,290億ドルから1,940億ドルに上がった。参加者は招待した約2,000人を上回る約4,000人だった。算定の基準や、覚書と確定契約の区別は、出典には示されていない。NAFで署名された覚書には、ダナンタラの運用会社PT Danantara Investment Managementと、商品取引所IDCXの19機関、米インフラ投資会社のStonepeak、アゼルバイジャン国家石油基金（SOFAZ）との共同投資の検討が含まれるが、金額は開示されていない。必要資金の6,140億ドルの出どころは、Antaraが大統領の発言、CNBCがバリル・ラハダリア氏の投資相時代の下流化ロードマップの試算と書いており、出典で食い違う。</p><h3>日系企業への見方</h3><p>下流化（ニッケルなど資源の国内加工）と電池・EVの供給網は、日系の自動車メーカーや素材、部品企業の調達にも関わる。コミットの多くが製錬や電池に向かえば、現地の素材供給や競争環境が変わる可能性がある。ただし、2,850億ドルは約45.6兆円にあたる大きな額で、どれだけが実際の投資に移るかは今後の発表を待つ必要がある。当媒体は12月5日にNAFの開幕と300億ドルの目標、12月10日にCATLコンソーシアムの電池セル工場の稼働を報じており、今回は大統領が示した新しい合計額が中心である。なお、大統領府の原文は確認できておらず、報道に基づく。</p>",
+  "dataFigure": "2,850億ドル",
+  "dataLabel": "約3週間で得たとされる投資コミットの合計（大統領の発言）",
+  "dataSource": "Antara、CNBCインドネシア、2026年12月9〜10日",
+  "chart": {
+    "bars": [
+      {
+        "label": "APEC",
+        "value": 91.5,
+        "display": "915億ドル"
+      },
+      {
+        "label": "NAF",
+        "value": 194,
+        "display": "1,940億$"
+      },
+      {
+        "label": "合計",
+        "value": 285,
+        "display": "2,850億$"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Antara",
+      "title": "Indonesia needs up to US$700 billion for industrialization: Prabowo",
+      "url": "https://en.antaranews.com/news/448739/indonesia-needs-up-to-us700-billion-for-industrialization-prabowo",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "RI Raup Investasi US$ 300 M dalam 3 Pekan, Prabowo: Ini Sejarah Baru",
+      "url": "https://www.cnbcindonesia.com/news/20261210143930-4-792936/ri-raup-investasi-us--300-m-dalam-3-pekan-prabowo-ini-sejarah-baru",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Lirik Potensi Investasi Danantara Teken Segudang MoU di NAF 2026",
+      "url": "https://www.cnbcindonesia.com/news/20261210201230-4-793075/lirik-potensi-investasi-danantara-teken-segudang-mou-di-naf-2026",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "プラボウォ氏3週間で2,850億ドル",
+  "seoDescription": "プラボウォ大統領は12月9日、約3週間で約2,850億ドルの投資コミットを得たと発言。APEC分915億ドル、NAF分1,940億ドル。実行額ではない点に注意。",
+  "tags": [
+    "プラボウォ",
+    "ダナンタラ",
+    "New Asia Forum",
+    "APEC",
+    "CATL",
+    "ANTAM",
+    "下流化",
+    "Stonepeak"
+  ],
+  "publishAt": "2026-12-11T11:50:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-prabowo-285-billion-dollar-investment-commitments-three-weeks-apec-naf.png"
+}

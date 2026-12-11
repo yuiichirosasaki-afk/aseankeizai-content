@@ -1,0 +1,78 @@
+{
+  "slug": "vietnam-moit-2027-power-system-operation-plan-4256mw-shortfall-dry-season",
+  "title": "ベトナム、2027年の電力運用計画 乾季ピークに約4,256MWの供給不足の見通し",
+  "country": "ベトナム",
+  "category": "エネルギー・環境",
+  "lead": "ベトナム商工省が承認した2027年の電力系統運用計画で、4〜7月の乾季のピーク時に全国で約4,256MWの供給不足が見込まれることが分かった。北部では最大5,680MWの不足の可能性もある。工場の電力確保を重視する進出企業にとって、2027年前半の電力事情の見通しを知る手がかりになる。",
+  "summaryHtml": "<ul><li>Tiền Phongは12月8日、商工省が2027年の電力系統運用計画を承認したと伝えた。需要は3つのシナリオで、3,950億〜4,078億kWh。</li><li>2026年の推定3,562億kWhと比べ、390億〜520億kWhの上積みが必要になる。</li><li>乾季（4〜7月）のピークで、全国の供給不足は約4,256MWと29億kWh。北部だけで最大5,680MWの不足の可能性がある。</li><li>エルニーニョで水力が60億〜100億kWh減る可能性がある。貯水期間は2027年3月末まで延長する。</li><li>北部で2027年4月30日までに805MWの蓄電池を稼働させる目標。北部のピーク負荷を約3,000MW削減する。</li></ul>",
+  "bodyHtml": "<h3>計画の中身</h3><p>Tiền PhongとNgười Quan Sát（12月8日付）によると、商工省は2027年の電力需要を3つのシナリオで見積もった。基本ケースは3,950億kWh強、運用ケースは3,992億kWh、乾季のピークを確認するケースは最大4,078億kWhである。商工省が11月7日に示した資料では、2026年の発電と輸入の合計は3,562億kWhで前年比10.3%増、2027年の需要はさらに約10%増える見通しだった。2026年の推定と比べると、390億〜520億kWhの上積みが必要で、補う総量は約500億kWhに達しうるという。乾季（4〜7月）のピークでは、全国で約4,256MWの容量と29億kWhの電力量が不足する見通しで、北部だけで最大5,680MWの不足の可能性がある。出典の承認日は記事に明記されていない。商工省の承認文書そのものは確認できていない。</p><h3>水力の減少と対策</h3><p>エルニーニョは2027年6月ごろまで続く可能性があり、電力システム・市場運営機関（NSMO）の推計では、水力が60億〜100億kWh減りうる。商工省と農業環境省は、貯水池の貯水期間を2026年12月末から2027年3月末まで延ばすことで合意した。記事はこれを「初めて」と書く。供給側の対策として、北部で2027年4月30日までに805MWの蓄電池（BESS）を稼働させる目標が示され、北部のピーク負荷を需要調整と効率利用で約3,000MW削減することも掲げる。Báo Đấu thầuの12月11日朝の速報は、ベトナム電力グループ（EVN）の目標として、バクニン、タイビン、ハイフォンの500kV変電所と「配電網の805MWの蓄電池」を挙げており、蓄電池の設置場所の書き方がTiền Phongの「北部」と一致しない。ここでは両方の表記があることを記しておく。</p><h3>電源開発の遅れと日系企業への影響</h3><p>背景には電源開発の遅れがある。Tiền Phongによると、第8次電力開発計画の審査対象の容量のうち、稼働しているのは約5%で、約45%は投資決定が済んでいない。北部には日系を含む製造業の工場が多く、乾季のピーク時に供給が逼迫すれば、需要調整や節電の要請につながる可能性がある（これは推測である）。工場の自家発電や蓄電池、太陽光の導入、電力使用の時間帯の見直しなど、2027年前半に向けた備えを進める企業が増えるとみられる。蓄電池の稼働や貯水池の運用、需要の実績が、今後の注目点になる。</p>",
+  "dataFigure": "4,256MW",
+  "dataLabel": "2027年の乾季ピーク時に見込まれる全国の供給不足",
+  "dataSource": "Tiền Phong（商工省の運用計画）、2026年12月8日",
+  "chart": {
+    "bars": [
+      {
+        "label": "26推計",
+        "value": 356.2,
+        "display": "3,562億"
+      },
+      {
+        "label": "基本",
+        "value": 395,
+        "display": "3,950億"
+      },
+      {
+        "label": "運用",
+        "value": 399.2,
+        "display": "3,992億"
+      },
+      {
+        "label": "乾季上限",
+        "value": 407.8,
+        "display": "4,078億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tiền Phong",
+      "title": "Căng thẳng cung ứng điện trước mùa khô năm 2027",
+      "url": "https://tienphong.vn/cang-thang-cung-ung-dien-truoc-mua-kho-nam-2027-post1901257.tpo",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "Người Quan Sát",
+      "title": "Căng thẳng cung ứng điện trước mùa khô năm 2027",
+      "url": "https://nguoiquansat.vn/cang-thang-cung-ung-dien-truoc-mua-kho-nam-2027-332401.html",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "Báo Đấu thầu",
+      "title": "Bản tin thời sự sáng 11/12",
+      "url": "https://baodauthau.vn/ban-tin-thoi-su-sang-1112-post215268.html",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "ベトナム商工省",
+      "title": "MOIT holds conference on power system operation and electricity supply for 2027-2028",
+      "url": "https://moit.gov.vn/en/news/moit-holds-conference-on-power-system-operation-and-electricity-supply-for-2027-2028.html",
+      "date": "2026-11-07"
+    }
+  ],
+  "seoTitle": "ベトナム、2027年乾季に電力4,256MW不足",
+  "seoDescription": "ベトナム商工省の2027年電力運用計画で、乾季ピークに全国約4,256MW、北部は最大5,680MWの供給不足を見込む。蓄電池805MWなどの対策を掲げる。",
+  "tags": [
+    "ベトナム商工省",
+    "EVN",
+    "電力需要",
+    "エルニーニョ",
+    "蓄電池",
+    "NSMO",
+    "第8次電力開発計画",
+    "乾季"
+  ],
+  "publishAt": "2026-12-11T12:20:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-moit-2027-power-system-operation-plan-4256mw-shortfall-dry-season.png"
+}

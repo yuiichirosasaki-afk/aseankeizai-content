@@ -1,0 +1,68 @@
+{
+  "slug": "philippines-jica-100-billion-yen-emergency-loans-signed-dec-9-2026",
+  "title": "JICAとフィリピン、計1,000億円の緊急円借款に調印 保健と生活支援の財政支援",
+  "country": "フィリピン",
+  "category": "経済",
+  "lead": "国際協力機構（JICA）とフィリピン財務省は12月9日、マニラで計1,000億円の円借款2本の貸付契約に調印した。中東情勢の影響を受けた経済の安定化に700億円、国民皆保険（UHC）の推進に300億円を充てる。いずれも金利は2.5〜2.7%、返済は15年である。",
+  "summaryHtml": "<ul><li>JICAは12月9日、フィリピンのフレデリック・ゴー（Frederick D. Go）財務長官と、緊急円借款2本の貸付契約に調印した。合計は1,000億円。</li><li>1本目は700億円で、中東情勢の影響に対応する緊急措置UPLIFTの予算支援。金利は年2.70%、返済15年（据置5年）。</li><li>2本目は300億円で、国民皆保険プログラムの第3次（緊急支援）。金利は年2.5%、返済15年（据置5年）。</li><li>比側の報道では、ペソ建てで合計389億5,000万ペソ。実行は保健分が1月、生活支援分が2月とされる。</li><li>保健分の300億円は、8月4日に日比の外交当局が交換公文に署名していた。</li></ul>",
+  "bodyHtml": "<h3>調印の内容</h3><p>JICAの発表によると、調印は2026年12月9日にマニラで行われ、署名者はゴー財務長官とJICAフィリピン事務所長のババ・タカシ（Baba Takashi）氏である。1本目は経済のレジリエンス強化と貧困削減のための緊急支援借款で、貸付限度額は700億円、金利は年2.70%、返済期間は15年（うち据置5年）。中東関連の影響に対応する緊急措置UPLIFTプログラムへの予算支援にあたる。2本目は国民皆保険プログラム（第3次）緊急支援で、貸付限度額は300億円、金利は年2.5%、返済は同じく15年（据置5年）。優先度の高い保健政策を通じて質の高い医療への公平なアクセスを支え、中東情勢が保健部門に与える影響を和らげる狙いである。実施機関はいずれも財務省で、アジア開発銀行（ADB）などとの協調融資が付く。</p><h3>ペソ建ての報道と数字の違い</h3><p>Philippine Daily Inquirerは、財務省が受け取る円借款の合計を389億5,000万ペソ（約974億円、1ペソ＝約2.5円）と伝えた。内訳は保健向けが112億9,000万ペソ、生活支援向けが276億6,000万ペソで、実行は保健分が1月、生活支援分が2月とされる。ペソ額はJICAの発表にはなく、換算に使ったレートも出典に示されていないため、本稿は円額を主として扱う。また、JICAの発表文の表は協調融資の額を25億ドル7億5,000万ドルと記すが、Inquirerは保健分に付くADBの協調融資を7億5,000万ドル、もう1本のADB協調を2億5,000万ドルと書いており、桁が合わない。協調融資の額は確認できていないため、ここでは採らない。ゴー財務長官は、国民の福祉と経済の安全保障への投資だと述べたと伝えられている。</p><h3>これまでの経緯</h3><p>保健分の300億円は、8月4日に遠藤和也大使とマリア・テレサ・ラザロ（Maria Theresa P. Lazaro）外相が交換公文に署名しており、今回の調印はそれに続く貸付契約である。JICAは11月13日にも、台風の復旧向け災害後スタンバイ借款の第3フェーズの最終回として200億円を実行している（総額300億円、約80億ペソ）。比政府にとって、日本の円借款は財政の緊急対応を支える資金源の一つになっている。UPLIFTは、中東での戦争の経済的影響を受けて始まったと報じられている。</p><h3>日系企業への見方</h3><p>今回の借款は財政支援であり、日系企業に直接の契約が生まれるものではない。ただ、物価高と投資の低迷でフィリピンの2026年の成長率が下方修正されるなか、政府の財政余力と医療・生活支援の継続性は、消費市場や人材の安定という点で進出企業にも間接的に関わるとみられる。実行は年明けとなる見通しで、資金が何に使われるかは今後の注目点である。</p>",
+  "dataFigure": "1,000億円",
+  "dataLabel": "JICAとフィリピン財務省が調印した円借款の合計",
+  "dataSource": "JICA、2026年12月9日",
+  "chart": {
+    "bars": [
+      {
+        "label": "生活支援",
+        "value": 700,
+        "display": "700億円"
+      },
+      {
+        "label": "国民皆保険",
+        "value": 300,
+        "display": "300億円"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "JICA",
+      "title": "JICA press release 2026-12-09（フィリピン向け緊急円借款の調印）",
+      "url": "https://www.jica.go.jp/english/information/press/2026/20261209_11.html",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Philippine Daily Inquirer",
+      "title": "DOF gets P38.95-B JICA loans for health, anti-poverty programs",
+      "url": "https://business.inquirer.net/625798/dof-gets-p-38-95-b-jica-loans-for-health-anitipoverty-programs",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "THEPHILBIZNEWS",
+      "title": "Japan extends JPY100 billion support to PH livelihoods, healthcare",
+      "url": "https://thephilbiznews.com/2026/12/09/japan-extends-jpy100-billion-support-to-ph-livelihoods-healthcare/",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "在フィリピン日本大使館",
+      "title": "UHC向け円借款の交換公文署名",
+      "url": "https://www.ph.emb-japan.go.jp/itpr_en/11_000001_02323.html",
+      "date": "2026-08-05"
+    }
+  ],
+  "seoTitle": "JICA、比に1,000億円の緊急円借款に調印",
+  "seoDescription": "JICAとフィリピン財務省は12月9日、700億円と300億円の円借款2本に調印。中東情勢の影響対応と国民皆保険の推進に充てる。金利2.5〜2.7%、返済15年。",
+  "tags": [
+    "JICA",
+    "円借款",
+    "フィリピン財務省",
+    "フレデリック・ゴー",
+    "UPLIFT",
+    "国民皆保険",
+    "ADB",
+    "ODA"
+  ],
+  "publishAt": "2026-12-11T11:20:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-jica-100-billion-yen-emergency-loans-signed-dec-9-2026.png"
+}

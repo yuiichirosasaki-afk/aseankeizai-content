@@ -1,7 +1,691 @@
 {
-  "generatedAt": "2026-12-11T06:30:35+09:00",
+  "generatedAt": "2026-12-11T10:35:26+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-adb-raises-2026-growth-forecast-6-percent-2027-4-percent",
+      "title": "ADB、シンガポールの2026年成長率を6%に上方修正 2027年は4%、AI需要が支え",
+      "country": "シンガポール",
+      "category": "経済",
+      "lead": "Malay Mailは12月10日、アジア開発銀行（ADB）がシンガポールの2026年の成長率予測を5%から6%に、2027年を3%から4%に引き上げたと伝えた。上半期の力強い成長とAI関連需要が理由である。シンガポール政府自身の見通しも、2026年は約6%に引き上げられている。",
+      "summaryHtml": "<ul><li>Malay Mailによると、ADBはシンガポールの2026年の成長率予測を6%（従来5%）、2027年を4%（従来3%）に上方修正した。</li><li>理由は、上半期の想定を上回る成長とAI関連需要の持続。7〜9月期のGDPは前年同期比6.1%増（4〜6月期は6.4%に上方修正）。</li><li>インフレ率は2026年が2%（9月予測は2.2%）、2027年は1.9%で据え置き。</li><li>懸念は、エネルギーコストの上昇と金融引き締めが投資と消費の重荷になること。2027年はAI関連活動の鈍化で減速する。</li><li>政府の見通し（EDBの10〜12月ハイライト）は、2026年が約6%、2027年が2.5〜4.5%。</li></ul>",
+      "bodyHtml": "<h3>上方修正の中身</h3><p>Malay Mail（12月10日付）によると、ADBは12月版のアジア経済見通しで、シンガポールの2026年の成長率を5%から6%に、2027年を3%から4%に引き上げた。上半期の成長が想定を上回ったこと、AI関連の需要が続いていることが理由である。7〜9月期のGDPは前年同期比6.1%増で、4〜6月期は6.4%に上方修正された。インフレ率は、コアインフレが想定より弱いことから、2026年は9月予測の2.2%から2%に引き下げ、2027年は1.9%で据え置いた。懸念材料は、エネルギーコストの上昇と金融引き締めが投資と消費に重荷になることで、2027年はAI関連の活動が鈍って成長が減速する一方、建設とサービスは堅調とみる。</p><h3>政府の見通しとの比較、出典の注意点</h3><p>シンガポール経済開発庁（EDB）の日本語版「10〜12月のニュースハイライト」（12月7日付）によると、政府は2026年のGDP成長率見通しを従来の4.5〜5.5%から約6%に引き上げ、2027年は2.5〜4.5%と予測する。ADBの4%は、政府の2027年見通しの幅の上寄りにある。10月1日に貿易産業省（MTI）は「エネルギー貿易産業省（METI）」に改称された。注意点として、ADBの見通しの公式トップページには、シンガポールのGDPやインフレの予測値が掲載されておらず、6%、4%、2%、1.9%の数字はMalay Mailの報道に基づく。ADBは、AI関連ハードウェアの輸出がGDP比で約44%に近づいていると指摘する。公表日は、ADBのページが12月10日、新華社が12月9日付で、食い違う。開発途上の東南アジア全体は、2026年、2027年とも5.0%に引き上げられた。</p><h3>日系企業への見方</h3><p>シンガポールの成長はAIと半導体関連の需要に支えられており、地域統括拠点や研究拠点を置く日系企業にとって、人材や賃料、エネルギーコストの上昇圧力にも関わる。2027年に向けては、AI関連の需要が鈍化した場合の影響と、金融引き締めの行方が注目される。ADBの数字は報道を通じたもので、ADBの本文表での確認が必要である。</p>",
+      "dataFigure": "6%",
+      "dataLabel": "ADBによるシンガポールの2026年成長率予測（従来5%）",
+      "dataSource": "Malay Mail（ADB見通し）、2026年12月10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年旧",
+            "value": 5,
+            "display": "5%"
+          },
+          {
+            "label": "26年新",
+            "value": 6,
+            "display": "6%"
+          },
+          {
+            "label": "27年旧",
+            "value": 3,
+            "display": "3%"
+          },
+          {
+            "label": "27年新",
+            "value": 4,
+            "display": "4%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "title": "ADB raises Singapore growth forecast to 6pc for 2026, 4pc for 2027",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/10/adb-raises-singapore-growth-forecast-to-6pc-for-2026-4pc-for-2027/246733",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "アジア開発銀行",
+          "title": "Asian Development Outlook（最新版の概要）",
+          "url": "https://www.adb.org/outlook",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Xinhua",
+          "title": "ADB 東南アジア・アジア太平洋の見通し",
+          "url": "https://english.news.cn/20261209/73808ce650d54bd0974af0f2546a1a2d/c.html",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "シンガポール経済開発庁（EDB）",
+          "title": "10〜12月のニュースハイライト",
+          "url": "https://www.edb.gov.sg/ja/newsroom/news-library/business-news-highlights-oct-dec-2026.html",
+          "date": "2026-12-07"
+        }
+      ],
+      "seoTitle": "ADB、シンガポール成長率を6%に上方修正",
+      "seoDescription": "ADBはシンガポールの2026年成長率予測を5%から6%、2027年を3%から4%に引き上げたとMalay Mailが報道。政府の見通しも2026年は約6%。",
+      "tags": [
+        "アジア開発銀行",
+        "ADB",
+        "シンガポール",
+        "GDP成長率",
+        "AI関連需要",
+        "EDB",
+        "METI",
+        "インフレ率"
+      ],
+      "publishAt": "2026-12-11T12:50:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-adb-raises-2026-growth-forecast-6-percent-2027-4-percent.png"
+    },
+    {
+      "slug": "malaysia-adb-raises-2026-growth-forecast-5-2-percent-2027-4-7-percent",
+      "title": "ADB、マレーシアの2026年成長率を5.2%に上方修正 AI関連の輸出が牽引、2027年は4.7%",
+      "country": "マレーシア",
+      "category": "経済",
+      "lead": "アジア開発銀行（ADB）は「アジア経済見通し2026年12月版」で、マレーシアの2026年の成長率を5.2%に引き上げた。9月時点の4.9%から0.3ポイントの上方修正で、2027年は4.7%を維持した。外需の強さと、技術主導の製造業輸出の伸びが理由である。",
+      "summaryHtml": "<ul><li>ADBは12月の見通しで、マレーシアの2026年の成長率を5.2%（9月予測は4.9%）、2027年を4.7%（据え置き）とした。</li><li>理由は、外需の強さと技術主導の製造業輸出の伸び。投資はAIとデジタル基盤の活況で強まる。</li><li>2026年1〜9月のGDPは5.6%増、製造業輸出は37.6%増だった。</li><li>2027年は、製造業、貿易、民間消費、公共支出が、海外需要の弱まりと物価高の継続を相殺するとみる。</li><li>ADBの公式ページは、マレーシアがAI関連ハードウェアの輸出がGDPの47.2%に達すると推計し、米国の通商法301条の関税案で名指しされた8経済の一つとも記す。</li></ul>",
+      "bodyHtml": "<h3>上方修正の中身</h3><p>Malay Mail（Bernama配信）によると、ADBは12月に公表した「アジア経済見通し2026年12月版」（副題は「Holding Steady as Headwinds Persist」）で、マレーシアの2026年の成長率を5.2%に上方修正した。9月の予測は4.9%で、2027年は4.7%で据え置いた。2026年1〜9月のGDPは5.6%増、製造業輸出は37.6%増である。第3四半期は、AI関連の電子部品の生産が製造業を支え、鉱業生産の減少が一部を相殺した。10月の製造業購買担当者景気指数（PMI）は、マレーシアとインドネシアで最も改善したという。2027年については、製造業、貿易、民間消費、公共支出が、海外需要の弱まりと物価高の継続を相殺すると予想している。公表日は12月9日、報道は12月10日で、ADB公式ページの更新日は12月10日である。</p><h3>ADBの公式ページが指摘する点</h3><p>ADBの公式ページによると、開発途上の東南アジア全体の成長率は2026年、2027年ともに5.0%に引き上げられ、マレーシアは「想定を上回った」国の一つに挙げられた。マレーシアのAI関連ハードウェアの輸出はGDPの47.2%に達すると推計される。一方で、米国が構造的な過剰生産能力を理由に検討する通商法301条の関税案で、マレーシアは開発途上のアジア・太平洋の8経済の一つに名指しされた。関税率の案には品目の除外もある。インフレ率について、Malay Mailは2026年、2027年ともに2.0%と書くが、ADB公式ページの要約では確認できず、ここでは報道の記述として扱う。</p><h3>ほかの予測との比較と日系企業への見方</h3><p>当媒体が11月17日に報じた世界銀行の予測は2026年が5.1%で、ADBの5.2%はそれを上回る。AI投資の波に乗る電子・半導体の輸出が、マレーシアの成長を支えている構図である。日系企業にとっては、半導体の後工程や電子部品、データセンター向けの需要が追い風になる一方、輸出の集中と米国の関税の動きは、供給網の見直しや調達先の分散を迫る要因になりうる。2027年はAI関連の投資や輸出が鈍化すれば、成長が減速するとみられ、外需と関税の行方が注目される。</p>",
+      "dataFigure": "5.2%",
+      "dataLabel": "ADBによるマレーシアの2026年成長率予測（9月は4.9%）",
+      "dataSource": "アジア開発銀行（Malay Mail報道）、2026年12月9〜10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年9月",
+            "value": 4.9,
+            "display": "4.9%"
+          },
+          {
+            "label": "26年12月",
+            "value": 5.2,
+            "display": "5.2%"
+          },
+          {
+            "label": "27年",
+            "value": 4.7,
+            "display": "4.7%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "title": "Strong exports, AI boom lift ADB's Malaysia growth outlook to 5.2pc for 2026",
+          "url": "https://www.malaymail.com/news/money/2026/12/10/strong-exports-ai-boom-lift-adbs-malaysia-growth-outlook-to-52pc-for-2026/246736",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Headtopics（Bernama転載）",
+          "title": "ADB raises Malaysia's 2026 GDP growth forecast to 5.2%, maintains 4.7% for 2027",
+          "url": "https://my.headtopics.com/news/adb-raises-malaysia-s-2026-gdp-growth-forecast-to-5-2-90620479",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "アジア開発銀行",
+          "title": "Economic Forecasts: Asian Development Outlook December 2026",
+          "url": "https://www.adb.org/outlook/editions/december-2026",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "ADB、マレーシア成長率を5.2%に上方修正",
+      "seoDescription": "ADBはマレーシアの2026年成長率を4.9%から5.2%に上方修正。AI関連の輸出と投資が牽引。2027年は4.7%を維持した。",
+      "tags": [
+        "アジア開発銀行",
+        "ADB",
+        "マレーシア",
+        "GDP成長率",
+        "AI関連輸出",
+        "通商法301条",
+        "アジア経済見通し",
+        "製造業PMI"
+      ],
+      "publishAt": "2026-12-11T12:40:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-adb-raises-2026-growth-forecast-5-2-percent-2027-4-7-percent.png"
+    },
+    {
+      "slug": "philippines-bsp-fdi-jan-sep-2026-5-4-billion-dollars-down-10-3-percent",
+      "title": "フィリピンの1〜9月の外国直接投資、純流入54億ドルで10.3%減 コロナ後の最低水準",
+      "country": "フィリピン",
+      "category": "経済",
+      "lead": "フィリピン中央銀行（BSP）によると、2026年1〜9月の外国直接投資（FDI）の純流入は54億ドル（約8,640億円）で、前年同期の60億2,000万ドルから10.3%減った。親子間の貸借と収益の再投資が減った一方、株式資本は増えた。株式資本の出し手は主に日本、米国、シンガポールである。",
+      "summaryHtml": "<ul><li>1〜9月のFDI純流入は54億ドル（約8,640億円、1ドル＝約160円）で、前年同期の60億2,000万ドル（約9,632億円）から10.3%減った。Manila Bulletinは、1〜9月累計として2020年（51億1,000万ドル）以来の低さと伝える。</li><li>9月単月は5億1,700万ドル（約827億円）で、前年9月の1億1,700万ドルを上回った。</li><li>内訳は、負債性投資（主に親子間貸借）が31億8,000万ドル（17.6%減）、収益の再投資が11億8,000万ドル（5.4%減）、株式資本が10億3,000万ドル（14.2%増）。</li><li>株式資本の出し手は主に日本、米国、シンガポール。行き先は製造業、金融・保険、不動産。</li><li>Inquirerは株式資本などの内訳を別の数字で報じており、出典間で食い違う。</li></ul>",
+      "bodyHtml": "<h3>数字の内訳</h3><p>Manila Bulletin、GMA News、フィリピン通信社（PNA）によると、BSPは2026年1〜9月のFDI純流入が54億ドルで、前年同期の60億2,000万ドルから10.3%減ったと発表した。9月単月は5億1,700万ドルで、前年9月の1億1,700万ドルを上回り、8月は6億9,100万ドル、6月は4億7,200万ドルだった。累計の内訳は、負債性投資が31億8,000万ドル（約5,088億円）で前年の38億7,000万ドルから17.6%減、収益の再投資が11億8,000万ドル（約1,888億円）で前年の12億5,000万ドルから5.4%減、株式資本が10億3,000万ドル（約1,648億円）で前年の9億600万ドルから14.2%増である。減少の理由は、GMAとPNAが、収益の再投資と親子間の借り入れの減少を挙げ、株式資本の増加が一部を相殺したと説明している。Manila Bulletinは、1〜9月累計としては2020年の51億1,000万ドル以来の低水準だとする。</p><h3>出典間の食い違い</h3><p>Philippine Daily Inquirerは、9月の純流入5億1,700万ドルはほかの出典と一致するものの、内訳を異にする。同紙は、株式資本が1〜9月で10.3%減の約10億ドル、9月の株式資本は1億6,400万ドルの純流入、9月の親子間借入は5億500万ドル、収益の再投資は9月に1億5,200万ドルの純流出と書く。10.3%は総額の減少率であり、株式資本の数字を取り違えている可能性が高いため、本稿はManila Bulletinの内訳を採った。同紙のみ、BSPが2026年通年のFDI見通しを65億ドルに修正したと伝える。BSPの発表日も、Manila Bulletinは「火曜日」、GMAは「木曜日」と書き、食い違うため、本稿では「12月10日までに」とした。BSPの公式統計ページは確認できていない。</p><h3>日系企業への見方</h3><p>株式資本の出し手に日本が含まれることは、日系企業のフィリピンでの出資が続いていることを示す。ただし、順位や金額は出典にない。FDIの大部分を占める親子間の貸借は、親会社の資金繰りや為替、金利の影響を受けやすく、四半期ごとの振れが大きい。株式資本が増えたことは、生産拠点や不動産などへの中長期の出資が底堅いことを示すとみられる一方、物価高と投資の低迷で成長率が下方修正されるなか、全体の水準が低いことも事実である。今後の月次データで、株式資本の増加が続くかが注目される。</p>",
+      "dataFigure": "54億ドル",
+      "dataLabel": "2026年1〜9月の外国直接投資（純流入、前年同期比10.3%減）",
+      "dataSource": "フィリピン中央銀行、Manila Bulletin報道、2026年12月10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "負債性",
+            "value": 31.8,
+            "display": "31.8億$"
+          },
+          {
+            "label": "再投資",
+            "value": 11.8,
+            "display": "11.8億$"
+          },
+          {
+            "label": "株式資本",
+            "value": 10.3,
+            "display": "10.3億$"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Manila Bulletin",
+          "title": "Foreign direct investments fall to post-pandemic low in first 9 months of 2026",
+          "url": "https://mb.com.ph/2026/12/10/foreign-direct-investments-fall-to-post-pandemic-low-in-first-9-months-of-2026",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "GMA News",
+          "title": "PH foreign investment inflows down 10.3% in Jan-Sept 2026 — BSP data",
+          "url": "https://www.gmanetwork.com/news/money/economy/1012195/ph-foreign-investment-inflows-down-10-3-in-jan-sept-2026-bsp-data/story/",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Philippine News Agency",
+          "title": "FDI net inflows reach $5.4B in Jan-Sept",
+          "url": "https://www.pna.gov.ph/article/fdi-net-inflows-reach-54-b-in-jan-sept",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "Net FDI inflow eased to 3-mo low in September",
+          "url": "https://business.inquirer.net/625800/net-fdi-inflow-eased-to-3-mo-low-in-september",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "比のFDI、1〜9月は54億ドルで10.3%減",
+      "seoDescription": "フィリピン中央銀行によると、2026年1〜9月の外国直接投資は54億ドルで10.3%減。株式資本は14.2%増で、出し手は主に日本、米国、シンガポール。",
+      "tags": [
+        "フィリピン中央銀行",
+        "BSP",
+        "外国直接投資",
+        "FDI",
+        "株式資本",
+        "親子間貸借",
+        "収益再投資",
+        "Manila Bulletin"
+      ],
+      "publishAt": "2026-12-11T12:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-fdi-jan-sep-2026-5-4-billion-dollars-down-10-3-percent.png"
+    },
+    {
+      "slug": "vietnam-moit-2027-power-system-operation-plan-4256mw-shortfall-dry-season",
+      "title": "ベトナム、2027年の電力運用計画 乾季ピークに約4,256MWの供給不足の見通し",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "lead": "ベトナム商工省が承認した2027年の電力系統運用計画で、4〜7月の乾季のピーク時に全国で約4,256MWの供給不足が見込まれることが分かった。北部では最大5,680MWの不足の可能性もある。工場の電力確保を重視する進出企業にとって、2027年前半の電力事情の見通しを知る手がかりになる。",
+      "summaryHtml": "<ul><li>Tiền Phongは12月8日、商工省が2027年の電力系統運用計画を承認したと伝えた。需要は3つのシナリオで、3,950億〜4,078億kWh。</li><li>2026年の推定3,562億kWhと比べ、390億〜520億kWhの上積みが必要になる。</li><li>乾季（4〜7月）のピークで、全国の供給不足は約4,256MWと29億kWh。北部だけで最大5,680MWの不足の可能性がある。</li><li>エルニーニョで水力が60億〜100億kWh減る可能性がある。貯水期間は2027年3月末まで延長する。</li><li>北部で2027年4月30日までに805MWの蓄電池を稼働させる目標。北部のピーク負荷を約3,000MW削減する。</li></ul>",
+      "bodyHtml": "<h3>計画の中身</h3><p>Tiền PhongとNgười Quan Sát（12月8日付）によると、商工省は2027年の電力需要を3つのシナリオで見積もった。基本ケースは3,950億kWh強、運用ケースは3,992億kWh、乾季のピークを確認するケースは最大4,078億kWhである。商工省が11月7日に示した資料では、2026年の発電と輸入の合計は3,562億kWhで前年比10.3%増、2027年の需要はさらに約10%増える見通しだった。2026年の推定と比べると、390億〜520億kWhの上積みが必要で、補う総量は約500億kWhに達しうるという。乾季（4〜7月）のピークでは、全国で約4,256MWの容量と29億kWhの電力量が不足する見通しで、北部だけで最大5,680MWの不足の可能性がある。出典の承認日は記事に明記されていない。商工省の承認文書そのものは確認できていない。</p><h3>水力の減少と対策</h3><p>エルニーニョは2027年6月ごろまで続く可能性があり、電力システム・市場運営機関（NSMO）の推計では、水力が60億〜100億kWh減りうる。商工省と農業環境省は、貯水池の貯水期間を2026年12月末から2027年3月末まで延ばすことで合意した。記事はこれを「初めて」と書く。供給側の対策として、北部で2027年4月30日までに805MWの蓄電池（BESS）を稼働させる目標が示され、北部のピーク負荷を需要調整と効率利用で約3,000MW削減することも掲げる。Báo Đấu thầuの12月11日朝の速報は、ベトナム電力グループ（EVN）の目標として、バクニン、タイビン、ハイフォンの500kV変電所と「配電網の805MWの蓄電池」を挙げており、蓄電池の設置場所の書き方がTiền Phongの「北部」と一致しない。ここでは両方の表記があることを記しておく。</p><h3>電源開発の遅れと日系企業への影響</h3><p>背景には電源開発の遅れがある。Tiền Phongによると、第8次電力開発計画の審査対象の容量のうち、稼働しているのは約5%で、約45%は投資決定が済んでいない。北部には日系を含む製造業の工場が多く、乾季のピーク時に供給が逼迫すれば、需要調整や節電の要請につながる可能性がある（これは推測である）。工場の自家発電や蓄電池、太陽光の導入、電力使用の時間帯の見直しなど、2027年前半に向けた備えを進める企業が増えるとみられる。蓄電池の稼働や貯水池の運用、需要の実績が、今後の注目点になる。</p>",
+      "dataFigure": "4,256MW",
+      "dataLabel": "2027年の乾季ピーク時に見込まれる全国の供給不足",
+      "dataSource": "Tiền Phong（商工省の運用計画）、2026年12月8日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26推計",
+            "value": 356.2,
+            "display": "3,562億"
+          },
+          {
+            "label": "基本",
+            "value": 395,
+            "display": "3,950億"
+          },
+          {
+            "label": "運用",
+            "value": 399.2,
+            "display": "3,992億"
+          },
+          {
+            "label": "乾季上限",
+            "value": 407.8,
+            "display": "4,078億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Tiền Phong",
+          "title": "Căng thẳng cung ứng điện trước mùa khô năm 2027",
+          "url": "https://tienphong.vn/cang-thang-cung-ung-dien-truoc-mua-kho-nam-2027-post1901257.tpo",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "Người Quan Sát",
+          "title": "Căng thẳng cung ứng điện trước mùa khô năm 2027",
+          "url": "https://nguoiquansat.vn/cang-thang-cung-ung-dien-truoc-mua-kho-nam-2027-332401.html",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "Báo Đấu thầu",
+          "title": "Bản tin thời sự sáng 11/12",
+          "url": "https://baodauthau.vn/ban-tin-thoi-su-sang-1112-post215268.html",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "ベトナム商工省",
+          "title": "MOIT holds conference on power system operation and electricity supply for 2027-2028",
+          "url": "https://moit.gov.vn/en/news/moit-holds-conference-on-power-system-operation-and-electricity-supply-for-2027-2028.html",
+          "date": "2026-11-07"
+        }
+      ],
+      "seoTitle": "ベトナム、2027年乾季に電力4,256MW不足",
+      "seoDescription": "ベトナム商工省の2027年電力運用計画で、乾季ピークに全国約4,256MW、北部は最大5,680MWの供給不足を見込む。蓄電池805MWなどの対策を掲げる。",
+      "tags": [
+        "ベトナム商工省",
+        "EVN",
+        "電力需要",
+        "エルニーニョ",
+        "蓄電池",
+        "NSMO",
+        "第8次電力開発計画",
+        "乾季"
+      ],
+      "publishAt": "2026-12-11T12:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-moit-2027-power-system-operation-plan-4256mw-shortfall-dry-season.png"
+    },
+    {
+      "slug": "singapore-sgx-regco-requisitioned-meetings-issuer-assistance-rule-jan-11-2027",
+      "title": "SGX RegCo、株主が請求した総会の開催を上場企業に支援義務 2027年1月11日から",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "lead": "シンガポール取引所の規制部門SGX RegCoは、株主が正式に請求した総会について、上場企業に開催の支援を義務づける規則改正を2027年1月11日に発効させる。SGXNetでの告知や委任状の取りまとめを求め、請求の有効性を争う場合は21日以内に裁判所へ申し立てさせる。",
+      "summaryHtml": "<ul><li>SGX RegCoは、株主が正式に総会の招集を請求した場合に、上場企業が開催を支援することを義務づける既存規則の改正を、2027年1月11日に発効させる。</li><li>発行体には、SGXNetでの告知、委任状（プロキシーフォーム）の取りまとめ、取締役会の出席が求められる。</li><li>請求書の有効性を会社が争う場合は、通知の預託から21日以内に裁判所へ申し立てる必要がある。</li><li>改正は、2024年に設けられた株式市場見直しグループ（Equities Market Review Group）の提言に沿う。</li><li>報道は12月10日付。SGX RegCoの原文発表は確認できていない。</li></ul>",
+      "bodyHtml": "<h3>改正の内容</h3><p>Red Hot SingaporeとTipRanksによると、SGX RegCoは、上場企業に対する既存の規則を改め、株主が正式に総会の招集を請求した場合に、会社が開催を支援する義務を設ける。発効は2027年1月11日である。発行体の義務は3つ挙げられた。SGXNetで請求された総会を告知すること、株主から届く委任状をまとめること、取締役会が請求された総会に出席することである。請求書の有効性を会社が争う場合は、通知を預託してから21日以内に裁判所へ申し立てなければならない。一方、主板（メインボード）とカタリスト市場の別は、出典に記載がない。</p><h3>背景と狙い</h3><p>この改正は、2024年に設けられた株式市場見直しグループ（Equities Market Review Group）の提言に沿うものだと報じられている。SGX RegCoのタン・ブンギン（Tan Boon Gin）最高経営責任者は、株主の権利行使を後押しすることが市場の規律を高め、投資家保護を強めると説明した。Longbridgeの12月10日付の要約も、1月11日からの規則変更により、株主の請求を受けた企業は総会を開くか、裁判所の判断を求める必要があると伝えている。従来は、株主が総会を請求しても、会社の対応が遅れたり、手続きが不明確だったりすると、少数株主が議案を諮ることが難しい場面があったとみられる。今回の改正は、その手続きを明確にし、会社側が争う場合の期限を定める点に特徴がある。</p><h3>日本の投資家・企業への見方</h3><p>SGX上場銘柄に投資する海外の投資家にとって、少数株主の権利に関する規則は、投資判断で考慮する材料になるとみられる。出典には日系企業への直接の言及はない。SGXに上場する企業は、株主からの総会請求を受けた場合の社内手順（告知、委任状の集約、取締役の出席、期限内の法的判断）を、1月11日までに整えておく必要がある。シンガポールは、アジアの企業統治の評価を高め、株式市場の流動性を改善する取り組みを続けており、今回の規則はその一環と位置づけられる。なお、規則の詳細は、SGX RegCoの発表文を確認する必要があり、本稿は報道に基づく。</p>",
+      "dataFigure": "2027年1月11日",
+      "dataLabel": "改正規則の発効日",
+      "dataSource": "Red Hot Singapore、2026年12月10日",
+      "sources": [
+        {
+          "name": "Red Hot Singapore",
+          "title": "Minority shareholders to get help in calling for meetings under new SGX rules",
+          "url": "https://www.redhot.sg/minority-shareholders-to-get-help-in-calling-for-meetings-under-new-sgx-rules-748918.html",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "TipRanks",
+          "title": "SGX RegCo to require issuer assistance at requisitioned meetings",
+          "url": "https://www.tipranks.com/news/company-announcements/sgx-regco-to-require-issuer-assistance-at-requisitioned-meetings",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Longbridge",
+          "title": "Daily Debrief（SGX RegCoの規則変更）",
+          "url": "https://longbridge.com/en/news/308333775",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "SGX、株主請求の総会開催を企業に義務づけ",
+      "seoDescription": "SGX RegCoは2027年1月11日から、株主が請求した総会の開催を上場企業が支援する義務を導入。SGXNet告知や委任状の集約を求める。",
+      "tags": [
+        "SGX RegCo",
+        "シンガポール取引所",
+        "株主総会",
+        "少数株主",
+        "タン・ブンギン",
+        "企業統治",
+        "SGXNet",
+        "Equities Market Review Group"
+      ],
+      "publishAt": "2026-12-11T12:10:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sgx-regco-requisitioned-meetings-issuer-assistance-rule-jan-11-2027.png"
+    },
+    {
+      "slug": "malaysia-nestle-malaysia-rm1-billion-manufacturing-investment-2027-2030",
+      "title": "ネスレ・マレーシア、2027〜30年に10億リンギ超の工場投資 クチンに新生産能力",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "lead": "ネスレ・マレーシア（Nestlé (Malaysia) Bhd）は12月10日、2027〜2030年の4年間で10億リンギ超（約388億円）を製造設備の近代化と能力増強、脱炭素に投じる計画を発表した。サラワク州クチンに新たな生産能力を設け、シャーアラムとヌグリ・スンビラン州の工場も刷新する。",
+      "summaryHtml": "<ul><li>ネスレ・マレーシアは12月10日、2027〜2030年に10億リンギ超（約388億円、1リンギ＝約38.8円）を製造分野に投資すると発表した。</li><li>前の4年間（2022〜2024年）は10億リンギ、2025〜2026年の移行期は2億5,000万リンギ（約97億円）だった。</li><li>サラワク州クチンに、東マレーシア向けの生産とオセアニア向け輸出を支える新たな生産能力を設ける。</li><li>セランゴール州シャーアラムのバトゥティガ工場と、ヌグリ・スンビラン州チェンボン工場を近代化する。</li><li>マレーシアは同グループ最大のハラール製造拠点で、地元サプライヤーにも波及するとCEOは述べた。</li></ul>",
+      "bodyHtml": "<h3>投資の中身</h3><p>The Starによると、ネスレ・マレーシアは12月10日、2027〜2030年の新しい4年の周期で、10億リンギ超を投じる計画を明らかにした。新技術による操業の近代化、能力増強や革新の選定案件、自動化、省エネ、環境の改善、インフラの更新による効率化と脱炭素が目的である。The Edgeも同じ金額を伝え、2025年と2026年は移行期として2億5,000万リンギだとしている。2022〜2024年の10億リンギは前の周期の投資で、今回の計画とは別の数字である。場所は3つ挙げられた。サラワク州クチンには、東マレーシア向けの生産と、オセアニアへの輸出を支える新たな生産能力を設ける。セランゴール州シャーアラムのバトゥティガ工場は、同紙が「東南アジア最大のマギー工場」と表記し、ヌグリ・スンビラン州のチェンボン工場は「世界最大のミロ工場」と表記して、その近代化を進める。</p><h3>発言と位置づけ</h3><p>ネスレ本社のアジア・オセアニア・アフリカ地域担当のレミー・エジェル（Remy Ejel）氏は、マレーシアが重要な戦略市場であり続けると述べた。マレーシアのCEOのフアン・アラノルス（Juan Aranols）氏は、同国が同グループ最大のハラール製造拠点であり、地元のサプライヤー網、中小企業も含めて波及効果があると説明した。Comunicaffe Internationalが転載したネスレ本社発のリリースでも、金額は10億リンギと表記され、輸出先は50か国超、マレーシアでの事業は約115年とされる。ただしこのリリースは工場名を挙げておらず、工場名の表記はThe Starの記事に基づく。</p><h3>日系企業への見方</h3><p>ネスレは日系企業ではないが、食品、包装、機械、物流の分野で日系のサプライヤーや取引先を持つ企業にとって、設備更新の需要は商機になりうる（これは出典にない推測である）。省エネや自動化の投資は、同国で食品や消費財を生産する他社にとっても参考になるとみられる。具体的な発注先や時期、設備の内容は発表に含まれていないため、続報が注目される。</p>",
+      "dataFigure": "10億リンギ超",
+      "dataLabel": "2027〜2030年の製造設備投資の計画額",
+      "dataSource": "The Star、2026年12月10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2022〜24",
+            "value": 10,
+            "display": "10億"
+          },
+          {
+            "label": "2025〜26",
+            "value": 2.5,
+            "display": "2.5億"
+          },
+          {
+            "label": "2027〜30",
+            "value": 10,
+            "display": "10億超"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Nestle Malaysia to invest RM1bil on manufacturing upgrades over four years",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/10/nestle-malaysia-to-invest-rm1bil-on-manufacturing-upgrades",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "AirAsia, Nestlé, Zetrix, Chin Hin, Pos Malaysia… 企業ニュースまとめ",
+          "url": "https://theedgemalaysia.com/node/829285",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Comunicaffe International",
+          "title": "Nestlé to invest over CHF 200 million in Malaysia to accelerate growth and modernize operations",
+          "url": "https://www.comunicaffe.com/nestle-to-invest-over-chf-200-million-in-malaysia-to-accelerate-growth-and-modernize-operations/",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "ネスレ・マレーシア、10億リンギ超の工場投資",
+      "seoDescription": "ネスレ・マレーシアは2027〜2030年に10億リンギ超を製造設備に投資。クチンに新生産能力、シャーアラムとチェンボンの工場も刷新する。",
+      "tags": [
+        "ネスレ・マレーシア",
+        "Nestlé Malaysia",
+        "マギー",
+        "ミロ",
+        "ハラール",
+        "クチン",
+        "チェンボン",
+        "設備投資"
+      ],
+      "publishAt": "2026-12-11T12:00:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-nestle-malaysia-rm1-billion-manufacturing-investment-2027-2030.png"
+    },
+    {
+      "slug": "indonesia-prabowo-285-billion-dollar-investment-commitments-three-weeks-apec-naf",
+      "title": "プラボウォ大統領、3週間で2,850億ドルの投資コミットと発言 APECとバリの会議の合計",
+      "country": "インドネシア",
+      "category": "経済",
+      "lead": "インドネシアのプラボウォ大統領は12月9日、EV電池工場の開所式で、約3週間で約2,850億ドル（約45.6兆円）の投資コミットを得たと述べた。APEC（深圳）で915億ドル、バリのNew Asia Forumで1,940億ドルという内訳である。実行額ではなく、意向表明の合計とみられる。",
+      "summaryHtml": "<ul><li>プラボウォ大統領は12月9日、約3週間で約2,850億ドル（約45.6兆円）の投資コミットを得たと述べた。Antaraは本文で2,850億〜3,000億ドルとも書く。</li><li>内訳は、APEC首脳会議（中国・深圳）が915億ドル（約14.6兆円）、バリのNew Asia Forum（NAF）が1,940億ドル（約31.0兆円）。</li><li>CNBCインドネシアによると、NAFの数字は閉幕前の数日で1,290億ドルから1,940億ドルに上がった。主催者の当初の想定は約300億ドルだった。</li><li>大統領は、下流化（資源の国内加工）の産業化に約6,140億ドル（約98.2兆円）、最大7,000億ドルが必要とも述べたとAntaraは伝える。</li><li>NAFで、ダナンタラの運用会社は取引所IDCXの19機関、Stonepeak、アゼルバイジャン国家石油基金と覚書に署名した。金額は開示されていない。</li></ul>",
+      "bodyHtml": "<h3>発言の内容</h3><p>Antaraによると、プラボウォ大統領は12月9日、約3週間で約2,850億ドルの投資コミットメントを得たと述べた。記事の冒頭では2,850億〜3,000億ドルと書かれ、後段では約2,850億ドルとある。CNBCインドネシアは2,850億ドル（約3,000億ドル）と伝えた。内訳は、中国・深圳で開かれたAPECで915億ドル、バリのNew Asia Forum（NAF）で1,940億ドルである。発言の場は、EV電池工場の開所式と、ハルマヘラ島の高圧酸浸出（HPAL）製錬所の起工式で、どちらも国有企業PT ANTAM、インドネシア電池公社（IBC）、中国のCATLのコンソーシアムの事業である。大統領は、これはインドネシア共和国の歴史でも例のないことだと述べ、国家投資ファンドのダナンタラ（Danantara）を、コミットを具体化する中核の手段と位置づけた（CNBCインドネシア）。</p><h3>数字の読み方</h3><p>この数字は、投資の実行額ではなく、コミットメント（意向表明）である。CNBCインドネシアによると、NAFの数字は主催者の当初の想定が約300億ドルだったが、閉幕前の数日で1,290億ドルから1,940億ドルに上がった。参加者は招待した約2,000人を上回る約4,000人だった。算定の基準や、覚書と確定契約の区別は、出典には示されていない。NAFで署名された覚書には、ダナンタラの運用会社PT Danantara Investment Managementと、商品取引所IDCXの19機関、米インフラ投資会社のStonepeak、アゼルバイジャン国家石油基金（SOFAZ）との共同投資の検討が含まれるが、金額は開示されていない。必要資金の6,140億ドルの出どころは、Antaraが大統領の発言、CNBCがバリル・ラハダリア氏の投資相時代の下流化ロードマップの試算と書いており、出典で食い違う。</p><h3>日系企業への見方</h3><p>下流化（ニッケルなど資源の国内加工）と電池・EVの供給網は、日系の自動車メーカーや素材、部品企業の調達にも関わる。コミットの多くが製錬や電池に向かえば、現地の素材供給や競争環境が変わる可能性がある。ただし、2,850億ドルは約45.6兆円にあたる大きな額で、どれだけが実際の投資に移るかは今後の発表を待つ必要がある。当媒体は12月5日にNAFの開幕と300億ドルの目標、12月10日にCATLコンソーシアムの電池セル工場の稼働を報じており、今回は大統領が示した新しい合計額が中心である。なお、大統領府の原文は確認できておらず、報道に基づく。</p>",
+      "dataFigure": "2,850億ドル",
+      "dataLabel": "約3週間で得たとされる投資コミットの合計（大統領の発言）",
+      "dataSource": "Antara、CNBCインドネシア、2026年12月9〜10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "APEC",
+            "value": 91.5,
+            "display": "915億ドル"
+          },
+          {
+            "label": "NAF",
+            "value": 194,
+            "display": "1,940億$"
+          },
+          {
+            "label": "合計",
+            "value": 285,
+            "display": "2,850億$"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Antara",
+          "title": "Indonesia needs up to US$700 billion for industrialization: Prabowo",
+          "url": "https://en.antaranews.com/news/448739/indonesia-needs-up-to-us700-billion-for-industrialization-prabowo",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "RI Raup Investasi US$ 300 M dalam 3 Pekan, Prabowo: Ini Sejarah Baru",
+          "url": "https://www.cnbcindonesia.com/news/20261210143930-4-792936/ri-raup-investasi-us--300-m-dalam-3-pekan-prabowo-ini-sejarah-baru",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Lirik Potensi Investasi Danantara Teken Segudang MoU di NAF 2026",
+          "url": "https://www.cnbcindonesia.com/news/20261210201230-4-793075/lirik-potensi-investasi-danantara-teken-segudang-mou-di-naf-2026",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "プラボウォ氏3週間で2,850億ドル",
+      "seoDescription": "プラボウォ大統領は12月9日、約3週間で約2,850億ドルの投資コミットを得たと発言。APEC分915億ドル、NAF分1,940億ドル。実行額ではない点に注意。",
+      "tags": [
+        "プラボウォ",
+        "ダナンタラ",
+        "New Asia Forum",
+        "APEC",
+        "CATL",
+        "ANTAM",
+        "下流化",
+        "Stonepeak"
+      ],
+      "publishAt": "2026-12-11T11:50:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-prabowo-285-billion-dollar-investment-commitments-three-weeks-apec-naf.png"
+    },
+    {
+      "slug": "malaysia-finance-ministry-airasia-support-priority-nation-dec-2026",
+      "title": "マレーシア財務省、AirAsia支援は国と国民が優先 大株主は対象外、保証は明言せず",
+      "country": "マレーシア",
+      "category": "観光・航空",
+      "lead": "マレーシア財務省は、AirAsiaへの資金支援を問う議員の質問に書面で答え、優先するのは国の航空網と国民であり、大株主や海外の姉妹航空会社ではないと述べた。10億ドルの融資の保証や追加資金の有無には、はっきり答えていない。AirAsiaは3四半期続けて赤字である。",
+      "summaryHtml": "<ul><li>財務省は、リム・グアンエン（Lim Guan Eng）議員の書面質問に答え、優先はマレーシアの航空会社と国民で、AirAsiaの大株主、海外の姉妹航空会社、Capital Aの関連会社ではないと述べた。</li><li>議員の質問は、10億ドル（約1,600億円）のリファイナンス融資の保証と、2億ドル（約320億円）の追加資金の有無、見返りの内容だった。</li><li>答弁は、AirAsiaが政府の金融支援を受けているかどうかに触れず、保証を明確に排除もしていないと報じられた。</li><li>AirAsia Groupの2026年第3四半期は純損失1億7,512万リンギ（約68億円）で、3四半期連続の赤字。</li><li>AirAsia側は救済は不要と述べている。</li></ul>",
+      "bodyHtml": "<h3>財務省の答弁の中身</h3><p>The EdgeとMalay Mailによると、財務省はバガン選出のリム・グアンエン議員の書面質問に答えた。議員は、AirAsiaの財務と資金調達、存続について、政府が10億ドルのリファイナンス融資を保証するのか、追加で2億ドルを出すのか、見返りに何を得るのかを尋ねた。財務省は、優先するのはマレーシアの航空網と航空会社、そして国民であり、AirAsiaの大株主、海外の姉妹航空会社、Capital Aの関連会社ではないとした。AirAsiaが政府の金融支援を受けているかどうかには触れず、燃料価格と為替の動きが業界に与える影響を監視していると述べた。目標は、政府の介入に頼らない、持続的で競争力があり財務的に健全な航空業だという。Malay Mailは、政府は融資の保証をしないと受け取れる一方、答弁は保証を明確に排除しておらず、見返りの内容も示していないと指摘する。支援は国益、財政余力、公的資金の保護を勘案して判断し、AirAsiaグループの構造は複雑で判断を難しくしている、とも財務省は述べたという。運輸省とマレーシア民間航空局（CAAM）は、座席数とサービスを追跡している。</p><h3>AirAsiaの経営状況と市場での位置づけ</h3><p>The Edgeによると、AirAsia Group Bhdの2026年度第3四半期（9月末まで）は、純損失が1億7,512万リンギ（約68億円、1リンギ＝約38.8円）、売上高は46億6,000万リンギ（約1,808億円）で、3四半期連続の赤字だった。燃料費は20億リンギ超（約776億円）、現金・銀行残高は9億500万リンギ（約351億円）である。株価は44セン、時価総額は15億リンギ（約582億円）で、年初来で74%超下落した。同社は、赤字の主因を西アジアの危機による航空燃料の急騰としている（Malay Mail）。2026年にサバ州の旅客の62%、サラワク州の70%、クアラルンプール国際空港第2ターミナルの旅客の88%をAirAsiaが運ぶという数字もThe Edgeは示した。Malay Mailは2025年の数字として、国内線旅客の約60%、マレーシア空港会社（MAHB）が運営する空港の総旅客の45%を挙げ、都市別ではサンダカン80%、シブ76%、ビントゥル74%、タワウ74%と書く。年が異なる数字で、どちらも報道の記述である。</p><h3>出典の食い違いと日系企業への見方</h3><p>金額は報道で表現が分かれる。Malay Mailの見出しは12億ドル（約1,920億円）で、10億ドルと2億ドルの合計である。The Edgeは、この2つを議員の質問として別々に書き、AirAsia側が求めている資金としては、国際債券市場からの10億ドルと、国内の与信枠7億リンギ（約272億円）を挙げる。答弁の日付も、The Edgeは水曜日（12月9日）、Malay Mailは火曜日と書き、日付は付けていない。創業者のトニー・フェルナンデス（Tony Fernandes）氏は12月3日のBloombergテレビで、救済は不要で、債権者の少しの時間と支援があれば回復すると述べ、9月に報じられた政府の関与の打診を否定したという（The Edge）。日系企業にとっては、国内線や近隣国路線の座席供給が出張や物流、観光に響く可能性がある。航空網の維持を重視する政府の姿勢が、実際の支援につながるのかは、今後の注目点である。</p>",
+      "dataFigure": "12億ドル",
+      "dataLabel": "議員の質問に出た資金規模（融資10億ドル＋追加2億ドル）",
+      "dataSource": "Malay Mail、2026年12月10日",
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Priority is Malaysia's air connectivity and airlines, not AirAsia shareholders or overseas units, says govt",
+          "url": "https://theedgemalaysia.com/node/829207",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Too big to fail? Putrajaya draws the line on AirAsia's US$1.2b lifeline",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/10/too-big-to-fail-putrajaya-draws-the-line-on-airasias-us12b-lifeline/246674",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "財務省AirAsia支援は国民が優先",
+      "seoDescription": "マレーシア財務省はAirAsia支援について、優先は国の航空網と国民で、大株主や海外の姉妹航空会社ではないと答弁。保証の有無は明言せず。",
+      "tags": [
+        "AirAsia",
+        "マレーシア財務省",
+        "リム・グアンエン",
+        "Capital A",
+        "トニー・フェルナンデス",
+        "CAAM",
+        "MAHB",
+        "航空"
+      ],
+      "publishAt": "2026-12-11T11:40:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-finance-ministry-airasia-support-priority-nation-dec-2026.png"
+    },
+    {
+      "slug": "singapore-changi-airport-group-passenger-data-breach-1-7-million-dec-2026",
+      "title": "チャンギ空港グループ、旅客約170万人分の予約・パスポート情報が流出と発表",
+      "country": "シンガポール",
+      "category": "観光・航空",
+      "lead": "シンガポールのチャンギ空港グループ（Changi Airport Group、CAG）は12月10日、クラウド上の支援システムへの不正アクセスで、予約に紐づく個人データが持ち出されたと発表した。初期確認で影響は約170万人で、パスポート情報を含む。カードや口座の情報は含まれないと説明している。",
+      "summaryHtml": "<ul><li>CAGは、クラウド型の環境への不正アクセスを12月6日に検知し、12月10日に公表したと報じられた。</li><li>初期確認で、フライト予約に関する個人データが約170万人分流出した。パスポート情報を含む。</li><li>CAGは、クレジットカードや銀行口座の情報は流出しておらず、空港の重要システムにも影響はないと説明している。</li><li>対応として、影響を受けたシステムの隔離、当局への報告、社内チームと外部専門家による調査を挙げた。</li><li>攻撃者、侵入の方法、データが悪用されたかどうかは、報道では示されていない。</li></ul>",
+      "bodyHtml": "<h3>CAGの発表の内容</h3><p>AsiaOneなどの報道によると、CAGはクラウドコンピューティング環境の一つで不正アクセスを12月6日に検知した。この環境は空港の支援システムを載せており、そこから持ち出されたのは、フライトの予約に関連する個人データである。初期確認の段階で影響を受けた旅客は約170万人にのぼり、パスポート情報が含まれる。CAGは、クレジットカードと銀行口座の情報は流出していないと説明した。また、空港の重要なシステムに影響はなく、運航や旅客の移動にも支障はないとしている。報道によれば、Reutersも同日に報じた。いずれの報道も、CAGの声明を引いたものである。CAG自身の声明ページは今回確認できておらず、以下は報道を通じた内容である。</p><h3>CAGの対応と旅客への呼びかけ</h3><p>CAGは、影響を受けたシステムを隔離し、当局に報告したうえで、社内のチームと外部の専門家が調査を進めているという。旅客に対しては、航空会社、空港運営者、政府機関を名乗る不審なメール、電話、メッセージに注意するよう呼びかけ、謝罪した。パスポート情報を含む予約データは、なりすましやフィッシングメールに悪用される恐れがあるため、こうした注意喚起は実務上重要になる。一方で、出典からは、攻撃者や動機、侵入の方法、170万人という数字が今後変わるのか、データが公開や売買に使われたのか、パスポート番号などどの項目が含まれるのか、対象期間はいつか、といった点は分からない。Travel PR Newsは声明の日付を「12月12日」と書いているが、他の報道と合わず、誤記とみられるため採らなかった。</p><h3>日本からの渡航者・駐在員への見方</h3><p>チャンギ空港は東南アジアの乗り継ぎ拠点で、日本から出張や赴任で利用するビジネスパーソンも多い。ただし、出典には日本人旅客が含まれるかどうかの記述はない。今後、CAGや航空会社から個別の連絡があった場合は、案内の真偽を公式の窓口で確かめる必要がある。企業の総務・出張管理の担当者は、社員の予約データの扱いと、不審な連絡への社内の周知を見直す契機になるとみられる。被害の範囲や原因が明らかになるにつれ、シンガポール当局の対応や、空港関連の委託先を含むクラウド管理のあり方が注目される。</p>",
+      "dataFigure": "約170万人",
+      "dataLabel": "個人データが流出した旅客数（初期確認）",
+      "dataSource": "チャンギ空港グループの発表（AsiaOne報道）、2026年12月10日",
+      "sources": [
+        {
+          "name": "AsiaOne",
+          "title": "About 1.7 million passengers' passport data exposed in Changi Airport cybersecurity incident",
+          "url": "https://www.asiaone.com/singapore/changi-airport-cybersecurity-incident-passenger-data",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Travel PR News",
+          "title": "Changi Airport investigates theft of passport and booking data affecting about 1.7 million passengers",
+          "url": "https://travelprnews.com/article/changi-airport-investigates-theft-of-passport-and-booking-data-affecting-about-1-7-million-passengers",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "チャンギ空港、旅客約170万人分の情報流出",
+      "seoDescription": "チャンギ空港グループは12月10日、クラウド上の不正アクセスで旅客約170万人分の予約・パスポート情報が流出したと発表。カード情報は含まれないと説明。",
+      "tags": [
+        "チャンギ空港グループ",
+        "Changi Airport Group",
+        "CAG",
+        "サイバー攻撃",
+        "個人データ",
+        "パスポート情報",
+        "シンガポール",
+        "クラウド"
+      ],
+      "publishAt": "2026-12-11T11:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-changi-airport-group-passenger-data-breach-1-7-million-dec-2026.png"
+    },
+    {
+      "slug": "philippines-jica-100-billion-yen-emergency-loans-signed-dec-9-2026",
+      "title": "JICAとフィリピン、計1,000億円の緊急円借款に調印 保健と生活支援の財政支援",
+      "country": "フィリピン",
+      "category": "経済",
+      "lead": "国際協力機構（JICA）とフィリピン財務省は12月9日、マニラで計1,000億円の円借款2本の貸付契約に調印した。中東情勢の影響を受けた経済の安定化に700億円、国民皆保険（UHC）の推進に300億円を充てる。いずれも金利は2.5〜2.7%、返済は15年である。",
+      "summaryHtml": "<ul><li>JICAは12月9日、フィリピンのフレデリック・ゴー（Frederick D. Go）財務長官と、緊急円借款2本の貸付契約に調印した。合計は1,000億円。</li><li>1本目は700億円で、中東情勢の影響に対応する緊急措置UPLIFTの予算支援。金利は年2.70%、返済15年（据置5年）。</li><li>2本目は300億円で、国民皆保険プログラムの第3次（緊急支援）。金利は年2.5%、返済15年（据置5年）。</li><li>比側の報道では、ペソ建てで合計389億5,000万ペソ。実行は保健分が1月、生活支援分が2月とされる。</li><li>保健分の300億円は、8月4日に日比の外交当局が交換公文に署名していた。</li></ul>",
+      "bodyHtml": "<h3>調印の内容</h3><p>JICAの発表によると、調印は2026年12月9日にマニラで行われ、署名者はゴー財務長官とJICAフィリピン事務所長のババ・タカシ（Baba Takashi）氏である。1本目は経済のレジリエンス強化と貧困削減のための緊急支援借款で、貸付限度額は700億円、金利は年2.70%、返済期間は15年（うち据置5年）。中東関連の影響に対応する緊急措置UPLIFTプログラムへの予算支援にあたる。2本目は国民皆保険プログラム（第3次）緊急支援で、貸付限度額は300億円、金利は年2.5%、返済は同じく15年（据置5年）。優先度の高い保健政策を通じて質の高い医療への公平なアクセスを支え、中東情勢が保健部門に与える影響を和らげる狙いである。実施機関はいずれも財務省で、アジア開発銀行（ADB）などとの協調融資が付く。</p><h3>ペソ建ての報道と数字の違い</h3><p>Philippine Daily Inquirerは、財務省が受け取る円借款の合計を389億5,000万ペソ（約974億円、1ペソ＝約2.5円）と伝えた。内訳は保健向けが112億9,000万ペソ、生活支援向けが276億6,000万ペソで、実行は保健分が1月、生活支援分が2月とされる。ペソ額はJICAの発表にはなく、換算に使ったレートも出典に示されていないため、本稿は円額を主として扱う。また、JICAの発表文の表は協調融資の額を25億ドル7億5,000万ドルと記すが、Inquirerは保健分に付くADBの協調融資を7億5,000万ドル、もう1本のADB協調を2億5,000万ドルと書いており、桁が合わない。協調融資の額は確認できていないため、ここでは採らない。ゴー財務長官は、国民の福祉と経済の安全保障への投資だと述べたと伝えられている。</p><h3>これまでの経緯</h3><p>保健分の300億円は、8月4日に遠藤和也大使とマリア・テレサ・ラザロ（Maria Theresa P. Lazaro）外相が交換公文に署名しており、今回の調印はそれに続く貸付契約である。JICAは11月13日にも、台風の復旧向け災害後スタンバイ借款の第3フェーズの最終回として200億円を実行している（総額300億円、約80億ペソ）。比政府にとって、日本の円借款は財政の緊急対応を支える資金源の一つになっている。UPLIFTは、中東での戦争の経済的影響を受けて始まったと報じられている。</p><h3>日系企業への見方</h3><p>今回の借款は財政支援であり、日系企業に直接の契約が生まれるものではない。ただ、物価高と投資の低迷でフィリピンの2026年の成長率が下方修正されるなか、政府の財政余力と医療・生活支援の継続性は、消費市場や人材の安定という点で進出企業にも間接的に関わるとみられる。実行は年明けとなる見通しで、資金が何に使われるかは今後の注目点である。</p>",
+      "dataFigure": "1,000億円",
+      "dataLabel": "JICAとフィリピン財務省が調印した円借款の合計",
+      "dataSource": "JICA、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "生活支援",
+            "value": 700,
+            "display": "700億円"
+          },
+          {
+            "label": "国民皆保険",
+            "value": 300,
+            "display": "300億円"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "JICA",
+          "title": "JICA press release 2026-12-09（フィリピン向け緊急円借款の調印）",
+          "url": "https://www.jica.go.jp/english/information/press/2026/20261209_11.html",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "DOF gets P38.95-B JICA loans for health, anti-poverty programs",
+          "url": "https://business.inquirer.net/625798/dof-gets-p-38-95-b-jica-loans-for-health-anitipoverty-programs",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "THEPHILBIZNEWS",
+          "title": "Japan extends JPY100 billion support to PH livelihoods, healthcare",
+          "url": "https://thephilbiznews.com/2026/12/09/japan-extends-jpy100-billion-support-to-ph-livelihoods-healthcare/",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "在フィリピン日本大使館",
+          "title": "UHC向け円借款の交換公文署名",
+          "url": "https://www.ph.emb-japan.go.jp/itpr_en/11_000001_02323.html",
+          "date": "2026-08-05"
+        }
+      ],
+      "seoTitle": "JICA、比に1,000億円の緊急円借款に調印",
+      "seoDescription": "JICAとフィリピン財務省は12月9日、700億円と300億円の円借款2本に調印。中東情勢の影響対応と国民皆保険の推進に充てる。金利2.5〜2.7%、返済15年。",
+      "tags": [
+        "JICA",
+        "円借款",
+        "フィリピン財務省",
+        "フレデリック・ゴー",
+        "UPLIFT",
+        "国民皆保険",
+        "ADB",
+        "ODA"
+      ],
+      "publishAt": "2026-12-11T11:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-jica-100-billion-yen-emergency-loans-signed-dec-9-2026.png"
+    },
+    {
+      "slug": "thailand-cabinet-data-centre-seven-tier-rules-dc-oss-dec-8-2026",
+      "title": "タイ内閣、データセンター規制の改正案を承認 電力負荷で7段階、投資審査の窓口を新設",
+      "country": "タイ",
+      "category": "政治・政策",
+      "lead": "タイ内閣は12月8日、データセンターの政策委員会に関する首相府規則の改正案と、投資審査のワンストップ窓口「DC-OSS」の枠組みを承認した。電力負荷に応じて7段階に分類し、各省庁の審査を一本化する。電力需要の大きい案件が増えるなかでの規制整備で、進出を検討する日系企業にも関わる。",
+      "summaryHtml": "<ul><li>タイ内閣は12月8日、データセンター政策委員会の首相府規則の改正案と、法令改正中に各機関が使う暫定指針を承認した。政府報道官が議会で発表した。</li><li>対象は電気負荷の合計が0.5MW以上の施設。0.5MW未満から200MW以上まで7段階に分ける。</li><li>投資案件は、デジタル経済社会大臣が委員長を務める新委員会（DC-OSS）が審査する。構成は官庁の職権委員23人と独立の専門家最大4人。</li><li>2026年8月14日までにBOI（投資委員会）の承認や建設許可を得た案件は現行法で進められ、1年以内に最低要件を満たす。</li><li>2026年9月時点で稼働中は約63か所。提案段階の89案件の電力需要は合計で2万6,647.4MWに上る可能性がある。</li></ul>",
+      "bodyHtml": "<h3>閣議で承認された内容</h3><p>The Nationによると、内閣が12月8日に承認したのは、データセンター政策委員会に関する首相府規則の改正案、投資申請を一括して審査するワンストップ窓口（DC-OSS）の枠組み、そして法令や都市計画規則の改正が終わるまで各機関が投資申請や営業許可を扱うための暫定指針である。11月10日に閣議了承した7段階の枠組みが土台になる。データセンターは、電気負荷の合計が0.5MW以上で、電子機器を使ってデータを集め、保管し、処理し、送る施設と定義される。段階は、0.5MW未満、0.5〜5MW、5〜10MW、10〜20MW、20〜50MW、50〜200MW、200MW以上の7つで、経済への貢献、インフラ、土地利用と都市計画、環境保護の4分野の要件が段階ごとに変わる。政策委員会には、外務・労働・公衆衛生の各事務次官、国家評議会事務総長、国家警察長官の5人が加わる。</p><h3>審査の窓口と評価の物差し</h3><p>DC-OSSは、デジタル経済社会大臣が委員長を務める新しい委員会で、官庁の職権委員23人と独立の専門家最大4人で構成される。投資案件が資源の利用に見合う便益を持つかを審査し、結果を許認可や投資優遇を担う機関に送る。各機関は法的な権限を保ちつつ、処理期間を明示し、四半期ごとに政策委員会へ報告する。デジタル経済社会省は、立地、建設、許可、電力、水のデータを結ぶ「TH-DC Dashboard」を運営し、事業者に登録を義務づける法律の起草も担う。Bangkok Biz Newsは、評価の物差しとして、タイ国内に所得を計上して法人税を納めるか、国内の労働力や部品の比率、2050年のネットゼロを目指すグリーンデータセンターか、電力・水の料金が直接・間接のコストを反映しているか、を挙げている。5MW以上で工業団地の外にある施設やEIA（環境影響評価）報告のない施設には、水、エネルギー効率（PUE）、廃熱、騒音（70デシベルまで）、住民説明に関する行動規範を求めるという。</p><h3>経過措置と市場の規模感</h3><p>基準日は2026年8月14日である。その日までに建設許可や建築届出を出した案件と、増設が合計20MW未満の既存施設は、現行法で申請でき、閣議が定める日から1年以内に環境と経済の最低要件を満たせばよい。8月14日までにBOIの承認を得た案件も現行法で進められ、1年以内に環境の最低要件を満たす。それ以降に許可を得た案件、許可のない新規案件、20MW以上を増設する既存施設は、正式な投資審査の対象になる。The Nationによると、2026年9月時点で稼働中のデータセンターは約63か所。そのうち16か所の契約電力は計739.12MWだが、実際の供給は101.24MW（約13.7%）にとどまる。建設中の約20か所の契約電力は計1,645.70MWで、提案段階の89案件は電力需要が計2万6,647.4MWに達する可能性がある。これまでは約18の官庁が倉庫など類似業種の基準で審査してきたため、手続きが遅れていたという。</p><h3>日系企業への見方</h3><p>データセンターの立地や電力確保を検討する日系企業にとって、審査の入口が一本化されることは見通しを立てやすくする材料とみられる。一方で、法令と都市計画規則の改正には約1年かかる見通しで、最低要件の公表と委員会の設置後に、新規案件と大型増設の審査が本格化する。委員会の設置までは、デジタル経済社会省が経過措置の申請を審査する。要件に合わせて計画を修正した投資家は、改正の完了前に承認を得られる可能性もあるという。電力を大量に使う製造業にとっても、系統の逼迫度合いが審査にどう反映されるかは注目点になる。なお、出典のうち承認日をはっきり書いているのはThe NationとMatichonで、Bangkok Biz Newsは「12月8日に再度閣議へ」と記している。政府の公式文書そのものは確認できていない。</p>",
+      "dataFigure": "7段階",
+      "dataLabel": "電力負荷によるデータセンターの分類（0.5MW以上が対象）",
+      "dataSource": "The Nation、2026年12月10日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Cabinet backs draft seven-tier data centre rules and one-stop investment screening",
+          "url": "https://www.nationthailand.com/news/policy/40074482",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Matichon",
+          "title": "閣議後の政府報道官の発表（タイ語）",
+          "url": "https://www.matichon.co.th/politics/news_6007227",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "Bangkok Biz News",
+          "title": "データセンターの審査基準（タイ語）",
+          "url": "https://www.bangkokbiznews.com/economics/1264092",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Tilleke & Gibbins",
+          "title": "Thailand's Cabinet Approves New Regulatory Framework for Data Centers",
+          "url": "https://www.tilleke.com/insights/thailands-cabinet-approves-new-regulatory-framework-for-data-centers",
+          "date": "2026-11-13"
+        }
+      ],
+      "seoTitle": "タイ内閣、データセンター規制を7段階に",
+      "seoDescription": "タイ内閣は12月8日、データセンターを電力負荷で7段階に分ける規則改正案と、投資審査の窓口DC-OSSを承認。経過措置の基準日は8月14日。",
+      "tags": [
+        "タイ内閣",
+        "データセンター",
+        "DC-OSS",
+        "デジタル経済社会省",
+        "BOI",
+        "電力需要",
+        "アヌティン首相",
+        "The Nation"
+      ],
+      "publishAt": "2026-12-11T11:10:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cabinet-data-centre-seven-tier-rules-dc-oss-dec-8-2026.png"
+    },
     {
       "slug": "thailand-platform-fee-cut-shopee-tiktok-lazada-dec-2026-may-2027",
       "title": "タイ、EC3社の出店手数料を6か月引き下げ 12月から実施、対象は約120万事業者",

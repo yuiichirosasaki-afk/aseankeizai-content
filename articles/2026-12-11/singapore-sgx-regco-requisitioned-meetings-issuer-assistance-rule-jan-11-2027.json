@@ -1,0 +1,48 @@
+{
+  "slug": "singapore-sgx-regco-requisitioned-meetings-issuer-assistance-rule-jan-11-2027",
+  "title": "SGX RegCo、株主が請求した総会の開催を上場企業に支援義務 2027年1月11日から",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "lead": "シンガポール取引所の規制部門SGX RegCoは、株主が正式に請求した総会について、上場企業に開催の支援を義務づける規則改正を2027年1月11日に発効させる。SGXNetでの告知や委任状の取りまとめを求め、請求の有効性を争う場合は21日以内に裁判所へ申し立てさせる。",
+  "summaryHtml": "<ul><li>SGX RegCoは、株主が正式に総会の招集を請求した場合に、上場企業が開催を支援することを義務づける既存規則の改正を、2027年1月11日に発効させる。</li><li>発行体には、SGXNetでの告知、委任状（プロキシーフォーム）の取りまとめ、取締役会の出席が求められる。</li><li>請求書の有効性を会社が争う場合は、通知の預託から21日以内に裁判所へ申し立てる必要がある。</li><li>改正は、2024年に設けられた株式市場見直しグループ（Equities Market Review Group）の提言に沿う。</li><li>報道は12月10日付。SGX RegCoの原文発表は確認できていない。</li></ul>",
+  "bodyHtml": "<h3>改正の内容</h3><p>Red Hot SingaporeとTipRanksによると、SGX RegCoは、上場企業に対する既存の規則を改め、株主が正式に総会の招集を請求した場合に、会社が開催を支援する義務を設ける。発効は2027年1月11日である。発行体の義務は3つ挙げられた。SGXNetで請求された総会を告知すること、株主から届く委任状をまとめること、取締役会が請求された総会に出席することである。請求書の有効性を会社が争う場合は、通知を預託してから21日以内に裁判所へ申し立てなければならない。一方、主板（メインボード）とカタリスト市場の別は、出典に記載がない。</p><h3>背景と狙い</h3><p>この改正は、2024年に設けられた株式市場見直しグループ（Equities Market Review Group）の提言に沿うものだと報じられている。SGX RegCoのタン・ブンギン（Tan Boon Gin）最高経営責任者は、株主の権利行使を後押しすることが市場の規律を高め、投資家保護を強めると説明した。Longbridgeの12月10日付の要約も、1月11日からの規則変更により、株主の請求を受けた企業は総会を開くか、裁判所の判断を求める必要があると伝えている。従来は、株主が総会を請求しても、会社の対応が遅れたり、手続きが不明確だったりすると、少数株主が議案を諮ることが難しい場面があったとみられる。今回の改正は、その手続きを明確にし、会社側が争う場合の期限を定める点に特徴がある。</p><h3>日本の投資家・企業への見方</h3><p>SGX上場銘柄に投資する海外の投資家にとって、少数株主の権利に関する規則は、投資判断で考慮する材料になるとみられる。出典には日系企業への直接の言及はない。SGXに上場する企業は、株主からの総会請求を受けた場合の社内手順（告知、委任状の集約、取締役の出席、期限内の法的判断）を、1月11日までに整えておく必要がある。シンガポールは、アジアの企業統治の評価を高め、株式市場の流動性を改善する取り組みを続けており、今回の規則はその一環と位置づけられる。なお、規則の詳細は、SGX RegCoの発表文を確認する必要があり、本稿は報道に基づく。</p>",
+  "dataFigure": "2027年1月11日",
+  "dataLabel": "改正規則の発効日",
+  "dataSource": "Red Hot Singapore、2026年12月10日",
+  "sources": [
+    {
+      "name": "Red Hot Singapore",
+      "title": "Minority shareholders to get help in calling for meetings under new SGX rules",
+      "url": "https://www.redhot.sg/minority-shareholders-to-get-help-in-calling-for-meetings-under-new-sgx-rules-748918.html",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "TipRanks",
+      "title": "SGX RegCo to require issuer assistance at requisitioned meetings",
+      "url": "https://www.tipranks.com/news/company-announcements/sgx-regco-to-require-issuer-assistance-at-requisitioned-meetings",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Longbridge",
+      "title": "Daily Debrief（SGX RegCoの規則変更）",
+      "url": "https://longbridge.com/en/news/308333775",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "SGX、株主請求の総会開催を企業に義務づけ",
+  "seoDescription": "SGX RegCoは2027年1月11日から、株主が請求した総会の開催を上場企業が支援する義務を導入。SGXNet告知や委任状の集約を求める。",
+  "tags": [
+    "SGX RegCo",
+    "シンガポール取引所",
+    "株主総会",
+    "少数株主",
+    "タン・ブンギン",
+    "企業統治",
+    "SGXNet",
+    "Equities Market Review Group"
+  ],
+  "publishAt": "2026-12-11T12:10:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sgx-regco-requisitioned-meetings-issuer-assistance-rule-jan-11-2027.png"
+}

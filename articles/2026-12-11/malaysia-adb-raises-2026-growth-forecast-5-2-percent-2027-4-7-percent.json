@@ -1,0 +1,67 @@
+{
+  "slug": "malaysia-adb-raises-2026-growth-forecast-5-2-percent-2027-4-7-percent",
+  "title": "ADB、マレーシアの2026年成長率を5.2%に上方修正 AI関連の輸出が牽引、2027年は4.7%",
+  "country": "マレーシア",
+  "category": "経済",
+  "lead": "アジア開発銀行（ADB）は「アジア経済見通し2026年12月版」で、マレーシアの2026年の成長率を5.2%に引き上げた。9月時点の4.9%から0.3ポイントの上方修正で、2027年は4.7%を維持した。外需の強さと、技術主導の製造業輸出の伸びが理由である。",
+  "summaryHtml": "<ul><li>ADBは12月の見通しで、マレーシアの2026年の成長率を5.2%（9月予測は4.9%）、2027年を4.7%（据え置き）とした。</li><li>理由は、外需の強さと技術主導の製造業輸出の伸び。投資はAIとデジタル基盤の活況で強まる。</li><li>2026年1〜9月のGDPは5.6%増、製造業輸出は37.6%増だった。</li><li>2027年は、製造業、貿易、民間消費、公共支出が、海外需要の弱まりと物価高の継続を相殺するとみる。</li><li>ADBの公式ページは、マレーシアがAI関連ハードウェアの輸出がGDPの47.2%に達すると推計し、米国の通商法301条の関税案で名指しされた8経済の一つとも記す。</li></ul>",
+  "bodyHtml": "<h3>上方修正の中身</h3><p>Malay Mail（Bernama配信）によると、ADBは12月に公表した「アジア経済見通し2026年12月版」（副題は「Holding Steady as Headwinds Persist」）で、マレーシアの2026年の成長率を5.2%に上方修正した。9月の予測は4.9%で、2027年は4.7%で据え置いた。2026年1〜9月のGDPは5.6%増、製造業輸出は37.6%増である。第3四半期は、AI関連の電子部品の生産が製造業を支え、鉱業生産の減少が一部を相殺した。10月の製造業購買担当者景気指数（PMI）は、マレーシアとインドネシアで最も改善したという。2027年については、製造業、貿易、民間消費、公共支出が、海外需要の弱まりと物価高の継続を相殺すると予想している。公表日は12月9日、報道は12月10日で、ADB公式ページの更新日は12月10日である。</p><h3>ADBの公式ページが指摘する点</h3><p>ADBの公式ページによると、開発途上の東南アジア全体の成長率は2026年、2027年ともに5.0%に引き上げられ、マレーシアは「想定を上回った」国の一つに挙げられた。マレーシアのAI関連ハードウェアの輸出はGDPの47.2%に達すると推計される。一方で、米国が構造的な過剰生産能力を理由に検討する通商法301条の関税案で、マレーシアは開発途上のアジア・太平洋の8経済の一つに名指しされた。関税率の案には品目の除外もある。インフレ率について、Malay Mailは2026年、2027年ともに2.0%と書くが、ADB公式ページの要約では確認できず、ここでは報道の記述として扱う。</p><h3>ほかの予測との比較と日系企業への見方</h3><p>当媒体が11月17日に報じた世界銀行の予測は2026年が5.1%で、ADBの5.2%はそれを上回る。AI投資の波に乗る電子・半導体の輸出が、マレーシアの成長を支えている構図である。日系企業にとっては、半導体の後工程や電子部品、データセンター向けの需要が追い風になる一方、輸出の集中と米国の関税の動きは、供給網の見直しや調達先の分散を迫る要因になりうる。2027年はAI関連の投資や輸出が鈍化すれば、成長が減速するとみられ、外需と関税の行方が注目される。</p>",
+  "dataFigure": "5.2%",
+  "dataLabel": "ADBによるマレーシアの2026年成長率予測（9月は4.9%）",
+  "dataSource": "アジア開発銀行（Malay Mail報道）、2026年12月9〜10日",
+  "chart": {
+    "bars": [
+      {
+        "label": "26年9月",
+        "value": 4.9,
+        "display": "4.9%"
+      },
+      {
+        "label": "26年12月",
+        "value": 5.2,
+        "display": "5.2%"
+      },
+      {
+        "label": "27年",
+        "value": 4.7,
+        "display": "4.7%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "Strong exports, AI boom lift ADB's Malaysia growth outlook to 5.2pc for 2026",
+      "url": "https://www.malaymail.com/news/money/2026/12/10/strong-exports-ai-boom-lift-adbs-malaysia-growth-outlook-to-52pc-for-2026/246736",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Headtopics（Bernama転載）",
+      "title": "ADB raises Malaysia's 2026 GDP growth forecast to 5.2%, maintains 4.7% for 2027",
+      "url": "https://my.headtopics.com/news/adb-raises-malaysia-s-2026-gdp-growth-forecast-to-5-2-90620479",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "アジア開発銀行",
+      "title": "Economic Forecasts: Asian Development Outlook December 2026",
+      "url": "https://www.adb.org/outlook/editions/december-2026",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "ADB、マレーシア成長率を5.2%に上方修正",
+  "seoDescription": "ADBはマレーシアの2026年成長率を4.9%から5.2%に上方修正。AI関連の輸出と投資が牽引。2027年は4.7%を維持した。",
+  "tags": [
+    "アジア開発銀行",
+    "ADB",
+    "マレーシア",
+    "GDP成長率",
+    "AI関連輸出",
+    "通商法301条",
+    "アジア経済見通し",
+    "製造業PMI"
+  ],
+  "publishAt": "2026-12-11T12:40:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-adb-raises-2026-growth-forecast-5-2-percent-2027-4-7-percent.png"
+}

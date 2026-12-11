@@ -1,0 +1,73 @@
+{
+  "slug": "philippines-bsp-fdi-jan-sep-2026-5-4-billion-dollars-down-10-3-percent",
+  "title": "フィリピンの1〜9月の外国直接投資、純流入54億ドルで10.3%減 コロナ後の最低水準",
+  "country": "フィリピン",
+  "category": "経済",
+  "lead": "フィリピン中央銀行（BSP）によると、2026年1〜9月の外国直接投資（FDI）の純流入は54億ドル（約8,640億円）で、前年同期の60億2,000万ドルから10.3%減った。親子間の貸借と収益の再投資が減った一方、株式資本は増えた。株式資本の出し手は主に日本、米国、シンガポールである。",
+  "summaryHtml": "<ul><li>1〜9月のFDI純流入は54億ドル（約8,640億円、1ドル＝約160円）で、前年同期の60億2,000万ドル（約9,632億円）から10.3%減った。Manila Bulletinは、1〜9月累計として2020年（51億1,000万ドル）以来の低さと伝える。</li><li>9月単月は5億1,700万ドル（約827億円）で、前年9月の1億1,700万ドルを上回った。</li><li>内訳は、負債性投資（主に親子間貸借）が31億8,000万ドル（17.6%減）、収益の再投資が11億8,000万ドル（5.4%減）、株式資本が10億3,000万ドル（14.2%増）。</li><li>株式資本の出し手は主に日本、米国、シンガポール。行き先は製造業、金融・保険、不動産。</li><li>Inquirerは株式資本などの内訳を別の数字で報じており、出典間で食い違う。</li></ul>",
+  "bodyHtml": "<h3>数字の内訳</h3><p>Manila Bulletin、GMA News、フィリピン通信社（PNA）によると、BSPは2026年1〜9月のFDI純流入が54億ドルで、前年同期の60億2,000万ドルから10.3%減ったと発表した。9月単月は5億1,700万ドルで、前年9月の1億1,700万ドルを上回り、8月は6億9,100万ドル、6月は4億7,200万ドルだった。累計の内訳は、負債性投資が31億8,000万ドル（約5,088億円）で前年の38億7,000万ドルから17.6%減、収益の再投資が11億8,000万ドル（約1,888億円）で前年の12億5,000万ドルから5.4%減、株式資本が10億3,000万ドル（約1,648億円）で前年の9億600万ドルから14.2%増である。減少の理由は、GMAとPNAが、収益の再投資と親子間の借り入れの減少を挙げ、株式資本の増加が一部を相殺したと説明している。Manila Bulletinは、1〜9月累計としては2020年の51億1,000万ドル以来の低水準だとする。</p><h3>出典間の食い違い</h3><p>Philippine Daily Inquirerは、9月の純流入5億1,700万ドルはほかの出典と一致するものの、内訳を異にする。同紙は、株式資本が1〜9月で10.3%減の約10億ドル、9月の株式資本は1億6,400万ドルの純流入、9月の親子間借入は5億500万ドル、収益の再投資は9月に1億5,200万ドルの純流出と書く。10.3%は総額の減少率であり、株式資本の数字を取り違えている可能性が高いため、本稿はManila Bulletinの内訳を採った。同紙のみ、BSPが2026年通年のFDI見通しを65億ドルに修正したと伝える。BSPの発表日も、Manila Bulletinは「火曜日」、GMAは「木曜日」と書き、食い違うため、本稿では「12月10日までに」とした。BSPの公式統計ページは確認できていない。</p><h3>日系企業への見方</h3><p>株式資本の出し手に日本が含まれることは、日系企業のフィリピンでの出資が続いていることを示す。ただし、順位や金額は出典にない。FDIの大部分を占める親子間の貸借は、親会社の資金繰りや為替、金利の影響を受けやすく、四半期ごとの振れが大きい。株式資本が増えたことは、生産拠点や不動産などへの中長期の出資が底堅いことを示すとみられる一方、物価高と投資の低迷で成長率が下方修正されるなか、全体の水準が低いことも事実である。今後の月次データで、株式資本の増加が続くかが注目される。</p>",
+  "dataFigure": "54億ドル",
+  "dataLabel": "2026年1〜9月の外国直接投資（純流入、前年同期比10.3%減）",
+  "dataSource": "フィリピン中央銀行、Manila Bulletin報道、2026年12月10日",
+  "chart": {
+    "bars": [
+      {
+        "label": "負債性",
+        "value": 31.8,
+        "display": "31.8億$"
+      },
+      {
+        "label": "再投資",
+        "value": 11.8,
+        "display": "11.8億$"
+      },
+      {
+        "label": "株式資本",
+        "value": 10.3,
+        "display": "10.3億$"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Manila Bulletin",
+      "title": "Foreign direct investments fall to post-pandemic low in first 9 months of 2026",
+      "url": "https://mb.com.ph/2026/12/10/foreign-direct-investments-fall-to-post-pandemic-low-in-first-9-months-of-2026",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "GMA News",
+      "title": "PH foreign investment inflows down 10.3% in Jan-Sept 2026 — BSP data",
+      "url": "https://www.gmanetwork.com/news/money/economy/1012195/ph-foreign-investment-inflows-down-10-3-in-jan-sept-2026-bsp-data/story/",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Philippine News Agency",
+      "title": "FDI net inflows reach $5.4B in Jan-Sept",
+      "url": "https://www.pna.gov.ph/article/fdi-net-inflows-reach-54-b-in-jan-sept",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Philippine Daily Inquirer",
+      "title": "Net FDI inflow eased to 3-mo low in September",
+      "url": "https://business.inquirer.net/625800/net-fdi-inflow-eased-to-3-mo-low-in-september",
+      "date": "2026-12-11"
+    }
+  ],
+  "seoTitle": "比のFDI、1〜9月は54億ドルで10.3%減",
+  "seoDescription": "フィリピン中央銀行によると、2026年1〜9月の外国直接投資は54億ドルで10.3%減。株式資本は14.2%増で、出し手は主に日本、米国、シンガポール。",
+  "tags": [
+    "フィリピン中央銀行",
+    "BSP",
+    "外国直接投資",
+    "FDI",
+    "株式資本",
+    "親子間貸借",
+    "収益再投資",
+    "Manila Bulletin"
+  ],
+  "publishAt": "2026-12-11T12:30:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-fdi-jan-sep-2026-5-4-billion-dollars-down-10-3-percent.png"
+}
