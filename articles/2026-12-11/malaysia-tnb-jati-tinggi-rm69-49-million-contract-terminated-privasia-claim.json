@@ -1,0 +1,56 @@
+{
+  "slug": "malaysia-tnb-jati-tinggi-rm69-49-million-contract-terminated-privasia-claim",
+  "title": "TNB発注先2社が開示 Jati Tinggi JVは送電工事を解除、Privasiaは裁定請求",
+  "country": "マレーシア",
+  "category": "不動産・インフラ",
+  "articleType": "news",
+  "lead": "マレーシアの電力会社TNB（Tenaga Nasional）に関わる契約で、12月10日、上場2社が取引所に開示した。Jati Tinggi Groupの合弁は6,949万リンギ（約27億円）の送電工事をTNBに解除され、Privasia Technologyの子会社2社はTNBの完全子会社から2,136万リンギ（約8.3億円）の裁定請求を受けた。",
+  "summaryHtml": "<ul><li>Jati Tinggi Groupは、子会社と合弁（JV）で8月に受注したクランタン州トゥンパトの送電工事（6,949万リンギ、約27億円）を、TNBが解除したと開示した。通知は11月25日付で、効力は12月9日。</li><li>JV側が契約の継続に影響する事情をTNBに伝えていたが、会社は解除の理由を開示していない。</li><li>Privasia Technologyは、子会社のPrivasatとApex CommunicationsがTNBの完全子会社Alio Technologyから、2,136万リンギ（約8.3億円）の裁定請求を受けたと開示した。</li><li>請求の内訳は、認定済み工事の未払い1,758万リンギ（約6.8億円）と遅延利息379万リンギ（約1.5億円）。</li><li>両社とも、事業全体への重大な影響は見込まないとしている。</li></ul>",
+  "bodyHtml": "<h3>Jati Tinggi JVの契約解除</h3><p>The Edge Malaysiaによると、Jati Tinggi Group（KL:JTGROUP）は12月10日（木）の開示で、完全子会社のJati Tinggi Holding Sdn BhdとIdiqa Holding Sdn Bhdの合弁が、TNBから受けた送電インフラ建設の契約を解除されたと明らかにした。工事はクランタン州トゥンパトの132/33kV変電所1基と132kV架空送電線で、契約額は6,949万リンギ。解除の通知は11月25日付で、12月9日に効力が生じた。会社によれば、JV側が契約の継続に影響する事情をTNBに伝え、10月に今後の進め方を協議していた。解除の理由は開示されていない。TNBは今後の支払いを留保する可能性があり、解除に伴う費用・損害の補償を求める権利と、今後の入札へのJVの参加について権利を留保しているが、現時点で請求はないという。会計年度（2027年11月期）の純資産と1株当たり利益への影響は、TNBとの協議の結果次第で、グループの事業運営への影響は見込まないとしている。円換算は1リンギ＝約38.8円で行った。</p><h3>Privasiaへの裁定請求</h3><p>同じ日、Privasia Technology（KL:PRIVA）は、完全子会社のPrivasat Sdn BhdとApex Communications Sdn Bhdが、TNBの完全子会社Alio Technology Sdn Bhdから裁定の通知を受けたと開示した。2025年8月8日付のターンキー契約に基づき、Alioが請負人、2社が元請けという関係で、請求額は2,136万リンギである。内訳は、認定済み工事の未払い1,758万リンギと遅延利息379万リンギだが、両者の合計は2,137万リンギとなり、出典の合計額とは1万リンギの食い違いがある。出典の数字をそのまま記した。Privasiaによると、元請け2社は11月26日に1,758万リンギを中間払いとして提案したが、追加の照合などを条件とし、責任や請求額を認めるものではないとした。Alio側はこの提案を拒み、裁定を進めたという。2社は法的助言を受けており、手続きは初期段階で結果は判断できないとしている。Alio側の主張は記事に載っていない。</p><h3>実務上の注目点</h3><p>2件は別の契約で、因果関係を示す材料はない。ただ、TNBのような大手の電力会社と取引する請負企業にとって、契約解除や裁定の手続きは資金繰りや入札参加に影響しうる。Privasiaの手続きは建設業支払・裁定法に基づくとみられ、結果は一定期間内に出る可能性がある。日系の電気工事会社や機器メーカーが同国の電力インフラ案件に参加する場合は、契約の解除条項、支払い認定の手順、紛争時の手続きを事前に確認しておくことが有益である。今後は、Jati TinggiとTNBの協議の行方と、Privasia側の裁定の結果が注目される。</p>",
+  "dataFigure": "6,949万リンギ",
+  "dataLabel": "TNBが解除したJati Tinggi JVの送電工事契約の金額",
+  "dataSource": "Jati Tinggi Group、Privasia Technology（ブルサ・マレーシア開示、The Edge Malaysia）、2026年12月10日",
+  "chart": {
+    "bars": [
+      {
+        "label": "解除契約",
+        "value": 69.49,
+        "display": "RM69.49M"
+      },
+      {
+        "label": "裁定請求",
+        "value": 21.36,
+        "display": "RM21.36M"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Edge Malaysia",
+      "title": "Jati Tinggi JV loses RM69.49 mil TNB contract in Kelantan",
+      "url": "https://theedgemalaysia.com/node/829274",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "Tenaga Nasional seeking RM21.36 mil adjudication claim from Privasia, another firm",
+      "url": "https://theedgemalaysia.com/node/829256",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "TNB発注の2社、契約解除と裁定請求を開示",
+  "seoDescription": "Jati Tinggi JVはTNBに6,949万リンギの送電工事を解除され、Privasiaの子会社2社はTNB子会社から2,136万リンギの裁定請求を受けた。2社が12月10日に開示。",
+  "tags": [
+    "Jati Tinggi Group",
+    "Privasia Technology",
+    "TNB",
+    "Tenaga Nasional",
+    "Alio Technology",
+    "送電インフラ",
+    "CIPAA",
+    "クランタン州"
+  ],
+  "publishAt": "2026-12-11T13:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-tnb-jati-tinggi-rm69-49-million-contract-terminated-privasia-claim.png"
+}

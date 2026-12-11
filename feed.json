@@ -1,7 +1,282 @@
 {
-  "generatedAt": "2026-12-11T10:35:26+09:00",
+  "generatedAt": "2026-12-11T12:28:44+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-tnb-jati-tinggi-rm69-49-million-contract-terminated-privasia-claim",
+      "title": "TNB発注先2社が開示 Jati Tinggi JVは送電工事を解除、Privasiaは裁定請求",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "マレーシアの電力会社TNB（Tenaga Nasional）に関わる契約で、12月10日、上場2社が取引所に開示した。Jati Tinggi Groupの合弁は6,949万リンギ（約27億円）の送電工事をTNBに解除され、Privasia Technologyの子会社2社はTNBの完全子会社から2,136万リンギ（約8.3億円）の裁定請求を受けた。",
+      "summaryHtml": "<ul><li>Jati Tinggi Groupは、子会社と合弁（JV）で8月に受注したクランタン州トゥンパトの送電工事（6,949万リンギ、約27億円）を、TNBが解除したと開示した。通知は11月25日付で、効力は12月9日。</li><li>JV側が契約の継続に影響する事情をTNBに伝えていたが、会社は解除の理由を開示していない。</li><li>Privasia Technologyは、子会社のPrivasatとApex CommunicationsがTNBの完全子会社Alio Technologyから、2,136万リンギ（約8.3億円）の裁定請求を受けたと開示した。</li><li>請求の内訳は、認定済み工事の未払い1,758万リンギ（約6.8億円）と遅延利息379万リンギ（約1.5億円）。</li><li>両社とも、事業全体への重大な影響は見込まないとしている。</li></ul>",
+      "bodyHtml": "<h3>Jati Tinggi JVの契約解除</h3><p>The Edge Malaysiaによると、Jati Tinggi Group（KL:JTGROUP）は12月10日（木）の開示で、完全子会社のJati Tinggi Holding Sdn BhdとIdiqa Holding Sdn Bhdの合弁が、TNBから受けた送電インフラ建設の契約を解除されたと明らかにした。工事はクランタン州トゥンパトの132/33kV変電所1基と132kV架空送電線で、契約額は6,949万リンギ。解除の通知は11月25日付で、12月9日に効力が生じた。会社によれば、JV側が契約の継続に影響する事情をTNBに伝え、10月に今後の進め方を協議していた。解除の理由は開示されていない。TNBは今後の支払いを留保する可能性があり、解除に伴う費用・損害の補償を求める権利と、今後の入札へのJVの参加について権利を留保しているが、現時点で請求はないという。会計年度（2027年11月期）の純資産と1株当たり利益への影響は、TNBとの協議の結果次第で、グループの事業運営への影響は見込まないとしている。円換算は1リンギ＝約38.8円で行った。</p><h3>Privasiaへの裁定請求</h3><p>同じ日、Privasia Technology（KL:PRIVA）は、完全子会社のPrivasat Sdn BhdとApex Communications Sdn Bhdが、TNBの完全子会社Alio Technology Sdn Bhdから裁定の通知を受けたと開示した。2025年8月8日付のターンキー契約に基づき、Alioが請負人、2社が元請けという関係で、請求額は2,136万リンギである。内訳は、認定済み工事の未払い1,758万リンギと遅延利息379万リンギだが、両者の合計は2,137万リンギとなり、出典の合計額とは1万リンギの食い違いがある。出典の数字をそのまま記した。Privasiaによると、元請け2社は11月26日に1,758万リンギを中間払いとして提案したが、追加の照合などを条件とし、責任や請求額を認めるものではないとした。Alio側はこの提案を拒み、裁定を進めたという。2社は法的助言を受けており、手続きは初期段階で結果は判断できないとしている。Alio側の主張は記事に載っていない。</p><h3>実務上の注目点</h3><p>2件は別の契約で、因果関係を示す材料はない。ただ、TNBのような大手の電力会社と取引する請負企業にとって、契約解除や裁定の手続きは資金繰りや入札参加に影響しうる。Privasiaの手続きは建設業支払・裁定法に基づくとみられ、結果は一定期間内に出る可能性がある。日系の電気工事会社や機器メーカーが同国の電力インフラ案件に参加する場合は、契約の解除条項、支払い認定の手順、紛争時の手続きを事前に確認しておくことが有益である。今後は、Jati TinggiとTNBの協議の行方と、Privasia側の裁定の結果が注目される。</p>",
+      "dataFigure": "6,949万リンギ",
+      "dataLabel": "TNBが解除したJati Tinggi JVの送電工事契約の金額",
+      "dataSource": "Jati Tinggi Group、Privasia Technology（ブルサ・マレーシア開示、The Edge Malaysia）、2026年12月10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "解除契約",
+            "value": 69.49,
+            "display": "RM69.49M"
+          },
+          {
+            "label": "裁定請求",
+            "value": 21.36,
+            "display": "RM21.36M"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Jati Tinggi JV loses RM69.49 mil TNB contract in Kelantan",
+          "url": "https://theedgemalaysia.com/node/829274",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Tenaga Nasional seeking RM21.36 mil adjudication claim from Privasia, another firm",
+          "url": "https://theedgemalaysia.com/node/829256",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "TNB発注の2社、契約解除と裁定請求を開示",
+      "seoDescription": "Jati Tinggi JVはTNBに6,949万リンギの送電工事を解除され、Privasiaの子会社2社はTNB子会社から2,136万リンギの裁定請求を受けた。2社が12月10日に開示。",
+      "tags": [
+        "Jati Tinggi Group",
+        "Privasia Technology",
+        "TNB",
+        "Tenaga Nasional",
+        "Alio Technology",
+        "送電インフラ",
+        "CIPAA",
+        "クランタン州"
+      ],
+      "publishAt": "2026-12-11T13:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-tnb-jati-tinggi-rm69-49-million-contract-terminated-privasia-claim.png"
+    },
+    {
+      "slug": "philippines-sm-bdo-eccp-2027-outlook-cautious-inflation-peso-eu-firms-survey",
+      "title": "SM・BDO・欧州商工会議所、フィリピンの2027年に慎重 物価高とペソ安、税制が課題",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "フィリピンの大手企業と外資の団体が、2027年の事業環境に慎重な見方を示した。SMインベストメンツ（SM Investments）のダイブンシオ社長は物価高とペソ安で厳しい年になると述べ、BDOユニバンクのタン社長は融資の伸びが二桁前半にとどまるとみる。欧州商工会議所の調査では、事業拡大を見込む企業が前年から減った。",
+      "summaryHtml": "<ul><li>SM Investments（SMIC）のフレデリック・ダイブンシオ（Frederic DyBuncio）社長兼CEOは、物価上昇とペソ安で2027年の見通しは厳しいと述べた。地方のモールは成長を支えるとみる。</li><li>BDOユニバンクのネストル・タン（Nestor Tan）社長兼CEOは2027年について楽観的ではないと述べ、業界の融資の伸びは二桁前半と予想した。</li><li>欧州商工会議所（ECCP）の調査で、今後12か月に貿易・投資を拡大する見込みの企業は53.9%と、前年の70.3%から低下した。</li><li>事業に重大な障壁があるとする回答は91.6%で、懸念は複雑な税制（59.3%）、地政学的な不安定（56.9%）の順だった。</li></ul>",
+      "bodyHtml": "<h3>SMとBDOの見方</h3><p>Philippine Daily Inquirer（12月11日付）によると、SMICのダイブンシオ社長兼CEOはインタビューで、2027年のSMインベストメンツの見通しはおそらく非常に厳しいと述べた。理由は、インフレが上がり、為替が動いていることである。一方、地方のショッピングモールは回復力のある成長の柱として残るとみている。2026年はモールが好調に終わり、住宅は厳しい終わり方になる見込みで、2026年の業績見通しは示さなかった。2027年の設備投資を減らすかどうかは判断するには早く、SMプライムが資本の必要額を決めるという。選挙に関わる不確実性も計画を複雑にしていると説明した。物流子会社の2GOは2026年が予算を上回る見込みで、ビサヤとミンダナオで倉庫の計画がある。同じ記事で、BDOユニバンクのネストル・タン社長兼CEOは、2027年に楽観的かと問われて「いいえ」と答えた。低い成長が借り手に負担をかけ、業界全体の融資の伸びは二桁前半にとどまるとみる。最大の懸念は延滞で、不良債権（NPL）は安定、資産の質は横ばいと予想している。借り手の重荷には、イランの紛争とホルムズ海峡の混乱による石油・商品価格の上昇、過去の利上げの波及を挙げた。BDOの2026年1〜9月の純利益は636億ペソ（約1,590億円）と前年の631億ペソ（約1,580億円）からほぼ横ばいで、総融資は16%増の4兆1,000億ペソ（約10.3兆円）、NPL比率は1.6%（前年同期1.77%）だった。円換算は1ペソ＝約2.5円で行った。</p><h3>欧州系企業の調査</h3><p>同じ日のInquirerは、欧州商工会議所（European Chamber of Commerce of the Philippines、ECCP）の最新の企業景況調査を伝えた。今後12か月に貿易・投資を拡大する見込みの企業は53.9%で、2025年の70.3%から下がった。今後4年間にフィリピン事業の拡大を計画する企業は57.5%（前年65.7%）、今後2〜4年の成長を見込む企業は65.9%（同78.5%）で、他の地域市場より収益性が高いとする企業は22.8%（同33.7%）だった。事業に重大な障壁があるとする回答は91.6%で、欧州系の多国籍企業では96%に上る。懸念の上位は、複雑な税制が59.3%、地政学的な不安定が56.9%、基準の不統一が44.9%、複雑な通関手続きが39.5%だった。調査の回答企業数や実施時期は記事に書かれていない。ECCPの政策渉外担当ディレクター、キャサリン・ピオキント（Kathyrin Pioquinto）氏は、投資の意向だけでは雇用や成長につながらないという趣旨を述べた。</p><h3>日系企業への影響と注目点</h3><p>物価高とペソ安は、輸入部材の調達コストや現地通貨建ての収益に響く。地方消費を重視するSMの見方は、地方展開を考える日系の小売・消費財企業の参考になる。欧州系企業の調査で税制や通関手続きの複雑さが上位に挙がったことは、日系企業も同様の課題に直面しているとみられるが、本稿の出典に日系企業を対象にした数字はない。今後は、ペソ相場とインフレの推移、選挙に絡む政策の不透明感が、設備投資や融資の判断にどう響くかが注目される。</p>",
+      "dataFigure": "53.9%",
+      "dataLabel": "今後12か月に貿易・投資の拡大を見込む欧州系企業の割合（ECCP調査）",
+      "dataSource": "欧州商工会議所（ECCP）企業景況調査（Philippine Daily Inquirer）、2026年12月11日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2025年",
+            "value": 70.3,
+            "display": "70.3%"
+          },
+          {
+            "label": "最新",
+            "value": 53.9,
+            "display": "53.9%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "SM Group sees tough 2027 as inflation rises, peso weakens",
+          "url": "https://business.inquirer.net/625799/sm-group-sees-tough-2027-as-inflation-rises-peso-weakens",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "EU firms growing less bullish on PH",
+          "url": "https://business.inquirer.net/625789/eu-firms-growing-less-bullish-on-ph",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "SM・BDO・欧州商工会議所、2027年に慎重",
+      "seoDescription": "SMインベストメンツとBDOはフィリピンの2027年を物価高とペソ安で厳しいとみる。欧州商工会議所の調査では、事業拡大を見込む企業が70.3%から53.9%に低下した。",
+      "tags": [
+        "SM Investments",
+        "BDOユニバンク",
+        "欧州商工会議所",
+        "ECCP",
+        "フレデリック・ダイブンシオ",
+        "ネストル・タン",
+        "インフレ",
+        "ペソ安"
+      ],
+      "publishAt": "2026-12-11T13:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-sm-bdo-eccp-2027-outlook-cautious-inflation-peso-eu-firms-survey.png"
+    },
+    {
+      "slug": "philippines-vista-land-misses-p3-17-billion-bond-payment-dec-7-phil-ratings",
+      "title": "ビスタランド、12月7日満期の社債31.7億ペソを払えず 15日の支払い目指す 格付けは見直しへ",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "フィリピンの不動産大手ビスタランド（Vista Land and Lifescapes）は、12月7日が満期の社債の支払い約31.7億ペソ（約79億円）を履行できなかったと開示した。会社は猶予期間中の12月15日までの支払いを目指すとし、債務不履行は発生していないと説明する。格付け会社は最上位格付けを見直し対象にした。",
+      "summaryHtml": "<ul><li>ビスタランドは、12月7日に満期を迎えた社債の約31.7億ペソ（約79億円）を期日に払えなかったと開示した（12月10日の開示とInquirerが伝えた）。</li><li>会社は、遅れは株主からの資金移動の時期と処理によるもので、資金不足ではないと説明している。12月15日までの支払いを目指す。</li><li>信託証書の5営業日の猶予期間内にあり、社債の債務不履行（デフォルト）は発生していないと会社は主張する。他の債務へのクロスデフォルトなども起きていないという。</li><li>格付け会社PhilRatingsは、社債の最上位格PRS Aaaを格下げの可能性がある見直し対象に置いた。</li><li>中央銀行（BSP）は、国内銀行のビラー・グループ向け与信を日常の監督の一環として点検しているという。</li></ul>",
+      "bodyHtml": "<h3>何が起きたのか</h3><p>Philippine Daily Inquirer（12月11日付）によると、ビスタランドは12月10日（木）の開示で、12月7日に満期を迎えた社債の元利払い約31.7億ペソを期日に支払えなかったと認めた。Daily Tribune（12月8日付）は同じ件について、社債の額を31億6,931万ペソと書いており、InquirerはこれをP3.17billionの元本と利息と説明している。両紙の表現が異なるため、本稿では約31.7億ペソと表記する。円換算は1ペソ＝約2.5円で行った。会社は、支払いは株主からの前払い資金（shareholder advances）に依拠しており、遅れは資金移動の時期と処理の問題で、資金不足ではないと説明している。Tribuneによれば、会社は格付け会社に、この資金がまだ会社の会計に反映されていないと伝えた。</p><h3>猶予期間と格付けの反応</h3><p>社債には、管理上・技術上のミスなど、故意や重大な過失でない遅延を5営業日以内の支払いで認める規定がある。Inquirerによれば、会社はこの規定に基づき、債券のデフォルトは発生しておらず、他の債務でのクロスデフォルトや期限の利益の喪失も起きていないと説明している。出典は猶予の期限を12月15日としている。PhilRatingsは社債の格付けPRS Aaaを、格下げの可能性がある見直し対象に置いた。治癒期間中の動きを注視するという。会社は、見直しが資本市場へのアクセスや今後の資金調達に影響しうることを認めた。ここまでは会社と格付け会社の説明であり、格下げが決まったわけではない。</p><h3>日系企業への影響と注目点</h3><p>ビスタランドは、実業家のマニュエル・ビラー・ジュニア（Manuel Villar Jr.）氏が率いる不動産開発会社である。日系企業にとっては、同社の物件を扱う不動産仲介、建材・設備の納入、金融機関との取引が関係する場合があり、12月15日までの支払いが実際に行われるかが当面の焦点となる。BSPは、銀行のビラー・グループ向けの与信を点検しており、結果次第では銀行の貸出姿勢に波及する可能性もある。会社の開示はPSEなどにも出される予定で、決済に関する重要な進展が追って明らかになるとみられる。支払いが済めば猶予期間内の解決となるが、未払いが続けば、社債の債務不履行の扱いが焦点になる。</p>",
+      "dataFigure": "31.7億ペソ",
+      "dataLabel": "ビスタランドが12月7日の期日に払えなかった社債の支払い額",
+      "dataSource": "Vista Land & Lifescapes開示（Philippine Daily Inquirer）、2026年12月10日",
+      "sources": [
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "Vista Land misses P3.17-B bond payment",
+          "url": "https://business.inquirer.net/625797/vista-land-misses-p3-17-b-bond-payment",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Vista Land misses P3.17-billion bond payment, faces downgrade",
+          "url": "https://tribune.net.ph/2026/12/08/vista-land-misses-p317-billion-bond-payment-faces-downgrade",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "ビスタランド、社債31.7億ペソを払えず",
+      "seoDescription": "フィリピンの不動産大手ビスタランドが12月7日満期の社債約31.7億ペソを払えず、12月15日までの支払いを目指す。PhilRatingsは最上位格を見直し対象にした。",
+      "tags": [
+        "Vista Land & Lifescapes",
+        "ビスタランド",
+        "PhilRatings",
+        "社債",
+        "ビラー・グループ",
+        "BSP",
+        "不動産デベロッパー"
+      ],
+      "publishAt": "2026-12-11T13:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-vista-land-misses-p3-17-billion-bond-payment-dec-7-phil-ratings.png"
+    },
+    {
+      "slug": "malaysia-chin-hin-kayangan-kemas-exyte-intel-penang-adjudication-rm102-7-million",
+      "title": "Chin Hin子会社、インテル工場の元請けExyteに1億270万リンギを請求 裁定を申し立て",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "マレーシアのChin Hin Group（チンヒン・グループ）は12月10日、95%出資の子会社Kayangan Kemasが、米インテル（Intel）のペナン工場拡張を巡り、元請けのExyte Malaysiaから1億270万リンギ（約40億円）の回収を求め、建設業支払・裁定法（CIPAA）に基づく手続きを始めたと開示した。同じ案件では米国で仲裁も係争中である。",
+      "summaryHtml": "<ul><li>Chin Hinは12月10日の取引所開示で、95%出資のKayangan Kemas Sdn Bhd（KKSB）が、Exyte Malaysia Sdn Bhdに対しCIPAA 2012に基づく裁定を申し立てたと明らかにした。</li><li>請求額は1億270万リンギ（約40億円）。インテルのペナン島バヤンレパス工場拡張に関し、完成工事と追加工事の過小評価、不当な控除があったと主張している。</li><li>先に米国仲裁協会（AAA）へ2億100万リンギ（約78億円）の請求を出し、Exyteは約2億5,800万リンギ（約100億円）の反対請求を出した。</li><li>Chin Hinは、KKSBは主要な子会社ではなく、直近の業績に重大な影響はないとみている。</li><li>開示にはExyte側の主張は含まれていない。</li></ul>",
+      "bodyHtml": "<h3>裁定の申し立ての中身</h3><p>The Edge Malaysiaによると、Chin Hinは12月10日（木）にブルサ・マレーシアへ提出した書類で、KKSBがExyte Malaysiaに対する裁定手続きを始めたと明らかにした。根拠はCIPAA（Construction Industry Payment and Adjudication Act 2012）である。対象は、インテルのペナン島バヤンレパス工場拡張（Intel Pelican Project）の工事で、2022年にExyteがKKSBへ発注した躯体・外装工事（契約額3億3,000万リンギ、約128億円）に関わる。Chin Hinは、工期延長の評価、中間支払請求の認定、下請契約に基づく未払金を争点に挙げ、完成工事と追加工事の過小評価と不当な控除により支払いが不足していると主張する。法的助言と予備評価に基づき、請求には合理的な根拠があるとの見方である。ただし回収額は、裁定人の判断と、Exyteが主張しうる反対請求額に左右されるとも説明している。金額の円換算は1リンギ＝約38.8円で行った。</p><h3>米国での仲裁と裁判所の手続き</h3><p>同じ案件には、すでに別の手続きがある。Chin Hinは2025年12月30日に米国仲裁協会（AAA）へ、2億100万リンギの回収を求める仲裁を申し立てた。対象は、認定不足の工事と追加工事、工期延長や作業中断に伴う費用、不当な費用の差し引き、利息、留保金である。Exyteは約2億5,800万リンギの反対請求を出しており、米国の仲裁廷での審理は2027年9月に予定されている。このほか、Chin Hin側がExyteによる履行保証と前払保証の請求を止めるよう高等裁判所に求めた件では、履行保証の請求の差し止めは認められ、前払保証は認められなかった。双方が控訴し、控訴審は2027年4月27日に予定されている。Exyteの主張は開示に含まれておらず、紛争の結論は出ていない。</p><h3>今後の見通しと実務上の注意</h3><p>CIPAAの裁定では、相手方の応答や反論の提出から45営業日以内に決定が出る見込みで、当事者が延長に合意すれば延びる。Chin Hinは、KKSBが主要子会社ではないため直近の業績への重大な影響は見込まないとしている。日系の建設会社や設備業者にとっては、大型の工場案件で元請け・下請け間の支払い条件や保証の取り扱いを契約で明確にしておく重要性を示す事例といえる。</p>",
+      "dataFigure": "1億270万リンギ",
+      "dataLabel": "Chin Hin子会社がExyteに請求する額（CIPAA裁定）",
+      "dataSource": "Chin Hin Group（ブルサ・マレーシア開示、The Edge Malaysia）、2026年12月10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "裁定請求",
+            "value": 102.7,
+            "display": "RM102.7M"
+          },
+          {
+            "label": "仲裁請求",
+            "value": 201,
+            "display": "RM201M"
+          },
+          {
+            "label": "相手反訴",
+            "value": 258,
+            "display": "約RM258M"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Chin Hin unit files Malaysian adjudication proceedings to seek RM102.7 mil from Exyte in Intel factory expansion dispute",
+          "url": "https://theedgemalaysia.com/node/829258",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "AirAsia, Nestlé, Zetrix, Chin Hin, Pos Malaysia, Poh Kong, KPJ, Handal Energy, Jati Tinggi, Datasonic, Revenue IF, Privasia, Insights Analytics",
+          "url": "https://theedgemalaysia.com/node/829285",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "Chin Hin子会社、Exyteに1億270万リンギ請求",
+      "seoDescription": "マレーシアのChin Hinの子会社が、インテルのペナン工場拡張を巡り元請けExyteに1億270万リンギを請求し、CIPAAに基づく裁定を申し立てた。米国では仲裁も係争中。",
+      "tags": [
+        "Chin Hin Group",
+        "Kayangan Kemas",
+        "Exyte",
+        "インテル",
+        "ペナン",
+        "CIPAA",
+        "米国仲裁協会",
+        "ブルサ・マレーシア"
+      ],
+      "publishAt": "2026-12-11T13:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-chin-hin-kayangan-kemas-exyte-intel-penang-adjudication-rm102-7-million.png"
+    },
+    {
+      "slug": "thailand-finance-minister-ekniti-400-billion-baht-decree-sti-strategy-dec-9-2026",
+      "title": "タイ財務相、緊急勅令の借入4,000億バーツの使途を説明 救済と転換に2,000億ずつ",
+      "country": "タイ",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "タイのエクニティ副首相兼財務相（Ekniti Nitithanprapas）は12月9日、国会で、緊急勅令に基づく4,000億バーツ（約1.9兆円）の借入の使途を説明した。半分の2,000億バーツ（約9,400億円）を救済策、残りをエネルギー転換に充てる。民間投資の伸びを挙げ、投資誘致を急ぐ方針も示した。",
+      "summaryHtml": "<ul><li>エクニティ副首相兼財務相は12月9日、国会で、緊急勅令による4,000億バーツ（約1.9兆円）の借入を、救済策とエネルギー転換に2,000億バーツ（約9,400億円）ずつ充てると説明した。</li><li>エネルギー転換向けは政府機関から404件の提案があり、閣議が承認したのは4件だった。</li><li>共同払い制度Thais Help Thais Plus 60/40は約2,170億バーツ（約1兆200億円）の支出を生み、国家福祉カードの支援は550億バーツ（約2,600億円）を超えるという。</li><li>2026年7〜9月期の民間投資は前年同期比16.2%増。1〜9月のBOI（投資委員会）奨励事業の実投資額は7,965億4,000万バーツ（約3.7兆円）で27%増だった。</li><li>ガソリンと軽油の燃料税減税案は、最大1,512億バーツ（約7,100億円）の歳入減になりうるとして採らなかったと述べた。</li></ul>",
+      "bodyHtml": "<h3>借入4,000億バーツの内訳</h3><p>The Nation（12月10日付）によると、エクニティ・ニティタンプラパース副首相兼財務相は12月9日（水）、国会議員の質問に答える形で政府の経済対策を説明した。この日は不信任審議の3日目だった。財務相によれば、緊急勅令による借入は4,000億バーツで、半分の2,000億バーツを救済策に、残りの2,000億バーツをエネルギー転換に充てる。エネルギー転換向けには政府機関から404件の提案が出ており、閣議が承認したのは4件にとどまる。政府は方針をSTIと名づけ、生活費の軽減などを掲げるStabilize Today、エネルギー輸入への依存を下げるTransition Now、投資の誘致と承認済み案件の迅速化を進めるInvest for Tomorrowの3本柱で説明した。各措置の実施時期は記事に書かれていない。金額の円換算は1バーツ＝約4.7円で行った。</p><h3>家計支援と太陽光</h3><p>財務相は、共同払い制度Thais Help Thais Plus 60/40が約2,170億バーツの支出を生んだと述べた。国家福祉カード制度による支援は550億バーツを超える。屋根・地上・水上に太陽光を設けるSolar for the Peopleでは、参加者が月平均1,387バーツ（約6,500円）の利益を得られ、タイ全体で天然ガスの輸入を年間104億2,400万バーツ（約490億円）減らせる見込みという。下取り車、電動バイク、交換部品を対象にしたThais Help Thais Plusの追加3制度は、閣議への提出に向けて準備中とされる。いずれも財務相の説明であり、効果の検証は今後の課題である。</p><h3>投資の数字と燃料税減税を見送った理由</h3><p>財務相は投資の回復を強調した。民間投資は2026年7〜9月期に前年同期比16.2%増（1〜3月期は10.1%、4〜6月期は13.5%）で、約14年ぶりの高い伸びという。The Nationが12月6日に伝えた政府側の説明も同じ16.2%増で、過去55四半期で最速としている。BOIによると、1〜9月の奨励事業の実投資額は7,965億4,000万バーツ（約3.7兆円）で前年同期比27%増、奨励の申請額は28%増の1兆7,100億バーツ（約8兆円）、承認事業の価値は36%増だった。一方、ガソリンと軽油を1リットル6バーツ、3〜11月の9か月間減税する案は、最大1,512億バーツ（約7,100億円）の歳入減になりうるとして採らなかった。財務相は、他国で燃料税を減税した後に国債利回りが約2年ぶりの高さとなり、通貨が約1%下落した例を挙げた（国名は示していない）。マネーロンダリング防止局（AMLO）が警察などと協力して押収・凍結した資産は260億バーツ（約1,220億円）を超えたという。</p><h3>日系企業への影響と注目点</h3><p>日系企業にとっては、BOI優遇の申請・承認が高水準で続いていること、エネルギー転換向けで承認された4件の中身、太陽光や電力調達の制度整備が事業計画に関わる。404件の提案のうち承認が4件にとどまる点は、エネルギー転換の進みが申請の多さほど速くないことを示すとみられる。財務相は、ムーディーズ（Moody's）が見通しを改善し、フィッチ・レーティングス（Fitch Ratings）が見通しをネガティブから安定的に変えたとも述べたが、時期は記事に記載がない。今後は、追加3制度の閣議提出や、緊急勅令による借入の執行状況が注目される。</p>",
+      "dataFigure": "16.2%",
+      "dataLabel": "2026年7〜9月期のタイの民間投資の伸び（前年同期比）",
+      "dataSource": "タイ財務相の国会答弁（The Nation）、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "1-3月",
+            "value": 10.1,
+            "display": "10.1%"
+          },
+          {
+            "label": "4-6月",
+            "value": 13.5,
+            "display": "13.5%"
+          },
+          {
+            "label": "7-9月",
+            "value": 16.2,
+            "display": "16.2%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Ekniti pledges economic relief, fiscal discipline and tougher action against illicit finance",
+          "url": "https://www.nationthailand.com/news/politics/40074467",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thai government sees signs of recovery as farm income, exports and investment rise",
+          "url": "https://www.nationthailand.com/business/economy/40074333",
+          "date": "2026-12-06"
+        }
+      ],
+      "seoTitle": "タイ財務相、借入4,000億バーツの使途を説明",
+      "seoDescription": "タイのエクニティ財務相は国会で、緊急勅令による4,000億バーツの借入を救済策とエネルギー転換に2,000億ずつ充てると説明。民間投資は7〜9月に16.2%増。",
+      "tags": [
+        "エクニティ・ニティタンプラパース",
+        "Ekniti Nitithanprapas",
+        "タイ財務省",
+        "緊急勅令",
+        "BOI",
+        "Solar for the People",
+        "Thais Help Thais Plus",
+        "民間投資"
+      ],
+      "publishAt": "2026-12-11T13:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-finance-minister-ekniti-400-billion-baht-decree-sti-strategy-dec-9-2026.png"
+    },
     {
       "slug": "singapore-adb-raises-2026-growth-forecast-6-percent-2027-4-percent",
       "title": "ADB、シンガポールの2026年成長率を6%に上方修正 2027年は4%、AI需要が支え",

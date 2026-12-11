@@ -1,0 +1,61 @@
+{
+  "slug": "malaysia-chin-hin-kayangan-kemas-exyte-intel-penang-adjudication-rm102-7-million",
+  "title": "Chin Hin子会社、インテル工場の元請けExyteに1億270万リンギを請求 裁定を申し立て",
+  "country": "マレーシア",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "マレーシアのChin Hin Group（チンヒン・グループ）は12月10日、95%出資の子会社Kayangan Kemasが、米インテル（Intel）のペナン工場拡張を巡り、元請けのExyte Malaysiaから1億270万リンギ（約40億円）の回収を求め、建設業支払・裁定法（CIPAA）に基づく手続きを始めたと開示した。同じ案件では米国で仲裁も係争中である。",
+  "summaryHtml": "<ul><li>Chin Hinは12月10日の取引所開示で、95%出資のKayangan Kemas Sdn Bhd（KKSB）が、Exyte Malaysia Sdn Bhdに対しCIPAA 2012に基づく裁定を申し立てたと明らかにした。</li><li>請求額は1億270万リンギ（約40億円）。インテルのペナン島バヤンレパス工場拡張に関し、完成工事と追加工事の過小評価、不当な控除があったと主張している。</li><li>先に米国仲裁協会（AAA）へ2億100万リンギ（約78億円）の請求を出し、Exyteは約2億5,800万リンギ（約100億円）の反対請求を出した。</li><li>Chin Hinは、KKSBは主要な子会社ではなく、直近の業績に重大な影響はないとみている。</li><li>開示にはExyte側の主張は含まれていない。</li></ul>",
+  "bodyHtml": "<h3>裁定の申し立ての中身</h3><p>The Edge Malaysiaによると、Chin Hinは12月10日（木）にブルサ・マレーシアへ提出した書類で、KKSBがExyte Malaysiaに対する裁定手続きを始めたと明らかにした。根拠はCIPAA（Construction Industry Payment and Adjudication Act 2012）である。対象は、インテルのペナン島バヤンレパス工場拡張（Intel Pelican Project）の工事で、2022年にExyteがKKSBへ発注した躯体・外装工事（契約額3億3,000万リンギ、約128億円）に関わる。Chin Hinは、工期延長の評価、中間支払請求の認定、下請契約に基づく未払金を争点に挙げ、完成工事と追加工事の過小評価と不当な控除により支払いが不足していると主張する。法的助言と予備評価に基づき、請求には合理的な根拠があるとの見方である。ただし回収額は、裁定人の判断と、Exyteが主張しうる反対請求額に左右されるとも説明している。金額の円換算は1リンギ＝約38.8円で行った。</p><h3>米国での仲裁と裁判所の手続き</h3><p>同じ案件には、すでに別の手続きがある。Chin Hinは2025年12月30日に米国仲裁協会（AAA）へ、2億100万リンギの回収を求める仲裁を申し立てた。対象は、認定不足の工事と追加工事、工期延長や作業中断に伴う費用、不当な費用の差し引き、利息、留保金である。Exyteは約2億5,800万リンギの反対請求を出しており、米国の仲裁廷での審理は2027年9月に予定されている。このほか、Chin Hin側がExyteによる履行保証と前払保証の請求を止めるよう高等裁判所に求めた件では、履行保証の請求の差し止めは認められ、前払保証は認められなかった。双方が控訴し、控訴審は2027年4月27日に予定されている。Exyteの主張は開示に含まれておらず、紛争の結論は出ていない。</p><h3>今後の見通しと実務上の注意</h3><p>CIPAAの裁定では、相手方の応答や反論の提出から45営業日以内に決定が出る見込みで、当事者が延長に合意すれば延びる。Chin Hinは、KKSBが主要子会社ではないため直近の業績への重大な影響は見込まないとしている。日系の建設会社や設備業者にとっては、大型の工場案件で元請け・下請け間の支払い条件や保証の取り扱いを契約で明確にしておく重要性を示す事例といえる。</p>",
+  "dataFigure": "1億270万リンギ",
+  "dataLabel": "Chin Hin子会社がExyteに請求する額（CIPAA裁定）",
+  "dataSource": "Chin Hin Group（ブルサ・マレーシア開示、The Edge Malaysia）、2026年12月10日",
+  "chart": {
+    "bars": [
+      {
+        "label": "裁定請求",
+        "value": 102.7,
+        "display": "RM102.7M"
+      },
+      {
+        "label": "仲裁請求",
+        "value": 201,
+        "display": "RM201M"
+      },
+      {
+        "label": "相手反訴",
+        "value": 258,
+        "display": "約RM258M"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Edge Malaysia",
+      "title": "Chin Hin unit files Malaysian adjudication proceedings to seek RM102.7 mil from Exyte in Intel factory expansion dispute",
+      "url": "https://theedgemalaysia.com/node/829258",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "AirAsia, Nestlé, Zetrix, Chin Hin, Pos Malaysia, Poh Kong, KPJ, Handal Energy, Jati Tinggi, Datasonic, Revenue IF, Privasia, Insights Analytics",
+      "url": "https://theedgemalaysia.com/node/829285",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "Chin Hin子会社、Exyteに1億270万リンギ請求",
+  "seoDescription": "マレーシアのChin Hinの子会社が、インテルのペナン工場拡張を巡り元請けExyteに1億270万リンギを請求し、CIPAAに基づく裁定を申し立てた。米国では仲裁も係争中。",
+  "tags": [
+    "Chin Hin Group",
+    "Kayangan Kemas",
+    "Exyte",
+    "インテル",
+    "ペナン",
+    "CIPAA",
+    "米国仲裁協会",
+    "ブルサ・マレーシア"
+  ],
+  "publishAt": "2026-12-11T13:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-chin-hin-kayangan-kemas-exyte-intel-penang-adjudication-rm102-7-million.png"
+}
