@@ -1,0 +1,65 @@
+{
+  "slug": "thailand-ev-sales-nov-2026-up-80-percent-mg-ev30-ev35-50000-units",
+  "title": "タイの11月EV販売は前年比80%増 MGはEV3.0・3.5の現地生産義務を達成",
+  "country": "タイ",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "英調査会社BMIによると、タイの11月のEV販売は前年同月比80%増となり、世界の11%増を大きく上回った。MGのタイ合弁会社は同じ時期に、EV3.0・3.5制度の現地生産義務を2026年11月までに達成したと発表した。",
+  "summaryHtml": "<ul><li>ネーション紙（The Nation）は12月10日、英ベンチマーク・ミネラル・インテリジェンス（BMI）のデータとして、タイの11月のEV販売が前年比80%増だったと報じた。</li><li>世界の11月のEV販売は前年比11%増の226万台で、2026年の月間で最高。欧州は34%増、中国は6%減だった。</li><li>MGのタイ合弁SAIC Motor-CPは、EV3.0・3.5制度の現地生産義務の合計を2026年11月までに達成したと発表した（12月12日報道）。</li><li>制度下のEV生産は5万台超で、チョンブリ工場の累計生産は27.3万台超。タイ製部品の比率は45%超。</li></ul>",
+  "bodyHtml": "<h3>11月のEV販売：タイは前年比80%増</h3><p>ネーション紙は12月10日、英国の調査会社ベンチマーク・ミネラル・インテリジェンス（Benchmark Mineral Intelligence、BMI）のデータとして、タイの2026年11月のEV販売が前年同月比で80%増えたと伝えた。世界のEV販売は前年比11%増の226万台で、今年の月間で最も多かった。1〜11月の累計は1,990万台で、前年同期より約5%多い。タイの11月の販売台数そのものは、同紙の記事には示されていない。</p><p>地域別では、欧州が34%増の55万台、米国が27%増の約10.6万台、中国は6%減の128万台だった。BMIはタイ、豪州、インド、日本を中国・欧州・北米以外の市場としてまとめており、この地域は11月に87%増の約30万台だった。同紙によると、豪州は174%増、インドと日本は2倍を超え、この3市場の伸びはタイより速い。BMIのデータ責任者チャールズ・レスター（Charles Lester）氏は、世界の成長を主に牽引しているのは完全電動車（BEV）だと述べた。11月のBEVは世界で前年比20%超増え、プラグインハイブリッド車（PHEV）は13%減った。</p><p>同紙はこのほか、タイ工業連盟（Federation of Thai Industries）の9月の数字として、BEVが前年比80.13%増の16,404台、PHEVが137.24%増の1,497台だったことにも触れている。これは11月とは別の月の数字で、80%という値が重なっている点に注意が要る。</p><h3>MG、EV3.0・3.5の現地生産義務を達成</h3><p>ネーション紙は12月12日、MGのタイでの合弁製造会社SAIC Motor-CP Co Ltdが、EV3.0・EV3.5制度の下で、現地生産義務の合計を2026年11月までに達成したと発表したと伝えた。制度下で生産したEVは5万台超になる。制度は電動車の投資と国内製造を促すため、参加メーカーにインセンティブを与える一方、輸入した対象EVに見合う現地生産を、定められた比率と期限で義務づけた。MGの販売会社MG Sales (Thailand)のチャットウィタイ・タントラポーン（Chatvithai Tantraporn）副社長は、重要な節目だと述べた。</p><p>同社の発表によると、チョンブリ工場は13年の操業で累計27.3万台超を生産し、最大生産能力は年10万台。従業員の約98%はタイ人だ。タイで製造するMGの全EVモデルは、タイのメーカーが供給する部品を45%超使っている。バッテリーの組立工場HASCO-CP BATTERY SHOPは最大で年5万パックを生産できる。</p><h3>日系企業にとっての見方</h3><p>2つの報道は、タイのEV市場が拡大するなかで、中国系メーカーが現地生産と部品の現地調達を積み上げていることを示す。完成車やEV部品を手がける日系企業にとっては、タイ製部品の調達競争や価格面で影響が出る可能性があるとみられる。ただし、他社の制度履行の状況や12月の販売台数は、今回の出典には含まれていない。公式統計で販売の勢いが続くかが注目される。</p>",
+  "dataFigure": "80%",
+  "dataLabel": "タイの2026年11月のEV販売（前年同月比）",
+  "dataSource": "Benchmark Mineral Intelligence、ネーション紙 2026年12月10日",
+  "chart": {
+    "bars": [
+      {
+        "label": "世界",
+        "value": 11,
+        "display": "+11%"
+      },
+      {
+        "label": "米国",
+        "value": 27,
+        "display": "+27%"
+      },
+      {
+        "label": "欧州",
+        "value": 34,
+        "display": "+34%"
+      },
+      {
+        "label": "タイ",
+        "value": 80,
+        "display": "+80%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Nation",
+      "title": "November EV sales jump 80% in Thailand and 11% globally as European gains offset weaker demand in China",
+      "url": "https://www.nationthailand.com/business/automobile/40074479",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "The Nation",
+      "title": "MG completes production of over 50,000 EVs under Thai schemes",
+      "url": "https://www.nationthailand.com/business/automobile/40074558",
+      "date": "2026-12-12"
+    }
+  ],
+  "seoTitle": "タイの11月EV販売80%増 MGは現地生産義務達成",
+  "seoDescription": "BMIによると、タイの11月のEV販売は前年比80%増。MGのタイ合弁はEV3.0・3.5制度の現地生産義務を2026年11月までに達成し、制度下で5万台超を生産した。",
+  "tags": [
+    "EV",
+    "MG",
+    "SAIC Motor-CP",
+    "EV3.0",
+    "EV3.5",
+    "Benchmark Mineral Intelligence",
+    "チョンブリ"
+  ],
+  "publishAt": "2026-12-12T21:25:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-ev-sales-nov-2026-up-80-percent-mg-ev30-ev35-50000-units.png"
+}
