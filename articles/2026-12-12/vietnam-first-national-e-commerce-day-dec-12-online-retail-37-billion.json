@@ -1,0 +1,72 @@
+{
+  "slug": "vietnam-first-national-e-commerce-day-dec-12-online-retail-37-billion",
+  "title": "ベトナム、12月12日を初の電子商取引の日に 2026年のオンライン小売は372億〜378億ドル",
+  "country": "ベトナム",
+  "category": "消費・小売",
+  "articleType": "news",
+  "lead": "ベトナムは12月12日を毎年の「国家電子商取引の日」と定める政令に基づき、初めての記念日を迎えた。工商省は2026年のオンライン小売を372億〜378億ドル（約5兆9,500億〜6兆500億円）と見込み、12月10〜16日にオンライン・フライデーを開く。",
+  "summaryHtml": "<ul><li>政令248/2026/ND-CPは、毎年12月12日を国家電子商取引の日と定める。電子商取引法と同政令は2026年7月1日に施行された。</li><li>12月11日にハノイ博物館で開幕式があり、オンライン・フライデー2026（12月10〜16日）と合わせて開く。</li><li>2025年のオンライン小売は約310億ドルで前年比25.5%増、小売全体の約10%。2026年は372億〜378億ドルと見込み、伸びは約20〜22%とされる。</li><li>プラットフォームには出店者の本人確認、ライブ配信販売者の本人確認、アフィリエイトの透明性などが義務づけられた。</li><li>ブース約100、無料相談の「電子商取引クリニック」などを設ける。</li></ul>",
+  "bodyHtml": "<h3>初の記念日と制度の背景</h3><p>VIR（Vietnam Investment Review、12月11日付）によると、ベトナム工商省の電子商取引・デジタル経済局（iDEA）は11日、ハノイ博物館で国家電子商取引の日の開幕式を開いた。政令248/2026/ND-CPは、毎年12月12日をこの記念日と定める。工商省のサイト（7月3日付）は、電子商取引法（法律122/2025/QH15）と同政令が2026年7月1日に施行されたと伝える。政令は2026年6月30日付である。テーマは、VIRの開幕式の記事と財経紙Thoi Bao Tai Chinhが「距離のない電子商取引」としている一方、同じVIRの別の記事は「障壁のない電子商取引」と書いており、表記がそろわない。オンライン・フライデーは2014年に始まり、今回が13年目で、期間は12月10〜16日である。</p><h3>市場の規模と新しいルール</h3><p>VIRによると、2025年のオンライン小売の売上高は約310億ドル（約5兆円）で前年比25.5%増、物品・消費者サービスの小売全体の約10%にあたる。2026年は372億〜378億ドル（約5兆9,500億〜6兆500億円）で、伸びはVIRが20〜21%、Thoi Bao Tai Chinhが20〜22%としており、幅が少し違う。工商省の7月の資料によれば、新しい法律と政令は、仲介プラットフォームに出店者の本人確認を求める。ライブ配信で販売するインフルエンサーなども、配信前に本人確認が必要になる。アフィリエイトは、役割、リンク、紹介コード、責任を透明にする。プラットフォームには、出店者情報の管理、運営規則の公表、苦情の受け付け、違反商品の削除も課される。越境電子商取引も重点分野に挙がる。</p><h3>日系企業への意味</h3><p>ベトナムでEC事業や、ECを使った販売を行う日系企業は、プラットフォーム側が出店者の確認を厳格にするため、出店時の書類や、ライブ配信の担当者の登録に注意する必要がある。開幕式でiDEAのレ・ホアン・オアイ局長は、AI生成コンテンツや発信者の誇張・誤解を招く内容を戒め、市場の発展は速さだけに頼れないと述べた。TikTokベトナムのCEOは、AIが地理的な差や企業規模の差を縮めると語った。展示会（約100ブース）、無料相談の「電子商取引クリニック」、ライブ配信、オンライン・オフライン連携の売り場、オンライン輸出のフォーラムは、12月16日まで続く。セールの割引や売上の実績は、期間の終了後に公表される見通しで、そこで市場の勢いを確かめられる。</p>",
+  "dataFigure": "372〜378億ドル",
+  "dataLabel": "2026年のオンライン小売の見通し（約5兆9,500億〜6兆500億円）",
+  "dataSource": "ベトナム工商省、VIR、2026年12月11日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2025",
+        "value": 310,
+        "display": "310億ドル"
+      },
+      {
+        "label": "26下限",
+        "value": 372,
+        "display": "372億ドル"
+      },
+      {
+        "label": "26上限",
+        "value": 378,
+        "display": "378億ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VIR（Vietnam Investment Review）",
+      "title": "Vietnam launches first National E-commerce Day",
+      "url": "https://vir.com.vn/vietnam-launches-first-national-e-commerce-day-167103.html",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "VIR（Vietnam Investment Review）",
+      "title": "Online Friday 2026 marks first National E-commerce Day",
+      "url": "https://vir.com.vn/online-friday-2026-marks-first-national-e-commerce-day-167084.html",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "ベトナム工商省",
+      "title": "Bộ Công Thương phổ biến Luật Thương mại điện tử và Nghị định số 248/2026/NĐ-CP",
+      "url": "https://moit.gov.vn/tin-tuc/bo-cong-thuong-pho-bien-luat-thuong-mai-dien-tu-va-nghi-dinh-so-248-2026-nd-cp.html",
+      "date": "2026-07-03"
+    },
+    {
+      "name": "Thoi Bao Tai Chinh Vietnam",
+      "title": "Công bố Ngày Thương mại điện tử quốc gia 12/12",
+      "url": "https://thoibaotaichinhvietnam.vn/cong-bo-ngay-thuong-mai-dien-tu-quoc-gia-12-12-206970.html",
+      "date": "2026-11-14"
+    }
+  ],
+  "seoTitle": "ベトナム、初の国家電子商取引の日を開催",
+  "seoDescription": "ベトナムは12月12日を毎年の国家電子商取引の日と定め初開催。工商省は2026年のオンライン小売を372億〜378億ドルと見込む。新法で出店者の本人確認を義務づけた。",
+  "tags": [
+    "国家電子商取引の日",
+    "オンライン・フライデー",
+    "工商省",
+    "電子商取引法",
+    "政令248号",
+    "TikTok",
+    "iDEA"
+  ],
+  "publishAt": "2026-12-12T17:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-first-national-e-commerce-day-dec-12-online-retail-37-billion.png"
+}

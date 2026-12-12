@@ -1,7 +1,622 @@
 {
-  "generatedAt": "2026-12-12T12:25:54+09:00",
+  "generatedAt": "2026-12-12T14:30:22+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-first-national-e-commerce-day-dec-12-online-retail-37-billion",
+      "title": "ベトナム、12月12日を初の電子商取引の日に 2026年のオンライン小売は372億〜378億ドル",
+      "country": "ベトナム",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "ベトナムは12月12日を毎年の「国家電子商取引の日」と定める政令に基づき、初めての記念日を迎えた。工商省は2026年のオンライン小売を372億〜378億ドル（約5兆9,500億〜6兆500億円）と見込み、12月10〜16日にオンライン・フライデーを開く。",
+      "summaryHtml": "<ul><li>政令248/2026/ND-CPは、毎年12月12日を国家電子商取引の日と定める。電子商取引法と同政令は2026年7月1日に施行された。</li><li>12月11日にハノイ博物館で開幕式があり、オンライン・フライデー2026（12月10〜16日）と合わせて開く。</li><li>2025年のオンライン小売は約310億ドルで前年比25.5%増、小売全体の約10%。2026年は372億〜378億ドルと見込み、伸びは約20〜22%とされる。</li><li>プラットフォームには出店者の本人確認、ライブ配信販売者の本人確認、アフィリエイトの透明性などが義務づけられた。</li><li>ブース約100、無料相談の「電子商取引クリニック」などを設ける。</li></ul>",
+      "bodyHtml": "<h3>初の記念日と制度の背景</h3><p>VIR（Vietnam Investment Review、12月11日付）によると、ベトナム工商省の電子商取引・デジタル経済局（iDEA）は11日、ハノイ博物館で国家電子商取引の日の開幕式を開いた。政令248/2026/ND-CPは、毎年12月12日をこの記念日と定める。工商省のサイト（7月3日付）は、電子商取引法（法律122/2025/QH15）と同政令が2026年7月1日に施行されたと伝える。政令は2026年6月30日付である。テーマは、VIRの開幕式の記事と財経紙Thoi Bao Tai Chinhが「距離のない電子商取引」としている一方、同じVIRの別の記事は「障壁のない電子商取引」と書いており、表記がそろわない。オンライン・フライデーは2014年に始まり、今回が13年目で、期間は12月10〜16日である。</p><h3>市場の規模と新しいルール</h3><p>VIRによると、2025年のオンライン小売の売上高は約310億ドル（約5兆円）で前年比25.5%増、物品・消費者サービスの小売全体の約10%にあたる。2026年は372億〜378億ドル（約5兆9,500億〜6兆500億円）で、伸びはVIRが20〜21%、Thoi Bao Tai Chinhが20〜22%としており、幅が少し違う。工商省の7月の資料によれば、新しい法律と政令は、仲介プラットフォームに出店者の本人確認を求める。ライブ配信で販売するインフルエンサーなども、配信前に本人確認が必要になる。アフィリエイトは、役割、リンク、紹介コード、責任を透明にする。プラットフォームには、出店者情報の管理、運営規則の公表、苦情の受け付け、違反商品の削除も課される。越境電子商取引も重点分野に挙がる。</p><h3>日系企業への意味</h3><p>ベトナムでEC事業や、ECを使った販売を行う日系企業は、プラットフォーム側が出店者の確認を厳格にするため、出店時の書類や、ライブ配信の担当者の登録に注意する必要がある。開幕式でiDEAのレ・ホアン・オアイ局長は、AI生成コンテンツや発信者の誇張・誤解を招く内容を戒め、市場の発展は速さだけに頼れないと述べた。TikTokベトナムのCEOは、AIが地理的な差や企業規模の差を縮めると語った。展示会（約100ブース）、無料相談の「電子商取引クリニック」、ライブ配信、オンライン・オフライン連携の売り場、オンライン輸出のフォーラムは、12月16日まで続く。セールの割引や売上の実績は、期間の終了後に公表される見通しで、そこで市場の勢いを確かめられる。</p>",
+      "dataFigure": "372〜378億ドル",
+      "dataLabel": "2026年のオンライン小売の見通し（約5兆9,500億〜6兆500億円）",
+      "dataSource": "ベトナム工商省、VIR、2026年12月11日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2025",
+            "value": 310,
+            "display": "310億ドル"
+          },
+          {
+            "label": "26下限",
+            "value": 372,
+            "display": "372億ドル"
+          },
+          {
+            "label": "26上限",
+            "value": 378,
+            "display": "378億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VIR（Vietnam Investment Review）",
+          "title": "Vietnam launches first National E-commerce Day",
+          "url": "https://vir.com.vn/vietnam-launches-first-national-e-commerce-day-167103.html",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "VIR（Vietnam Investment Review）",
+          "title": "Online Friday 2026 marks first National E-commerce Day",
+          "url": "https://vir.com.vn/online-friday-2026-marks-first-national-e-commerce-day-167084.html",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "ベトナム工商省",
+          "title": "Bộ Công Thương phổ biến Luật Thương mại điện tử và Nghị định số 248/2026/NĐ-CP",
+          "url": "https://moit.gov.vn/tin-tuc/bo-cong-thuong-pho-bien-luat-thuong-mai-dien-tu-va-nghi-dinh-so-248-2026-nd-cp.html",
+          "date": "2026-07-03"
+        },
+        {
+          "name": "Thoi Bao Tai Chinh Vietnam",
+          "title": "Công bố Ngày Thương mại điện tử quốc gia 12/12",
+          "url": "https://thoibaotaichinhvietnam.vn/cong-bo-ngay-thuong-mai-dien-tu-quoc-gia-12-12-206970.html",
+          "date": "2026-11-14"
+        }
+      ],
+      "seoTitle": "ベトナム、初の国家電子商取引の日を開催",
+      "seoDescription": "ベトナムは12月12日を毎年の国家電子商取引の日と定め初開催。工商省は2026年のオンライン小売を372億〜378億ドルと見込む。新法で出店者の本人確認を義務づけた。",
+      "tags": [
+        "国家電子商取引の日",
+        "オンライン・フライデー",
+        "工商省",
+        "電子商取引法",
+        "政令248号",
+        "TikTok",
+        "iDEA"
+      ],
+      "publishAt": "2026-12-12T17:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-first-national-e-commerce-day-dec-12-online-retail-37-billion.png"
+    },
+    {
+      "slug": "indonesia-coal-downstreaming-royalty-0-percent-dme-esdm-dec-2026",
+      "title": "インドネシア、石炭の下流化事業にロイヤルティ0%の優遇 エネルギー鉱物資源省が適用条件に言及",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "インドネシアのエネルギー鉱物資源省は、石炭を加工する下流化事業に最大0%のロイヤルティを適用できると説明した。ただし自動ではなく、収益性の低い事業が対象になる。南スマトラのDME事業は設計段階が続く。",
+      "summaryHtml": "<ul><li>エネルギー鉱物資源省のトリ・ウィナルノ鉱物・石炭総局長が12月11日、ジャカルタのイベントで、石炭下流化事業にロイヤルティ0%の優遇を適用しうると述べた。</li><li>根拠は政令と鉱物・石炭法。条文は『適用できる』とする書きぶりで、事業の状況に応じて判断する。</li><li>対象として想定するのは、内部収益率（IRR）が低く、0%にしてはじめて競争力が出る加工事業である。</li><li>南スマトラの石炭ガス化によるDME（ジメチルエーテル）事業は、2026年4月に着工式を行ったが、基本設計（FEED）などの準備が続いている。</li><li>タンジュンエニムのガス化事業（エア・プロダクツ、ブキット・アサム、プルタミナ）は、価格で折り合わず進まなかった。</li></ul>",
+      "bodyHtml": "<h3>0%は『適用できる』優遇</h3><p>Bisnis.com（12月11日）によると、エネルギー鉱物資源省（ESDM）のトリ・ウィナルノ（Tri Winarno）鉱物・石炭総局長は、ジャカルタで開かれたエネルギー鉱物フェスティバルで、石炭の下流化（ヒリリサシ）事業に最大0%のロイヤルティを適用できると述べた。国内の石炭加工の競争力を高めるのが狙いである。根拠は政令と鉱物・石炭法にあるが、条文は『適用できる』という書き方で、自動的に0%になるわけではない。同氏は、企業の状況によって判断すると説明した。対象にするのは、内部収益率（IRR）が低い加工事業で、ロイヤルティを0%にすることで競争力を持たせる考えである。</p><h3>これまでの経緯とDME事業の現状</h3><p>この優遇は新しい話ではない。Bisnis.com の2025年5月の記事によれば、2022年の政府規則代行法（Perpu 2/2022、雇用創出法）は、石炭に付加価値をつける事業に0%のロイヤルティを認めるが、金額や条件、手続きは大臣規則で定めるとしていた。当時トリ氏は、大臣規則はまだ出ておらず、下流化の動きは見えないと話している。政令（PP 25/2021）は、0%が適用されるのは付加価値をつける活動に使う石炭の量に限ると規定しており、同氏は経済性がすでに成り立つ事業には0%を与えない考えも示していた。2025年時点で、同省は7社の石炭契約保有者に下流化を義務づけていた。今回の記事は、大臣規則の整備状況を明らかにしていない。DMEは、LPG（液化石油ガス）の代替になりうる燃料で、南スマトラの事業は2026年4月に着工式があった。ただ、基本設計（FEED）などの技術準備は続いており、トリ氏は早期の完了への期待を示した。タンジュンエニムのガス化事業は、エア・プロダクツ（Air Products）、ブキット・アサム（PTBA）、プルタミナが関わっていたが、加工段階の価格で折り合わず進まなかった。政府は損益分岐の価格の試算を進めているが、スケジュールや供給の仕組みは示されていない。</p><h3>企業にとっての意味と見通し</h3><p>0%の優遇が実際に使えるかどうかは、大臣規則の内容と、個別の事業ごとの判断にかかる。石炭のガス化や液化に関心を持つ日系の商社やエンジニアリング企業にとっては、収益見通しを左右する要素になる一方、判断基準が明確でない現状では計画に織り込みにくいとみられる。DME事業の設計が進めば、価格の決め方や販売の仕組みが、次に注目される点である。</p>",
+      "dataFigure": "0%",
+      "dataLabel": "下流化事業に適用しうるロイヤルティ率（上限の優遇）",
+      "dataSource": "エネルギー鉱物資源省、Bisnis.com、2026年12月11日",
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Proyek Hilirisasi Batu Bara Bisa Nikmati Insentif Royalti 0%, Ini Syaratnya",
+          "url": "https://ekonomi.bisnis.com/read/20261211/44/2028956/proyek-hilirisasi-batu-bara-bisa-nikmati-insentif-royalti-0-ini-syaratnya",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Pemerintah Terus Dorong Hilirisasi Batu Bara, Apa Kabar Insentif Royalti 0%?",
+          "url": "https://ekonomi.bisnis.com/read/20250507/44/1874984/pemerintah-terus-dorong-hilirisasi-batu-bara-apa-kabar-insentif-royalti-0",
+          "date": "2025-05-07"
+        }
+      ],
+      "seoTitle": "インドネシア、石炭下流化にロイヤルティ0%優遇",
+      "seoDescription": "インドネシアのエネルギー鉱物資源省は、石炭下流化事業にロイヤルティ0%を適用しうると説明。収益性の低い事業が対象で、DME事業は設計段階が続く。",
+      "tags": [
+        "エネルギー鉱物資源省",
+        "トリ・ウィナルノ",
+        "石炭下流化",
+        "ロイヤルティ",
+        "DME",
+        "ブキット・アサム",
+        "プルタミナ"
+      ],
+      "publishAt": "2026-12-12T16:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-coal-downstreaming-royalty-0-percent-dme-esdm-dec-2026.png"
+    },
+    {
+      "slug": "philippines-angkas-wildflour-ipo-2027-bdo-capital-valuation-p3-4-billion",
+      "title": "フィリピンのAngkasとWildflour、2027年下期IPOへ 評価額は各30億〜40億ペソ",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "フィリピンのバイクタクシーAngkasと飲食のWildflourが、2027年下期の新規株式公開（IPO）を目指している。BDOキャピタルの社長は、評価額を各30億〜40億ペソ（約75億〜100億円）、公開比率を約25%とみる。",
+      "summaryHtml": "<ul><li>BDOキャピタルのエドゥアルド・フランシスコ社長は、AngkasとWildflourが2027年の第3〜第4四半期にIPOを目指していると、Inquirer のインタビューで述べた。</li><li>評価額はAngkasが30億〜40億ペソ、Wildflourも同程度との推計。公開比率は各社約25%で、発行規模は未確定。</li><li>Wildflourは、2024年にシンガポールのKVアジア・キャピタルから1,500万ドル（約24億円）の出資を受け、約25%を持たれている。IPOはその出口になりうる。</li><li>Angkasは、2026年11月の報道（BusinessWorld）でも2027年下期のIPOを計画し、全国展開の資金に充てるとしていた。</li><li>Mynt（GCash運営）は2026年10月20日に上場し、530億ペソを調達した。</li></ul>",
+      "bodyHtml": "<h3>2社が掲げる時期と規模</h3><p>Philippine Daily Inquirer（12月11日付）によると、BDOキャピタル・アンド・インベストメントのエドゥアルド・フランシスコ（Eduardo Francisco）社長は、バイクタクシー運営のAngkasと、飲食グループのWildflour Hospitality Groupが「来年を目標にしている」と述べた。株式売り出しは2027年の第3または第4四半期になる可能性がある。同氏の推計では、評価額はAngkasが30億〜40億ペソ（約75億〜100億円）で、Wildflourもほぼ同じ範囲。公開比率は各社とも約25%になりうるが、発行規模は決まっていない。BDOキャピタルはWildflourの主幹事を狙っているが、取り決めは固まっておらず、「2行が主導するかもしれない」という。</p><h3>資金の使い道と出資者の出口</h3><p>Wildflourについて、同氏は、新型コロナの期間に手元資金が増えて既存債務を返済できたため、IPOの調達額は店舗拡大の設備投資の一部にとどまるとした。InsiderPH（2026年1月）によれば、同社は2025年末に約39店舗で、2026年は17〜20店舗を新設する計画で、アナ・ロレンサナ・デ・オカンポCEOは上場を「今年ではなく、その先」と述べていた。KVアジア・キャピタルは、2024年に1,500万ドル（約24億円、Inquirer は当時換算で8.4億ペソとする）を出資して約25%を取得しており、InsiderPH は当時の評価額を約34億ペソ（約85億円）としている。IPOはKVアジアが持ち分を減らす機会になる。Angkas（運営会社DBDOYC）は、BusinessWorld（2026年11月19日）によると、2027年下期のフィリピン証券取引所（PSE）上場を目指し、調達資金は全国のバイクタクシー事業の拡大に充てる計画で、四輪の配車事業への参入も発表している。バイクタクシーには包括的な法律がなく、政府の試験事業（パイロット）の枠組みで運営されているため、規制の不確実性が上場に影響しうると同紙は指摘した。</p><h3>市場環境と今後</h3><p>フランシスコ氏は、PLDTのデータセンター系REITのヴィトロREITや、セブのアズナール・シッピングにも計画どおりのIPOを期待するが、時期は金利の動きに大きく左右されると述べた。2026年のPSEでは、10月20日に上場したMynt（GCash運営）が530億ペソ（約1,325億円）を調達し、同国最大のIPOとなった。一方、BusinessWorld は株式市場が弱く、売買の流動性も限られていると書いている。日系企業にとっては、配車や飲食の消費関連企業が資本市場で資金を集められるかが、現地の事業パートナーを選ぶ際の材料になる。今後は、発行規模の決定と、バイクタクシーを公共車両として認める法案の行方が注目される。</p>",
+      "dataFigure": "30〜40億ペソ",
+      "dataLabel": "BDO幹部が示した各社の評価額（推計、約75億〜100億円）",
+      "dataSource": "BDOキャピタル、Philippine Daily Inquirer、2026年12月11日",
+      "sources": [
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "Angkas, Wildflour eye IPOs in second half of 2027",
+          "url": "https://business.inquirer.net/625795/angkas-wildflour-eye-ipos-in-second-half-of-2027",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "BusinessWorld（edgeX転載）",
+          "title": "Regulatory uncertainty could weigh on Angkas' planned 2027 IPO",
+          "url": "https://pro.edgex.exchange/en-US/news/article/angkas-2027-ipo-regulatory-uncertainty",
+          "date": "2026-11-19"
+        },
+        {
+          "name": "InsiderPH",
+          "title": "Wildflour eyes IPO beyond 2026 as it gears up for biggest store rollout yet",
+          "url": "https://insiderph.com/wildflour-eyes-ipo-beyond-2026-as-it-gears-up-for-biggest-store-rollout-yet",
+          "date": "2026-01-21"
+        }
+      ],
+      "seoTitle": "AngkasとWildflour、2027年下期のIPOを目標",
+      "seoDescription": "フィリピンのバイクタクシーAngkasと飲食Wildflourが2027年下期のIPOを目指す。BDOキャピタル社長は評価額を各30億〜40億ペソ、公開比率を約25%と推計した。",
+      "tags": [
+        "Angkas",
+        "Wildflour",
+        "BDOキャピタル",
+        "IPO",
+        "KVアジア・キャピタル",
+        "フィリピン証券取引所",
+        "Mynt"
+      ],
+      "publishAt": "2026-12-12T16:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-angkas-wildflour-ipo-2027-bdo-capital-valuation-p3-4-billion.png"
+    },
+    {
+      "slug": "thailand-krungthai-bank-2027-strategy-roe-10-8-percent-three-pillars",
+      "title": "タイのクルンタイ銀行、2027年も2桁ROE維持へ 3事業群に再編しAIで不良債権回収を急ぐ",
+      "country": "タイ",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "タイの国営商業銀行クルンタイ銀行（Krungthai Bank）のパヨン・スリウニット頭取は12月10日、2027年も2桁のROE維持を目指す戦略を示した。従来型銀行、仮想銀行、非銀行の3事業群に再編し、AIと不良債権の回収強化を柱にする。",
+      "summaryHtml": "<ul><li>2026年9月時点のROEは10.8%で、カシコン銀行、SCB、バンコク銀行を上回り、3年連続の2桁となった。1〜9月の純利益と貸出残高はともに5%超増えた。</li><li>貸出残高は2.85兆バーツ（約13兆4,000億円）、総資産は3.875兆バーツ（約18兆2,000億円）。普通株式等Tier1比率は18.7%。</li><li>2027年のタイのGDP成長率は2.6〜2.7%と見込み、事業を従来型銀行、仮想銀行CLICX、非銀行の3つに再編する。非銀行部門の最終認可は残る。</li><li>不良債権は、資産管理会社との合弁（仮称ANANT）を通じて回収し、回収期間を10年超から5〜7年に縮める目標を掲げた。</li><li>支店は967か所、従業員は約2万4,000人から約1万6,000人に減った。</li></ul>",
+      "bodyHtml": "<h3>2桁のROEと財務の水準</h3><p>The Nation（12月11日付）によると、クルンタイ銀行のパヨン・スリウニット（Payong Srivanich）頭取兼CEOは、12月10日の『CEOビジョン：事業戦略2027』の説明会で、2027年も2桁のROEを守る考えを示した。同行は2026年9月時点のROEが10.8%で、大手のカシコン銀行、SCB、バンコク銀行を上回り、2桁は3年連続である。1〜9月の純利益と貸出残高はいずれも5%超増えた。貸出残高は2.85兆バーツ（約13兆4,000億円）で、タイの銀行で最大、総資産は3.875兆バーツ（約18兆2,000億円）で3位。普通株式等Tier1比率は18.7%、総自己資本比率は20.7%である。株主は、中央銀行傘下の金融機関開発基金が55.0%、政府関連の保有分は計59.3%で、外国機関投資家の保有比率は10%未満から20.7%に上がった。パヨン氏は、2026年のGDP成長率を約2.6%、2027年を2.6〜2.7%と見込み、成長は引き続き鈍いとの前提に立つ。</p><h3>3事業群への再編とAI</h3><p>再編後は、従来型銀行、仮想銀行、非銀行事業を持ち株会社の下に置く3本柱になる。仮想銀行はCLICX（クルンタイ41%、AIS 39%、PTTOR 20%）で、中央銀行に出した計画より早く進んでいるという。非銀行部門には、クルンタイ・カード、クルンタイ・みずほ（Krungthai Mizuho）などの非銀行融資、共有サービス、資産運用が入る。中央銀行は再編全体を承認したが、非銀行融資の部門は最終の認可が残る。成長のけん引役は5つで、エコシステム型の銀行（ウォレット『パオタン』の利用者4,200万人、『クルンタイ・ネクスト』2,400万人）、ASEAN＋5を軸にした越境銀行、個人向け融資と中小企業、リテールと資産運用の手数料、不良債権の回収である。越境銀行では、卸売部門を7つの重点業種ごとの担当体制に改め、中国、日本、インドなどでコルレス銀行業務を広げる。</p><h3>不良債権の回収と店舗・人員</h3><p>中小企業の不良債権比率は10%近く、条件変更した貸出は16%に近い。回収では、バンコク商業資産管理（BAM）との合弁会社（仮称ANANT）を最終協議の段階で進める。2026年1月の報道（Kaohoon International）では、資産管理会社との合弁を2026年初めに立ち上げる予定で、中央銀行の承認などが必要とされていた。今回の記事の合弁が同じものかは出典から確認できないが、立ち上げは当初の見込みより遅れているとみられる。回収期間は10年超から5〜7年に縮め、貸倒引当率は200%超（同業平均は約170%）を目指す。店舗は967か所で国内最多だが、業界全体の支店は2019年の8,166か所から2026年10月に6,138か所に減った。パヨン氏は、遠隔地の店舗には現金輸送や警備の費用がかかるため、店舗網を見直す必要があるとし、代理店や政府系の専門金融機関で補う案を挙げた。従業員は2万4,000人超から約1万6,000人に減っている。AIは、加盟店向けアプリ『トゥン・グン』の対話型AIなどに使い、100万超の加盟店のうち64万が利用する。AIによるサイバー攻撃への警戒も訴えた。日系企業にとっては、みずほとの合弁や、日本を含むASEAN＋5の越境業務が、タイでの資金調達や決済の取引先を選ぶ際の確認材料になる。</p>",
+      "dataFigure": "10.8%",
+      "dataLabel": "2026年9月時点のROE（大手行で最高）",
+      "dataSource": "クルンタイ銀行、The Nation、2026年12月11日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Krungthai Restructures and Turns to AI to Defend Double-Digit ROE in 2027",
+          "url": "https://www.nationthailand.com/business/banking-finance/40074499",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Kaohoon International",
+          "title": "Krungthai Bank Adjusts 2026 Strategies amid Limited Thai GDP Growth",
+          "url": "https://www.kaohooninternational.com/markets/573884",
+          "date": "2026-01-08"
+        }
+      ],
+      "seoTitle": "クルンタイ銀行、2027年も2桁ROEを維持へ",
+      "seoDescription": "タイのクルンタイ銀行は2027年も2桁のROEを目指し、従来型銀行・仮想銀行・非銀行の3事業群に再編。AIの活用と不良債権の回収強化を柱とする。",
+      "tags": [
+        "クルンタイ銀行",
+        "パヨン・スリウニット",
+        "CLICX",
+        "ROE",
+        "不良債権",
+        "クルンタイ・みずほ",
+        "AI"
+      ],
+      "publishAt": "2026-12-12T16:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-krungthai-bank-2027-strategy-roe-10-8-percent-three-pillars.png"
+    },
+    {
+      "slug": "singapore-olam-arise-pl-stake-sale-ap-moller-up-to-185-million-dollars",
+      "title": "オラム、アフリカ港湾ARISE P&Lの持ち分32.41%を最大1.85億ドルで売却へ",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "シンガポール拠点の農産物大手オラム・グループは、アフリカの港湾・物流会社ARISEの残り32.41%の持ち分を、最大1.85億ドル（約296億円）で売却する。11月に解約となった前回の売却に代わる契約で、完了は2027年11月までの見通しである。",
+      "summaryHtml": "<ul><li>オラム・インターナショナルは12月9日までに、ARISE P&Lの残り32.41%をAIF GPP Arise Limitedへ売る拘束力のある提案を受け入れた。買い手はアフリカ・インフラ基金Iに関わるAPモラー・キャピタル運用の主体とされる。</li><li>対価は最大1.85億ドル。契約時の現金2,500万ドル、2年以内の与信ノート1.4億ドル、2027〜28年の業績に連動する最大2,000万ドルの追加払いで構成する。</li><li>最大額は、利息を除いた帳簿価額に対して8%のプレミアムになる。</li><li>Equitane DMCCへ1.75億ドルで売る前回の契約は、条件が満たされず11月16日に解約された。</li><li>完了は2027年11月までの見通しで、オラムは純収入を特別配当に回す意向を示した。</li></ul>",
+      "bodyHtml": "<h3>契約の中身と前回との違い</h3><p>DealStreetAsia（12月9日付）によると、売り手はオラム・グループ傘下のオラム・インターナショナル（Olam International Ltd）である。買い手のAIF GPP Arise Limitedは、APモラー・キャピタル（A.P. Moller Capital）が運用するアフリカ・インフラ基金I（Africa Infrastructure Fund I）に関わる主体と報じられている。対象はARISE P&Lの残り32.41%で、対価は最大1.85億ドル（約296億円）。内訳は、契約時の現金2,500万ドル（約40億円）、契約から2年以内に支払う与信ノート1.4億ドル（約224億円）、同社の2027年と2028年の業績に連動する最大2,000万ドル（約32億円）である。業績連動分について、DealStreetAsiaは「財務実績」、Dealroomは「EBITDA目標」と書いており、表現が異なる。Dealroomはこのほか、与信ノートの金利が年8%であること、帳簿価額が2026年6月30日時点で1.71億ドル（約274億円）であることを伝えているが、他の2報では確認できなかった。</p><h3>解約された前回の売却</h3><p>同じ持ち分は、Equitane DMCCに1.75億ドル（約280億円）で売る契約が2025年4月に発表されていた。DealStreetAsiaとDealroomによれば、この契約は条件が満たされず、2026年11月16日に解約された。今回の最大額1.85億ドルは、前回より1,000万ドル（約16億円）多いが、そのうち業績連動分が最大2,000万ドルを占める。確定部分は現金と与信ノートの1.65億ドルで、前回の額を下回る。この差が何によるのかは、出典に書かれていない。</p><h3>今後の手続きと注目点</h3><p>完了は2027年11月までに見込まれる。Dealroomは、ARISE P&Lの子会社に関する貸し手の同意も条件に挙げている。オラムは、全額の支払いを受けた後、事業と資金調達の必要性を踏まえつつ、純収入を特別配当として株主に還元する意向を示した。ARISE P&Lの全体の評価額は開示されていない。Dealroomによると、同社はガボンやコートジボワールなどで港湾・物流を運営する。西アフリカで物流や資源調達に関わる日系企業にとっては、港湾運営の資本構成が変わる可能性があるが、運営方針への影響は出典では分からない。取引の完了条件と、特別配当の時期や規模が注目される。</p>",
+      "dataFigure": "1.85億ドル",
+      "dataLabel": "売却対価の上限（約296億円、現金・与信ノート・追加払いの合計）",
+      "dataSource": "DealStreetAsia、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "現金",
+            "value": 25,
+            "display": "2,500万ドル"
+          },
+          {
+            "label": "与信ノート",
+            "value": 140,
+            "display": "1.4億ドル"
+          },
+          {
+            "label": "追加払い",
+            "value": 20,
+            "display": "2,000万ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "DealStreetAsia",
+          "title": "Olam Group to exit Arise P&L by selling stake worth up to $185m",
+          "url": "https://www.dealstreetasia.com/stories/olam-group-arise-pl-503515",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Dealroom",
+          "title": "Olam strikes new $185M deal to exit ARISE P&L after failed sale",
+          "url": "https://dealroom.co/news/180147-olam-strikes-new-185m-deal-to-exit-arise-p-l-after-failed-sale/",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "オラム・グループ",
+          "title": "Olam Group disposes its remaining 32.4% stake in ARISE P&L",
+          "url": "https://www.olamgroup.com/news/all-news/press-release/olam-group-disposes-its-remaining-32-point-4-percent-stake-in-arise-p-and-l.html",
+          "date": "2025-04-17"
+        }
+      ],
+      "seoTitle": "オラム、ARISE P&L持ち分を最大1.85億ドルで売却",
+      "seoDescription": "オラム・グループがアフリカの港湾・物流会社ARISE P&Lの残り32.41%を最大1.85億ドルで売却へ。買い手はAPモラー系で、完了は2027年11月までの見通し。",
+      "tags": [
+        "オラム",
+        "Olam Group",
+        "ARISE P&L",
+        "APモラー・キャピタル",
+        "Equitane",
+        "アフリカ港湾"
+      ],
+      "publishAt": "2026-12-12T16:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-olam-arise-pl-stake-sale-ap-moller-up-to-185-million-dollars.png"
+    },
+    {
+      "slug": "vietnam-hcmc-metro-line-5-sovico-consortium-sambo-dmec-license-157-trillion-dong",
+      "title": "ホーチミン市メトロ5号線、韓越コンソーシアムが調査へ 全長54km、概算事業費157兆ドン",
+      "country": "ベトナム",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "ホーチミン市建設局は、韓国とベトナムの企業連合に、メトロ5号線（ロンチュオン―ダーフオック）の調査と投資提案書の作成を認める許可を出した。全長約54km、概算の総事業費は157兆ドン（約9,800億円）で、官民連携方式を想定する。",
+      "summaryHtml": "<ul><li>VIR（12月11日）によると、ホーチミン市建設局が、メトロ5号線の調査と投資提案書の作成を行う企業連合に建設活動の許可を出したと、地元メディアが伝えた。</li><li>連合は、韓国のSambo EngineeringとDMEC、ベトナムのBRデザイン・コンサルタントとアルテリア・ベトナムの4社。ソビコ・グループが選定した。</li><li>5号線は全長約54km、駅は42（地下17、高架25）。概算の総事業費は157兆ドン（約60億ドル）で、官民連携（PPP）方式を提案している。</li><li>ソビコは、調査、投資提案書、沿線の公共交通指向型開発（TOD）の検討を担う。</li><li>1号線はすでに営業中で、2号線の一部区間は着工している。</li></ul>",
+      "bodyHtml": "<h3>許可の中身と連合の顔ぶれ</h3><p>VIR（Vietnam Investment Review、12月11日付）によると、ホーチミン市建設局は、地元メディアが12月11日に伝えたところでは、外国資本主導の企業連合に、メトロ5号線の調査と投資提案書の作成を行う建設活動の許可を出した。連合は、韓国のSambo Engineering、DMEC（Dong Myeong Engineering Consultants & Architecture）と、ベトナムのBRデザイン・コンサルタント（B.R Design Consultant）、アルテリア・ベトナム（Artelia Vietnam）の4社である。この連合は、7月22日に公表された請負業者の選定結果で、ソビコ・グループ（Sovico）が選んだ。ソビコは、調査、投資提案書の作成、沿線のTOD（公共交通指向型開発）の検討を任されている。</p><h3>5号線の規模と、これまでの経緯</h3><p>5号線は、ダーフオック車両基地（フンロン村）からロンチュオン車両基地（ロンビン村）までの約54kmで、駅は42（地下17、高架25）。概算の総事業費は157兆ドン（約9,800億円、出典は約60億ドルとする）で、官民連携方式が提案されている。Tuoi Tre News（2026年5月11日付）によれば、ソビコは4月の提案を受け、市に5号線のダーフオック―ロンチュオン区間の調査を求め、市は原則として認めていた。正式な提案は4〜6月期に出す予定だった。同社は4号線（ドンタイン―ヒエップフオック、43km）の詳細提案も市に出しており、市は2045年までに10路線、約510kmの整備を目標にしている。1号線（ベンタイン―スオイティエン、19.7km）は2024年12月に、12年の工事を経て開業している。VIRは、2号線の一部区間と、ベンタインからカンゾーへの高速鉄道が着工済みだと伝える。</p><h3>今後の注目点</h3><p>今回の許可は調査段階のもので、事業の実施が決まったわけではない。投資提案書が承認されるまでには、事業費の分担や、官民連携の契約の形、土地や沿線開発から得る収入の扱いを詰める必要がある。メトロ建設に関わる日系の建設・鉄道関連企業にとっては、1号線に続く路線の設計・調達の動きとして、発注の時期や仕様に注目が要る。出典は、投資提案書の提出時期や、承認までの日程を明らかにしていない。</p>",
+      "dataFigure": "157兆ドン",
+      "dataLabel": "メトロ5号線の概算総事業費（約9,800億円、約60億ドル）",
+      "dataSource": "ホーチミン市、VIR、2026年12月11日",
+      "sources": [
+        {
+          "name": "VIR（Vietnam Investment Review）",
+          "title": "South Korea-Vietnam consortium cleared to study $6 billion metro line",
+          "url": "https://vir.com.vn/south-korea-vietnam-consortium-cleared-to-study-6-billion-metro-line-167109.html",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Tuoi Tre News",
+          "title": "Sovico Group submits development plan for Ho Chi Minh City metro line No. 4, seeks study of metro line No. 5",
+          "url": "https://news.tuoitre.vn/sovico-group-submits-development-plan-for-ho-chi-minh-city-metro-line-no-4-seeks-study-of-metro-line-no-5-103260511113109827.htm",
+          "date": "2026-05-11"
+        }
+      ],
+      "seoTitle": "ホーチミン市メトロ5号線、韓越連合が調査へ",
+      "seoDescription": "ホーチミン市建設局が、韓国とベトナムの企業連合にメトロ5号線の調査と投資提案書の作成を許可。全長約54km、概算総事業費は157兆ドン。",
+      "tags": [
+        "ホーチミン市",
+        "メトロ5号線",
+        "ソビコ・グループ",
+        "Sambo Engineering",
+        "DMEC",
+        "アルテリア",
+        "PPP"
+      ],
+      "publishAt": "2026-12-12T16:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hcmc-metro-line-5-sovico-consortium-sambo-dmec-license-157-trillion-dong.png"
+    },
+    {
+      "slug": "philippines-globe-telecom-13-billion-yen-term-loan-bank-of-china-capex-2026",
+      "title": "フィリピンのグローブ・テレコム、中国銀行から130億円の借入 設備投資と債務借り換えに充当",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "フィリピン通信大手グローブ・テレコムは、中国銀行（Bank of China）から130億円の期間融資を受ける。約50億ペソ（約125億円）に相当し、設備投資と債務の借り換えに充てる。同社の9月末の債務は2,721億ペソ（約6,800億円）である。",
+      "summaryHtml": "<ul><li>グローブは12月10日の開示で、中国銀行から130億円の期間融資を受けると発表した。Inquirer は約50億ペソに相当するとしている。</li><li>資金は設備投資（2026年は10億ドル未満の見通し）と債務の借り換えに使う。</li><li>1〜9月の設備投資は前年同期比14%増の358億ペソ（約895億円）で、売上高の28%。そのうち89%がデータ関連だった。</li><li>9月末の債務は2,721億ペソ。2026年は6月にBDOから50億ペソ、7月に国営のランドバンクから100億ペソを借りている。</li><li>1〜9月の純利益は7%減の165億ペソ、サービス収入は6%増の過去最高1,290億ペソ。</li></ul>",
+      "bodyHtml": "<h3>130億円の期間融資の使い道</h3><p>Philippine Daily Inquirer（12月11日付）によると、アヤラ系のグローブ・テレコム（Globe Telecom）は、12月10日の開示で、中国銀行（Bank of China）から130億円の期間融資枠を確保したと明らかにした。約50億ペソ（約125億円）に相当し、資金は設備投資の計画と債務の借り換えを支える。同社の2026年の設備投資は10億ドル（約1,600億円）を下回る見込みで、同社は「規律ある資本投資戦略を進める」と説明している。</p><h3>設備投資と債務、収益の水準</h3><p>1〜9月の設備投資は358億ペソ（約895億円）で前年同期比14%増、売上高の28%にあたる。うち89%はデータ関連で、主にネットワークの品質と対象地域の拡大に使った。Manila Bulletin の2025年11月の記事では、2025年1〜9月の設備投資は314億ペソ（約785億円）で23%減だったため、2026年は増加に転じたことになる。9月末の債務は2,721億ペソ（約6,800億円）で、2026年に入ってからは、6月にBDOユニバンクから50億ペソ（約125億円）、7月に国営のランドバンクから100億ペソ（約250億円）を借りており、今回が3件目である。1〜9月の純利益は165億ペソ（約413億円）で、前年同期の177億ペソ（約443億円）から7%減った。減益の主因は、減価償却費と金利負担の増加と、前年にあった鉄塔売却やGCash運営会社ミント（Mynt）の持ち分変更に伴う一時的な利益がなくなったことである。一方、連結のサービス収入は6%増の1,290億ペソ（約3,225億円）と、過去最高になった。</p><h3>円建て借入が続く背景</h3><p>グローブは、2025年11月にもみずほ銀行から200億円の融資（約76億ペソ）を確保しており、円建ての借入が続いている。日本の金融機関やその周辺のバンクにとっては、フィリピンの通信インフラ向け融資が続く形になる。円建ての債務は、ペソ安が進むと返済額の負担が膨らむ可能性があるが、出典は為替の影響や返済期間、金利の条件を明らかにしていない。今後は、2026年10〜12月期の決算で、設備投資の通年の水準と、債務の水準がどう推移するかが注目される。</p>",
+      "dataFigure": "130億円",
+      "dataLabel": "中国銀行からの期間融資（約50億ペソ）",
+      "dataSource": "グローブ・テレコムの開示、Philippine Daily Inquirer、2026年12月11日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2025年",
+            "value": 314,
+            "display": "314億ペソ"
+          },
+          {
+            "label": "2026年",
+            "value": 358,
+            "display": "358億ペソ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "Globe taps P5-B loan from Bank of China",
+          "url": "https://business.inquirer.net/625778/globe-taps-p5-b-loan-from-bank-of-china",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Manila Bulletin",
+          "title": "Globe secures 20-billion-yen Mizuho loan to boost capex",
+          "url": "https://mb.com.ph/2025/11/19/globe-secures-20-billion-yen-mizuho-loan-to-boost-capex-drive-network-expansion",
+          "date": "2025-11-19"
+        }
+      ],
+      "seoTitle": "グローブ、中国銀行から130億円を借入",
+      "seoDescription": "フィリピン通信大手グローブ・テレコムが中国銀行から130億円の期間融資を確保。設備投資と借り換えに充当。9月末の債務は2,721億ペソで、1〜9月は減益。",
+      "tags": [
+        "グローブ・テレコム",
+        "Globe Telecom",
+        "中国銀行",
+        "円建て融資",
+        "設備投資",
+        "アヤラ",
+        "GCash"
+      ],
+      "publishAt": "2026-12-12T16:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-globe-telecom-13-billion-yen-term-loan-bank-of-china-capex-2026.png"
+    },
+    {
+      "slug": "thailand-10-minerals-import-licence-transit-ban-kok-sai-ruak-rivers-dec-2026",
+      "title": "タイ、輸入ライセンス対象の鉱物を8種から10種に ミャンマー産の第三国向け通過も禁止へ",
+      "country": "タイ",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "タイ政府は12月11日、北部の河川汚染への対応として、輸入を管理する鉱物を8種から10種に増やし、ミャンマー産鉱物の第三国向け通過を禁じる準備を商務省などに指示した。鉱物の輸入元や通関の手続きが厳しくなる。",
+      "summaryHtml": "<ul><li>12月11日の委員会で、ヨートチャナン・ウォンサワット副首相が、カオ川・サーイ川・ルアック川の汚染対策として、鉱物10種の輸入管理強化と通過禁止の準備を2省に指示した。</li><li>ライセンス制の対象は8種から10種に増え、タングステンとマンガンが加わる。許可された輸入は恒久的な国境の通過点に限る。</li><li>通過禁止はミャンマー産鉱物を第三国へ運ぶ業者が対象で、商務省の対外貿易局が告示を出す。工業省の規則案は同日、意見公募に入った。</li><li>鉱山・鉱物局は、ミャンマー側60か所のうち32か所で採掘を確認した。開墾地は4,435ライ（709.6ヘクタール）。</li><li>農業省は、ヒ素が検出された輸入農産物の即時拒否など8つの対策を示した。</li></ul>",
+      "bodyHtml": "<h3>輸入管理と通過禁止の中身</h3><p>The Nation（12月11日付）によると、ヨートチャナン・ウォンサワット（Yodchanan Wongsawat）副首相は11日の委員会で、タイ北部のカオ（Kok）川、サーイ（Sai）川、ルアック（Ruak）川の汚染に対処するため、商務省と工業省に鉱物の輸入管理の強化を指示した。ライセンスで管理する鉱物は従来の8種から10種に増え、新たにタングステンとマンガンが加わる。認められる輸入は、恒久的な国境通過点を通るものに限られる。あわせて、ミャンマー産の鉱物がタイを通って第三国に運ばれるのを禁じる措置も準備する。商務省の対外貿易局が告示を出し、工業省は10種すべての規則を急ぐ。規則案は11日から意見公募に入った。</p><h3>背景：採掘地の確認と化学品規制</h3><p>The Nation によれば、鉱山・鉱物局（DPIM）は、ミャンマー側の60か所のうち32か所で採掘を確認した。開墾地は計4,435ライ（709.6ヘクタール）で、確認した32か所だけで3,835ライ（613.6ヘクタール）に上る。地理情報・宇宙技術開発機関（GISTDA）は、解像度50センチの衛星THEOS-2の画像を使い、鉱山所有者と輸出先を追跡する方針で、タイ政府はミャンマーと中国に働きかける。これに先立つ11月30日には、希土類の採掘に使う化学品4種（硫酸アンモニウム、シュウ酸、硝酸アンモニウム、硫酸）が、国境の15郡で輸出入の管理対象になった。The Nation（12月1日付）は、ミャンマー・シャン州の上流で使う薬品の約80%がタイ経由で運ばれると、Bangkok Biznews の暫定的な数字として伝えている。公害規制局の5月の調査では、サーイ川の地点でヒ素が基準値0.010ミリグラム／リットルの4倍超の0.041ミリグラム／リットルだった。一方、灌漑局が12月1日にカオ川とサーイ川の5地点で行った検査では、4種の重金属は基準内だった。農業省は、ヒ素が検出されたミャンマー産農産物を直ちに拒否し、12月9日の通達でリスクの高い貨物を検査結果が出るまで保留できるようにした。乾季の米作を前に、農家は土壌汚染を心配しており、委員会は土壌検査を急ぐよう求めた。</p><h3>日系企業が確認すべき点</h3><p>10種の対象に加わったタングステンとマンガンを部材や原料に使う製造業は、輸入元の確認や通関手続きの増加に備える必要があるとみられる。ミャンマー産の鉱物を第三国へ運ぶ貨物のタイ経由の輸送も、通過禁止の告示が出れば使えなくなるため、物流の組み替えが要る可能性がある。細かい対象品目や施行日は、告示と工業省の規則の確定を待つことになる。なお11月30日にタチレクで行ったミャンマーとの協議で、同国は半年間の採掘停止の要請を断り、上流の監視地点6か所の承認を得る努力を約束したと、The Nation は伝えている。作物の検査結果は12月15日に公表される予定である。</p>",
+      "dataFigure": "10種",
+      "dataLabel": "輸入ライセンス管理の対象鉱物（従来は8種）",
+      "dataSource": "タイ政府委員会、The Nation、2026年12月11日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来",
+            "value": 8,
+            "display": "8種"
+          },
+          {
+            "label": "今回",
+            "value": 10,
+            "display": "10種"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thailand plans tighter import controls and a transit ban on 10 minerals to tackle river pollution",
+          "url": "https://www.nationthailand.com/news/policy/40074541",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thailand tightens mineral and toxic waste import checks over northern river pollution, crop test results due 15 Dec",
+          "url": "https://www.nationthailand.com/news/40074146",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thailand curbs 4 mining chemicals, plans Myanmar ore checks",
+          "url": "https://www.nationthailand.com/news/40074123",
+          "date": "2026-12-01"
+        }
+      ],
+      "seoTitle": "タイ、鉱物10種を輸入管理 通過禁止も準備",
+      "seoDescription": "タイ政府は12月11日、河川汚染対策で輸入ライセンス対象の鉱物を8種から10種に増やし、ミャンマー産鉱物の第三国向け通過の禁止を準備すると発表した。",
+      "tags": [
+        "ヨートチャナン副首相",
+        "ミャンマー",
+        "鉱物輸入規制",
+        "タングステン",
+        "マンガン",
+        "カオ川",
+        "商務省"
+      ],
+      "publishAt": "2026-12-12T15:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-10-minerals-import-licence-transit-ban-kok-sai-ruak-rivers-dec-2026.png"
+    },
+    {
+      "slug": "indonesia-nataru-truck-restriction-dec-18-freight-cost-up-12-7-percent",
+      "title": "インドネシア、年末年始に大型トラックを19日間制限 運賃は最大12.7%上昇の試算",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "インドネシア運輸省は、12月18日から2027年1月5日までの19日間、3軸以上の貨物車などの運行を制限する。サプライチェーン・インドネシアは運賃が最大12.7%上がると試算し、鉄鋼業界は出荷の前倒しで対応している。",
+      "summaryHtml": "<ul><li>制限期間は2026年12月18日0時から2027年1月5日24時までの19日間で、休止時間帯（ウィンドウタイム）はない。有料道路と一般道の双方が対象となる。</li><li>対象は3軸以上の貨物車、トレーラー・牽引車、掘削土や鉱山産品、建設資材を運ぶ車両。燃料、肥料、家畜と飼料、主食などは貨物証明書を携行すれば除外される。</li><li>政府は約1億2,778万人の移動を見込む。出発のピークは12月24日、帰りのピークは1月3日。</li><li>サプライチェーン・インドネシア（SCI）の試算では、運賃は6.3〜12.7%上がる。同社は、元データの検証が要ると断っている。</li><li>鉄鋼協会（IISIA）は、輸送費が15〜30%上がる可能性を指摘し、出荷を12月初めに前倒しした。</li></ul>",
+      "bodyHtml": "<h3>制限の範囲と除外対象</h3><p>運輸省（Kemenhub）のアーン・スハナン陸運総局長は、クリスマスと新年（Nataru）の期間の貨物車の運行制限を発表した。Katadata によると、制限は2026年12月18日0時から2027年1月5日24時までの19日間で、休止時間帯はない。対象は、3軸以上の貨物車、トレーラーなどの牽引車、掘削土・鉱山産品・建設資材を運ぶ車両である。機能的な有料道路では、午前7時から午後5時までの制限（または警察の判断による時間）とされる。燃料、肥料、家畜と飼料、送金用の現金輸送、災害支援物資、15品目の主食は除外される。除外される3軸以上の貨物車は、積載量や寸法の超過がないことを示す契約書と、荷主が出す貨物証明書を備える必要がある。ドゥディ・プルワガンディ運輸相が12月10日に除外品目に触れたと、Bisnis.com は伝えている。制限は、運輸省、海運総局、道路総局、国家警察交通局長の共同決定に基づく。</p><h3>運賃と産業界への影響</h3><p>Bisnis.com によると、政府は期間中に約1億2,778万人が移動すると見ている。サプライチェーン・インドネシア（SCI）のシニアコンサルタント、スギ・プルノト氏は、2025年に約70万台あった大型貨物車のうち30〜60%（21万〜42万台）が制限の影響を受けると仮定した。分割返済が1日100万ルピア（約8,700円）の車両は、15回の稼働のうち5回を失い、1回の運行あたり約63万3,000ルピア（約5,500円）が上乗せされる。基本運賃が500万ルピア（約4万3,500円）なら、上乗せの半分から全額を転嫁した場合、運賃は6.3〜12.7%上がるという。小型車に切り替えると、500万ルピアの大型車1台が350万ルピア（約3万450円）の車2台になり、費用は40%増える。SCIは、元データの検証が必要だと断っている。鉄鋼協会（IISIA）のハリー・ワルガネガラ氏は、チレゴン、ブカシ、東ジャワの工場で、ビレット、スラブ、スクラップ、コイルの在庫を積み増し、出荷を12月初めに前倒ししたと述べた。延期できない出荷は2軸の車、海上輸送、はしけ、鉄道に振り替える。輸送費は15〜30%上がる可能性があり、対策がなければ期間中の追加物流費は通常の月次物流費の10〜20%に達するが、早めの準備で多くの会員は10%未満に抑える見込みという。インドネシア経営者協会（Apindo）のシンタ・カムダニ会長は、生産と取引は期間中も続くため、企業は生産・配送の日程を調整する必要があるとした。</p><h3>日系企業が備える点</h3><p>インドネシアで工場や物流拠点を持つ日系企業にとっては、12月18日より前に出荷を終えられるかが焦点になる。倉庫の余力と運転資金がある企業ほど調整しやすいとApindoは指摘しており、在庫を多く抱える分は資金を拘束する。SCIは、制限の解除後に港でトラックが集中し、滞留費（デマレージ）が発生する恐れも挙げた。同社は、量と待ち行列に応じた規制や、ジャカルタ―チカンペック有料道路での12月23〜25日の集中管理、時間帯をずらした運行を提案している。IISIAは、制限の撤回は求めず、規制日程を半年から1年前に公表することを求めている。運賃の上昇幅は、荷主と運送会社の交渉で決まるため、試算どおりになるとは限らない。</p>",
+      "dataFigure": "12.7%",
+      "dataLabel": "運賃上昇の上限試算（SCI）",
+      "dataSource": "サプライチェーン・インドネシア、Bisnis.com、2026年12月11日",
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Pembatasan Truk saat Nataru: Biaya Logistik Membengkak, Pengusaha Putar Otak",
+          "url": "https://ekonomi.bisnis.com/read/20261211/98/2028570/pembatasan-truk-saat-nataru-biaya-logistik-membengkak-pengusaha-putar-otak",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Katadata",
+          "title": "Pemerintah Batasi Angkutan Barang 19 Hari saat Nataru, Cek Jadwalnya",
+          "url": "https://katadata.co.id/berita/industri/6b1259f80b096/pemerintah-batasi-angkutan-barang-19-hari-saat-nataru-cek-jadwalnya",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Katadata",
+          "title": "Kemenhub Ungkap Tak Semua Truk Barang Dibatasi di Nataru 2027, Cek Daftarnya",
+          "url": "https://katadata.co.id/amp/berita/nasional/6b169d1294b98/kemenhub-ungkap-tak-semua-truk-barang-dibatasi-di-nataru-2027-cek-daftarnya",
+          "date": "2026-12-07"
+        }
+      ],
+      "seoTitle": "インドネシア、年末年始に大型トラックを制限",
+      "seoDescription": "インドネシア運輸省は12月18日から1月5日の19日間、3軸以上の貨物車を制限。SCIは運賃が最大12.7%上がると試算し、鉄鋼業界は出荷を前倒しした。",
+      "tags": [
+        "運輸省",
+        "年末年始",
+        "Nataru",
+        "トラック規制",
+        "サプライチェーン・インドネシア",
+        "鉄鋼協会",
+        "Apindo"
+      ],
+      "publishAt": "2026-12-12T15:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-nataru-truck-restriction-dec-18-freight-cost-up-12-7-percent.png"
+    },
+    {
+      "slug": "malaysia-industrial-production-october-2026-up-6-2-percent-manufacturing-9-6",
+      "title": "マレーシア10月の鉱工業生産は6.2%増 予想5.6%を上回る 電子・光学製品が26.4%増",
+      "country": "マレーシア",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "マレーシア統計局（DOSM）が12月11日に発表した10月の鉱工業生産指数は前年同月比6.2%増で、ブルームバーグ調査の予想中央値5.6%を上回った。製造業が9.6%増と伸び、鉱業は8.7%減が続いた。",
+      "summaryHtml": "<ul><li>10月の鉱工業生産指数は前年同月比6.2%増、前月比2%増。製造業は9.6%増（9月は9.4%増）で、電力は8.7%増、鉱業は8.7%減だった。</li><li>輸出向け産業は11.7%増（9月10.7%増）で、コンピューター・電子・光学製品が26.4%増。内需向けは4.8%増（9月6.6%増）にとどまった。</li><li>製造業の稼働率は85.5%（9月84.9%）で、電気・電子製品は88.7%。</li><li>製造業の出荷額は13.2%増の1,942億リンギ（約7兆5,200億円）。1〜10月の累計は1.77兆リンギ（約68兆5,000億円）で9%増。</li><li>ブルームバーグの予想中央値は5.6%（15人、4.9〜7.7%）。9月の指数は6.3%増だった。</li></ul>",
+      "bodyHtml": "<h3>製造業と電子・光学製品が押し上げ</h3><p>The Star、Malay Mail（国営ベルナマ通信の配信記事）、The Edge Malaysia が伝えたDOSMの発表によると、10月の鉱工業生産指数は前年同月比6.2%増、前月比2%増だった。内訳では、製造業が9.6%増と全体を引っ張った。電力は8.7%増、鉱業は8.7%減である。鉱業のうち原油・コンデンセートは13.3%減、天然ガスは5.7%減で、The Edge は鉱業の縮小が4か月連続だと書いている。製造業の中では、輸出向け産業が11.7%増（9月は10.7%増）と加速し、コンピューター・電子・光学製品が26.4%増、石油製品が8.4%増、機械・設備が8.3%増だった。内需向け産業は4.8%増で、9月の6.6%増から鈍った。基礎金属が7.6%増、食品加工が6.5%増、非金属鉱物製品が4.5%増である。</p><h3>稼働率、出荷額、雇用の数字</h3><p>製造業の稼働率は85.5%で、9月の84.9%を上回った。電気・電子製品は88.7%、石油・化学・ゴム・プラスチック製品は84.4%である。製造業の出荷額は前年同月比13.2%増の1,942億リンギ（約7兆5,200億円）で、前月比では1.6%増だった。製造業の従業員数は1.4%増の246万人、支払われた給与・賃金は4.1%増の88.3億リンギ（約3,420億円）。従業員1人あたりの月平均給与は2.6%増の3,589リンギ（約13万9,000円）、1人あたりの出荷額は11.6%増の7万8,947リンギ（約305万円）と、The Star は伝えている。1〜10月の鉱工業生産指数は5.7%増で、前年同期の3.2%増を上回り、製造業出荷額は1.77兆リンギ（約68兆5,000億円）と9%増になった。</p><h3>予想との比較と今後の見方</h3><p>The Edge によると、6.2%はブルームバーグ調査の予想中央値5.6%を上回った。調査は15人のエコノミストが対象で、予想は4.9〜7.7%に分かれていた。同紙は、9月の指数が6.3%増だったとも書いている（他の2紙は9月の指数を載せていない）。10月は前年同月比の伸びがわずかに鈍ったが、前月比では9月の1.2%増から2%増に加速した。同紙は、この指数が10〜12月期の経済活動を示す早い指標の一つだと位置づけている。電子・光学製品の伸びが突出しているため、マレーシアで半導体や電子部品の生産・調達を行う日系企業にとっては、需要の強さを裏づける材料になる。一方、内需向けの伸びは鈍っており、国内市場向けに販売する企業は、輸出向けとの差に注意が必要とみられる。次の注目点は、11月の鉱工業生産の発表である。</p>",
+      "dataFigure": "6.2%",
+      "dataLabel": "10月の鉱工業生産指数（前年同月比）",
+      "dataSource": "マレーシア統計局（DOSM）、2026年12月11日",
+      "chart": {
+        "bars": [
+          {
+            "label": "全体",
+            "value": 6.2,
+            "display": "6.2%"
+          },
+          {
+            "label": "製造業",
+            "value": 9.6,
+            "display": "9.6%"
+          },
+          {
+            "label": "輸出系",
+            "value": 11.7,
+            "display": "11.7%"
+          },
+          {
+            "label": "内需系",
+            "value": 4.8,
+            "display": "4.8%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Malaysia's industrial production rises 6.2% in October, manufacturing sales hit RM194.2bil",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/11/malaysias-industrial-production-rises-62-in-october-manufacturing-sales-hit-rm1942bil",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "DOSM: Malaysia's Industrial Production Index up 6.2pc in October, driven by manufacturing sector's growth",
+          "url": "https://www.malaymail.com/news/money/2026/12/11/dosm-malaysias-industrial-production-index-up-62pc-in-october-driven-by-manufacturing-sectors-growth/246854",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Malaysia's industrial output rises more than expected at 6.2% in October",
+          "url": "https://theedgemalaysia.com/node/829339",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "マレーシア10月の鉱工業生産、6.2%増",
+      "seoDescription": "マレーシア統計局は12月11日、10月の鉱工業生産が前年同月比6.2%増と発表。予想5.6%を上回り、製造業9.6%増、電子・光学製品26.4%増が牽引した。",
+      "tags": [
+        "鉱工業生産指数",
+        "マレーシア統計局",
+        "DOSM",
+        "製造業",
+        "電子・光学製品",
+        "ブルームバーグ"
+      ],
+      "publishAt": "2026-12-12T15:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-industrial-production-october-2026-up-6-2-percent-manufacturing-9-6.png"
+    },
+    {
+      "slug": "singapore-cpf-contribution-rates-jan-2027-age-55-to-65-35-5-percent",
+      "title": "シンガポール、2027年1月からCPF拠出率を引き上げ 55歳超60歳以下は合計35.5%に",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "シンガポールの中央積立基金（CPF）は、2027年1月1日以降に稼いだ賃金から、55歳超65歳以下の従業員の拠出率を引き上げる。55歳超60歳以下は合計34%から35.5%、60歳超65歳以下は25%から26%になり、雇用主の負担も増える。",
+      "summaryHtml": "<ul><li>CPF庁の案内では、2027年1月1日以降に稼いだ賃金に新しい拠出率が適用される。月額賃金750Sドル超の従業員の表で、変更は55歳超65歳以下に限られる。</li><li>55歳超60歳以下は合計34%から35.5%（雇用主16%から16.5%、従業員18%から19%）。60歳超65歳以下は合計25%から26%（雇用主・従業員とも12.5%から13%）。</li><li>55歳以下（合計37%）、65歳超70歳以下（16.5%）、70歳超（12.5%）は変わらない。</li><li>増えた分は、満額退職額（FRS）に達するまで退職口座（RA）に入り、超えた分は通常口座（OA）に入る。</li><li>金融情報サイトBeansprout の試算では、月給7,000Sドル（約86万円）の58歳は手取りが月70Sドル（約8,600円）減り、雇用主分と合わせて月105Sドル（約1万3,000円）多く積み立てる。</li></ul>",
+      "bodyHtml": "<h3>変わるのは55歳超65歳以下の2区分</h3><p>CPF庁（CPF Board）の公表資料によると、2027年1月1日以降に稼いだ賃金から、新しい拠出率が適用される。月額賃金が750Sドル（約9万2,000円）を超える従業員の場合、年齢区分ごとの変更は次のとおりである。55歳超60歳以下は、雇用主が16%から16.5%、従業員が18%から19%に上がり、合計は34%から35.5%になる。60歳超65歳以下は、雇用主・従業員とも12.5%から13%に上がり、合計は25%から26%になる。55歳以下（合計37%）、65歳超70歳以下（合計16.5%）、70歳超（合計12.5%）は据え置かれる。賃金が500Sドル超750Sドル以下の層に適用する段階的な率は、これに合わせて比例的に上がる。永住者の1年目・2年目に適用する段階的な率は変わらない。CPF庁のサイトは、2026年5月21日付の更新でも、2027年1月からの引き上げを案内している。</p><h3>手取りと雇用主負担への影響</h3><p>増えた分の行き先も示されている。55歳超65歳以下の増加分は、満額退職額（FRS）に達するまで退職口座（RA）に入り、それを超えた分は通常口座（OA）に入る。Beansprout は、月給7,000Sドルの58歳を例に試算した。従業員の拠出は1ポイント分の70Sドル（約8,600円）増えて手取りが同額減り、雇用主は0.5ポイント分の35Sドル（約4,300円）を上乗せする。合わせて月105Sドル（約1万3,000円）、年1,260Sドル（約15万5,000円）が口座に多く積み上がる計算である。雇用主の負担だけを単純に年換算すると420Sドル（約5万2,000円）で、従業員1人あたりの増分は大きくない。ただし、55歳超の従業員が多い職場では、人件費の積み上がりとして無視できなくなる可能性がある。</p><h3>日系企業が確認したい点</h3><p>Beansprout は、2026年1月にCPFの賃金上限（OW上限）が月8,000Sドル（約98万円）に引き上げられたことや、法定の定年年齢が2029年1月から65歳に上がり、再雇用年齢が70歳になることも紹介している。拠出率の引き上げは、こうした高齢者雇用の制度変更と重なる。シンガポールに現地法人を持つ日系企業は、55歳超の現地従業員の給与計算システムの料率表を、2027年1月分の給与から更新する必要がある。給与の総額を据え置いたまま手取りが減る従業員への説明も、人事部門の課題になるとみられる。今後は、CPF庁が掲載する2027年1月の拠出率・配分率の資料（PDF）で、細かい区分を確認することになる。</p>",
+      "dataFigure": "35.5%",
+      "dataLabel": "55歳超60歳以下の拠出率（合計、2027年1月から）",
+      "dataSource": "CPF庁（CPF Board）、2026年",
+      "chart": {
+        "bars": [
+          {
+            "label": "55歳以下",
+            "value": 37,
+            "display": "37%"
+          },
+          {
+            "label": "55-60",
+            "value": 35.5,
+            "display": "35.5%"
+          },
+          {
+            "label": "60-65",
+            "value": 26,
+            "display": "26%"
+          },
+          {
+            "label": "65-70",
+            "value": 16.5,
+            "display": "16.5%"
+          },
+          {
+            "label": "70超",
+            "value": 12.5,
+            "display": "12.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CPF庁（CPF Board）",
+          "title": "How much CPF contributions to pay",
+          "url": "https://www.cpf.gov.sg/employer/employer-obligations/how-much-cpf-contributions-to-pay",
+          "date": "2026-10-19"
+        },
+        {
+          "name": "CPF庁（CPF Board）",
+          "title": "New contribution rates",
+          "url": "https://www.cpf.gov.sg/employer/infohub/news/cpf-related-announcements/new-contribution-rates",
+          "date": "2026-06-09"
+        },
+        {
+          "name": "Beansprout",
+          "title": "CPF contribution rates for senior workers to rise from 1 January 2027. What it means for you",
+          "url": "https://growbeansprout.com/cpf-contribution-changes-jan-2027",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "シンガポール、2027年にCPF拠出率を引き上げ",
+      "seoDescription": "シンガポールのCPFは2027年1月から、55歳超65歳以下の拠出率を引き上げる。55歳超60歳以下は合計35.5%、60歳超65歳以下は26%。雇用主負担も増える。",
+      "tags": [
+        "CPF",
+        "中央積立基金",
+        "拠出率",
+        "高齢者雇用",
+        "Beansprout",
+        "退職口座"
+      ],
+      "publishAt": "2026-12-12T15:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-cpf-contribution-rates-jan-2027-age-55-to-65-35-5-percent.png"
+    },
     {
       "slug": "philippines-october-2026-unemployment-5-7-percent-3-02-million",
       "title": "フィリピンの10月失業率は5.7%に上昇 失業者302万人、不完全就業も12.3%",

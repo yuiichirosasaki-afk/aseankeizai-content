@@ -1,0 +1,70 @@
+{
+  "slug": "malaysia-industrial-production-october-2026-up-6-2-percent-manufacturing-9-6",
+  "title": "マレーシア10月の鉱工業生産は6.2%増 予想5.6%を上回る 電子・光学製品が26.4%増",
+  "country": "マレーシア",
+  "category": "経済",
+  "articleType": "news",
+  "lead": "マレーシア統計局（DOSM）が12月11日に発表した10月の鉱工業生産指数は前年同月比6.2%増で、ブルームバーグ調査の予想中央値5.6%を上回った。製造業が9.6%増と伸び、鉱業は8.7%減が続いた。",
+  "summaryHtml": "<ul><li>10月の鉱工業生産指数は前年同月比6.2%増、前月比2%増。製造業は9.6%増（9月は9.4%増）で、電力は8.7%増、鉱業は8.7%減だった。</li><li>輸出向け産業は11.7%増（9月10.7%増）で、コンピューター・電子・光学製品が26.4%増。内需向けは4.8%増（9月6.6%増）にとどまった。</li><li>製造業の稼働率は85.5%（9月84.9%）で、電気・電子製品は88.7%。</li><li>製造業の出荷額は13.2%増の1,942億リンギ（約7兆5,200億円）。1〜10月の累計は1.77兆リンギ（約68兆5,000億円）で9%増。</li><li>ブルームバーグの予想中央値は5.6%（15人、4.9〜7.7%）。9月の指数は6.3%増だった。</li></ul>",
+  "bodyHtml": "<h3>製造業と電子・光学製品が押し上げ</h3><p>The Star、Malay Mail（国営ベルナマ通信の配信記事）、The Edge Malaysia が伝えたDOSMの発表によると、10月の鉱工業生産指数は前年同月比6.2%増、前月比2%増だった。内訳では、製造業が9.6%増と全体を引っ張った。電力は8.7%増、鉱業は8.7%減である。鉱業のうち原油・コンデンセートは13.3%減、天然ガスは5.7%減で、The Edge は鉱業の縮小が4か月連続だと書いている。製造業の中では、輸出向け産業が11.7%増（9月は10.7%増）と加速し、コンピューター・電子・光学製品が26.4%増、石油製品が8.4%増、機械・設備が8.3%増だった。内需向け産業は4.8%増で、9月の6.6%増から鈍った。基礎金属が7.6%増、食品加工が6.5%増、非金属鉱物製品が4.5%増である。</p><h3>稼働率、出荷額、雇用の数字</h3><p>製造業の稼働率は85.5%で、9月の84.9%を上回った。電気・電子製品は88.7%、石油・化学・ゴム・プラスチック製品は84.4%である。製造業の出荷額は前年同月比13.2%増の1,942億リンギ（約7兆5,200億円）で、前月比では1.6%増だった。製造業の従業員数は1.4%増の246万人、支払われた給与・賃金は4.1%増の88.3億リンギ（約3,420億円）。従業員1人あたりの月平均給与は2.6%増の3,589リンギ（約13万9,000円）、1人あたりの出荷額は11.6%増の7万8,947リンギ（約305万円）と、The Star は伝えている。1〜10月の鉱工業生産指数は5.7%増で、前年同期の3.2%増を上回り、製造業出荷額は1.77兆リンギ（約68兆5,000億円）と9%増になった。</p><h3>予想との比較と今後の見方</h3><p>The Edge によると、6.2%はブルームバーグ調査の予想中央値5.6%を上回った。調査は15人のエコノミストが対象で、予想は4.9〜7.7%に分かれていた。同紙は、9月の指数が6.3%増だったとも書いている（他の2紙は9月の指数を載せていない）。10月は前年同月比の伸びがわずかに鈍ったが、前月比では9月の1.2%増から2%増に加速した。同紙は、この指数が10〜12月期の経済活動を示す早い指標の一つだと位置づけている。電子・光学製品の伸びが突出しているため、マレーシアで半導体や電子部品の生産・調達を行う日系企業にとっては、需要の強さを裏づける材料になる。一方、内需向けの伸びは鈍っており、国内市場向けに販売する企業は、輸出向けとの差に注意が必要とみられる。次の注目点は、11月の鉱工業生産の発表である。</p>",
+  "dataFigure": "6.2%",
+  "dataLabel": "10月の鉱工業生産指数（前年同月比）",
+  "dataSource": "マレーシア統計局（DOSM）、2026年12月11日",
+  "chart": {
+    "bars": [
+      {
+        "label": "全体",
+        "value": 6.2,
+        "display": "6.2%"
+      },
+      {
+        "label": "製造業",
+        "value": 9.6,
+        "display": "9.6%"
+      },
+      {
+        "label": "輸出系",
+        "value": 11.7,
+        "display": "11.7%"
+      },
+      {
+        "label": "内需系",
+        "value": 4.8,
+        "display": "4.8%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Malaysia's industrial production rises 6.2% in October, manufacturing sales hit RM194.2bil",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/11/malaysias-industrial-production-rises-62-in-october-manufacturing-sales-hit-rm1942bil",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "DOSM: Malaysia's Industrial Production Index up 6.2pc in October, driven by manufacturing sector's growth",
+      "url": "https://www.malaymail.com/news/money/2026/12/11/dosm-malaysias-industrial-production-index-up-62pc-in-october-driven-by-manufacturing-sectors-growth/246854",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "Malaysia's industrial output rises more than expected at 6.2% in October",
+      "url": "https://theedgemalaysia.com/node/829339",
+      "date": "2026-12-11"
+    }
+  ],
+  "seoTitle": "マレーシア10月の鉱工業生産、6.2%増",
+  "seoDescription": "マレーシア統計局は12月11日、10月の鉱工業生産が前年同月比6.2%増と発表。予想5.6%を上回り、製造業9.6%増、電子・光学製品26.4%増が牽引した。",
+  "tags": [
+    "鉱工業生産指数",
+    "マレーシア統計局",
+    "DOSM",
+    "製造業",
+    "電子・光学製品",
+    "ブルームバーグ"
+  ],
+  "publishAt": "2026-12-12T15:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-industrial-production-october-2026-up-6-2-percent-manufacturing-9-6.png"
+}

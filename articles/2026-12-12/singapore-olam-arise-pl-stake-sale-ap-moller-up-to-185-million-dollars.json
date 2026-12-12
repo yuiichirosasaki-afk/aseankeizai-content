@@ -1,0 +1,65 @@
+{
+  "slug": "singapore-olam-arise-pl-stake-sale-ap-moller-up-to-185-million-dollars",
+  "title": "オラム、アフリカ港湾ARISE P&Lの持ち分32.41%を最大1.85億ドルで売却へ",
+  "country": "シンガポール",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "シンガポール拠点の農産物大手オラム・グループは、アフリカの港湾・物流会社ARISEの残り32.41%の持ち分を、最大1.85億ドル（約296億円）で売却する。11月に解約となった前回の売却に代わる契約で、完了は2027年11月までの見通しである。",
+  "summaryHtml": "<ul><li>オラム・インターナショナルは12月9日までに、ARISE P&Lの残り32.41%をAIF GPP Arise Limitedへ売る拘束力のある提案を受け入れた。買い手はアフリカ・インフラ基金Iに関わるAPモラー・キャピタル運用の主体とされる。</li><li>対価は最大1.85億ドル。契約時の現金2,500万ドル、2年以内の与信ノート1.4億ドル、2027〜28年の業績に連動する最大2,000万ドルの追加払いで構成する。</li><li>最大額は、利息を除いた帳簿価額に対して8%のプレミアムになる。</li><li>Equitane DMCCへ1.75億ドルで売る前回の契約は、条件が満たされず11月16日に解約された。</li><li>完了は2027年11月までの見通しで、オラムは純収入を特別配当に回す意向を示した。</li></ul>",
+  "bodyHtml": "<h3>契約の中身と前回との違い</h3><p>DealStreetAsia（12月9日付）によると、売り手はオラム・グループ傘下のオラム・インターナショナル（Olam International Ltd）である。買い手のAIF GPP Arise Limitedは、APモラー・キャピタル（A.P. Moller Capital）が運用するアフリカ・インフラ基金I（Africa Infrastructure Fund I）に関わる主体と報じられている。対象はARISE P&Lの残り32.41%で、対価は最大1.85億ドル（約296億円）。内訳は、契約時の現金2,500万ドル（約40億円）、契約から2年以内に支払う与信ノート1.4億ドル（約224億円）、同社の2027年と2028年の業績に連動する最大2,000万ドル（約32億円）である。業績連動分について、DealStreetAsiaは「財務実績」、Dealroomは「EBITDA目標」と書いており、表現が異なる。Dealroomはこのほか、与信ノートの金利が年8%であること、帳簿価額が2026年6月30日時点で1.71億ドル（約274億円）であることを伝えているが、他の2報では確認できなかった。</p><h3>解約された前回の売却</h3><p>同じ持ち分は、Equitane DMCCに1.75億ドル（約280億円）で売る契約が2025年4月に発表されていた。DealStreetAsiaとDealroomによれば、この契約は条件が満たされず、2026年11月16日に解約された。今回の最大額1.85億ドルは、前回より1,000万ドル（約16億円）多いが、そのうち業績連動分が最大2,000万ドルを占める。確定部分は現金と与信ノートの1.65億ドルで、前回の額を下回る。この差が何によるのかは、出典に書かれていない。</p><h3>今後の手続きと注目点</h3><p>完了は2027年11月までに見込まれる。Dealroomは、ARISE P&Lの子会社に関する貸し手の同意も条件に挙げている。オラムは、全額の支払いを受けた後、事業と資金調達の必要性を踏まえつつ、純収入を特別配当として株主に還元する意向を示した。ARISE P&Lの全体の評価額は開示されていない。Dealroomによると、同社はガボンやコートジボワールなどで港湾・物流を運営する。西アフリカで物流や資源調達に関わる日系企業にとっては、港湾運営の資本構成が変わる可能性があるが、運営方針への影響は出典では分からない。取引の完了条件と、特別配当の時期や規模が注目される。</p>",
+  "dataFigure": "1.85億ドル",
+  "dataLabel": "売却対価の上限（約296億円、現金・与信ノート・追加払いの合計）",
+  "dataSource": "DealStreetAsia、2026年12月9日",
+  "chart": {
+    "bars": [
+      {
+        "label": "現金",
+        "value": 25,
+        "display": "2,500万ドル"
+      },
+      {
+        "label": "与信ノート",
+        "value": 140,
+        "display": "1.4億ドル"
+      },
+      {
+        "label": "追加払い",
+        "value": 20,
+        "display": "2,000万ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "DealStreetAsia",
+      "title": "Olam Group to exit Arise P&L by selling stake worth up to $185m",
+      "url": "https://www.dealstreetasia.com/stories/olam-group-arise-pl-503515",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Dealroom",
+      "title": "Olam strikes new $185M deal to exit ARISE P&L after failed sale",
+      "url": "https://dealroom.co/news/180147-olam-strikes-new-185m-deal-to-exit-arise-p-l-after-failed-sale/",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "オラム・グループ",
+      "title": "Olam Group disposes its remaining 32.4% stake in ARISE P&L",
+      "url": "https://www.olamgroup.com/news/all-news/press-release/olam-group-disposes-its-remaining-32-point-4-percent-stake-in-arise-p-and-l.html",
+      "date": "2025-04-17"
+    }
+  ],
+  "seoTitle": "オラム、ARISE P&L持ち分を最大1.85億ドルで売却",
+  "seoDescription": "オラム・グループがアフリカの港湾・物流会社ARISE P&Lの残り32.41%を最大1.85億ドルで売却へ。買い手はAPモラー系で、完了は2027年11月までの見通し。",
+  "tags": [
+    "オラム",
+    "Olam Group",
+    "ARISE P&L",
+    "APモラー・キャピタル",
+    "Equitane",
+    "アフリカ港湾"
+  ],
+  "publishAt": "2026-12-12T16:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-olam-arise-pl-stake-sale-ap-moller-up-to-185-million-dollars.png"
+}
