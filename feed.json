@@ -1,7 +1,157 @@
 {
-  "generatedAt": "2026-12-12T14:30:22+09:00",
+  "generatedAt": "2026-12-12T16:25:25+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-mpob-nov-2026-palm-oil-stocks-3-70-million-tons-record",
+      "title": "マレーシアのパーム油在庫、11月は370万トンで過去最高 輸出は16.4%減",
+      "country": "マレーシア",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "マレーシア・パーム油庁（MPOB）が12月10日に公表した統計で、11月末のパーム油在庫は前月比2.17%増の約370万トンと、8か月連続で増えて過去最高を更新した。生産は12.7%減ったが、輸出が16.4%減って在庫を押し上げた。",
+      "summaryHtml": "<ul><li>11月末の総在庫は3,701,182トンで、10月の約362万トンから2.17%（78,491トン）増え、過去最高を更新した。8か月連続の増加である。</li><li>粗パーム油（CPO）の生産は12.7%減の約188万トンで、10月の約215万トンから減った。</li><li>パーム油の輸出は16.4%減の約143万トンだった。</li><li>ロイターの事前予想（在庫367万トン、生産190万トン、輸出152万トン）と比べ、在庫は上、生産と輸出は下だった。</li><li>先物は12月8日に9か月ぶりの安値をつけた。</li></ul>",
+      "bodyHtml": "<h3>在庫は8か月連続の増加</h3><p>ザ・スター（ベルナマ配信）とザ・エッジ・マレーシアの12月10日付の報道によると、MPOBの統計で、11月末のパーム油の総在庫は370万トン（3,701,182トン）だった。10月の約362万トンから2.17%、78,491トン増えた。内訳では、粗パーム油の在庫が4.22%増の約242万トン、加工パーム油の在庫が1.51%減の約127万トンである。ロイターの事前調査の予想は在庫367万トンで、実績はそれを上回った。</p><h3>生産減より輸出減が大きく響く</h3><p>粗パーム油の生産は12.73%減り、10月の約215万トンから約188万トンになった。ザ・エッジは、これで5か月続いた増産が止まったと伝える。生産量を、ザ・スターは187万トン、ザ・エッジと他の報道は188万トンと書く。1,879,567トンという数字も出ており、表記の差は四捨五入によるものとみられる。一方、パーム油の輸出は16.41%減の約143万トンで、事前予想の152万トンを下回った。ほかに、オレオケミカル（油脂化学品）の輸出は31.82%減の200,431トン、パーム核油の輸出は85.15%増の136,019トンだった。11月は粗パーム油の輸入がなかった。</p><p>価格面では、ベンチマークのパーム油先物が12月8日に9か月ぶりの安値をつけたと、ザ・エッジとフィニマイズは伝える。ペリンドン・ベスタリのパラマリンガム・スプラマニアム氏は、12月の輸出が11月より少なくなる見込みで、期末在庫への圧力が強まるのが最大の懸念だと述べた。</p><h3>日本の購入側にとっての見方</h3><p>パーム油は食用油や加工食品、洗剤などの原料に使われる。在庫が積み上がり価格が軟らかい状態は、日本の食品・日用品メーカーの調達にとって、短期的には有利に働くとみられる。ただし、12月の輸出と来年の増産の勢いで、在庫の水準は変わりうる。次回の統計で、在庫がさらに増えるか、減に転じるかが注目される。</p>",
+      "dataFigure": "370万トン",
+      "dataLabel": "2026年11月末のマレーシアのパーム油在庫（過去最高）",
+      "dataSource": "マレーシア・パーム油庁（MPOB）、2026年12月10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月末",
+            "value": 3.62,
+            "display": "362万トン"
+          },
+          {
+            "label": "11月末",
+            "value": 3.7,
+            "display": "370万トン"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ザ・スター（ベルナマ配信）",
+          "title": "Malaysia's palm oil stocks rise 2.17% to 3.7mil tonnes in November - MPOB",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/10/malaysia039s-palm-oil-stocks-rise-217-to-37mil-tonnes-in-november---mpob",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "ザ・エッジ・マレーシア",
+          "title": "Malaysia's November palm oil stocks hit another record as weak exports outweigh output drop",
+          "url": "https://theedgemalaysia.com/node/829178",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "フィニマイズ",
+          "title": "Malaysia's Palm Oil Stockpiles Keep Hitting Records",
+          "url": "https://finimize.com/content/malaysias-palm-oil-stockpiles-hit-a-fresh-record-in-november",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "パーム油在庫、11月は370万トンで最高",
+      "seoDescription": "MPOBの12月10日の統計で、マレーシアの11月末のパーム油在庫は2.17%増の約370万トン。8か月連続増。生産12.7%減、輸出16.4%減。",
+      "tags": [
+        "MPOB",
+        "パーム油",
+        "粗パーム油",
+        "在庫",
+        "マレーシア",
+        "輸出",
+        "ペリンドン・ベスタリ"
+      ],
+      "publishAt": "2026-12-12T17:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-mpob-nov-2026-palm-oil-stocks-3-70-million-tons-record.png"
+    },
+    {
+      "slug": "malaysia-zafrul-data-centre-power-allocation-reclaim-no-customers-dec-2026",
+      "title": "マレーシア、顧客のないデータセンターから電力枠を回収へ MIDA会長がロイターに",
+      "country": "マレーシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "マレーシア投資開発庁（MIDA）のテンク・ザフルル会長は、顧客が決まっていないデータセンター事業者から電力の割当枠を回収する方針を、ロイターの12月10日付の記事で明らかにした。電力の割当ては、承認の順位づけの採点表も使って絞る考えである。",
+      "summaryHtml": "<ul><li>MIDAのテンク・ザフルル（Tengku Zafrul Aziz）会長はロイターに、確定した顧客がない事業者から電力の割当枠を回収すると述べた。</li><li>2026年8月時点で、データセンターは契約電力2,346MWのうち1,374MWを使っていた（ファディラ副首相の説明）。</li><li>SEAFICの追跡では、10月時点で建設済みまたは契約済みが10,607MW、稼働は1,089MW（約10%）である。</li><li>1〜9月のデータセンター・クラウド投資の承認額は1,235億リンギ（約4兆7,800億円）で、前年同期比44.5%増だった。</li><li>経済効果で順位づける採点表や、現地調達30%以上の要件、監視法の検討も挙げられた。</li></ul>",
+      "bodyHtml": "<h3>何が語られたか</h3><p>ロイターの12月10日付の記事（ザ・エッジ・マレーシアと、ビジネス・トゥデイ・マレーシアが転載）によると、MIDA会長のテンク・ザフルル氏は、データセンターの案件への審査を厳しくし、確定した顧客を持たない事業者から電力の割当枠を回収する方針を示した。同氏は、事業者が電力枠を求めて入札しても顧客がいない例があると指摘し、割当ての相手をより選別すると述べた。事業者は顧客を確保したことを示せなければ、枠を失いかねない。回収や採点表の開始時期は、記事に示されていない。</p><h3>数字で見る割当てと稼働の差</h3><p>記事は、割当て済みの電力と実際の稼働に差があることを数字で示した。ファディラ・ユソフ副首相の説明では、8月時点でデータセンターは契約電力2,346MWのうち1,374MWを使い、約6割だった。ザフルル氏が議長を務めるSEAFICの追跡では、10月時点の建設済みまたは契約済みの容量は105の施設で計10,607MWだが、稼働しているのは1,089MW、約10%にとどまる。ほかに6,110MWが計画段階にある。今後10年の計画容量は、約23GWに達しうるという。</p><p>投資の勢いは強い。MIDAによると、2026年1〜9月に承認されたデータセンター・クラウドの投資は1,235億リンギ（1リンギ＝約38.7円で約4兆7,800億円）で、前年同期比44.5%増だった。承認投資の総額3,504億リンギ（約13兆5,600億円）の35%を占める。なお、本紙は12月8日に、承認済みの施設数と電力の見通しを報じている。今回の新しい点は、割当枠の回収と選別の方針である。</p><h3>ほかの対策と背景</h3><p>記事は、経済効果の大きい案件に電力を優先する採点表、現地調達（ローカルコンテンツ）を最低30%とする要件、高性能のAI半導体の使い方を含めた運営の監視法の検討を挙げた。要件の対象や細目は書かれていない。背景には、米商務省が11月16日に、マレーシアを含む5か国への先端AI半導体の出荷に許可を求める規則を課したことがある。ザフルル氏は、米国にも中国にも応じる姿勢を示す発言をしたという。</p><h3>日系企業への影響</h3><p>データセンターの建設・運営や、電力・冷却設備、ITサービスに関わる日系企業にとっては、案件ごとに顧客の確保を説明する負担が増える可能性がある。一方、電力が確保された案件の実現性が高まれば、納入側には計画の見通しが立てやすくなる面もあるとみられる。採点表の基準と開始時期、現地調達要件の中身が、今後の注目点である。</p>",
+      "dataFigure": "1,089MW",
+      "dataLabel": "データセンターの稼働容量（10月時点、建設済みまたは契約済み10,607MWのうち）",
+      "dataSource": "SEAFIC、ロイター報道、2026年12月10日",
+      "sources": [
+        {
+          "name": "ザ・エッジ・マレーシア（ロイター配信）",
+          "title": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid — Zafrul",
+          "url": "https://theedgemalaysia.com/node/829204",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "ビジネス・トゥデイ・マレーシア（ロイター配信）",
+          "title": "Malaysia moves to cut phantom data centre power demand",
+          "url": "https://businesstoday.com.my/2026/12/10/malaysia-moves-to-cut-phantom-data-centre-power-demand",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "マレーシア、顧客なしDCの電力枠を回収へ",
+      "seoDescription": "MIDAのザフルル会長が12月10日、顧客が未確定のデータセンター事業者から電力枠を回収する方針を表明。稼働は10月時点で1,089MW、建設・契約済みの約10%。",
+      "tags": [
+        "MIDA",
+        "テンク・ザフルル",
+        "データセンター",
+        "SEAFIC",
+        "ロイター",
+        "電力割当",
+        "ファディラ・ユソフ"
+      ],
+      "publishAt": "2026-12-12T17:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-zafrul-data-centre-power-allocation-reclaim-no-customers-dec-2026.png"
+    },
+    {
+      "slug": "singapore-punggol-digital-district-opens-robot-precinct-50-robots-q1-2027",
+      "title": "シンガポール、プンゴル・デジタル地区が開業 ロボット50台超を2027年初から試験",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "シンガポールのウォン首相は12月11日、JTCが開発したプンゴル・デジタル地区（PDD）の開業式に臨んだ。同地区と周辺では、30社超が50台超のロボットを2027年1〜3月から順次試験する。完全開発時の雇用は約2万8,000人の計画である。",
+      "summaryHtml": "<ul><li>ローレンス・ウォン（Lawrence Wong）首相は12月11日、面積50ヘクタールのプンゴル・デジタル地区（Punggol Digital District、PDD）を正式に開業した。</li><li>「ロボット地区」では、国内外30社超が50台超のロボットを2027年1〜3月から順次試験する。主な用途は清掃、警備巡回、道案内である。</li><li>完全開発時の雇用は約2万8,000人、学生は約1万2,000人の計画。現在の稼働率は70%超で、約8,000人が働く。</li><li>同日、ロボット、ベンチャー投資、フィンテック、サイバーセキュリティで5件の協力・基金の発表があった。</li><li>OCBCは約4,000人、UOBは3,000人超の従業員をPDDに集める。</li></ul>",
+      "bodyHtml": "<h3>開業した地区の規模</h3><p>JTCの12月11日付の発表によると、ウォン首相は同日、プンゴル・デジタル地区（PDD）を正式に開業した。PDDは面積50ヘクタールで、JTCが設計・開発した複合型のスマート・持続可能な地区とされる。シンガポール工科大学（SIT）のキャンパスに加え、金融機関やサイバーセキュリティ企業が入る。稼働率は70%を超え、現在は約8,000人が働く。2027年4月までに1万人を超える見通しという。完全に開発された段階では、雇用は約2万8,000人、学生は約1万2,000人になる計画である。開発済みの面積は、JTCとEdgePropが「半分近く」と書き、AsiaOneは約42%（21ヘクタール）と伝えている。</p><h3>ロボット地区で何を試すか</h3><p>ロボット地区（Robot Precinct）は、情報通信メディア開発庁（IMDA）、JTC、国家ロボット・プログラム、SITが運営する。国内外30社超が、50台超のロボットを2027年1〜3月から順次試験する。JTCは大面積の清掃、警備巡回、道案内を挙げ、AsiaOneは首相の発言として配送や移動支援も挙げている。安全、サイバーセキュリティ、データ保護の規則を実地で試す場にする狙いである。</p><p>EdgePropは、対象がPDDと周辺の公営住宅（HDB）6棟を合わせた約52ヘクタールだと報じた。IMDAが新たに1,000万シンガポール・ドル（約12億円。1シンガポール・ドル＝約123円、1ドル＝160円で本紙が換算）の補助金を用意するとも伝える。AsiaOneは試験期間を6か月とするが、JTCとEdgePropは期間に触れていない。首相は、AIや自動化が仕事を奪うという不安に触れつつ、技術の導入を控えればシンガポールが後れを取ると述べたと、AsiaOneは伝えている。</p><h3>提携と入居企業</h3><p>開業式では、分野をまたぐ5件の協力・基金の発表があった。EdgePropは5件を覚書と数えるが、JTCは4件を覚書、1件を基金の設立と区別している。内容は、SITとMeiban（ロボット工学・身体性AIの共同ラボ、医療機器の製造から着手）、ベンチャー投資のInsignia Ventures PartnersとNTUitiveによる5,000万ドル（約80億円）のディープテック基金、OCBCとSITによるAIや量子技術の実証拠点、サイバーセキュリティ庁（CSA）とシンガポール・サイバーセキュリティ協会のサイバー拠点づくり、アクセンチュア（Accenture）とSIT、Dragos、SANS Instituteによる制御系（OT）セキュリティの研究・訓練である。EdgePropは、基金を約6,500万シンガポール・ドルと換算している。</p><p>入居企業では、OCBCが約4,000人を集め、最初の約2,000人が移ったと、EdgePropはOCBCの12月8日付の発表として伝える。UOBは3,000人超のIT・イノベーション拠点を置く。SingHealthとSITの「未来の健康センター」の開業時期は、JTCが2028年下期、EdgePropが2028年上期と食い違っている。</p><h3>日系企業にとっての意味</h3><p>ロボットの試験は2027年1〜3月に始まるため、実証を検討する企業にとっては、参加枠や補助金の条件が今後の焦点になるとみられる。確認できた範囲の資料に日系企業の名前はなく、日本の産業用ロボットや清掃・警備機器のメーカーが参加するかどうかは不明である。公営住宅の周辺を含む実地の試験は、日本の機器が現地の規則や利用環境に合うかを確かめる機会になりうる点で注目される。</p>",
+      "dataFigure": "50台超",
+      "dataLabel": "ロボット地区で2027年1〜3月から試験するロボットの台数",
+      "dataSource": "シンガポールJTC、2026年12月11日",
+      "sources": [
+        {
+          "name": "シンガポールJTC",
+          "title": "Punggol Digital District celebrates official opening as Singapore's district-level technology testbed",
+          "url": "https://www.jtc.gov.sg/about-jtc/news-and-stories/press-releases/punggol-digital-district-celebrates-official-opening-as-singapore-district-level-technology-testbed",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "Punggol Digital District opens with Singapore's first robot precinct, set to bring 28,000 jobs",
+          "url": "https://www.asiaone.com/singapore/punggol-digital-district-robot-precinct",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "EdgeProp Singapore",
+          "title": "Punggol Digital District officially opens, with five MOUs spanning robotics, fintech and cybersecurity",
+          "url": "https://www.edgeprop.sg/property-news/punggol-digital-district-officially-opens-five-mous-spanning-robotics-fintech-and-cybersecurity",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "プンゴル・デジタル地区が開業、ロボット50台超",
+      "seoDescription": "シンガポールのウォン首相が12月11日、プンゴル・デジタル地区を開業。ロボット地区では30社超が50台超を2027年1〜3月から試験する。雇用は約2.8万人の計画。",
+      "tags": [
+        "プンゴル・デジタル地区",
+        "JTC",
+        "ローレンス・ウォン",
+        "IMDA",
+        "SIT",
+        "OCBC",
+        "UOB",
+        "ロボット"
+      ],
+      "publishAt": "2026-12-12T17:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-punggol-digital-district-opens-robot-precinct-50-robots-q1-2027.png"
+    },
     {
       "slug": "vietnam-first-national-e-commerce-day-dec-12-online-retail-37-billion",
       "title": "ベトナム、12月12日を初の電子商取引の日に 2026年のオンライン小売は372億〜378億ドル",
