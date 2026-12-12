@@ -1,0 +1,47 @@
+{
+  "slug": "malaysia-national-blockchain-policy-2026-2030-six-pillars-23-initiatives",
+  "title": "マレーシア、国家ブロックチェーン政策を開始 2030年に域内の拠点へ、6本柱・23施策",
+  "country": "マレーシア",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "マレーシアのアンワル・イブラヒム（Anwar Ibrahim）首相は12月7日、2026〜2030年の国家ブロックチェーン政策を始動した。6本柱、14の戦略、23の施策を5年間で段階的に進め、2030年までに東南アジアの拠点を目指す。",
+  "summaryHtml": "<ul><li>アンワル首相が12月7日、プトラジャヤで国家ブロックチェーン政策を始動した。期間は2026〜2030年の5年で、段階的に実施する。</li><li>構成は6本柱、14の戦略、23の施策。柱はガバナンスと標準、インフラとエコシステム、人材、資本と投資、普及、研究開発と事業化である。</li><li>デジタル相のゴビンド・シン・デオ（Gobind Singh Deo）氏は、2030年までに東南アジアで選ばれるブロックチェーンの拠点にする目標を示した。</li><li>初期の重点は、サプライチェーンの透明性と記録管理を対象にした公共部門の実証事業と、公務員の研修である。</li><li>出典には予算額や数値目標の記載がない。</li></ul>",
+  "bodyHtml": "<h3>政策の概要</h3><p>BernamaとLowyat.NETによると、アンワル首相は12月7日、プトラジャヤで国家ブロックチェーン政策を始動した。デジタル省が声明を出し、ゴビンド氏がコメントした。計画は2026〜2030年の5年間で、段階的に実施する。構成は6本柱、14の戦略、23の施策である。6本柱は、ガバナンスと標準、インフラとエコシステムの構築、人材と人の移動、資本と投資の呼び込み、採用（普及）の推進、研究・開発・事業化とされる。各省庁がデジタル省と国家ブロックチェーン事務局（National Blockchain Secretariat）と連携して実施を主導するとBernamaは伝える。</p><h3>目標と最初の取り組み</h3><p>ゴビンド氏は、2030年までにマレーシアを東南アジアで選ばれるブロックチェーンのイノベーション拠点にするとの目標を示した。あわせて、この政策はMADANI経済の枠組みとマレーシア・デジタル行動計画2030（MD2030）を補い、2030年までにAI国家を目指す構想とつながるという。最初の重点は、サプライチェーンの透明性と記録管理を対象にした公共部門の実証事業である。公務員への技術とガバナンスの研修も盛り込まれた。</p><p>なお、文書の名称は出典で食い違う。Bernamaは見出しでは政策とロードマップ（Policy And Roadmap）、本文ではロードマップ（Roadmap）と書く。Lowyat.NETは行動計画（Action Plan）と書く。柱・戦略・施策の数と期間は両者で同じである。</p><h3>日系企業にとっての見方</h3><p>今回の発表には、予算額や、取引量・投資額などの数値目標が出ていない。実際にどの分野で、いつ実証事業が始まるかは今後の発表を待つ必要がある。サプライチェーンの追跡や記録の電子化は、製造業や物流、貿易の現場に近いテーマであり、日系企業が実証事業に参加したり、関連サービスを提供したりする余地が出てくるとみられる。一方で、ブロックチェーンの標準や規制がどう整うかは、まだ詳細が見えない。デジタル省が公表する政策文書や、各省庁の実施計画が注目される。</p>",
+  "dataFigure": "23施策",
+  "dataLabel": "2026〜2030年の国家ブロックチェーン政策に盛り込んだ施策数",
+  "dataSource": "マレーシア・デジタル省、Bernama、2026年12月7日",
+  "sources": [
+    {
+      "name": "Bernama",
+      "title": "National Blockchain Policy And Roadmap 2026-2030",
+      "url": "https://bernama.com/en/news.php?id=2644898",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Lowyat.NET",
+      "title": "Malaysia National Blockchain Policy",
+      "url": "https://www.lowyat.net/2026/411040/malaysia-national-blockchain-policy/",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Business Today Malaysia",
+      "title": "Malaysia launches National Blockchain Policy, targets regional hub status by 2030",
+      "url": "https://www.businesstoday.com.my/2026/12/07/malaysia-launches-national-blockchain-policy-targets-regional-hub-status-by-2030/",
+      "date": "2026-12-07"
+    }
+  ],
+  "seoTitle": "マレーシアが国家ブロックチェーン政策を開始",
+  "seoDescription": "アンワル首相が12月7日に国家ブロックチェーン政策を始動。2026〜2030年に6本柱・14戦略・23施策を実施し、2030年に東南アジアの拠点を目指す。",
+  "tags": [
+    "マレーシア",
+    "ブロックチェーン",
+    "アンワル・イブラヒム",
+    "ゴビンド・シン・デオ",
+    "デジタル省",
+    "MADANI経済",
+    "MD2030"
+  ],
+  "publishAt": "2026-12-12T13:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-national-blockchain-policy-2026-2030-six-pillars-23-initiatives.png"
+}

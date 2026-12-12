@@ -1,7 +1,120 @@
 {
-  "generatedAt": "2026-12-12T10:29:20+09:00",
+  "generatedAt": "2026-12-12T12:25:54+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-october-2026-unemployment-5-7-percent-3-02-million",
+      "title": "フィリピンの10月失業率は5.7%に上昇 失業者302万人、不完全就業も12.3%",
+      "country": "フィリピン",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "フィリピン統計庁（PSA）は12月9日、10月の失業率（速報値）が5.7%だったと発表した。前年同月の5.0%から上昇し、失業者は302万人となった。就業者は増えたが、働く意思のある人の増加がそれを上回った。",
+      "summaryHtml": "<ul><li>PSAが12月9日に発表した10月の労働力調査（速報値）で、失業率は5.7%、失業者は302万人だった。</li><li>前年同月（2025年10月）は失業率5.0%、失業者257万人で、失業者は約45万人増えた（Manila Bulletin）。</li><li>就業者は5,016万人で、前年同月の4,875万人より141万人多い。労働力人口は5,318万人。</li><li>不完全就業率は12.3%（615万人）で、前年同月の12%から小幅に上昇した。</li><li>国家統計官のクレア・デニス・マパ（Claire Dennis Mapa）氏は、労働力の拡大が雇用の伸びを上回ったと説明した。</li></ul>",
+      "bodyHtml": "<h3>10月の労働力調査の中身</h3><p>GMA NewsとManila Bulletinによると、PSAは12月9日（水）の記者会見で、2026年10月の労働力調査の速報値を公表した。15歳以上の労働力人口は5,318万人、そのうち就業者が5,016万人、失業者が302万人である。失業率は5.7%、就業率は94.3%だった。前年同月の就業率は95%で、0.7ポイント下がった。数字は出典どうしで一致しており、労働力人口＝就業者＋失業者の計算も合う。</p><p>失業率が上がった理由について、Manila Bulletinはマパ氏が、労働力人口の拡大が雇用の伸びを上回ったと説明したと伝えている。GMA Newsの数字では、労働力人口は前年同月から186万人増えた一方、就業者の増加は141万人にとどまり、吸収されなかった約45万人が失業者の増加につながった。働く意思のある人が増えたことが、率の上昇の一因である。年齢別では、15〜24歳の失業率が17.4%と、前年同月の14.2%から高まった（Manila Bulletin）。</p><h3>前月との比較は出典で基準が異なる</h3><p>直前の月との比べ方は、出典によって違う。GMA Newsは9月の失業率を5.4%（失業者286万人）としている。一方、Manila BulletinとContext.phは、7月の失業率6.0%（失業者314万人）を比較の相手にしている。月次の比較を使う場合は、基準月がどちらかを確かめる必要がある。前年同月と比べると、失業率は5.0%から5.7%へ上がっており、どちらの出典でも悪化の方向は変わらない。</p><p>不完全就業（仕事はあるが、もっと働きたい人）は615万人で、就業者の12.3%にあたる。前年同月は12%で、Manila Bulletinによれば583万人だった。経済企画開発省（DEPDev）のアルセニオ・バリサカン（Arsenio Balisacan）長官は、GMA Newsの伝える声明で、失業と不完全就業が同時に増えたことは、さらに取り組む必要があることを示すと述べた。</p><h3>日系企業への見方</h3><p>失業率の上昇は、人材の採用では選択肢が広がる面がある。一方で、仕事を求める人が増えていることは、家計の購買力が弱まっている可能性を示す。小売や消費財、住宅など内需向けの事業では、需要の見通しに慎重さが求められるとみられる。ただし、今回の出典は月次の速報値であり、失業率は月ごとの振れが大きい。今後の確定値や、11月以降の調査で傾向が続くかが注目される。</p>",
+      "dataFigure": "5.7%",
+      "dataLabel": "2026年10月のフィリピンの失業率（前年同月は5.0%）",
+      "dataSource": "フィリピン統計庁、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年10月",
+            "value": 5,
+            "display": "5.0%"
+          },
+          {
+            "label": "26年9月",
+            "value": 5.4,
+            "display": "5.4%"
+          },
+          {
+            "label": "26年10月",
+            "value": 5.7,
+            "display": "5.7%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "GMA News",
+          "title": "Jobless Filipinos rose to 3.02M in October 2026; unemployment rate at 5.7%",
+          "url": "https://www.gmanetwork.com/news/money/economy/1012075/jobless-filipinos-rose-to-3-02m-in-october-2026-unemployment-rate-at-5-7/story/",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Manila Bulletin",
+          "title": "Unemployment rises to 3.02 million in October as more Filipinos seek work",
+          "url": "https://mb.com.ph/2026/12/09/unemployment-rises-to-302-million-in-october-as-more-filipinos-seek-work",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Context.ph",
+          "title": "Philippine jobless rate rises as more workers seek jobs",
+          "url": "https://context.ph/2026/12/09/philippine-jobless-rate-rises-as-more-workers-seek-jobs/",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "フィリピン10月失業率5.7%、失業者302万人",
+      "seoDescription": "フィリピン統計庁が12月9日に発表した10月の失業率は5.7%で、前年同月の5.0%から上昇。失業者は302万人、不完全就業率は12.3%だった。",
+      "tags": [
+        "フィリピン統計庁",
+        "PSA",
+        "失業率",
+        "不完全就業",
+        "クレア・デニス・マパ",
+        "アルセニオ・バリサカン",
+        "DEPDev"
+      ],
+      "publishAt": "2026-12-12T13:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-october-2026-unemployment-5-7-percent-3-02-million.png"
+    },
+    {
+      "slug": "malaysia-national-blockchain-policy-2026-2030-six-pillars-23-initiatives",
+      "title": "マレーシア、国家ブロックチェーン政策を開始 2030年に域内の拠点へ、6本柱・23施策",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "マレーシアのアンワル・イブラヒム（Anwar Ibrahim）首相は12月7日、2026〜2030年の国家ブロックチェーン政策を始動した。6本柱、14の戦略、23の施策を5年間で段階的に進め、2030年までに東南アジアの拠点を目指す。",
+      "summaryHtml": "<ul><li>アンワル首相が12月7日、プトラジャヤで国家ブロックチェーン政策を始動した。期間は2026〜2030年の5年で、段階的に実施する。</li><li>構成は6本柱、14の戦略、23の施策。柱はガバナンスと標準、インフラとエコシステム、人材、資本と投資、普及、研究開発と事業化である。</li><li>デジタル相のゴビンド・シン・デオ（Gobind Singh Deo）氏は、2030年までに東南アジアで選ばれるブロックチェーンの拠点にする目標を示した。</li><li>初期の重点は、サプライチェーンの透明性と記録管理を対象にした公共部門の実証事業と、公務員の研修である。</li><li>出典には予算額や数値目標の記載がない。</li></ul>",
+      "bodyHtml": "<h3>政策の概要</h3><p>BernamaとLowyat.NETによると、アンワル首相は12月7日、プトラジャヤで国家ブロックチェーン政策を始動した。デジタル省が声明を出し、ゴビンド氏がコメントした。計画は2026〜2030年の5年間で、段階的に実施する。構成は6本柱、14の戦略、23の施策である。6本柱は、ガバナンスと標準、インフラとエコシステムの構築、人材と人の移動、資本と投資の呼び込み、採用（普及）の推進、研究・開発・事業化とされる。各省庁がデジタル省と国家ブロックチェーン事務局（National Blockchain Secretariat）と連携して実施を主導するとBernamaは伝える。</p><h3>目標と最初の取り組み</h3><p>ゴビンド氏は、2030年までにマレーシアを東南アジアで選ばれるブロックチェーンのイノベーション拠点にするとの目標を示した。あわせて、この政策はMADANI経済の枠組みとマレーシア・デジタル行動計画2030（MD2030）を補い、2030年までにAI国家を目指す構想とつながるという。最初の重点は、サプライチェーンの透明性と記録管理を対象にした公共部門の実証事業である。公務員への技術とガバナンスの研修も盛り込まれた。</p><p>なお、文書の名称は出典で食い違う。Bernamaは見出しでは政策とロードマップ（Policy And Roadmap）、本文ではロードマップ（Roadmap）と書く。Lowyat.NETは行動計画（Action Plan）と書く。柱・戦略・施策の数と期間は両者で同じである。</p><h3>日系企業にとっての見方</h3><p>今回の発表には、予算額や、取引量・投資額などの数値目標が出ていない。実際にどの分野で、いつ実証事業が始まるかは今後の発表を待つ必要がある。サプライチェーンの追跡や記録の電子化は、製造業や物流、貿易の現場に近いテーマであり、日系企業が実証事業に参加したり、関連サービスを提供したりする余地が出てくるとみられる。一方で、ブロックチェーンの標準や規制がどう整うかは、まだ詳細が見えない。デジタル省が公表する政策文書や、各省庁の実施計画が注目される。</p>",
+      "dataFigure": "23施策",
+      "dataLabel": "2026〜2030年の国家ブロックチェーン政策に盛り込んだ施策数",
+      "dataSource": "マレーシア・デジタル省、Bernama、2026年12月7日",
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "National Blockchain Policy And Roadmap 2026-2030",
+          "url": "https://bernama.com/en/news.php?id=2644898",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "Lowyat.NET",
+          "title": "Malaysia National Blockchain Policy",
+          "url": "https://www.lowyat.net/2026/411040/malaysia-national-blockchain-policy/",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "Business Today Malaysia",
+          "title": "Malaysia launches National Blockchain Policy, targets regional hub status by 2030",
+          "url": "https://www.businesstoday.com.my/2026/12/07/malaysia-launches-national-blockchain-policy-targets-regional-hub-status-by-2030/",
+          "date": "2026-12-07"
+        }
+      ],
+      "seoTitle": "マレーシアが国家ブロックチェーン政策を開始",
+      "seoDescription": "アンワル首相が12月7日に国家ブロックチェーン政策を始動。2026〜2030年に6本柱・14戦略・23施策を実施し、2030年に東南アジアの拠点を目指す。",
+      "tags": [
+        "マレーシア",
+        "ブロックチェーン",
+        "アンワル・イブラヒム",
+        "ゴビンド・シン・デオ",
+        "デジタル省",
+        "MADANI経済",
+        "MD2030"
+      ],
+      "publishAt": "2026-12-12T13:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-national-blockchain-policy-2026-2030-six-pillars-23-initiatives.png"
+    },
     {
       "slug": "thailand-tomorrowland-asia-debut-dec-11-13-chonburi-6-132-billion-baht-estimate",
       "title": "トゥモローランド、アジア初開催でタイへ 12月11〜13日、主催者は61億バーツの経済効果を試算",
